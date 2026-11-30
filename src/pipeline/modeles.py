@@ -124,6 +124,26 @@ class AlimentCiqual:
     pour_100g: Mapping[str, float | None]
 
 
+class LettreNutriscore(StrEnum):
+    A = "A"
+    B = "B"
+    C = "C"
+    D = "D"
+    E = "E"
+
+
+@dataclass(frozen=True)
+class ResultatNutriscore:
+    """`points` : points par composante ; `points_positifs` les compte tous,
+    même quand les protéines sont exclues du score (>= 11 points négatifs)."""
+
+    points: Mapping[str, int]
+    points_negatifs: int
+    points_positifs: int
+    score: int
+    lettre: LettreNutriscore
+
+
 @dataclass(frozen=True)
 class ProfilNutritionnel:
     """Nutriments d'une recette calculés depuis Ciqual."""
