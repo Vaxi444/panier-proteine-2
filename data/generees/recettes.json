@@ -136,6 +136,115 @@
     }
   },
   {
+    "id": "bowl_saumon_riz_avocat",
+    "nom": "Bowl saumon, riz et avocat",
+    "resume": "Bowl frais au saumon snacké, sauce soja et citron.",
+    "cuisine": "asiatique",
+    "type_plat": "bowl",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 15,
+    "temps_total_min": 25,
+    "equipement": [
+      "plaques"
+    ],
+    "ingredients": [
+      {
+        "id": "riz_basmati",
+        "nom": "Riz basmati sec",
+        "quantite": 50.0,
+        "unite": "g",
+        "masse_g": 50.0,
+        "rayon": "epicerie",
+        "preparation": null
+      },
+      {
+        "id": "saumon",
+        "nom": "Pavé de saumon",
+        "quantite": 120.0,
+        "unite": "g",
+        "masse_g": 120.0,
+        "rayon": "poissonnerie",
+        "preparation": "en cubes"
+      },
+      {
+        "id": "avocat",
+        "nom": "Avocat",
+        "quantite": 50.0,
+        "unite": "g",
+        "masse_g": 50.0,
+        "rayon": "fruits_legumes",
+        "preparation": "en tranches"
+      },
+      {
+        "id": "concombre",
+        "nom": "Concombre",
+        "quantite": 80.0,
+        "unite": "g",
+        "masse_g": 80.0,
+        "rayon": "fruits_legumes",
+        "preparation": "en dés"
+      },
+      {
+        "id": "carotte",
+        "nom": "Carotte",
+        "quantite": 0.5,
+        "unite": "piece",
+        "masse_g": 50.0,
+        "rayon": "fruits_legumes",
+        "preparation": "râpée"
+      },
+      {
+        "id": "sauce_soja",
+        "nom": "Sauce soja",
+        "quantite": 8.0,
+        "unite": "g",
+        "masse_g": 8.0,
+        "rayon": "epicerie",
+        "preparation": null
+      },
+      {
+        "id": "gingembre",
+        "nom": "Gingembre frais",
+        "quantite": 3.0,
+        "unite": "g",
+        "masse_g": 3.0,
+        "rayon": "fruits_legumes",
+        "preparation": "râpé"
+      },
+      {
+        "id": "citron",
+        "nom": "Jus de citron pressé",
+        "quantite": 10.0,
+        "unite": "g",
+        "masse_g": 10.0,
+        "rayon": "fruits_legumes",
+        "preparation": null
+      }
+    ],
+    "etapes": [
+      "Cuire le riz 11 min dans l'eau bouillante, puis l'égoutter.",
+      "Saisir le saumon 2 min par face dans une poêle chaude sans matière grasse.",
+      "Mélanger la sauce soja, le jus de citron et le gingembre.",
+      "Disposer le riz, le saumon et les légumes dans un bol, arroser de sauce."
+    ],
+    "nutrition_par_portion": {
+      "energie_kj": 2308.9,
+      "energie_kcal": 551.9,
+      "proteines_g": 30.7,
+      "glucides_g": 45.8,
+      "sucres_g": 5.0,
+      "lipides_g": 26.0,
+      "ag_satures_g": 5.0,
+      "fibres_g": 4.6,
+      "sel_g": 1.8
+    },
+    "masse_plat_g": 371,
+    "nutriscore": {
+      "lettre": "A",
+      "score": 0
+    }
+  },
+  {
     "id": "cabillaud_four_pommes_de_terre_epinards",
     "nom": "Cabillaud au four, pommes de terre et épinards",
     "resume": "Poisson blanc au citron, pommes de terre rôties.",
@@ -925,6 +1034,124 @@
     "nutriscore": {
       "lettre": "A",
       "score": -2
+    }
+  },
+  {
+    "id": "poelee_dinde_courgette_riz",
+    "nom": "Poêlée de dinde, courgette et riz",
+    "resume": "Poêlée légère au citron et au paprika.",
+    "cuisine": "mediterraneenne",
+    "type_plat": "poelee",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 15,
+    "temps_total_min": 25,
+    "equipement": [
+      "plaques"
+    ],
+    "ingredients": [
+      {
+        "id": "escalope_dinde",
+        "nom": "Escalope de dinde",
+        "quantite": 140.0,
+        "unite": "g",
+        "masse_g": 140.0,
+        "rayon": "boucherie",
+        "preparation": "en dés"
+      },
+      {
+        "id": "riz_basmati",
+        "nom": "Riz basmati sec",
+        "quantite": 50.0,
+        "unite": "g",
+        "masse_g": 50.0,
+        "rayon": "epicerie",
+        "preparation": null
+      },
+      {
+        "id": "courgette",
+        "nom": "Courgette",
+        "quantite": 1.0,
+        "unite": "piece",
+        "masse_g": 200.0,
+        "rayon": "fruits_legumes",
+        "preparation": "en dés"
+      },
+      {
+        "id": "tomate",
+        "nom": "Tomate",
+        "quantite": 1.0,
+        "unite": "piece",
+        "masse_g": 120.0,
+        "rayon": "fruits_legumes",
+        "preparation": "en dés"
+      },
+      {
+        "id": "ail",
+        "nom": "Ail (gousse)",
+        "quantite": 1.0,
+        "unite": "piece",
+        "masse_g": 5.0,
+        "rayon": "fruits_legumes",
+        "preparation": "haché"
+      },
+      {
+        "id": "citron",
+        "nom": "Jus de citron pressé",
+        "quantite": 10.0,
+        "unite": "g",
+        "masse_g": 10.0,
+        "rayon": "fruits_legumes",
+        "preparation": null
+      },
+      {
+        "id": "paprika",
+        "nom": "Paprika",
+        "quantite": 1.0,
+        "unite": "g",
+        "masse_g": 1.0,
+        "rayon": "epicerie",
+        "preparation": null
+      },
+      {
+        "id": "huile_olive",
+        "nom": "Huile d'olive",
+        "quantite": 6.0,
+        "unite": "g",
+        "masse_g": 6.0,
+        "rayon": "epicerie",
+        "preparation": null
+      },
+      {
+        "id": "sel",
+        "nom": "Sel",
+        "quantite": 0.6,
+        "unite": "g",
+        "masse_g": 0.6,
+        "rayon": "epicerie",
+        "preparation": null
+      }
+    ],
+    "etapes": [
+      "Cuire le riz 11 min dans l'eau bouillante, puis l'égoutter.",
+      "Dorer la dinde 5 min dans l'huile avec le paprika.",
+      "Ajouter la courgette, la tomate et l'ail, cuire 6 min et saler.",
+      "Mélanger avec le riz et arroser de jus de citron."
+    ],
+    "nutrition_par_portion": {
+      "energie_kj": 1905.3,
+      "energie_kcal": 450.9,
+      "proteines_g": 41.6,
+      "glucides_g": 47.6,
+      "sucres_g": 7.5,
+      "lipides_g": 9.1,
+      "ag_satures_g": 1.6,
+      "fibres_g": 4.7,
+      "sel_g": 0.9
+    },
+    "masse_plat_g": 533,
+    "nutriscore": {
+      "lettre": "A",
+      "score": -4
     }
   },
   {

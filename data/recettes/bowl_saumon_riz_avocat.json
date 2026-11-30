@@ -1,7 +1,7 @@
 {
   "version_schema": 1,
-  "id": "bowl_saumon_quinoa_avocat",
-  "nom": "Bowl saumon, quinoa et avocat",
+  "id": "bowl_saumon_riz_avocat",
+  "nom": "Bowl saumon, riz et avocat",
   "resume": "Bowl frais au saumon snacké, sauce soja et citron.",
   "cuisine": "asiatique",
   "type_plat": "bowl",
@@ -12,7 +12,7 @@
   ],
   "ingredients": [
     {
-      "ingredient": "quinoa",
+      "ingredient": "riz_basmati",
       "quantite": 50,
       "unite": "g",
       "preparation": null
@@ -61,9 +61,9 @@
     }
   ],
   "etapes": [
-    "Cuire le quinoa 12 min dans l'eau bouillante, puis l'égoutter.",
+    "Cuire le riz 11 min dans l'eau bouillante, puis l'égoutter.",
     "Saisir le saumon 2 min par face dans une poêle chaude sans matière grasse.",
     "Mélanger la sauce soja, le jus de citron et le gingembre.",
-    "Disposer le quinoa, le saumon et les légumes dans un bol, arroser de sauce."
+    "Disposer le riz, le saumon et les légumes dans un bol, arroser de sauce."
   ]
 }

@@ -1,31 +1,22 @@
 {
   "resume": {
-    "validees": 18,
-    "rejetees": 2
+    "validees": 20,
+    "rejetees": 0
   },
   "ingredients_a_ajouter": [],
   "ingredients_a_relier": [],
-  "rejets": [
-    {
-      "id": "bowl_saumon_quinoa_avocat",
-      "motifs": [
-        "quinoa (Ciqual 9340, Quinoa, raw) : sucres_g absent de Ciqual"
-      ],
-      "avertissements": []
-    },
-    {
-      "id": "poelee_dinde_courgette_quinoa",
-      "motifs": [
-        "quinoa (Ciqual 9340, Quinoa, raw) : sucres_g absent de Ciqual"
-      ],
-      "avertissements": []
-    }
-  ],
+  "rejets": [],
   "avertissements": [
     {
       "id": "bowl_mexicain_dinde_haricots",
       "avertissements": [
         "haricots_rouges (Ciqual 20524, Red kidney bean, canned, drained) : énergie absente de Ciqual, calculée depuis les macronutriments (règlement UE 1169/2011)",
+        "citron (Ciqual 2007, Lemon juice, home-made) : énergie absente de Ciqual, calculée depuis les macronutriments (règlement UE 1169/2011)"
+      ]
+    },
+    {
+      "id": "bowl_saumon_riz_avocat",
+      "avertissements": [
         "citron (Ciqual 2007, Lemon juice, home-made) : énergie absente de Ciqual, calculée depuis les macronutriments (règlement UE 1169/2011)"
       ]
     },
@@ -61,6 +52,12 @@
       "id": "omelette_epinards_feta",
       "avertissements": [
         "epinards (Ciqual 20059, Spinach, raw) : énergie absente de Ciqual, calculée depuis les macronutriments (règlement UE 1169/2011)"
+      ]
+    },
+    {
+      "id": "poelee_dinde_courgette_riz",
+      "avertissements": [
+        "citron (Ciqual 2007, Lemon juice, home-made) : énergie absente de Ciqual, calculée depuis les macronutriments (règlement UE 1169/2011)"
       ]
     },
     {

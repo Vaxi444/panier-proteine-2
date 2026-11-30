@@ -1,7 +1,7 @@
 {
   "version_schema": 1,
-  "id": "poelee_dinde_courgette_quinoa",
-  "nom": "Poêlée de dinde, courgette et quinoa",
+  "id": "poelee_dinde_courgette_riz",
+  "nom": "Poêlée de dinde, courgette et riz",
   "resume": "Poêlée légère au citron et au paprika.",
   "cuisine": "mediterraneenne",
   "type_plat": "poelee",
@@ -18,7 +18,7 @@
       "preparation": "en dés"
     },
     {
-      "ingredient": "quinoa",
+      "ingredient": "riz_basmati",
       "quantite": 50,
       "unite": "g",
       "preparation": null
@@ -67,9 +67,9 @@
     }
   ],
   "etapes": [
-    "Cuire le quinoa 12 min dans l'eau bouillante, puis l'égoutter.",
+    "Cuire le riz 11 min dans l'eau bouillante, puis l'égoutter.",
     "Dorer la dinde 5 min dans l'huile avec le paprika.",
     "Ajouter la courgette, la tomate et l'ail, cuire 6 min et saler.",
-    "Mélanger avec le quinoa et arroser de jus de citron."
+    "Mélanger avec le riz et arroser de jus de citron."
   ]
 }
