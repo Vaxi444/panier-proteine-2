@@ -36,8 +36,8 @@ Une personne seule qui cuisine pour 1 portion, veut manger sain et pas cher, san
 
 Une recette n'entre dans la base que si elle respecte TOUS les critères :
 
-- **Protéines** : au moins 20 g par portion (seuil à valider).
-- **Nutri-Score** : A ou B, calculé sur la recette avec la version actuelle de l'algorithme.
+- **Protéines** : au moins 18 g par portion (seuil à valider).
+- **Nutri-Score** : A, B ou C, calculé sur la recette avec la version actuelle de l'algorithme (D et E exclus).
 - **Peu transformé** : pas d'ingrédient ultra-transformé (NOVA 4), sauf exceptions listées (ex. sauce soja).
 
 Pas de profil, pas de calories cibles, pas d'objectif prise de masse/sèche en v1.
@@ -135,6 +135,6 @@ La partie data/ML en production se trouve dans le pipeline : données versionné
 ## 11. Questions ouvertes
 
 - Couverture réelle d'Open Prices pour Leclerc et Lidl près de chez moi : à vérifier avant de coder le moment B.
-- Seuil de protéines par portion : 20 g, à réévaluer en phase de test.
+- Seuil de protéines par portion : 18 g, à réévaluer en phase de test.
 - Swipe "garder" sert à la fois à "je mange ça ce soir" et à "je l'ajoute aux courses" : à vérifier en test si ces deux intentions doivent être séparées.
 - Nom définitif de l'appli.

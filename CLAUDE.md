@@ -5,7 +5,7 @@ Lire `SPEC.md` avant toute tâche : il fait foi sur le périmètre. Ce qui n'y e
 ## Projet
 
 Appli d'aide à la décision ponctuelle : "qu'est-ce que je mange ce soir" et "je fais les courses".
-Recettes saines (protéines, Nutri-Score A/B, peu transformé), pour 1 portion, pas de suivi.
+Recettes saines (protéines, Nutri-Score A/B/C, peu transformé), pour 1 portion, pas de suivi.
 
 ## Architecture
 

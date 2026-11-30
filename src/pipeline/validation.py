@@ -18,8 +18,8 @@ from pipeline.nutriscore import DECIMALES, calculer_nutriscore
 from pipeline.nutrition import ErreurNutrition, calculer_profil
 
 # SPEC section 5 : seuil à réévaluer en phase de test.
-SEUIL_PROTEINES_PAR_PORTION_G = 20.0
-LETTRES_ACCEPTEES = frozenset({LettreNutriscore.A, LettreNutriscore.B})
+SEUIL_PROTEINES_PAR_PORTION_G = 18.0
+LETTRES_ACCEPTEES = frozenset({LettreNutriscore.A, LettreNutriscore.B, LettreNutriscore.C})
 
 
 def _motifs_ingredients(recette: Recette, referentiel: Mapping[str, Ingredient]) -> list[str]:
@@ -61,7 +61,9 @@ def valider_recette(
             f"protéines : {proteines:g} g par portion, minimum {SEUIL_PROTEINES_PAR_PORTION_G:g} g"
         )
     if nutriscore.lettre not in LETTRES_ACCEPTEES:
-        motifs.append(f"Nutri-Score {nutriscore.lettre} (score {nutriscore.score}), A ou B exigé")
+        motifs.append(
+            f"Nutri-Score {nutriscore.lettre} (score {nutriscore.score}), A, B ou C exigé"
+        )
 
     if motifs:
         return Rejet(recette.id, motifs)

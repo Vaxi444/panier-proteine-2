@@ -49,6 +49,10 @@ TABLE = {
     3: AlimentCiqual("Charcuterie", valeurs(1500, 15, ag_satures_g=10, sel_g=3)),
     # Viande riche : 7 points négatifs, 7 points protéines -> A, ou C si plafonnée.
     4: AlimentCiqual("Viande riche", valeurs(900, 25, ag_satures_g=4, sel_g=0.5)),
+    # Fromage : 4 + 5 + 4 = 13 points négatifs, protéines non comptées -> score 13, D.
+    5: AlimentCiqual("Fromage", valeurs(1400, 25, ag_satures_g=6, sel_g=1)),
+    # Tofu : 20 g de protéines pour 100 g, pour viser pile le seuil de 18 g.
+    6: AlimentCiqual("Tofu", valeurs(500, 20)),
 }
 
 
@@ -81,6 +85,8 @@ REFERENTIEL = {
     "charcuterie": ingredient("charcuterie", 3),
     "porc_gras": ingredient("porc_gras", 4, viande_rouge=True),
     "dinde_grasse": ingredient("dinde_grasse", 4),
+    "fromage": ingredient("fromage", 5),
+    "tofu": ingredient("tofu", 6),
     "sauce_industrielle": ingredient("sauce_industrielle", 2, nova=4),
     "sauce_soja": ingredient("sauce_soja", 2, nova=4, exception="condiment, petite quantité"),
 }
@@ -118,13 +124,35 @@ def test_recette_conforme_validee() -> None:
 
 def test_proteines_insuffisantes() -> None:
     messages = motifs(recette(("legume", 200)))
-    assert any("protéines" in m and "20" in m for m in messages)
+    assert any("protéines" in m and "18" in m for m in messages)
 
 
-def test_nutriscore_hors_a_b() -> None:
+def test_proteines_pile_au_seuil_acceptees() -> None:
+    resultat = valider_recette(recette(("tofu", 90)), REFERENTIEL, TABLE)
+    assert isinstance(resultat, RecetteValidee)
+    assert resultat.profil.par_portion.proteines_g == pytest.approx(18.0)
+
+
+def test_proteines_juste_sous_le_seuil_rejetees() -> None:
+    messages = motifs(recette(("tofu", 89)))
+    assert any("protéines" in m and "17.8" in m for m in messages)
+
+
+def test_nutriscore_c_accepte() -> None:
+    resultat = valider_recette(recette(("porc_gras", 200)), REFERENTIEL, TABLE)
+    assert isinstance(resultat, RecetteValidee)
+    assert resultat.nutriscore.lettre is LettreNutriscore.C
+
+
+def test_nutriscore_d_rejete() -> None:
+    messages = motifs(recette(("fromage", 150)))
+    assert messages == ["Nutri-Score D (score 13), A, B ou C exigé"]
+
+
+def test_nutriscore_e_rejete() -> None:
     messages = motifs(recette(("charcuterie", 150)))
-    assert messages == [m for m in messages if "Nutri-Score" in m]
-    assert any("E" in m for m in messages)
+    assert messages == [m for m in messages if "Nutri-Score E" in m]
+    assert messages
 
 
 def test_plafond_viande_rouge_applique_des_qu_un_ingredient_est_marque() -> None:
@@ -132,8 +160,9 @@ def test_plafond_viande_rouge_applique_des_qu_un_ingredient_est_marque() -> None
     assert isinstance(sans_viande_rouge, RecetteValidee)
     assert sans_viande_rouge.nutriscore.lettre is LettreNutriscore.A
 
-    messages = motifs(recette(("porc_gras", 200)))
-    assert any("Nutri-Score C" in m for m in messages)
+    avec_viande_rouge = valider_recette(recette(("porc_gras", 200)), REFERENTIEL, TABLE)
+    assert isinstance(avec_viande_rouge, RecetteValidee)
+    assert avec_viande_rouge.nutriscore.lettre is LettreNutriscore.C
 
 
 def test_plafond_viande_rouge_meme_minoritaire() -> None:
