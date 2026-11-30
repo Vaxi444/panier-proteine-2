@@ -2,7 +2,7 @@
   {
     "id": "blanc_poulet",
     "nom": "Blanc de poulet",
-    "code_ciqual": null,
+    "code_ciqual": 36017,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "boucherie",
@@ -19,7 +19,7 @@
   {
     "id": "escalope_dinde",
     "nom": "Escalope de dinde",
-    "code_ciqual": null,
+    "code_ciqual": 36304,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "boucherie",
@@ -36,7 +36,7 @@
   {
     "id": "oeuf",
     "nom": "Oeuf",
-    "code_ciqual": null,
+    "code_ciqual": 22000,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "cremerie",
@@ -53,7 +53,7 @@
   {
     "id": "saumon",
     "nom": "Pavé de saumon",
-    "code_ciqual": null,
+    "code_ciqual": 26036,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "poissonnerie",
@@ -70,7 +70,7 @@
   {
     "id": "cabillaud",
     "nom": "Dos de cabillaud",
-    "code_ciqual": null,
+    "code_ciqual": 26043,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "poissonnerie",
@@ -87,7 +87,7 @@
   {
     "id": "crevettes",
     "nom": "Crevettes crues décortiquées",
-    "code_ciqual": null,
+    "code_ciqual": 10021,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "surgeles",
@@ -104,7 +104,7 @@
   {
     "id": "thon_naturel",
     "nom": "Thon au naturel (conserve)",
-    "code_ciqual": null,
+    "code_ciqual": 26039,
     "nova": 3,
     "exception_nova4": null,
     "rayon": "conserves",
@@ -121,7 +121,7 @@
   {
     "id": "lentilles_corail",
     "nom": "Lentilles corail sèches",
-    "code_ciqual": null,
+    "code_ciqual": 20535,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "epicerie",
@@ -138,7 +138,7 @@
   {
     "id": "lentilles_vertes",
     "nom": "Lentilles vertes sèches",
-    "code_ciqual": null,
+    "code_ciqual": 20585,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "epicerie",
@@ -155,7 +155,7 @@
   {
     "id": "pois_chiches",
     "nom": "Pois chiches (conserve, égouttés)",
-    "code_ciqual": null,
+    "code_ciqual": 20532,
     "nova": 3,
     "exception_nova4": null,
     "rayon": "conserves",
@@ -172,7 +172,7 @@
   {
     "id": "haricots_rouges",
     "nom": "Haricots rouges (conserve, égouttés)",
-    "code_ciqual": null,
+    "code_ciqual": 20524,
     "nova": 3,
     "exception_nova4": null,
     "rayon": "conserves",
@@ -189,7 +189,7 @@
   {
     "id": "tofu",
     "nom": "Tofu nature",
-    "code_ciqual": null,
+    "code_ciqual": 20904,
     "nova": 3,
     "exception_nova4": null,
     "rayon": "cremerie",
@@ -206,7 +206,7 @@
   {
     "id": "fromage_blanc",
     "nom": "Fromage blanc nature",
-    "code_ciqual": null,
+    "code_ciqual": 19646,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "cremerie",
@@ -223,7 +223,7 @@
   {
     "id": "feta",
     "nom": "Feta",
-    "code_ciqual": null,
+    "code_ciqual": 12066,
     "nova": 3,
     "exception_nova4": null,
     "rayon": "cremerie",
@@ -240,7 +240,7 @@
   {
     "id": "parmesan",
     "nom": "Parmesan",
-    "code_ciqual": null,
+    "code_ciqual": 12120,
     "nova": 3,
     "exception_nova4": null,
     "rayon": "cremerie",
@@ -257,7 +257,7 @@
   {
     "id": "pates_completes",
     "nom": "Pâtes complètes sèches",
-    "code_ciqual": null,
+    "code_ciqual": 9870,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "epicerie",
@@ -274,7 +274,7 @@
   {
     "id": "riz_basmati",
     "nom": "Riz basmati sec",
-    "code_ciqual": null,
+    "code_ciqual": 9119,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "epicerie",
@@ -291,7 +291,7 @@
   {
     "id": "quinoa",
     "nom": "Quinoa sec",
-    "code_ciqual": null,
+    "code_ciqual": 9340,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "epicerie",
@@ -307,8 +307,8 @@
   },
   {
     "id": "semoule",
-    "nom": "Semoule de blé complète",
-    "code_ciqual": null,
+    "nom": "Couscous (semoule de blé dur précuite)",
+    "code_ciqual": 9681,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "epicerie",
@@ -325,7 +325,7 @@
   {
     "id": "pomme_de_terre",
     "nom": "Pomme de terre",
-    "code_ciqual": null,
+    "code_ciqual": 4008,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "fruits_legumes",
@@ -342,7 +342,7 @@
   {
     "id": "patate_douce",
     "nom": "Patate douce",
-    "code_ciqual": null,
+    "code_ciqual": 4101,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "fruits_legumes",
@@ -359,7 +359,7 @@
   {
     "id": "tomate",
     "nom": "Tomate",
-    "code_ciqual": null,
+    "code_ciqual": 20047,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "fruits_legumes",
@@ -375,8 +375,8 @@
   },
   {
     "id": "tomates_concassees",
-    "nom": "Tomates concassées (conserve)",
-    "code_ciqual": null,
+    "nom": "Pulpe de tomates (conserve)",
+    "code_ciqual": 20169,
     "nova": 3,
     "exception_nova4": null,
     "rayon": "conserves",
@@ -393,7 +393,7 @@
   {
     "id": "courgette",
     "nom": "Courgette",
-    "code_ciqual": null,
+    "code_ciqual": 20020,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "fruits_legumes",
@@ -410,7 +410,7 @@
   {
     "id": "poivron_rouge",
     "nom": "Poivron rouge",
-    "code_ciqual": null,
+    "code_ciqual": 20087,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "fruits_legumes",
@@ -427,7 +427,7 @@
   {
     "id": "oignon",
     "nom": "Oignon",
-    "code_ciqual": null,
+    "code_ciqual": 20034,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "fruits_legumes",
@@ -444,7 +444,7 @@
   {
     "id": "ail",
     "nom": "Ail (gousse)",
-    "code_ciqual": null,
+    "code_ciqual": 11000,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "fruits_legumes",
@@ -461,7 +461,7 @@
   {
     "id": "carotte",
     "nom": "Carotte",
-    "code_ciqual": null,
+    "code_ciqual": 20009,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "fruits_legumes",
@@ -478,7 +478,7 @@
   {
     "id": "brocoli",
     "nom": "Brocoli",
-    "code_ciqual": null,
+    "code_ciqual": 20057,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "fruits_legumes",
@@ -495,7 +495,7 @@
   {
     "id": "epinards",
     "nom": "Épinards frais",
-    "code_ciqual": null,
+    "code_ciqual": 20059,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "fruits_legumes",
@@ -512,7 +512,7 @@
   {
     "id": "champignons",
     "nom": "Champignons de Paris",
-    "code_ciqual": null,
+    "code_ciqual": 20056,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "fruits_legumes",
@@ -529,7 +529,7 @@
   {
     "id": "concombre",
     "nom": "Concombre",
-    "code_ciqual": null,
+    "code_ciqual": 20019,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "fruits_legumes",
@@ -546,7 +546,7 @@
   {
     "id": "laitue",
     "nom": "Laitue",
-    "code_ciqual": null,
+    "code_ciqual": 20031,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "fruits_legumes",
@@ -563,7 +563,7 @@
   {
     "id": "avocat",
     "nom": "Avocat",
-    "code_ciqual": null,
+    "code_ciqual": 13004,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "fruits_legumes",
@@ -580,7 +580,7 @@
   {
     "id": "mais_doux",
     "nom": "Maïs doux (conserve)",
-    "code_ciqual": null,
+    "code_ciqual": 20066,
     "nova": 3,
     "exception_nova4": null,
     "rayon": "conserves",
@@ -597,7 +597,7 @@
   {
     "id": "petits_pois",
     "nom": "Petits pois surgelés",
-    "code_ciqual": null,
+    "code_ciqual": 20084,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "surgeles",
@@ -614,7 +614,7 @@
   {
     "id": "gingembre",
     "nom": "Gingembre frais",
-    "code_ciqual": null,
+    "code_ciqual": 11074,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "fruits_legumes",
@@ -631,7 +631,7 @@
   {
     "id": "coriandre",
     "nom": "Coriandre fraîche",
-    "code_ciqual": null,
+    "code_ciqual": 11094,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "fruits_legumes",
@@ -647,8 +647,8 @@
   },
   {
     "id": "citron",
-    "nom": "Jus de citron",
-    "code_ciqual": null,
+    "nom": "Jus de citron pressé",
+    "code_ciqual": 2007,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "fruits_legumes",
@@ -665,7 +665,7 @@
   {
     "id": "huile_olive",
     "nom": "Huile d'olive",
-    "code_ciqual": null,
+    "code_ciqual": 17270,
     "nova": 2,
     "exception_nova4": null,
     "rayon": "epicerie",
@@ -682,7 +682,7 @@
   {
     "id": "sauce_soja",
     "nom": "Sauce soja",
-    "code_ciqual": null,
+    "code_ciqual": 11104,
     "nova": 4,
     "exception_nova4": "condiment en petite quantité, exception prévue par la SPEC",
     "rayon": "epicerie",
@@ -699,7 +699,7 @@
   {
     "id": "curry_poudre",
     "nom": "Curry en poudre",
-    "code_ciqual": null,
+    "code_ciqual": 11005,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "epicerie",
@@ -716,7 +716,7 @@
   {
     "id": "cumin",
     "nom": "Cumin moulu",
-    "code_ciqual": null,
+    "code_ciqual": 11042,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "epicerie",
@@ -727,13 +727,13 @@
     "poids_piece_g": null,
     "rendement_cuisson": 1,
     "source_rendement": null,
-    "approximation": null,
+    "approximation": "Ciqual ne donne que le cumin en graines ; le cumin moulu est la même graine broyée",
     "absences_a_zero": {}
   },
   {
     "id": "paprika",
     "nom": "Paprika",
-    "code_ciqual": null,
+    "code_ciqual": 11049,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "epicerie",
@@ -750,7 +750,7 @@
   {
     "id": "sel",
     "nom": "Sel",
-    "code_ciqual": null,
+    "code_ciqual": 11017,
     "nova": 2,
     "exception_nova4": null,
     "rayon": "epicerie",
