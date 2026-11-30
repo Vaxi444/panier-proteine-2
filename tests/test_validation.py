@@ -18,6 +18,7 @@ from pipeline.modeles import (
     RecetteValidee,
     Rejet,
     TypePlat,
+    Unite,
 )
 from pipeline.validation import valider_recette
 
@@ -64,6 +65,7 @@ def ingredient(
     viande_rouge: bool = False,
     nova: int = 1,
     exception: str | None = None,
+    poids_piece_g: float | None = None,
 ) -> Ingredient:
     return Ingredient(
         id=identifiant,
@@ -76,6 +78,11 @@ def ingredient(
         viande_rouge=viande_rouge,
         quantite_min_g=5,
         quantite_max_g=250,
+        poids_piece_g=poids_piece_g,
+        rendement_cuisson=1.0,
+        source_rendement=None,
+        approximation=None,
+        absences_a_zero={},
     )
 
 
@@ -87,12 +94,19 @@ REFERENTIEL = {
     "dinde_grasse": ingredient("dinde_grasse", 4),
     "fromage": ingredient("fromage", 5),
     "tofu": ingredient("tofu", 6),
+    "oeuf": ingredient("oeuf", 6, poids_piece_g=50),
     "sauce_industrielle": ingredient("sauce_industrielle", 2, nova=4),
     "sauce_soja": ingredient("sauce_soja", 2, nova=4, exception="condiment, petite quantité"),
 }
 
 
-def recette(*lignes: tuple[str, float]) -> Recette:
+def recette(*lignes: tuple[str, float] | tuple[str, float, Unite]) -> Recette:
+    return recette_unites(
+        *((*ligne, Unite.GRAMME) if len(ligne) == 2 else ligne for ligne in lignes)
+    )
+
+
+def recette_unites(*lignes: tuple[str, float, Unite]) -> Recette:
     return Recette(
         id="test",
         nom="Test",
@@ -102,7 +116,9 @@ def recette(*lignes: tuple[str, float]) -> Recette:
         temps_preparation_min=10,
         temps_cuisson_min=10,
         equipement=(),
-        ingredients=tuple(LigneIngredient(nom, quantite, None) for nom, quantite in lignes),
+        ingredients=tuple(
+            LigneIngredient(nom, quantite, unite, None) for nom, quantite, unite in lignes
+        ),
         etapes=("Cuire.",),
     )
 
@@ -230,3 +246,21 @@ def test_motifs_cumules() -> None:
     assert any("NOVA 4" in m for m in resultat.motifs)
     assert any("Nutri-Score" in m for m in resultat.motifs)
     assert any("bornes" in a for a in resultat.avertissements)
+
+
+def test_bornes_controlees_en_grammes_pour_les_pieces() -> None:
+    # 6 oeufs x 50 g = 300 g > 250 g : avertissement exprimé en grammes.
+    resultat = valider_recette(recette(("oeuf", 6, Unite.PIECE)), REFERENTIEL, TABLE)
+    assert isinstance(resultat, RecetteValidee)
+    assert resultat.avertissements == ["oeuf : 300 g (6 pièce(s)) hors bornes [5 ; 250] g"]
+
+
+def test_avertissements_de_nutrition_remontes() -> None:
+    table = {
+        **TABLE,
+        7: AlimentCiqual("Légume sans fibres", {**TABLE[2].pour_100g, "fibres_g": None}),
+    }
+    referentiel = {**REFERENTIEL, "legume_nd": ingredient("legume_nd", 7, flv=True)}
+    resultat = valider_recette(recette(("poulet", 150), ("legume_nd", 150)), referentiel, table)
+    assert isinstance(resultat, RecetteValidee)
+    assert any("fibres_g absent de Ciqual" in a for a in resultat.avertissements)

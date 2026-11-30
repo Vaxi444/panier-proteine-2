@@ -6,7 +6,7 @@ from typing import Any
 import pytest
 
 from pipeline.analyse import ErreurAnalyse, analyser_ingredient, analyser_recette
-from pipeline.modeles import Cuisine, Equipement, Rayon, TypePlat
+from pipeline.modeles import Cuisine, Equipement, Rayon, TypePlat, Unite
 
 
 def recette_valide() -> dict[str, Any]:
@@ -21,8 +21,13 @@ def recette_valide() -> dict[str, Any]:
         "temps_cuisson_min": 0,
         "equipement": [],
         "ingredients": [
-            {"ingredient": "pois_chiches_cuits", "quantite_g": 150, "preparation": "rincés"},
-            {"ingredient": "feta", "quantite_g": 40, "preparation": None},
+            {
+                "ingredient": "pois_chiches_cuits",
+                "quantite": 150,
+                "unite": "g",
+                "preparation": "rincés",
+            },
+            {"ingredient": "oeuf", "quantite": 2, "unite": "piece", "preparation": None},
         ],
         "etapes": ["Rincer les pois chiches.", "Couper la feta et mélanger."],
     }
@@ -40,6 +45,11 @@ def ingredient_valide() -> dict[str, Any]:
         "viande_rouge": False,
         "quantite_min_g": 50,
         "quantite_max_g": 250,
+        "poids_piece_g": None,
+        "rendement_cuisson": 1,
+        "source_rendement": None,
+        "approximation": None,
+        "absences_a_zero": {},
     }
 
 
@@ -66,8 +76,11 @@ def test_recette_valide_analysee() -> None:
     assert recette.equipement == ()
     assert recette.temps_total_min == 10
     assert recette.ingredients[0].ingredient == "pois_chiches_cuits"
-    assert recette.ingredients[0].quantite_g == 150.0
+    assert recette.ingredients[0].quantite == 150.0
+    assert recette.ingredients[0].unite is Unite.GRAMME
     assert recette.ingredients[0].preparation == "rincés"
+    assert recette.ingredients[1].quantite == 2.0
+    assert recette.ingredients[1].unite is Unite.PIECE
     assert recette.ingredients[1].preparation is None
     assert len(recette.etapes) == 2
 
@@ -136,20 +149,32 @@ def test_equipement_duplique() -> None:
 @pytest.mark.parametrize("quantite", [0, -10, "150", None, True])
 def test_quantite_invalide(quantite: object) -> None:
     donnees = recette_valide()
-    donnees["ingredients"][0]["quantite_g"] = quantite
-    assert any("quantite_g" in e for e in erreurs_recette(donnees))
+    donnees["ingredients"][0]["quantite"] = quantite
+    assert any("quantite" in e for e in erreurs_recette(donnees))
 
 
 def test_quantite_decimale_acceptee() -> None:
     donnees = recette_valide()
-    donnees["ingredients"][0]["quantite_g"] = 7.5
-    assert analyser_recette(donnees).ingredients[0].quantite_g == 7.5
+    donnees["ingredients"][0]["quantite"] = 7.5
+    assert analyser_recette(donnees).ingredients[0].quantite == 7.5
+
+
+def test_unite_hors_enum() -> None:
+    donnees = recette_valide()
+    donnees["ingredients"][0]["unite"] = "tasse"
+    assert any("tasse" in e for e in erreurs_recette(donnees))
+
+
+def test_demi_piece_acceptee() -> None:
+    donnees = recette_valide()
+    donnees["ingredients"][1]["quantite"] = 0.5
+    assert analyser_recette(donnees).ingredients[1].quantite == 0.5
 
 
 def test_ligne_ingredient_cle_inconnue() -> None:
     donnees = recette_valide()
-    donnees["ingredients"][0]["unite"] = "g"
-    assert any("unite" in e for e in erreurs_recette(donnees))
+    donnees["ingredients"][0]["mesure"] = "g"
+    assert any("mesure" in e for e in erreurs_recette(donnees))
 
 
 def test_ingredient_duplique() -> None:
@@ -211,7 +236,7 @@ def test_toutes_les_erreurs_renvoyees() -> None:
     donnees = recette_valide()
     donnees["cuisine"] = "martienne"
     donnees["resume"] = "x" * 91
-    donnees["ingredients"][0]["quantite_g"] = 0
+    donnees["ingredients"][0]["quantite"] = 0
     erreurs = erreurs_recette(donnees)
     assert len(erreurs) == 3
 
@@ -272,3 +297,75 @@ def test_code_ciqual_invalide(code: object) -> None:
     donnees = ingredient_valide()
     donnees["code_ciqual"] = code
     assert any("code_ciqual" in e for e in erreurs_ingredient(donnees))
+
+
+def test_ingredient_nouveaux_champs_analyses() -> None:
+    donnees = ingredient_valide()
+    donnees.update(
+        {
+            "poids_piece_g": 50,
+            "rendement_cuisson": 2.5,
+            "source_rendement": "indication paquet",
+            "approximation": "aliment Ciqual le plus proche",
+            "absences_a_zero": {"sucres_g": "viande crue, pas de glucides"},
+        }
+    )
+    ingredient = analyser_ingredient(donnees)
+    assert ingredient.poids_piece_g == 50.0
+    assert ingredient.rendement_cuisson == 2.5
+    assert ingredient.source_rendement == "indication paquet"
+    assert ingredient.approximation == "aliment Ciqual le plus proche"
+    assert ingredient.absences_a_zero == {"sucres_g": "viande crue, pas de glucides"}
+
+
+def test_valeurs_par_defaut_du_referentiel() -> None:
+    ingredient = analyser_ingredient(ingredient_valide())
+    assert ingredient.poids_piece_g is None
+    assert ingredient.rendement_cuisson == 1.0
+    assert ingredient.approximation is None
+    assert ingredient.absences_a_zero == {}
+
+
+@pytest.mark.parametrize("poids", [0, -50, "50"])
+def test_poids_piece_invalide(poids: object) -> None:
+    donnees = ingredient_valide()
+    donnees["poids_piece_g"] = poids
+    assert any("poids_piece_g" in e for e in erreurs_ingredient(donnees))
+
+
+@pytest.mark.parametrize("rendement", [0, -1, "2.5", None])
+def test_rendement_invalide(rendement: object) -> None:
+    donnees = ingredient_valide()
+    donnees["rendement_cuisson"] = rendement
+    assert any("rendement_cuisson" in e for e in erreurs_ingredient(donnees))
+
+
+def test_rendement_different_de_1_exige_une_source() -> None:
+    donnees = ingredient_valide()
+    donnees["rendement_cuisson"] = 2.5
+    assert any("source_rendement" in e for e in erreurs_ingredient(donnees))
+
+
+def test_approximation_vide_refusee() -> None:
+    donnees = ingredient_valide()
+    donnees["approximation"] = " "
+    assert any("approximation" in e for e in erreurs_ingredient(donnees))
+
+
+@pytest.mark.parametrize("nutriment", ["fibres_g", "proteines_g", "glucides_g", "vitamine_c"])
+def test_absence_a_zero_limitee_aux_nutriments_negatifs(nutriment: str) -> None:
+    donnees = ingredient_valide()
+    donnees["absences_a_zero"] = {nutriment: "justification"}
+    assert any(nutriment in e for e in erreurs_ingredient(donnees))
+
+
+def test_absence_a_zero_exige_une_justification() -> None:
+    donnees = ingredient_valide()
+    donnees["absences_a_zero"] = {"sel_g": ""}
+    assert any("sel_g" in e for e in erreurs_ingredient(donnees))
+
+
+def test_absences_a_zero_doit_etre_un_objet() -> None:
+    donnees = ingredient_valide()
+    donnees["absences_a_zero"] = ["sel_g"]
+    assert any("absences_a_zero" in e for e in erreurs_ingredient(donnees))

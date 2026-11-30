@@ -50,6 +50,11 @@ class Rayon(StrEnum):
     BOULANGERIE = "boulangerie"
 
 
+class Unite(StrEnum):
+    GRAMME = "g"
+    PIECE = "piece"
+
+
 @dataclass(frozen=True)
 class Ingredient:
     """Entrée du référentiel : relie un ingrédient de recette à un aliment Ciqual."""
@@ -64,15 +69,25 @@ class Ingredient:
     viande_rouge: bool
     quantite_min_g: float
     quantite_max_g: float
+    poids_piece_g: float | None
+    """Partie comestible d'une pièce (ex. un oeuf), pour les quantités en pièces."""
+    rendement_cuisson: float
+    """Masse cuite / masse à l'achat, pour la masse du plat (Nutri-Score pour 100 g)."""
+    source_rendement: str | None
+    approximation: str | None
+    """Renseigné quand l'aliment Ciqual n'est qu'un équivalent proche de l'ingrédient."""
+    absences_a_zero: Mapping[str, str]
+    """Nutriment négatif absent de Ciqual compté 0 pour cet aliment -> justification."""
 
 
 @dataclass(frozen=True)
 class LigneIngredient:
-    """Ingrédient d'une recette, en grammes de partie comestible pour 1 portion,
-    dans l'état (cru ou cuit) de l'aliment Ciqual associé."""
+    """Ingrédient d'une recette pour 1 portion, dans l'état d'achat (cru, sec...),
+    le même que celui de l'aliment Ciqual associé."""
 
     ingredient: str
-    quantite_g: float
+    quantite: float
+    unite: Unite
     preparation: str | None
 
 
@@ -96,14 +111,15 @@ class Recette:
 
 @dataclass(frozen=True)
 class Nutriments:
-    """Valeurs nutritionnelles pour une masse donnée (100 g d'aliment ou une portion)."""
+    """Valeurs nutritionnelles pour une masse donnée (100 g d'aliment ou une portion).
+    `None` pour un nutriment facultatif absent de Ciqual (affiché "n.d.")."""
 
     energie_kj: float
-    energie_kcal: float
+    energie_kcal: float | None
     proteines_g: float
-    glucides_g: float
+    glucides_g: float | None
     sucres_g: float
-    lipides_g: float
+    lipides_g: float | None
     ag_satures_g: float
     fibres_g: float
     sel_g: float
@@ -113,12 +129,19 @@ class Nutriments:
 
 
 CHAMPS_NUTRIMENTS: tuple[str, ...] = tuple(champ.name for champ in fields(Nutriments))
+# Composantes négatives du Nutri-Score : absentes de Ciqual -> rejet, sauf
+# déclaration `absences_a_zero` justifiée dans le référentiel.
+NUTRIMENTS_NEGATIFS: tuple[str, ...] = ("energie_kj", "sucres_g", "ag_satures_g", "sel_g")
+# Composantes positives : absentes -> comptées 0 (prudent : le score ne peut que baisser).
+NUTRIMENTS_POSITIFS: tuple[str, ...] = ("fibres_g", "proteines_g")
+# Affichage seulement : absents -> None.
+NUTRIMENTS_FACULTATIFS: tuple[str, ...] = ("energie_kcal", "glucides_g", "lipides_g")
 
 
 @dataclass(frozen=True)
 class AlimentCiqual:
     """Aliment de la table Ciqual. Clés de `pour_100g` : `CHAMPS_NUTRIMENTS`.
-    `None` signifie que la valeur est absente de Ciqual : elle n'est jamais remplacée par 0."""
+    `None` signifie que la valeur est absente de Ciqual."""
 
     nom: str
     pour_100g: Mapping[str, float | None]
@@ -148,10 +171,14 @@ class ResultatNutriscore:
 class ProfilNutritionnel:
     """Nutriments d'une recette calculés depuis Ciqual."""
 
-    masse_g: float
+    masse_crue_g: float
+    """Somme des ingrédients à l'achat."""
+    masse_plat_g: float
+    """Masse estimée du plat cuit (rendements de cuisson), base du "pour 100 g"."""
     par_portion: Nutriments
     pour_100g: Nutriments
     part_flv_pct: float
+    avertissements: list[str]
 
 
 @dataclass(frozen=True)

@@ -31,6 +31,8 @@ python -m pre_commit run --all-files
 - Le Nutri-Score est calculé par le code à partir de ces nutriments.
 - Chaque prix porte sa source (`open_prices` ou `manuel`) et sa date.
 - Une recette qui échoue à une validation est rejetée, jamais corrigée en silence.
+- Quantités des recettes dans l'état d'achat (cru, sec), en `g` ou en `piece` (poids unitaire dans le référentiel), code Ciqual du même état. Le rendement de cuisson (masse du plat pour le Nutri-Score) porte sa source.
+- Valeur absente de Ciqual : composante négative du Nutri-Score = rejet, sauf `absences_a_zero` justifiée ; fibres et protéines = 0 avec avertissement.
 - Aucune API payante, aucun appel LLM à l'exécution de l'appli.
 
 ## Conventions de code

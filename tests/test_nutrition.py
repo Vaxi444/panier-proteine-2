@@ -4,7 +4,7 @@ Les valeurs nutritionnelles ci-dessous sont FICTIVES : choisies pour rendre
 les calculs vérifiables de tête, elles ne viennent pas de Ciqual.
 """
 
-from dataclasses import replace
+from collections.abc import Mapping
 
 import pytest
 
@@ -17,6 +17,7 @@ from pipeline.modeles import (
     Rayon,
     Recette,
     TypePlat,
+    Unite,
 )
 from pipeline.nutrition import ErreurNutrition, calculer_profil
 
@@ -44,8 +45,8 @@ VALEURS_B = Nutriments(
 )
 
 
-def aliment(nom: str, valeurs: Nutriments) -> AlimentCiqual:
-    return AlimentCiqual(nom=nom, pour_100g=valeurs.en_dict())
+def aliment(nom: str, valeurs: Nutriments, **absentes: None) -> AlimentCiqual:
+    return AlimentCiqual(nom=nom, pour_100g={**valeurs.en_dict(), **absentes})
 
 
 TABLE = {
@@ -54,7 +55,15 @@ TABLE = {
 }
 
 
-def ingredient(identifiant: str, code: int, flv: bool) -> Ingredient:
+def ingredient(
+    identifiant: str,
+    code: int,
+    *,
+    flv: bool = False,
+    poids_piece_g: float | None = None,
+    rendement: float = 1.0,
+    absences_a_zero: Mapping[str, str] | None = None,
+) -> Ingredient:
     return Ingredient(
         id=identifiant,
         nom=identifiant,
@@ -66,16 +75,27 @@ def ingredient(identifiant: str, code: int, flv: bool) -> Ingredient:
         viande_rouge=False,
         quantite_min_g=1,
         quantite_max_g=1000,
+        poids_piece_g=poids_piece_g,
+        rendement_cuisson=rendement,
+        source_rendement=None if rendement == 1 else "test",
+        approximation=None,
+        absences_a_zero=absences_a_zero or {},
     )
 
 
 REFERENTIEL = {
     "a": ingredient("a", 1, flv=True),
-    "b": ingredient("b", 2, flv=False),
+    "b": ingredient("b", 2),
+    "oeuf": ingredient("oeuf", 1, poids_piece_g=50),
+    "a_sans_poids": ingredient("a_sans_poids", 1),
+    "pates": ingredient("pates", 1, rendement=2.5),
+    "b_sans_sucres_declare": ingredient(
+        "b_sans_sucres_declare", 3, absences_a_zero={"sucres_g": "pas de glucides"}
+    ),
 }
 
 
-def recette(*lignes: tuple[str, float]) -> Recette:
+def recette(*lignes: tuple[str, float] | tuple[str, float, Unite]) -> Recette:
     return Recette(
         id="test",
         nom="Test",
@@ -85,22 +105,35 @@ def recette(*lignes: tuple[str, float]) -> Recette:
         temps_preparation_min=5,
         temps_cuisson_min=0,
         equipement=(),
-        ingredients=tuple(LigneIngredient(nom, quantite, None) for nom, quantite in lignes),
+        ingredients=tuple(
+            LigneIngredient(
+                ingredient=ligne[0],
+                quantite=ligne[1],
+                unite=ligne[2] if len(ligne) == 3 else Unite.GRAMME,
+                preparation=None,
+            )
+            for ligne in lignes
+        ),
         etapes=("Mélanger.",),
     )
 
 
-def erreurs(r: Recette, table: dict[int, AlimentCiqual] = TABLE) -> list[str]:
+def erreurs(r: Recette, table: Mapping[int, AlimentCiqual] = TABLE) -> list[str]:
     with pytest.raises(ErreurNutrition) as info:
         calculer_profil(r, REFERENTIEL, table)
     return info.value.erreurs
 
 
+# --- Sommes pondérées ---
+
+
 def test_100g_d_un_aliment_donne_ses_valeurs() -> None:
     profil = calculer_profil(recette(("a", 100)), REFERENTIEL, TABLE)
-    assert profil.masse_g == 100
+    assert profil.masse_crue_g == 100
+    assert profil.masse_plat_g == 100
     assert profil.par_portion.en_dict() == pytest.approx(VALEURS_A.en_dict())
     assert profil.pour_100g.en_dict() == pytest.approx(VALEURS_A.en_dict())
+    assert profil.avertissements == []
 
 
 def test_portion_proportionnelle_a_la_quantite() -> None:
@@ -110,9 +143,9 @@ def test_portion_proportionnelle_a_la_quantite() -> None:
     assert profil.pour_100g.en_dict() == pytest.approx(VALEURS_A.en_dict())
 
 
-def test_melange_somme_par_portion_et_moyenne_pour_100g() -> None:
+def test_melange_somme_par_portion() -> None:
     profil = calculer_profil(recette(("a", 50), ("b", 50)), REFERENTIEL, TABLE)
-    assert profil.masse_g == 100
+    assert profil.masse_crue_g == 100
     assert profil.par_portion.energie_kj == pytest.approx(600.0)
     assert profil.par_portion.proteines_g == pytest.approx(10.0)
     assert profil.par_portion.sel_g == pytest.approx(1.0)
@@ -121,14 +154,53 @@ def test_melange_somme_par_portion_et_moyenne_pour_100g() -> None:
 def test_melange_desequilibre_pondere_par_la_masse() -> None:
     # 150 g de A + 50 g de B : pour 100 g = (3 x A + 1 x B) / 4
     profil = calculer_profil(recette(("a", 150), ("b", 50)), REFERENTIEL, TABLE)
-    assert profil.masse_g == 200
+    assert profil.masse_crue_g == 200
     assert profil.par_portion.proteines_g == pytest.approx(30.0)
     assert profil.pour_100g.proteines_g == pytest.approx(15.0)
     assert profil.pour_100g.energie_kj == pytest.approx(500.0)
     assert profil.pour_100g.ag_satures_g == pytest.approx(1.5)
 
 
-def test_part_fruits_legumes_legumineuses_en_masse() -> None:
+# --- Unités ---
+
+
+def test_quantite_en_pieces_convertie_avec_le_poids_unitaire() -> None:
+    profil = calculer_profil(recette(("oeuf", 2, Unite.PIECE)), REFERENTIEL, TABLE)
+    assert profil.masse_crue_g == 100
+    assert profil.par_portion.proteines_g == pytest.approx(20.0)
+
+
+def test_demi_piece() -> None:
+    profil = calculer_profil(recette(("oeuf", 0.5, Unite.PIECE)), REFERENTIEL, TABLE)
+    assert profil.masse_crue_g == 25
+
+
+def test_piece_sans_poids_unitaire() -> None:
+    messages = erreurs(recette(("a_sans_poids", 2, Unite.PIECE)))
+    assert messages == ["a_sans_poids : quantité en pièces mais poids_piece_g non renseigné"]
+
+
+# --- Rendement de cuisson ---
+
+
+def test_rendement_change_la_masse_du_plat_pas_la_portion() -> None:
+    # 100 g de pâtes sèches donnent 250 g cuites : mêmes nutriments, plus dilués.
+    profil = calculer_profil(recette(("pates", 100)), REFERENTIEL, TABLE)
+    assert profil.masse_crue_g == 100
+    assert profil.masse_plat_g == pytest.approx(250.0)
+    assert profil.par_portion.energie_kj == pytest.approx(400.0)
+    assert profil.pour_100g.energie_kj == pytest.approx(160.0)
+    assert profil.pour_100g.proteines_g == pytest.approx(8.0)
+
+
+def test_rendement_par_ingredient() -> None:
+    # 100 g de pâtes (x 2,5) + 50 g de B (x 1) : plat de 300 g.
+    profil = calculer_profil(recette(("pates", 100), ("b", 50)), REFERENTIEL, TABLE)
+    assert profil.masse_plat_g == pytest.approx(300.0)
+    assert profil.pour_100g.energie_kj == pytest.approx((400 + 400) / 3)
+
+
+def test_part_flv_sur_les_masses_crues() -> None:
     profil = calculer_profil(recette(("a", 75), ("b", 25)), REFERENTIEL, TABLE)
     assert profil.part_flv_pct == pytest.approx(75.0)
 
@@ -138,36 +210,58 @@ def test_part_flv_nulle() -> None:
     assert profil.part_flv_pct == 0.0
 
 
+# --- Valeurs absentes de Ciqual ---
+
+
+@pytest.mark.parametrize("nutriment", ["fibres_g", "proteines_g"])
+def test_composante_positive_absente_comptee_zero_avec_avertissement(nutriment: str) -> None:
+    table = {**TABLE, 2: aliment("Aliment B", VALEURS_B, **{nutriment: None})}
+    profil = calculer_profil(recette(("a", 50), ("b", 50)), REFERENTIEL, table)
+    assert getattr(profil.par_portion, nutriment) == pytest.approx(
+        getattr(VALEURS_A, nutriment) / 2
+    )
+    assert profil.avertissements == [
+        f"b (Ciqual 2, Aliment B) : {nutriment} absent de Ciqual, compté 0"
+    ]
+
+
+@pytest.mark.parametrize("nutriment", ["energie_kj", "sucres_g", "ag_satures_g", "sel_g"])
+def test_composante_negative_absente_rejetee(nutriment: str) -> None:
+    table = {**TABLE, 2: aliment("Aliment B", VALEURS_B, **{nutriment: None})}
+    messages = erreurs(recette(("a", 99), ("b", 1)), table)
+    assert messages == [f"b (Ciqual 2, Aliment B) : {nutriment} absent de Ciqual"]
+
+
+def test_composante_negative_absente_declaree_a_zero() -> None:
+    table = {**TABLE, 3: aliment("Aliment B bis", VALEURS_B, sucres_g=None)}
+    profil = calculer_profil(recette(("b_sans_sucres_declare", 100)), REFERENTIEL, table)
+    assert profil.par_portion.sucres_g == 0.0
+    assert profil.par_portion.sel_g == pytest.approx(1.5)
+
+
+@pytest.mark.parametrize("nutriment", ["energie_kcal", "glucides_g", "lipides_g"])
+def test_nutriment_facultatif_absent_donne_none(nutriment: str) -> None:
+    table = {**TABLE, 2: aliment("Aliment B", VALEURS_B, **{nutriment: None})}
+    profil = calculer_profil(recette(("a", 50), ("b", 50)), REFERENTIEL, table)
+    assert getattr(profil.par_portion, nutriment) is None
+    assert getattr(profil.pour_100g, nutriment) is None
+    assert profil.avertissements == []
+
+
+# --- Erreurs ---
+
+
 def test_ingredient_absent_du_referentiel() -> None:
     messages = erreurs(recette(("inconnu", 100)))
-    assert any("inconnu" in m and "référentiel" in m for m in messages)
+    assert messages == ["inconnu : absent du référentiel d'ingrédients"]
 
 
 def test_code_ciqual_absent_de_la_table() -> None:
-    table = {2: TABLE[2]}
-    messages = erreurs(recette(("a", 100)), table)
-    assert any("a" in m and "1" in m and "Ciqual" in m for m in messages)
-
-
-def test_nutriment_manquant_nomme_ingredient_et_nutriment() -> None:
-    valeurs = VALEURS_B.en_dict()
-    valeurs["fibres_g"] = None
-    table = {1: TABLE[1], 2: replace(TABLE[2], pour_100g=valeurs)}
-    messages = erreurs(recette(("a", 50), ("b", 50)), table)
-    assert messages == ["b (Ciqual 2, Aliment B) : valeur absente pour fibres_g"]
-
-
-def test_nutriment_manquant_ne_se_remplace_pas_par_zero_meme_en_petite_quantite() -> None:
-    valeurs = VALEURS_B.en_dict()
-    valeurs["sel_g"] = None
-    table = {1: TABLE[1], 2: replace(TABLE[2], pour_100g=valeurs)}
-    assert erreurs(recette(("a", 99), ("b", 1)), table)
+    messages = erreurs(recette(("a", 100)), {2: TABLE[2]})
+    assert messages == ["a : code 1 absent de la table Ciqual"]
 
 
 def test_toutes_les_erreurs_collectees() -> None:
-    valeurs = VALEURS_B.en_dict()
-    valeurs["sucres_g"] = None
-    valeurs["sel_g"] = None
-    table = {2: replace(TABLE[2], pour_100g=valeurs)}
+    table = {2: aliment("Aliment B", VALEURS_B, sucres_g=None, sel_g=None)}
     messages = erreurs(recette(("a", 50), ("b", 50), ("inconnu", 10)), table)
     assert len(messages) == 4

@@ -1,19 +1,29 @@
 """Calcul des nutriments d'une recette à partir de la table Ciqual.
 
-Hypothèse : la masse du plat est la somme des masses des ingrédients, chacun
-pesé dans l'état (cru ou cuit) de son aliment Ciqual. L'eau perdue ou absorbée
-à la cuisson n'est pas modélisée (voir le plan, point "masse du plat").
+Les quantités sont dans l'état d'achat (cru, sec...), comme l'aliment Ciqual
+associé : les nutriments par portion sont la somme des ingrédients. La masse du
+plat cuit, base du "pour 100 g" du Nutri-Score, est estimée avec le rendement
+de cuisson de chaque ingrédient (référentiel).
+
+Valeurs absentes de Ciqual :
+- composante négative du Nutri-Score : erreur, sauf `absences_a_zero` justifiée ;
+- fibres, protéines : comptées 0 avec avertissement (le score ne peut que baisser) ;
+- kcal, glucides, lipides : `None` (affichage seulement).
 """
 
 from collections.abc import Mapping
 
 from pipeline.modeles import (
-    CHAMPS_NUTRIMENTS,
+    NUTRIMENTS_FACULTATIFS,
+    NUTRIMENTS_NEGATIFS,
+    NUTRIMENTS_POSITIFS,
     AlimentCiqual,
     Ingredient,
+    LigneIngredient,
     Nutriments,
     ProfilNutritionnel,
     Recette,
+    Unite,
 )
 
 
@@ -25,15 +35,51 @@ class ErreurNutrition(Exception):
         self.erreurs = erreurs
 
 
+def masse_ligne_g(ligne: LigneIngredient, ingredient: Ingredient) -> float | None:
+    """Masse à l'achat d'une ligne ; None si une quantité en pièces n'a pas de poids unitaire."""
+    if ligne.unite is Unite.GRAMME:
+        return ligne.quantite
+    if ingredient.poids_piece_g is None:
+        return None
+    return ligne.quantite * ingredient.poids_piece_g
+
+
+def _nutriments(totaux: Mapping[str, float | None], facteur: float) -> Nutriments:
+    def valeur(champ: str) -> float:
+        brute = totaux[champ]
+        assert brute is not None, champ
+        return brute * facteur
+
+    def facultative(champ: str) -> float | None:
+        brute = totaux[champ]
+        return None if brute is None else brute * facteur
+
+    return Nutriments(
+        energie_kj=valeur("energie_kj"),
+        energie_kcal=facultative("energie_kcal"),
+        proteines_g=valeur("proteines_g"),
+        glucides_g=facultative("glucides_g"),
+        sucres_g=valeur("sucres_g"),
+        lipides_g=facultative("lipides_g"),
+        ag_satures_g=valeur("ag_satures_g"),
+        fibres_g=valeur("fibres_g"),
+        sel_g=valeur("sel_g"),
+    )
+
+
 def calculer_profil(
     recette: Recette,
     referentiel: Mapping[str, Ingredient],
     table: Mapping[int, AlimentCiqual],
 ) -> ProfilNutritionnel:
-    """Somme pondérée des valeurs Ciqual pour 1 portion, puis ramenée à 100 g."""
+    """Somme pondérée des valeurs Ciqual pour 1 portion, puis ramenée à 100 g de plat."""
     erreurs: list[str] = []
-    totaux = dict.fromkeys(CHAMPS_NUTRIMENTS, 0.0)
-    masse = 0.0
+    avertissements: list[str] = []
+    totaux: dict[str, float | None] = {
+        champ: 0.0 for champ in NUTRIMENTS_NEGATIFS + NUTRIMENTS_POSITIFS + NUTRIMENTS_FACULTATIFS
+    }
+    masse_crue = 0.0
+    masse_plat = 0.0
     masse_flv = 0.0
 
     for ligne in recette.ingredients:
@@ -41,31 +87,47 @@ def calculer_profil(
         if ingredient is None:
             erreurs.append(f"{ligne.ingredient} : absent du référentiel d'ingrédients")
             continue
+        masse = masse_ligne_g(ligne, ingredient)
+        if masse is None:
+            erreurs.append(f"{ingredient.id} : quantité en pièces mais poids_piece_g non renseigné")
+            continue
         aliment = table.get(ingredient.code_ciqual)
         if aliment is None:
             erreurs.append(
                 f"{ingredient.id} : code {ingredient.code_ciqual} absent de la table Ciqual"
             )
             continue
-        for champ in CHAMPS_NUTRIMENTS:
+
+        origine = f"{ingredient.id} (Ciqual {ingredient.code_ciqual}, {aliment.nom})"
+        for champ in totaux:
             valeur = aliment.pour_100g.get(champ)
             if valeur is None:
-                erreurs.append(
-                    f"{ingredient.id} (Ciqual {ingredient.code_ciqual}, {aliment.nom}) : "
-                    f"valeur absente pour {champ}"
-                )
-                continue
-            totaux[champ] += valeur * ligne.quantite_g / 100
-        masse += ligne.quantite_g
+                if champ in NUTRIMENTS_NEGATIFS and champ not in ingredient.absences_a_zero:
+                    erreurs.append(f"{origine} : {champ} absent de Ciqual")
+                    continue
+                if champ in NUTRIMENTS_POSITIFS:
+                    avertissements.append(f"{origine} : {champ} absent de Ciqual, compté 0")
+                if champ in NUTRIMENTS_FACULTATIFS:
+                    totaux[champ] = None
+                    continue
+                valeur = 0.0
+            total = totaux[champ]
+            if total is not None:
+                totaux[champ] = total + valeur * masse / 100
+
+        masse_crue += masse
+        masse_plat += masse * ingredient.rendement_cuisson
         if ingredient.fruit_legume_legumineuse:
-            masse_flv += ligne.quantite_g
+            masse_flv += masse
 
     if erreurs:
         raise ErreurNutrition(erreurs)
 
     return ProfilNutritionnel(
-        masse_g=masse,
-        par_portion=Nutriments(**totaux),
-        pour_100g=Nutriments(**{champ: totaux[champ] * 100 / masse for champ in totaux}),
-        part_flv_pct=masse_flv * 100 / masse,
+        masse_crue_g=masse_crue,
+        masse_plat_g=masse_plat,
+        par_portion=_nutriments(totaux, 1.0),
+        pour_100g=_nutriments(totaux, 100 / masse_plat),
+        part_flv_pct=masse_flv * 100 / masse_crue,
+        avertissements=avertissements,
     )

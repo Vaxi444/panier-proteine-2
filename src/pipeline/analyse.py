@@ -10,6 +10,7 @@ from enum import StrEnum
 from typing import Any, TypeVar
 
 from pipeline.modeles import (
+    NUTRIMENTS_NEGATIFS,
     Cuisine,
     Equipement,
     Ingredient,
@@ -17,6 +18,7 @@ from pipeline.modeles import (
     Rayon,
     Recette,
     TypePlat,
+    Unite,
 )
 
 VERSION_SCHEMA = 1
@@ -41,7 +43,7 @@ CLES_RECETTE = frozenset(
         "etapes",
     }
 )
-CLES_LIGNE = frozenset({"ingredient", "quantite_g", "preparation"})
+CLES_LIGNE = frozenset({"ingredient", "quantite", "unite", "preparation"})
 CLES_INGREDIENT = frozenset(
     {
         "id",
@@ -54,6 +56,11 @@ CLES_INGREDIENT = frozenset(
         "viande_rouge",
         "quantite_min_g",
         "quantite_max_g",
+        "poids_piece_g",
+        "rendement_cuisson",
+        "source_rendement",
+        "approximation",
+        "absences_a_zero",
     }
 )
 
@@ -94,6 +101,10 @@ def _texte(valeur: object, champ: str, erreurs: list[str], longueur_max: int | N
     if longueur_max is not None and len(valeur) > longueur_max:
         erreurs.append(f"{champ} : {len(valeur)} caractères, maximum {longueur_max}")
     return valeur
+
+
+def _texte_ou_null(valeur: object, champ: str, erreurs: list[str]) -> str | None:
+    return None if valeur is None else _texte(valeur, champ, erreurs)
 
 
 def _slug(valeur: object, champ: str, erreurs: list[str]) -> str:
@@ -147,13 +158,14 @@ def _analyser_ligne(donnees: object, rang: int, erreurs: list[str]) -> LigneIngr
         return None
     avant = len(erreurs)
     ingredient = _slug(donnees["ingredient"], f"{contexte}ingredient", erreurs)
-    quantite = _nombre_strictement_positif(donnees["quantite_g"], f"{contexte}quantite_g", erreurs)
-    preparation = donnees["preparation"]
-    if preparation is not None:
-        preparation = _texte(preparation, f"{contexte}preparation", erreurs)
-    if len(erreurs) > avant:
+    quantite = _nombre_strictement_positif(donnees["quantite"], f"{contexte}quantite", erreurs)
+    unite = _enum(Unite, donnees["unite"], f"{contexte}unite", erreurs)
+    preparation = _texte_ou_null(donnees["preparation"], f"{contexte}preparation", erreurs)
+    if len(erreurs) > avant or unite is None:
         return None
-    return LigneIngredient(ingredient=ingredient, quantite_g=quantite, preparation=preparation)
+    return LigneIngredient(
+        ingredient=ingredient, quantite=quantite, unite=unite, preparation=preparation
+    )
 
 
 def _analyser_lignes(valeur: object, erreurs: list[str]) -> tuple[LigneIngredient, ...]:
@@ -239,6 +251,21 @@ def analyser_recette(donnees: object) -> Recette:
 # --- Référentiel d'ingrédients ---
 
 
+def _analyser_absences(valeur: object, erreurs: list[str]) -> dict[str, str]:
+    """`absences_a_zero` : nutriment négatif -> justification non vide."""
+    if not isinstance(valeur, Mapping):
+        erreurs.append("absences_a_zero : objet {nutriment: justification} attendu")
+        return {}
+    absences: dict[str, str] = {}
+    for nutriment, justification in valeur.items():
+        if nutriment not in NUTRIMENTS_NEGATIFS:
+            permis = ", ".join(NUTRIMENTS_NEGATIFS)
+            erreurs.append(f"absences_a_zero : {nutriment} non autorisé (permis : {permis})")
+            continue
+        absences[nutriment] = _texte(justification, f"absences_a_zero.{nutriment}", erreurs)
+    return absences
+
+
 def analyser_ingredient(donnees: object) -> Ingredient:
     """Convertit une entrée du référentiel en `Ingredient`, ou lève `ErreurAnalyse`."""
     if not isinstance(donnees, Mapping):
@@ -258,11 +285,9 @@ def analyser_ingredient(donnees: object) -> Ingredient:
     if not _est_entier(nova) or not 1 <= nova <= 4:
         erreurs.append(f"nova : entier de 1 à 4 attendu, reçu {nova!r}")
 
-    exception = donnees["exception_nova4"]
-    if exception is not None:
-        exception = _texte(exception, "exception_nova4", erreurs)
-        if nova != 4:
-            erreurs.append("exception_nova4 : réservé aux ingrédients NOVA 4")
+    exception = _texte_ou_null(donnees["exception_nova4"], "exception_nova4", erreurs)
+    if exception is not None and nova != 4:
+        erreurs.append("exception_nova4 : réservé aux ingrédients NOVA 4")
 
     rayon = _enum(Rayon, donnees["rayon"], "rayon", erreurs)
     flv = _booleen(donnees["fruit_legume_legumineuse"], "fruit_legume_legumineuse", erreurs)
@@ -271,6 +296,18 @@ def analyser_ingredient(donnees: object) -> Ingredient:
     maximum = _nombre_strictement_positif(donnees["quantite_max_g"], "quantite_max_g", erreurs)
     if minimum and maximum and minimum > maximum:
         erreurs.append(f"quantite_min_g ({minimum}) supérieure à quantite_max_g ({maximum})")
+
+    poids_piece = donnees["poids_piece_g"]
+    if poids_piece is not None:
+        poids_piece = _nombre_strictement_positif(poids_piece, "poids_piece_g", erreurs)
+    rendement = _nombre_strictement_positif(
+        donnees["rendement_cuisson"], "rendement_cuisson", erreurs
+    )
+    source_rendement = _texte_ou_null(donnees["source_rendement"], "source_rendement", erreurs)
+    if rendement and rendement != 1 and source_rendement is None:
+        erreurs.append("source_rendement : obligatoire quand rendement_cuisson est différent de 1")
+    approximation = _texte_ou_null(donnees["approximation"], "approximation", erreurs)
+    absences = _analyser_absences(donnees["absences_a_zero"], erreurs)
 
     if erreurs or rayon is None:
         raise ErreurAnalyse(erreurs)
@@ -285,4 +322,9 @@ def analyser_ingredient(donnees: object) -> Ingredient:
         viande_rouge=viande_rouge,
         quantite_min_g=minimum,
         quantite_max_g=maximum,
+        poids_piece_g=poids_piece,
+        rendement_cuisson=rendement,
+        source_rendement=source_rendement,
+        approximation=approximation,
+        absences_a_zero=absences,
     )

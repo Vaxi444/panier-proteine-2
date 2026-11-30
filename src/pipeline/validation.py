@@ -13,9 +13,10 @@ from pipeline.modeles import (
     Recette,
     RecetteValidee,
     Rejet,
+    Unite,
 )
 from pipeline.nutriscore import DECIMALES, calculer_nutriscore
-from pipeline.nutrition import ErreurNutrition, calculer_profil
+from pipeline.nutrition import ErreurNutrition, calculer_profil, masse_ligne_g
 
 # SPEC section 5 : seuil à réévaluer en phase de test.
 SEUIL_PROTEINES_PAR_PORTION_G = 18.0
@@ -33,9 +34,13 @@ def _controler_ingredients(
         ingredient = referentiel.get(ligne.ingredient)
         if ingredient is None:
             continue
-        if not ingredient.quantite_min_g <= ligne.quantite_g <= ingredient.quantite_max_g:
+        masse = masse_ligne_g(ligne, ingredient)
+        if masse is not None and not (
+            ingredient.quantite_min_g <= masse <= ingredient.quantite_max_g
+        ):
+            en_pieces = f" ({ligne.quantite:g} pièce(s))" if ligne.unite is Unite.PIECE else ""
             avertissements.append(
-                f"{ingredient.id} : {ligne.quantite_g:g} g hors bornes "
+                f"{ingredient.id} : {masse:g} g{en_pieces} hors bornes "
                 f"[{ingredient.quantite_min_g:g} ; {ingredient.quantite_max_g:g}] g"
             )
         if ingredient.nova == 4 and ingredient.exception_nova4 is None:
@@ -53,6 +58,7 @@ def valider_recette(
         profil = calculer_profil(recette, referentiel, table)
     except ErreurNutrition as erreur:
         return Rejet(recette.id, motifs + erreur.erreurs, avertissements)
+    avertissements += profil.avertissements
 
     # Choix prudent (validé) : le plafond viande rouge s'applique dès qu'un
     # ingrédient est de la viande rouge, même minoritaire.
