@@ -186,15 +186,26 @@ def test_ingredient_nova4_avec_exception_accepte() -> None:
 
 
 @pytest.mark.parametrize("quantite", [4, 251])
-def test_quantite_hors_bornes(quantite: float) -> None:
-    messages = motifs(recette(("poulet", 150), ("legume", quantite)))
-    assert any("legume" in m and "bornes" in m for m in messages)
+def test_quantite_hors_bornes_acceptee_avec_avertissement(quantite: float) -> None:
+    resultat = valider_recette(recette(("poulet", 150), ("legume", quantite)), REFERENTIEL, TABLE)
+    assert isinstance(resultat, RecetteValidee)
+    assert len(resultat.avertissements) == 1
+    assert "legume" in resultat.avertissements[0]
+    assert "bornes" in resultat.avertissements[0]
 
 
 @pytest.mark.parametrize("quantite", [5, 250])
-def test_quantite_aux_bornes_acceptee(quantite: float) -> None:
+def test_quantite_aux_bornes_sans_avertissement(quantite: float) -> None:
     resultat = valider_recette(recette(("poulet", 150), ("legume", quantite)), REFERENTIEL, TABLE)
     assert isinstance(resultat, RecetteValidee)
+    assert resultat.avertissements == []
+
+
+def test_avertissement_conserve_sur_une_recette_rejetee() -> None:
+    resultat = valider_recette(recette(("legume", 300)), REFERENTIEL, TABLE)
+    assert isinstance(resultat, Rejet)
+    assert any("protéines" in m for m in resultat.motifs)
+    assert any("bornes" in a for a in resultat.avertissements)
 
 
 def test_ingredient_inconnu_rejete() -> None:
@@ -210,8 +221,12 @@ def test_code_ciqual_absent_rejete() -> None:
 
 
 def test_motifs_cumules() -> None:
-    # Charcuterie seule hors bornes et NOVA 4 en plus : 3 motifs distincts.
-    messages = motifs(recette(("charcuterie", 300), ("sauce_industrielle", 10)))
-    assert any("bornes" in m for m in messages)
-    assert any("NOVA 4" in m for m in messages)
-    assert any("Nutri-Score" in m for m in messages)
+    # NOVA 4 + Nutri-Score E : 2 motifs ; la quantité hors bornes reste un avertissement.
+    resultat = valider_recette(
+        recette(("charcuterie", 300), ("sauce_industrielle", 10)), REFERENTIEL, TABLE
+    )
+    assert isinstance(resultat, Rejet)
+    assert len(resultat.motifs) == 2
+    assert any("NOVA 4" in m for m in resultat.motifs)
+    assert any("Nutri-Score" in m for m in resultat.motifs)
+    assert any("bornes" in a for a in resultat.avertissements)

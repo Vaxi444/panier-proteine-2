@@ -156,9 +156,12 @@ class ProfilNutritionnel:
 
 @dataclass(frozen=True)
 class RecetteValidee:
+    """`avertissements` : points à relire qui ne justifient pas un rejet."""
+
     recette: Recette
     profil: ProfilNutritionnel
     nutriscore: ResultatNutriscore
+    avertissements: list[str]
 
 
 @dataclass(frozen=True)
@@ -167,3 +170,4 @@ class Rejet:
 
     recette_id: str
     motifs: list[str]
+    avertissements: list[str]

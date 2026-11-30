@@ -22,21 +22,25 @@ SEUIL_PROTEINES_PAR_PORTION_G = 18.0
 LETTRES_ACCEPTEES = frozenset({LettreNutriscore.A, LettreNutriscore.B, LettreNutriscore.C})
 
 
-def _motifs_ingredients(recette: Recette, referentiel: Mapping[str, Ingredient]) -> list[str]:
-    """NOVA et bornes de quantité ; les ingrédients inconnus sont signalés par la nutrition."""
+def _controler_ingredients(
+    recette: Recette, referentiel: Mapping[str, Ingredient]
+) -> tuple[list[str], list[str]]:
+    """Renvoie (motifs, avertissements) : NOVA 4 non toléré = rejet, quantité hors
+    bornes = avertissement. Les ingrédients inconnus sont signalés par la nutrition."""
     motifs: list[str] = []
+    avertissements: list[str] = []
     for ligne in recette.ingredients:
         ingredient = referentiel.get(ligne.ingredient)
         if ingredient is None:
             continue
         if not ingredient.quantite_min_g <= ligne.quantite_g <= ingredient.quantite_max_g:
-            motifs.append(
+            avertissements.append(
                 f"{ingredient.id} : {ligne.quantite_g:g} g hors bornes "
                 f"[{ingredient.quantite_min_g:g} ; {ingredient.quantite_max_g:g}] g"
             )
         if ingredient.nova == 4 and ingredient.exception_nova4 is None:
             motifs.append(f"{ingredient.id} : ingrédient ultra-transformé (NOVA 4) non toléré")
-    return motifs
+    return motifs, avertissements
 
 
 def valider_recette(
@@ -44,11 +48,11 @@ def valider_recette(
     referentiel: Mapping[str, Ingredient],
     table: Mapping[int, AlimentCiqual],
 ) -> RecetteValidee | Rejet:
-    motifs = _motifs_ingredients(recette, referentiel)
+    motifs, avertissements = _controler_ingredients(recette, referentiel)
     try:
         profil = calculer_profil(recette, referentiel, table)
     except ErreurNutrition as erreur:
-        return Rejet(recette.id, motifs + erreur.erreurs)
+        return Rejet(recette.id, motifs + erreur.erreurs, avertissements)
 
     # Choix prudent (validé) : le plafond viande rouge s'applique dès qu'un
     # ingrédient est de la viande rouge, même minoritaire.
@@ -66,5 +70,7 @@ def valider_recette(
         )
 
     if motifs:
-        return Rejet(recette.id, motifs)
-    return RecetteValidee(recette=recette, profil=profil, nutriscore=nutriscore)
+        return Rejet(recette.id, motifs, avertissements)
+    return RecetteValidee(
+        recette=recette, profil=profil, nutriscore=nutriscore, avertissements=avertissements
+    )
