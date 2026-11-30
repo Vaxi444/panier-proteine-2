@@ -1,6 +1,7 @@
 """Modèles de données du pipeline : recettes, ingrédients du référentiel, nutriments."""
 
-from dataclasses import dataclass
+from collections.abc import Mapping
+from dataclasses import dataclass, fields
 from enum import StrEnum
 
 
@@ -106,3 +107,28 @@ class Nutriments:
     ag_satures_g: float
     fibres_g: float
     sel_g: float
+
+    def en_dict(self) -> dict[str, float | None]:
+        return {champ.name: getattr(self, champ.name) for champ in fields(self)}
+
+
+CHAMPS_NUTRIMENTS: tuple[str, ...] = tuple(champ.name for champ in fields(Nutriments))
+
+
+@dataclass(frozen=True)
+class AlimentCiqual:
+    """Aliment de la table Ciqual. Clés de `pour_100g` : `CHAMPS_NUTRIMENTS`.
+    `None` signifie que la valeur est absente de Ciqual : elle n'est jamais remplacée par 0."""
+
+    nom: str
+    pour_100g: Mapping[str, float | None]
+
+
+@dataclass(frozen=True)
+class ProfilNutritionnel:
+    """Nutriments d'une recette calculés depuis Ciqual."""
+
+    masse_g: float
+    par_portion: Nutriments
+    pour_100g: Nutriments
+    part_flv_pct: float
