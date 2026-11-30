@@ -1,0 +1,188 @@
+"""Tests de la validation d'une recette (critères "sain" de la SPEC, section 5).
+
+Les valeurs nutritionnelles ci-dessous sont FICTIVES, choisies pour viser
+une classe Nutri-Score précise ; elles ne viennent pas de Ciqual.
+"""
+
+import pytest
+
+from pipeline.modeles import (
+    AlimentCiqual,
+    Cuisine,
+    Ingredient,
+    LettreNutriscore,
+    LigneIngredient,
+    Nutriments,
+    Rayon,
+    Recette,
+    RecetteValidee,
+    Rejet,
+    TypePlat,
+)
+from pipeline.validation import valider_recette
+
+
+def valeurs(
+    energie_kj: float,
+    proteines_g: float,
+    sucres_g: float = 0,
+    ag_satures_g: float = 0,
+    sel_g: float = 0,
+    fibres_g: float = 0,
+) -> dict[str, float | None]:
+    return Nutriments(
+        energie_kj=energie_kj,
+        energie_kcal=energie_kj / 4.184,
+        proteines_g=proteines_g,
+        glucides_g=0,
+        sucres_g=sucres_g,
+        lipides_g=ag_satures_g,
+        ag_satures_g=ag_satures_g,
+        fibres_g=fibres_g,
+        sel_g=sel_g,
+    ).en_dict()
+
+
+TABLE = {
+    1: AlimentCiqual("Volaille", valeurs(500, 23, ag_satures_g=1, sel_g=0.2)),
+    2: AlimentCiqual("Légume", valeurs(100, 1, sucres_g=3, fibres_g=3.5)),
+    3: AlimentCiqual("Charcuterie", valeurs(1500, 15, ag_satures_g=10, sel_g=3)),
+    # Viande riche : 7 points négatifs, 7 points protéines -> A, ou C si plafonnée.
+    4: AlimentCiqual("Viande riche", valeurs(900, 25, ag_satures_g=4, sel_g=0.5)),
+}
+
+
+def ingredient(
+    identifiant: str,
+    code: int,
+    *,
+    flv: bool = False,
+    viande_rouge: bool = False,
+    nova: int = 1,
+    exception: str | None = None,
+) -> Ingredient:
+    return Ingredient(
+        id=identifiant,
+        nom=identifiant,
+        code_ciqual=code,
+        nova=nova,
+        exception_nova4=exception,
+        rayon=Rayon.EPICERIE,
+        fruit_legume_legumineuse=flv,
+        viande_rouge=viande_rouge,
+        quantite_min_g=5,
+        quantite_max_g=250,
+    )
+
+
+REFERENTIEL = {
+    "poulet": ingredient("poulet", 1),
+    "legume": ingredient("legume", 2, flv=True),
+    "charcuterie": ingredient("charcuterie", 3),
+    "porc_gras": ingredient("porc_gras", 4, viande_rouge=True),
+    "dinde_grasse": ingredient("dinde_grasse", 4),
+    "sauce_industrielle": ingredient("sauce_industrielle", 2, nova=4),
+    "sauce_soja": ingredient("sauce_soja", 2, nova=4, exception="condiment, petite quantité"),
+}
+
+
+def recette(*lignes: tuple[str, float]) -> Recette:
+    return Recette(
+        id="test",
+        nom="Test",
+        resume="Test.",
+        cuisine=Cuisine.FRANCAISE,
+        type_plat=TypePlat.POELEE,
+        temps_preparation_min=10,
+        temps_cuisson_min=10,
+        equipement=(),
+        ingredients=tuple(LigneIngredient(nom, quantite, None) for nom, quantite in lignes),
+        etapes=("Cuire.",),
+    )
+
+
+def motifs(r: Recette) -> list[str]:
+    resultat = valider_recette(r, REFERENTIEL, TABLE)
+    assert isinstance(resultat, Rejet), "la recette aurait dû être rejetée"
+    assert resultat.recette_id == "test"
+    return resultat.motifs
+
+
+def test_recette_conforme_validee() -> None:
+    # 150 g volaille + 150 g légume : 0 point négatif, score -5 -> A, 36 g de protéines.
+    resultat = valider_recette(recette(("poulet", 150), ("legume", 150)), REFERENTIEL, TABLE)
+    assert isinstance(resultat, RecetteValidee)
+    assert resultat.profil.par_portion.proteines_g == pytest.approx(36.0)
+    assert resultat.nutriscore.lettre is LettreNutriscore.A
+
+
+def test_proteines_insuffisantes() -> None:
+    messages = motifs(recette(("legume", 200)))
+    assert any("protéines" in m and "20" in m for m in messages)
+
+
+def test_nutriscore_hors_a_b() -> None:
+    messages = motifs(recette(("charcuterie", 150)))
+    assert messages == [m for m in messages if "Nutri-Score" in m]
+    assert any("E" in m for m in messages)
+
+
+def test_plafond_viande_rouge_applique_des_qu_un_ingredient_est_marque() -> None:
+    sans_viande_rouge = valider_recette(recette(("dinde_grasse", 200)), REFERENTIEL, TABLE)
+    assert isinstance(sans_viande_rouge, RecetteValidee)
+    assert sans_viande_rouge.nutriscore.lettre is LettreNutriscore.A
+
+    messages = motifs(recette(("porc_gras", 200)))
+    assert any("Nutri-Score C" in m for m in messages)
+
+
+def test_plafond_viande_rouge_meme_minoritaire() -> None:
+    resultat = valider_recette(
+        recette(("poulet", 150), ("legume", 150), ("porc_gras", 10)), REFERENTIEL, TABLE
+    )
+    assert isinstance(resultat, RecetteValidee)
+    assert resultat.nutriscore.points["proteines"] <= 2
+
+
+def test_ingredient_nova4_sans_exception_rejete() -> None:
+    messages = motifs(recette(("poulet", 150), ("legume", 150), ("sauce_industrielle", 10)))
+    assert messages == ["sauce_industrielle : ingrédient ultra-transformé (NOVA 4) non toléré"]
+
+
+def test_ingredient_nova4_avec_exception_accepte() -> None:
+    resultat = valider_recette(
+        recette(("poulet", 150), ("legume", 150), ("sauce_soja", 10)), REFERENTIEL, TABLE
+    )
+    assert isinstance(resultat, RecetteValidee)
+
+
+@pytest.mark.parametrize("quantite", [4, 251])
+def test_quantite_hors_bornes(quantite: float) -> None:
+    messages = motifs(recette(("poulet", 150), ("legume", quantite)))
+    assert any("legume" in m and "bornes" in m for m in messages)
+
+
+@pytest.mark.parametrize("quantite", [5, 250])
+def test_quantite_aux_bornes_acceptee(quantite: float) -> None:
+    resultat = valider_recette(recette(("poulet", 150), ("legume", quantite)), REFERENTIEL, TABLE)
+    assert isinstance(resultat, RecetteValidee)
+
+
+def test_ingredient_inconnu_rejete() -> None:
+    messages = motifs(recette(("poulet", 150), ("licorne", 50)))
+    assert any("licorne" in m for m in messages)
+
+
+def test_code_ciqual_absent_rejete() -> None:
+    referentiel = {**REFERENTIEL, "fantome": ingredient("fantome", 999)}
+    resultat = valider_recette(recette(("poulet", 150), ("fantome", 50)), referentiel, TABLE)
+    assert isinstance(resultat, Rejet)
+    assert any("999" in m for m in resultat.motifs)
+
+
+def test_motifs_cumules() -> None:
+    # Charcuterie seule hors bornes et NOVA 4 en plus : 3 motifs distincts.
+    messages = motifs(recette(("charcuterie", 300), ("sauce_industrielle", 10)))
+    assert any("bornes" in m for m in messages)
+    assert any("NOVA 4" in m for m in messages)
+    assert any("Nutri-Score" in m for m in messages)

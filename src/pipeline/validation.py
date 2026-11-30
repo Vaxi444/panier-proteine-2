@@ -1,0 +1,68 @@
+"""Validation d'une recette : critères "sain" de la SPEC (section 5) et plausibilité.
+
+Une recette non conforme est rejetée avec tous ses motifs ; elle n'est jamais
+corrigée ici.
+"""
+
+from collections.abc import Mapping
+
+from pipeline.modeles import (
+    AlimentCiqual,
+    Ingredient,
+    LettreNutriscore,
+    Recette,
+    RecetteValidee,
+    Rejet,
+)
+from pipeline.nutriscore import DECIMALES, calculer_nutriscore
+from pipeline.nutrition import ErreurNutrition, calculer_profil
+
+# SPEC section 5 : seuil à réévaluer en phase de test.
+SEUIL_PROTEINES_PAR_PORTION_G = 20.0
+LETTRES_ACCEPTEES = frozenset({LettreNutriscore.A, LettreNutriscore.B})
+
+
+def _motifs_ingredients(recette: Recette, referentiel: Mapping[str, Ingredient]) -> list[str]:
+    """NOVA et bornes de quantité ; les ingrédients inconnus sont signalés par la nutrition."""
+    motifs: list[str] = []
+    for ligne in recette.ingredients:
+        ingredient = referentiel.get(ligne.ingredient)
+        if ingredient is None:
+            continue
+        if not ingredient.quantite_min_g <= ligne.quantite_g <= ingredient.quantite_max_g:
+            motifs.append(
+                f"{ingredient.id} : {ligne.quantite_g:g} g hors bornes "
+                f"[{ingredient.quantite_min_g:g} ; {ingredient.quantite_max_g:g}] g"
+            )
+        if ingredient.nova == 4 and ingredient.exception_nova4 is None:
+            motifs.append(f"{ingredient.id} : ingrédient ultra-transformé (NOVA 4) non toléré")
+    return motifs
+
+
+def valider_recette(
+    recette: Recette,
+    referentiel: Mapping[str, Ingredient],
+    table: Mapping[int, AlimentCiqual],
+) -> RecetteValidee | Rejet:
+    motifs = _motifs_ingredients(recette, referentiel)
+    try:
+        profil = calculer_profil(recette, referentiel, table)
+    except ErreurNutrition as erreur:
+        return Rejet(recette.id, motifs + erreur.erreurs)
+
+    # Choix prudent (validé) : le plafond viande rouge s'applique dès qu'un
+    # ingrédient est de la viande rouge, même minoritaire.
+    viande_rouge = any(referentiel[ligne.ingredient].viande_rouge for ligne in recette.ingredients)
+    nutriscore = calculer_nutriscore(profil.pour_100g, profil.part_flv_pct, viande_rouge)
+
+    proteines = round(profil.par_portion.proteines_g, DECIMALES)
+    if proteines < SEUIL_PROTEINES_PAR_PORTION_G:
+        motifs.append(
+            f"protéines : {proteines:g} g par portion, minimum {SEUIL_PROTEINES_PAR_PORTION_G:g} g"
+        )
+    if nutriscore.lettre not in LETTRES_ACCEPTEES:
+        motifs.append(f"Nutri-Score {nutriscore.lettre} (score {nutriscore.score}), A ou B exigé")
+
+    if motifs:
+        return Rejet(recette.id, motifs)
+    return RecetteValidee(recette=recette, profil=profil, nutriscore=nutriscore)

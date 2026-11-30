@@ -152,3 +152,18 @@ class ProfilNutritionnel:
     par_portion: Nutriments
     pour_100g: Nutriments
     part_flv_pct: float
+
+
+@dataclass(frozen=True)
+class RecetteValidee:
+    recette: Recette
+    profil: ProfilNutritionnel
+    nutriscore: ResultatNutriscore
+
+
+@dataclass(frozen=True)
+class Rejet:
+    """Recette rejetée : `motifs` liste toutes les raisons, jamais corrigées en silence."""
+
+    recette_id: str
+    motifs: list[str]
