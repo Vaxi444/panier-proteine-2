@@ -1,0 +1,184 @@
+"""Tests de la construction des sorties : recettes pour l'appli et rapport."""
+
+from pipeline.export import construire_rapport, construire_recettes, ingredients_a_ajouter
+from pipeline.modeles import (
+    Cuisine,
+    Equipement,
+    Ingredient,
+    LettreNutriscore,
+    LigneIngredient,
+    Nutriments,
+    ProfilNutritionnel,
+    Rayon,
+    Recette,
+    RecetteValidee,
+    Rejet,
+    ResultatNutriscore,
+    TypePlat,
+    Unite,
+)
+
+
+def ingredient(identifiant: str, nom: str, poids_piece_g: float | None = None) -> Ingredient:
+    return Ingredient(
+        id=identifiant,
+        nom=nom,
+        code_ciqual=1,
+        nova=1,
+        exception_nova4=None,
+        rayon=Rayon.CREMERIE,
+        fruit_legume_legumineuse=False,
+        viande_rouge=False,
+        quantite_min_g=1,
+        quantite_max_g=500,
+        poids_piece_g=poids_piece_g,
+        rendement_cuisson=1.0,
+        source_rendement=None,
+        approximation=None,
+        absences_a_zero={},
+    )
+
+
+REFERENTIEL = {
+    "oeuf": ingredient("oeuf", "Oeuf", poids_piece_g=50),
+    "epinards": ingredient("epinards", "Épinards"),
+}
+
+
+def recette(identifiant: str, *lignes: tuple[str, float, Unite]) -> Recette:
+    return Recette(
+        id=identifiant,
+        nom="Omelette aux épinards",
+        resume="Omelette rapide.",
+        cuisine=Cuisine.FRANCAISE,
+        type_plat=TypePlat.OMELETTE,
+        temps_preparation_min=5,
+        temps_cuisson_min=7,
+        equipement=(Equipement.PLAQUES,),
+        ingredients=tuple(LigneIngredient(i, q, u, None) for i, q, u in lignes),
+        etapes=("Battre les oeufs.", "Cuire."),
+    )
+
+
+NUTRIMENTS = Nutriments(
+    energie_kj=1234.56,
+    energie_kcal=None,
+    proteines_g=21.04,
+    glucides_g=3.0,
+    sucres_g=1.26,
+    lipides_g=None,
+    ag_satures_g=4.449,
+    fibres_g=2.0,
+    sel_g=0.751,
+)
+
+
+def validee(identifiant: str, avertissements: list[str] | None = None) -> RecetteValidee:
+    return RecetteValidee(
+        recette=recette(identifiant, ("oeuf", 3, Unite.PIECE), ("epinards", 100, Unite.GRAMME)),
+        profil=ProfilNutritionnel(
+            masse_crue_g=250,
+            masse_plat_g=212.345,
+            par_portion=NUTRIMENTS,
+            pour_100g=NUTRIMENTS,
+            part_flv_pct=40,
+            avertissements=[],
+        ),
+        nutriscore=ResultatNutriscore(
+            points={}, points_negatifs=3, points_positifs=4, score=-1, lettre=LettreNutriscore.A
+        ),
+        avertissements=avertissements or [],
+    )
+
+
+def test_recette_exportee_pour_l_appli() -> None:
+    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL)
+    assert sortie["id"] == "omelette"
+    assert sortie["cuisine"] == "francaise"
+    assert sortie["type_plat"] == "omelette"
+    assert sortie["temps_total_min"] == 12
+    assert sortie["equipement"] == ["plaques"]
+    assert sortie["etapes"] == ["Battre les oeufs.", "Cuire."]
+    assert sortie["nutriscore"] == {"lettre": "A", "score": -1}
+
+
+def test_ingredients_exportes_avec_unite_et_masse() -> None:
+    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL)
+    assert sortie["ingredients"] == [
+        {
+            "id": "oeuf",
+            "nom": "Oeuf",
+            "quantite": 3,
+            "unite": "piece",
+            "masse_g": 150,
+            "rayon": "cremerie",
+            "preparation": None,
+        },
+        {
+            "id": "epinards",
+            "nom": "Épinards",
+            "quantite": 100,
+            "unite": "g",
+            "masse_g": 100,
+            "rayon": "cremerie",
+            "preparation": None,
+        },
+    ]
+
+
+def test_nutriments_arrondis_a_une_decimale_et_none_conserve() -> None:
+    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL)
+    assert sortie["nutrition_par_portion"] == {
+        "energie_kj": 1234.6,
+        "energie_kcal": None,
+        "proteines_g": 21.0,
+        "glucides_g": 3.0,
+        "sucres_g": 1.3,
+        "lipides_g": None,
+        "ag_satures_g": 4.4,
+        "fibres_g": 2.0,
+        "sel_g": 0.8,
+    }
+    assert sortie["masse_plat_g"] == 212
+
+
+def test_recettes_triees_par_id() -> None:
+    sorties = construire_recettes([validee("b"), validee("a"), validee("c")], REFERENTIEL)
+    assert [s["id"] for s in sorties] == ["a", "b", "c"]
+
+
+def test_ingredients_a_ajouter_regroupes_et_tries() -> None:
+    recettes = [
+        recette("r1", ("tempeh", 100, Unite.GRAMME), ("oeuf", 2, Unite.PIECE)),
+        recette("r2", ("tempeh", 80, Unite.GRAMME), ("seitan", 50, Unite.GRAMME)),
+        recette("r3", ("seitan", 50, Unite.GRAMME), ("tempeh", 90, Unite.GRAMME)),
+        recette("r4", ("oeuf", 2, Unite.PIECE)),
+    ]
+    assert ingredients_a_ajouter(recettes, REFERENTIEL) == [
+        {"ingredient": "tempeh", "recettes": ["r1", "r2", "r3"]},
+        {"ingredient": "seitan", "recettes": ["r2", "r3"]},
+    ]
+
+
+def test_rapport() -> None:
+    rapport = construire_rapport(
+        validees=[validee("ok", ["oeuf : 600 g hors bornes"]), validee("ok2")],
+        rejets=[
+            Rejet("zz", ["protéines : 10 g"], []),
+            Rejet("aa", ["tempeh : absent du référentiel d'ingrédients"], ["x"]),
+        ],
+        manquants=[{"ingredient": "tempeh", "recettes": ["aa"]}],
+    )
+    assert rapport == {
+        "resume": {"validees": 2, "rejetees": 2},
+        "ingredients_a_ajouter": [{"ingredient": "tempeh", "recettes": ["aa"]}],
+        "rejets": [
+            {
+                "id": "aa",
+                "motifs": ["tempeh : absent du référentiel d'ingrédients"],
+                "avertissements": ["x"],
+            },
+            {"id": "zz", "motifs": ["protéines : 10 g"], "avertissements": []},
+        ],
+        "avertissements": [{"id": "ok", "avertissements": ["oeuf : 600 g hors bornes"]}],
+    }

@@ -1,0 +1,101 @@
+"""Construction des sorties JSON : recettes pour l'appli et rapport de validation.
+
+Fonctions pures : elles renvoient des structures prêtes à sérialiser, triées
+pour que la sortie soit déterministe (diffs lisibles).
+"""
+
+from collections.abc import Iterable, Mapping, Sequence
+from typing import Any
+
+from pipeline.modeles import Ingredient, Recette, RecetteValidee, Rejet
+from pipeline.nutrition import masse_ligne_g
+
+DECIMALES_AFFICHAGE = 1
+
+
+def _arrondi(valeur: float | None) -> float | None:
+    return None if valeur is None else round(valeur, DECIMALES_AFFICHAGE)
+
+
+def _exporter_recette(
+    validee: RecetteValidee, referentiel: Mapping[str, Ingredient]
+) -> dict[str, Any]:
+    recette = validee.recette
+    ingredients = []
+    for ligne in recette.ingredients:
+        ingredient = referentiel[ligne.ingredient]
+        ingredients.append(
+            {
+                "id": ingredient.id,
+                "nom": ingredient.nom,
+                "quantite": ligne.quantite,
+                "unite": ligne.unite.value,
+                "masse_g": masse_ligne_g(ligne, ingredient),
+                "rayon": ingredient.rayon.value,
+                "preparation": ligne.preparation,
+            }
+        )
+    return {
+        "id": recette.id,
+        "nom": recette.nom,
+        "resume": recette.resume,
+        "cuisine": recette.cuisine.value,
+        "type_plat": recette.type_plat.value,
+        "temps_preparation_min": recette.temps_preparation_min,
+        "temps_cuisson_min": recette.temps_cuisson_min,
+        "temps_total_min": recette.temps_total_min,
+        "equipement": [equipement.value for equipement in recette.equipement],
+        "ingredients": ingredients,
+        "etapes": list(recette.etapes),
+        "nutrition_par_portion": {
+            champ: _arrondi(valeur)
+            for champ, valeur in validee.profil.par_portion.en_dict().items()
+        },
+        "masse_plat_g": round(validee.profil.masse_plat_g),
+        "nutriscore": {
+            "lettre": validee.nutriscore.lettre.value,
+            "score": validee.nutriscore.score,
+        },
+    }
+
+
+def construire_recettes(
+    validees: Iterable[RecetteValidee], referentiel: Mapping[str, Ingredient]
+) -> list[dict[str, Any]]:
+    """Recettes validées au format lu par l'appli, triées par id."""
+    sorties = [_exporter_recette(validee, referentiel) for validee in validees]
+    return sorted(sorties, key=lambda sortie: str(sortie["id"]))
+
+
+def ingredients_a_ajouter(
+    recettes: Iterable[Recette], referentiel: Mapping[str, Ingredient]
+) -> list[dict[str, Any]]:
+    """Ingrédients absents du référentiel, avec les recettes qu'ils bloquent.
+    Tri : les plus bloquants d'abord, puis par nom."""
+    bloquees: dict[str, list[str]] = {}
+    for recette in recettes:
+        for ligne in recette.ingredients:
+            if ligne.ingredient not in referentiel:
+                bloquees.setdefault(ligne.ingredient, []).append(recette.id)
+    ordre = sorted(bloquees, key=lambda nom: (-len(bloquees[nom]), nom))
+    return [{"ingredient": nom, "recettes": sorted(bloquees[nom])} for nom in ordre]
+
+
+def construire_rapport(
+    validees: Sequence[RecetteValidee],
+    rejets: Sequence[Rejet],
+    manquants: list[dict[str, Any]],
+) -> dict[str, Any]:
+    return {
+        "resume": {"validees": len(validees), "rejetees": len(rejets)},
+        "ingredients_a_ajouter": manquants,
+        "rejets": [
+            {"id": rejet.recette_id, "motifs": rejet.motifs, "avertissements": rejet.avertissements}
+            for rejet in sorted(rejets, key=lambda rejet: rejet.recette_id)
+        ],
+        "avertissements": [
+            {"id": validee.recette.id, "avertissements": validee.avertissements}
+            for validee in sorted(validees, key=lambda validee: validee.recette.id)
+            if validee.avertissements
+        ],
+    }
