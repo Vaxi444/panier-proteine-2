@@ -1,0 +1,88 @@
+{
+  "version_schema": 1,
+  "id": "poulet_curry_tomate_riz",
+  "nom": "Curry de poulet à la tomate et riz basmati",
+  "resume": "Curry doux et parfumé, crémeux grâce au fromage blanc.",
+  "cuisine": "indienne",
+  "type_plat": "curry",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 20,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": "en morceaux"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "gingembre",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "curry_poudre",
+      "quantite": 4,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.8,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "coriandre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "ciselée"
+    }
+  ],
+  "etapes": [
+    "Cuire le riz dans l'eau bouillante selon le paquet.",
+    "Faire revenir l'oignon dans l'huile 3 min, ajouter l'ail, le gingembre et le curry 1 min.",
+    "Ajouter le poulet et le dorer 5 min.",
+    "Verser les tomates, saler et laisser mijoter 10 min.",
+    "Hors du feu, incorporer le fromage blanc, parsemer de coriandre et servir avec le riz."
+  ]
+}

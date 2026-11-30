@@ -1,0 +1,63 @@
+{
+  "version_schema": 1,
+  "id": "salade_lentilles_oeuf",
+  "nom": "Salade de lentilles, oeuf et carotte",
+  "resume": "Salade complète et rassasiante, bonne tiède ou froide.",
+  "cuisine": "francaise",
+  "type_plat": "salade",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lentilles_vertes",
+      "quantite": 70,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oeuf",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en petits dés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "finement émincé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 8,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire les lentilles 20 à 25 min dans l'eau frémissante, puis les égoutter.",
+    "Cuire l'oeuf 9 min dans l'eau bouillante, le refroidir et l'écaler.",
+    "Mélanger l'huile, le jus de citron et le sel.",
+    "Assembler lentilles, carotte et oignon, ajouter la sauce et l'oeuf coupé en quartiers."
+  ]
+}

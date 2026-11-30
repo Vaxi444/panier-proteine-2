@@ -1,0 +1,75 @@
+{
+  "version_schema": 1,
+  "id": "poelee_dinde_courgette_quinoa",
+  "nom": "Poêlée de dinde, courgette et quinoa",
+  "resume": "Poêlée légère au citron et au paprika.",
+  "cuisine": "mediterraneenne",
+  "type_plat": "poelee",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 15,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "escalope_dinde",
+      "quantite": 140,
+      "unite": "g",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "quinoa",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "courgette",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.6,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire le quinoa 12 min dans l'eau bouillante, puis l'égoutter.",
+    "Dorer la dinde 5 min dans l'huile avec le paprika.",
+    "Ajouter la courgette, la tomate et l'ail, cuire 6 min et saler.",
+    "Mélanger avec le quinoa et arroser de jus de citron."
+  ]
+}

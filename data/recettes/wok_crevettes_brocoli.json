@@ -1,0 +1,63 @@
+{
+  "version_schema": 1,
+  "id": "wok_crevettes_brocoli",
+  "nom": "Wok de crevettes au brocoli",
+  "resume": "Sauté minute, croquant et parfumé au gingembre.",
+  "cuisine": "asiatique",
+  "type_plat": "poelee",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 12,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "crevettes",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": "décongelées"
+    },
+    {
+      "ingredient": "brocoli",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": "en fleurettes"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "gingembre",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "sauce_soja",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire le riz dans l'eau bouillante selon le paquet.",
+    "Faire sauter le brocoli 4 min dans l'huile très chaude avec un fond d'eau.",
+    "Ajouter les crevettes, l'ail et le gingembre, cuire 3 min.",
+    "Déglacer à la sauce soja et servir avec le riz."
+  ]
+}

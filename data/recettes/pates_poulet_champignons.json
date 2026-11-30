@@ -1,0 +1,69 @@
+{
+  "version_schema": 1,
+  "id": "pates_poulet_champignons",
+  "nom": "Pâtes complètes au poulet et champignons",
+  "resume": "Pâtes crémeuses sans crème, au fromage blanc et parmesan.",
+  "cuisine": "italienne",
+  "type_plat": "pates",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 15,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pates_completes",
+      "quantite": 75,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 110,
+      "unite": "g",
+      "preparation": "en lanières"
+    },
+    {
+      "ingredient": "champignons",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": "émincés"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "parmesan",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire les pâtes dans l'eau bouillante selon le paquet.",
+    "Dorer le poulet 5 min dans l'huile, ajouter les champignons et l'ail, cuire 6 min.",
+    "Hors du feu, ajouter le fromage blanc, le parmesan et le sel.",
+    "Mélanger avec les pâtes égouttées."
+  ]
+}

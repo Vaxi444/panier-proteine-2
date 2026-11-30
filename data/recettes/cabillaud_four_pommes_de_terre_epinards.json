@@ -1,0 +1,64 @@
+{
+  "version_schema": 1,
+  "id": "cabillaud_four_pommes_de_terre_epinards",
+  "nom": "Cabillaud au four, pommes de terre et épinards",
+  "resume": "Poisson blanc au citron, pommes de terre rôties.",
+  "cuisine": "francaise",
+  "type_plat": "plat_au_four",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 35,
+  "equipement": [
+    "four",
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "cabillaud",
+      "quantite": 160,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "pomme_de_terre",
+      "quantite": 250,
+      "unite": "g",
+      "preparation": "en quartiers"
+    },
+    {
+      "ingredient": "epinards",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": "lavés"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.6,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Préchauffer le four à 200 °C.",
+    "Rôtir les pommes de terre avec la moitié de l'huile et le sel 20 min.",
+    "Ajouter le cabillaud arrosé de citron et cuire 12 à 15 min.",
+    "Faire tomber les épinards 2 min à la poêle avec l'ail et le reste d'huile, puis servir."
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "version_schema": 1,
+  "id": "dal_lentilles_corail",
+  "nom": "Dal de lentilles corail",
+  "resume": "Dal épicé et réconfortant, servi avec du fromage blanc.",
+  "cuisine": "indienne",
+  "type_plat": "curry",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 20,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lentilles_corail",
+      "quantite": 90,
+      "unite": "g",
+      "preparation": "rincées"
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "gingembre",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "curry_poudre",
+      "quantite": 4,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.8,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "coriandre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "ciselée"
+    }
+  ],
+  "etapes": [
+    "Faire revenir l'oignon, l'ail, le gingembre et les épices dans l'huile 2 min.",
+    "Ajouter les lentilles, les tomates et 250 ml d'eau.",
+    "Cuire 15 à 18 min en remuant, jusqu'à ce que les lentilles soient fondantes.",
+    "Saler et servir avec le fromage blanc et la coriandre."
+  ]
+}

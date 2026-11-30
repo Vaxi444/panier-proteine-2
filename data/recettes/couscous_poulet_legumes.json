@@ -1,0 +1,88 @@
+{
+  "version_schema": 1,
+  "id": "couscous_poulet_legumes",
+  "nom": "Couscous express au poulet et légumes",
+  "resume": "Couscous parfumé au cumin, prêt en 40 minutes.",
+  "cuisine": "africaine",
+  "type_plat": "mijote",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": "en morceaux"
+    },
+    {
+      "ingredient": "semoule",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "courgette",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en cubes"
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en rondelles"
+    },
+    {
+      "ingredient": "pois_chiches",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.8,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Dorer le poulet et l'oignon dans l'huile 5 min avec les épices.",
+    "Ajouter la carotte, les tomates et 200 ml d'eau, cuire 10 min.",
+    "Ajouter la courgette et les pois chiches, saler et cuire encore 10 min.",
+    "Verser 70 ml d'eau bouillante sur la semoule, couvrir 5 min puis égrainer.",
+    "Servir la semoule avec le poulet et les légumes."
+  ]
+}

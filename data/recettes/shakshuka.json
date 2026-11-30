@@ -1,0 +1,81 @@
+{
+  "version_schema": 1,
+  "id": "shakshuka",
+  "nom": "Shakshuka",
+  "resume": "Oeufs pochés dans une sauce tomate au poivron et au cumin.",
+  "cuisine": "moyen_orientale",
+  "type_plat": "poelee",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 20,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "oeuf",
+      "quantite": 3,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 200,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "poivron_rouge",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en lanières"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "coriandre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "ciselée"
+    }
+  ],
+  "etapes": [
+    "Faire revenir l'oignon et le poivron dans l'huile 5 min.",
+    "Ajouter l'ail, les épices et les tomates, saler et laisser réduire 8 min.",
+    "Creuser 3 puits, y casser les oeufs, couvrir et cuire 6 à 7 min.",
+    "Parsemer de coriandre et servir dans la poêle."
+  ]
+}

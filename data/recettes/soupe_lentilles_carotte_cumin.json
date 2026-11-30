@@ -1,0 +1,70 @@
+{
+  "version_schema": 1,
+  "id": "soupe_lentilles_carotte_cumin",
+  "nom": "Soupe de lentilles corail, carotte et cumin",
+  "resume": "Velouté épais et doux, servi avec du fromage blanc.",
+  "cuisine": "mediterraneenne",
+  "type_plat": "soupe",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "plaques",
+    "mixeur"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lentilles_corail",
+      "quantite": 70,
+      "unite": "g",
+      "preparation": "rincées"
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en rondelles"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.8,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Faire revenir l'oignon et le cumin dans l'huile 3 min.",
+    "Ajouter les lentilles, la carotte et 400 ml d'eau, cuire 20 min.",
+    "Mixer, saler et ajouter le jus de citron.",
+    "Servir avec le fromage blanc."
+  ]
+}

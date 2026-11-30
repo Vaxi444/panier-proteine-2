@@ -29,6 +29,7 @@ class TypePlat(StrEnum):
     WRAP = "wrap"
     OMELETTE = "omelette"
     MIJOTE = "mijote"
+    PLAT_AU_FOUR = "plat_au_four"
 
 
 class Equipement(StrEnum):

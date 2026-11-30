@@ -1,0 +1,63 @@
+{
+  "version_schema": 1,
+  "id": "saumon_patate_douce_brocoli",
+  "nom": "Saumon rôti, patate douce et brocoli",
+  "resume": "Plaque au four sans surveillance, prête en 40 minutes.",
+  "cuisine": "francaise",
+  "type_plat": "plat_au_four",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 30,
+  "equipement": [
+    "four"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "saumon",
+      "quantite": 130,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "patate_douce",
+      "quantite": 200,
+      "unite": "g",
+      "preparation": "en cubes"
+    },
+    {
+      "ingredient": "brocoli",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": "en fleurettes"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.6,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Préchauffer le four à 200 °C.",
+    "Mélanger la patate douce avec la moitié de l'huile, le paprika et le sel, enfourner 15 min.",
+    "Ajouter le brocoli et le saumon, arroser du reste d'huile et cuire 15 min.",
+    "Arroser de jus de citron avant de servir."
+  ]
+}

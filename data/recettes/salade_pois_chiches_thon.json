@@ -1,0 +1,72 @@
+{
+  "version_schema": 1,
+  "id": "salade_pois_chiches_thon",
+  "nom": "Salade de pois chiches au thon",
+  "resume": "Salade sans cuisson, fraîche et riche en protéines.",
+  "cuisine": "mediterraneenne",
+  "type_plat": "salade",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 0,
+  "equipement": [],
+  "ingredients": [
+    {
+      "ingredient": "pois_chiches",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "thon_naturel",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": "égoutté"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "concombre",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "finement émincé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 8,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "coriandre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "ciselée"
+    }
+  ],
+  "etapes": [
+    "Rincer et égoutter les pois chiches.",
+    "Mélanger l'huile, le jus de citron et le sel.",
+    "Assembler tous les ingrédients, arroser de sauce et parsemer de coriandre."
+  ]
+}

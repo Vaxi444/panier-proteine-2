@@ -1,0 +1,51 @@
+{
+  "version_schema": 1,
+  "id": "omelette_epinards_feta",
+  "nom": "Omelette aux épinards et à la feta",
+  "resume": "Omelette moelleuse, prête en un quart d'heure.",
+  "cuisine": "francaise",
+  "type_plat": "omelette",
+  "temps_preparation_min": 5,
+  "temps_cuisson_min": 8,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "oeuf",
+      "quantite": 3,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "epinards",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": "lavés"
+    },
+    {
+      "ingredient": "feta",
+      "quantite": 30,
+      "unite": "g",
+      "preparation": "émiettée"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 4,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Faire tomber les épinards 2 min dans l'huile chaude.",
+    "Battre les oeufs avec le sel.",
+    "Verser les oeufs sur les épinards, ajouter la feta et cuire 4 à 5 min à feu doux.",
+    "Plier l'omelette en deux et servir."
+  ]
+}

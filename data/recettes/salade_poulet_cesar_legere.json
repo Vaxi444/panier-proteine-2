@@ -1,0 +1,75 @@
+{
+  "version_schema": 1,
+  "id": "salade_poulet_cesar_legere",
+  "nom": "Salade César légère au poulet",
+  "resume": "César revisitée, sauce au fromage blanc et parmesan.",
+  "cuisine": "americaine",
+  "type_plat": "salade",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 10,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 140,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "laitue",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": "lavée"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en quartiers"
+    },
+    {
+      "ingredient": "parmesan",
+      "quantite": 12,
+      "unite": "g",
+      "preparation": "en copeaux"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.4,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire le poulet 5 min par face dans l'huile, puis le trancher.",
+    "Mélanger le fromage blanc, le jus de citron, l'ail et le sel.",
+    "Assembler la laitue, la tomate et le poulet.",
+    "Napper de sauce et ajouter les copeaux de parmesan."
+  ]
+}

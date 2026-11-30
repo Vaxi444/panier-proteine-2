@@ -1,0 +1,69 @@
+{
+  "version_schema": 1,
+  "id": "tofu_saute_legumes_riz",
+  "nom": "Tofu sauté aux légumes et riz",
+  "resume": "Tofu doré, poivron et brocoli croquants, sauce soja.",
+  "cuisine": "asiatique",
+  "type_plat": "poelee",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 15,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "tofu",
+      "quantite": 180,
+      "unite": "g",
+      "preparation": "en cubes"
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "poivron_rouge",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en lanières"
+    },
+    {
+      "ingredient": "brocoli",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": "en fleurettes"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "gingembre",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "sauce_soja",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire le riz dans l'eau bouillante selon le paquet.",
+    "Dorer le tofu 6 min dans l'huile chaude, puis le réserver.",
+    "Faire sauter les légumes 5 min avec l'ail et le gingembre.",
+    "Remettre le tofu, ajouter la sauce soja et servir avec le riz."
+  ]
+}

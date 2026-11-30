@@ -1,0 +1,87 @@
+{
+  "version_schema": 1,
+  "id": "bowl_mexicain_dinde_haricots",
+  "nom": "Bowl mexicain dinde, haricots et maïs",
+  "resume": "Bowl coloré, dinde épicée, avocat et citron.",
+  "cuisine": "mexicaine",
+  "type_plat": "bowl",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 15,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "escalope_dinde",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": "en lanières"
+    },
+    {
+      "ingredient": "haricots_rouges",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "mais_doux",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": "égoutté"
+    },
+    {
+      "ingredient": "avocat",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 4,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire le riz dans l'eau bouillante selon le paquet.",
+    "Saisir la dinde 5 min dans l'huile avec le cumin, le paprika et le sel.",
+    "Réchauffer les haricots 2 min dans la même poêle.",
+    "Disposer tous les éléments dans un bol et arroser de jus de citron."
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "version_schema": 1,
+  "id": "chili_dinde_haricots_rouges",
+  "nom": "Chili de dinde aux haricots rouges",
+  "resume": "Chili généreux à la dinde, doux ou relevé selon le paprika.",
+  "cuisine": "mexicaine",
+  "type_plat": "mijote",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "escalope_dinde",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": "hachée au couteau"
+    },
+    {
+      "ingredient": "haricots_rouges",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "poivron_rouge",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.8,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Faire revenir l'oignon et le poivron dans l'huile 4 min.",
+    "Ajouter la dinde, l'ail et les épices, cuire 5 min.",
+    "Ajouter les tomates et les haricots, saler.",
+    "Laisser mijoter 15 min à couvert."
+  ]
+}

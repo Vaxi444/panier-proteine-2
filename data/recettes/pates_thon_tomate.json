@@ -1,0 +1,63 @@
+{
+  "version_schema": 1,
+  "id": "pates_thon_tomate",
+  "nom": "Pâtes complètes au thon et à la tomate",
+  "resume": "Le classique du placard, prêt en 20 minutes.",
+  "cuisine": "italienne",
+  "type_plat": "pates",
+  "temps_preparation_min": 5,
+  "temps_cuisson_min": 15,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pates_completes",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "thon_naturel",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "égoutté"
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "parmesan",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire les pâtes dans l'eau bouillante selon le paquet.",
+    "Faire revenir l'ail dans l'huile 1 min, ajouter les tomates et saler.",
+    "Laisser réduire 8 min, puis ajouter le thon émietté.",
+    "Mélanger avec les pâtes égouttées et servir avec le parmesan."
+  ]
+}
