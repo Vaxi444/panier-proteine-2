@@ -147,6 +147,8 @@ class AlimentCiqual:
 
     nom: str
     pour_100g: Mapping[str, float | None]
+    energie_calculee: bool = False
+    """Énergie absente de Ciqual, calculée depuis les macronutriments (règlement UE)."""
 
 
 class LettreNutriscore(StrEnum):

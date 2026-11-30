@@ -5,6 +5,7 @@ from pathlib import Path
 
 import pytest
 
+from pipeline.ciqual import table_en_json
 from pipeline.modeles import CHAMPS_NUTRIMENTS, AlimentCiqual
 from pipeline.recherche import chercher, main
 
@@ -52,10 +53,8 @@ def test_requete_vide() -> None:
 def test_ligne_de_commande(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:
     chemin = tmp_path / "data" / "generees" / "ciqual.json"
     chemin.parent.mkdir(parents=True)
-    aliments = {
-        str(code): {"nom": a.nom, "pour_100g": dict(a.pour_100g)} for code, a in TABLE.items()
-    }
-    chemin.write_text(json.dumps({"version": "fictive", "aliments": aliments}), encoding="utf-8")
+    contenu = table_en_json(TABLE, source="fictive")
+    chemin.write_text(json.dumps(contenu), encoding="utf-8")
 
     assert main(["poulet", "filet", "--racine", str(tmp_path)]) == 0
     assert capsys.readouterr().out == "36018  Poulet, filet, sans peau, cru\n"

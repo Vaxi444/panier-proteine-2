@@ -102,6 +102,11 @@ def calculer_profil(
             continue
 
         origine = f"{ingredient.id} (Ciqual {ingredient.code_ciqual}, {aliment.nom})"
+        if aliment.energie_calculee:
+            avertissements.append(
+                f"{origine} : énergie absente de Ciqual, calculée depuis les macronutriments"
+                " (règlement UE 1169/2011)"
+            )
         for champ in totaux:
             valeur = aliment.pour_100g.get(champ)
             if valeur is None:

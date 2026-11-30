@@ -271,3 +271,16 @@ def test_toutes_les_erreurs_collectees() -> None:
 def test_ingredient_pas_encore_relie_a_ciqual() -> None:
     messages = erreurs(recette(("a", 100), ("non_relie", 50)))
     assert messages == ["non_relie : pas encore relié à Ciqual (code_ciqual vide)"]
+
+
+def test_energie_calculee_signalee_en_avertissement() -> None:
+    table = {
+        **TABLE,
+        2: AlimentCiqual("Aliment B", VALEURS_B.en_dict(), energie_calculee=True),
+    }
+    profil = calculer_profil(recette(("a", 50), ("b", 50)), REFERENTIEL, table)
+    assert profil.par_portion.energie_kj == pytest.approx(600.0)
+    assert profil.avertissements == [
+        "b (Ciqual 2, Aliment B) : énergie absente de Ciqual, calculée depuis les macronutriments"
+        " (règlement UE 1169/2011)"
+    ]

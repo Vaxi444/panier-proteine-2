@@ -96,7 +96,7 @@ Pas de profil, pas de calories cibles, pas d'objectif prise de masse/sèche en v
   - chaque ingrédient relié à un aliment Ciqual ;
   - critères "sain" de la section 5 respectés ;
   - prix calculable ;
-  - quantités plausibles (bornes par ingrédient pour 1 portion) ;
+  - quantités plausibles (bornes par ingrédient pour 1 portion) : avertissement, pas rejet ;
   - pas de doublon (similarité des listes d'ingrédients).
 - Pas de validation humaine. En remplacement :
   - passe de relecture automatique hors ligne par Claude Code (faisabilité, cohérence des étapes et du temps, goût), recette rejetée ou corrigée ;
@@ -138,3 +138,23 @@ La partie data/ML en production se trouve dans le pipeline : données versionné
 - Seuil de protéines par portion : 18 g, à réévaluer en phase de test.
 - Swipe "garder" sert à la fois à "je mange ça ce soir" et à "je l'ajoute aux courses" : à vérifier en test si ces deux intentions doivent être séparées.
 - Nom définitif de l'appli.
+
+## 12. Journal des décisions
+
+Une ligne par décision : date, décision, raison. Une règle ne change qu'avec une entrée ici.
+
+| Date | Décision | Raison |
+|---|---|---|
+| 30/11/2026 | Seuil protéines abaissé de 20 g à 18 g par portion | [à préciser] |
+| 30/11/2026 | Nutri-Score C accepté (A, B ou C ; D et E exclus) | [à préciser] |
+| 30/11/2026 | Quantités hors bornes : avertissement au lieu d'un rejet | [à préciser] |
+| 30/11/2026 | Quantités des recettes dans l'état d'achat (cru, sec), en g ou en pièces, avec rendement de cuisson par ingrédient | Liste de courses et prix directs ; masse du plat cuit correcte pour le Nutri-Score pour 100 g |
+| 30/11/2026 | Valeur absente de Ciqual : rejet pour une composante négative du Nutri-Score (sauf absence justifiée), 0 avec avertissement pour fibres et protéines | Une absence ne peut pas améliorer le score à tort |
+| 30/11/2026 | Table Ciqual 2020 (archive Zenodo) utilisée, site Ciqual en maintenance | Provisoire : passer à la version actuelle (recherche.data.gouv) dès que possible |
+| 30/11/2026 | Plafond protéines viande rouge du Nutri-Score (2 points) appliqué dès qu'un ingrédient de viande rouge figure dans la recette, même minoritaire | Ne pas favoriser les plats de boeuf ; préférence pour la volaille |
+| 30/11/2026 | Composante fruits, légumes et légumineuses : liste Eurocode du calculateur officiel (légumes hors pommes de terre, fruits, légumineuses ; ni fruits à coque, ni huiles, ni céréales) ; en cas de doute, ingrédient non compté | Source officielle ; un doute ne doit pas améliorer le score |
+| 30/11/2026 | Valeurs arrondies à 2 décimales avant comparaison aux seuils (grilles Nutri-Score, seuil de protéines) | Un bruit de calcul flottant ne doit pas faire changer de classe |
+| 30/11/2026 | Ingrédient inconnu ou pas encore relié à Ciqual : recette rejetée, ingrédient listé dans le rapport (à ajouter ou à relier) avec les recettes bloquées | Aucun nutriment inventé, sans perdre la recette |
+| 30/11/2026 | Valeur Ciqual "traces" comptée 0, "< x" comptée x | Prudent pour les composantes négatives du Nutri-Score |
+| 30/11/2026 | Rendements de cuisson laissés à 1 tant qu'aucune source n'est établie | Le Nutri-Score n'est qu'une métrique : une précision moyenne suffit |
+| 30/11/2026 | Énergie absente de Ciqual : calculée par le code depuis protéines, glucides, lipides, fibres (et polyols, alcool, acides organiques s'ils sont renseignés) avec les coefficients de l'annexe XIV du règlement (UE) 1169/2011, signalée en avertissement ; rejet si un de ces 4 nutriments manque | 888 aliments sur 3 186 sans énergie dans Ciqual 2020 (dont lentilles sèches) ; calcul vérifié sur 2 182 aliments : écart médian 0,2 %, 88 % à moins de 2 % |

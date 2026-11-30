@@ -10,6 +10,8 @@ from typing import Any
 import pytest
 
 from pipeline.__main__ import main
+from pipeline.ciqual import table_en_json
+from pipeline.modeles import AlimentCiqual
 
 
 def ecrire(chemin: Path, contenu: Any) -> None:
@@ -56,10 +58,10 @@ def recette(identifiant: str, *lignes: tuple[str, float, str]) -> dict[str, Any]
     }
 
 
-def aliment(nom: str, energie_kj: float, proteines_g: float, fibres_g: float) -> dict[str, Any]:
-    return {
-        "nom": nom,
-        "pour_100g": {
+def aliment(nom: str, energie_kj: float, proteines_g: float, fibres_g: float) -> AlimentCiqual:
+    return AlimentCiqual(
+        nom=nom,
+        pour_100g={
             "energie_kj": energie_kj,
             "energie_kcal": None,
             "proteines_g": proteines_g,
@@ -70,7 +72,7 @@ def aliment(nom: str, energie_kj: float, proteines_g: float, fibres_g: float) ->
             "fibres_g": fibres_g,
             "sel_g": 0.1,
         },
-    }
+    )
 
 
 @pytest.fixture
@@ -86,13 +88,10 @@ def racine(tmp_path: Path) -> Path:
     )
     ecrire(
         tmp_path / "data" / "generees" / "ciqual.json",
-        {
-            "version": "fictive",
-            "aliments": {
-                "1": aliment("Volaille fictive", 500, 23, 0),
-                "2": aliment("Légume fictif", 80, 1, 2),
-            },
-        },
+        table_en_json(
+            {1: aliment("Volaille fictive", 500, 23, 0), 2: aliment("Légume fictif", 80, 1, 2)},
+            source="fictive",
+        ),
     )
     recettes = tmp_path / "data" / "recettes"
     ecrire(

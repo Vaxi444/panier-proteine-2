@@ -49,6 +49,8 @@ python -m pre_commit run --all-files
 3. Petits pas : une fonctionnalité verticale à la fois, sur peu de données (20 recettes avant 500).
 4. Avant de dire "fini" : `python -m pytest` et `python -m pre_commit run --all-files` passent.
 5. Signaler franchement une approche bancale ou une valeur non défendable scientifiquement.
+6. Ne jamais assouplir un critère de validation (seuils, lettres Nutri-Score, rejets) sans mon accord explicite. Si des recettes échouent, corriger les données ou me signaler le problème.
+7. Toute décision de règle validée est ajoutée au journal des décisions de `SPEC.md` (section 12).
 
 ## Fichiers générés
 

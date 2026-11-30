@@ -58,25 +58,33 @@ def charger_referentiel(chemin: Path) -> dict[str, Ingredient]:
 
 
 def charger_table_ciqual(chemin: Path) -> dict[int, AlimentCiqual]:
-    """Lit la table produite par le pipeline depuis Ciqual :
-    {"version": ..., "aliments": {"<code>": {"nom": ..., "pour_100g": {...}}}}."""
+    """Lit la table produite par `python -m pipeline.ciqual` :
+    {"source": ..., "champs": [...], "aliments": {"<code>": {"nom": ..., "valeurs": [...],
+    "energie_calculee": ...}}}, `valeurs` dans l'ordre de `champs`."""
     donnees = _lire_reference(chemin)
-    aliments = donnees.get("aliments") if isinstance(donnees, dict) else None
-    if not isinstance(aliments, dict):
+    if not isinstance(donnees, dict) or not isinstance(donnees.get("aliments"), dict):
         raise ErreurDonnees([f"{chemin} : objet {{'aliments': {{...}}}} attendu"])
+    champs = donnees.get("champs")
+    if champs != list(CHAMPS_NUTRIMENTS):
+        raise ErreurDonnees([f"{chemin} : champs {champs!r} différents de {CHAMPS_NUTRIMENTS}"])
     table: dict[int, AlimentCiqual] = {}
     erreurs: list[str] = []
-    for code, aliment in aliments.items():
-        valeurs = aliment.get("pour_100g") if isinstance(aliment, dict) else None
+    for code, aliment in donnees["aliments"].items():
+        valeurs = aliment.get("valeurs") if isinstance(aliment, dict) else None
         if (
             not code.isdigit()
-            or not isinstance(valeurs, dict)
-            or set(valeurs) != set(CHAMPS_NUTRIMENTS)
-            or not all(v is None or isinstance(v, int | float) for v in valeurs.values())
+            or not isinstance(valeurs, list)
+            or len(valeurs) != len(champs)
+            or not all(v is None or isinstance(v, int | float) for v in valeurs)
+            or not isinstance(aliment.get("energie_calculee"), bool)
         ):
             erreurs.append(f"{chemin.name} : aliment {code} mal formé")
             continue
-        table[int(code)] = AlimentCiqual(nom=str(aliment.get("nom", "")), pour_100g=valeurs)
+        table[int(code)] = AlimentCiqual(
+            nom=str(aliment.get("nom", "")),
+            pour_100g=dict(zip(champs, valeurs, strict=True)),
+            energie_calculee=aliment["energie_calculee"],
+        )
     if erreurs:
         raise ErreurDonnees(erreurs)
     return table
