@@ -578,44 +578,44 @@
       {
         "id": "bouillon_legumes",
         "nom": "Bouillon de légumes bio sans exhausteur de goût",
-        "quantite": 200.0,
+        "quantite": 120.0,
         "unite": "g",
-        "masse_g": 200.0,
+        "masse_g": 120.0,
         "rayon": "epicerie",
         "preparation": null
       },
       {
         "id": "eau",
         "nom": "Eau du robinet",
-        "quantite": 70.0,
+        "quantite": 150.0,
         "unite": "g",
-        "masse_g": 70.0,
+        "masse_g": 150.0,
         "rayon": "aucun",
         "preparation": null
       }
     ],
     "etapes": [
       "Dorer le poulet et l'oignon dans l'huile 5 min avec les épices.",
-      "Ajouter la carotte, les tomates et 200 ml de bouillon, cuire 10 min.",
+      "Ajouter la carotte, les tomates, 120 ml de bouillon et 80 ml d'eau, cuire 10 min.",
       "Ajouter la courgette et les pois chiches et cuire encore 10 min.",
       "Verser 70 ml d'eau bouillante sur la semoule, couvrir 5 min puis égrainer.",
       "Servir la semoule avec le poulet et les légumes."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2517.1,
-      "energie_kcal": 597.2,
-      "proteines_g": 44.3,
-      "glucides_g": 71.1,
-      "sucres_g": 16.1,
-      "lipides_g": 11.9,
-      "ag_satures_g": 2.2,
+      "energie_kj": 2498.9,
+      "energie_kcal": 592.9,
+      "proteines_g": 44.0,
+      "glucides_g": 70.6,
+      "sucres_g": 15.9,
+      "lipides_g": 11.7,
+      "ag_satures_g": 2.1,
       "fibres_g": 13.2,
-      "sel_g": 2.0
+      "sel_g": 1.5
     },
     "masse_plat_g": 869,
     "nutriscore": {
       "lettre": "A",
-      "score": -2
+      "score": -3
     }
   },
   {
@@ -2049,29 +2049,38 @@
       {
         "id": "bouillon_legumes",
         "nom": "Bouillon de légumes bio sans exhausteur de goût",
-        "quantite": 400.0,
+        "quantite": 250.0,
         "unite": "g",
-        "masse_g": 400.0,
+        "masse_g": 250.0,
         "rayon": "epicerie",
+        "preparation": null
+      },
+      {
+        "id": "eau",
+        "nom": "Eau du robinet",
+        "quantite": 150.0,
+        "unite": "g",
+        "masse_g": 150.0,
+        "rayon": "aucun",
         "preparation": null
       }
     ],
     "etapes": [
       "Faire revenir l'oignon et le cumin dans l'huile 3 min.",
-      "Ajouter les lentilles, la carotte et 400 ml de bouillon, cuire 20 min.",
+      "Ajouter les lentilles, la carotte, 250 ml de bouillon et 150 ml d'eau, cuire 20 min.",
       "Mixer et ajouter le jus de citron.",
       "Servir avec le fromage blanc."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1868.7,
-      "energie_kcal": 444.4,
-      "proteines_g": 30.4,
-      "glucides_g": 49.1,
-      "sucres_g": 13.8,
-      "lipides_g": 10.7,
-      "ag_satures_g": 3.7,
+      "energie_kj": 1834.6,
+      "energie_kcal": 436.3,
+      "proteines_g": 29.9,
+      "glucides_g": 48.1,
+      "sucres_g": 13.5,
+      "lipides_g": 10.5,
+      "ag_satures_g": 3.5,
       "fibres_g": 14.6,
-      "sel_g": 2.8
+      "sel_g": 1.9
     },
     "masse_plat_g": 737,
     "nutriscore": {

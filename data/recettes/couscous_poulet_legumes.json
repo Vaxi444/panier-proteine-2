@@ -75,20 +75,20 @@
     },
     {
       "ingredient": "bouillon_legumes",
-      "quantite": 200,
+      "quantite": 120,
       "unite": "g",
       "preparation": null
     },
     {
       "ingredient": "eau",
-      "quantite": 70,
+      "quantite": 150,
       "unite": "g",
       "preparation": null
     }
   ],
   "etapes": [
     "Dorer le poulet et l'oignon dans l'huile 5 min avec les épices.",
-    "Ajouter la carotte, les tomates et 200 ml de bouillon, cuire 10 min.",
+    "Ajouter la carotte, les tomates, 120 ml de bouillon et 80 ml d'eau, cuire 10 min.",
     "Ajouter la courgette et les pois chiches et cuire encore 10 min.",
     "Verser 70 ml d'eau bouillante sur la semoule, couvrir 5 min puis égrainer.",
     "Servir la semoule avec le poulet et les légumes."

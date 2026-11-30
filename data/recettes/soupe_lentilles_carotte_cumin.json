@@ -57,14 +57,20 @@
     },
     {
       "ingredient": "bouillon_legumes",
-      "quantite": 400,
+      "quantite": 250,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 150,
       "unite": "g",
       "preparation": null
     }
   ],
   "etapes": [
     "Faire revenir l'oignon et le cumin dans l'huile 3 min.",
-    "Ajouter les lentilles, la carotte et 400 ml de bouillon, cuire 20 min.",
+    "Ajouter les lentilles, la carotte, 250 ml de bouillon et 150 ml d'eau, cuire 20 min.",
     "Mixer et ajouter le jus de citron.",
     "Servir avec le fromage blanc."
   ]
