@@ -1,0 +1,288 @@
+"""Analyse stricte des données JSON brutes en modèles typés.
+
+Toutes les erreurs d'un même objet sont collectées puis levées ensemble,
+pour qu'un rapport de rejet soit complet en une seule passe.
+"""
+
+import re
+from collections.abc import Mapping
+from enum import StrEnum
+from typing import Any, TypeVar
+
+from pipeline.modeles import (
+    Cuisine,
+    Equipement,
+    Ingredient,
+    LigneIngredient,
+    Rayon,
+    Recette,
+    TypePlat,
+)
+
+VERSION_SCHEMA = 1
+LONGUEUR_MAX_RESUME = 90
+NOMBRE_MAX_ETAPES = 8
+LONGUEUR_MAX_ETAPE = 200
+
+MOTIF_SLUG = re.compile(r"[a-z0-9_]+")
+
+CLES_RECETTE = frozenset(
+    {
+        "version_schema",
+        "id",
+        "nom",
+        "resume",
+        "cuisine",
+        "type_plat",
+        "temps_preparation_min",
+        "temps_cuisson_min",
+        "equipement",
+        "ingredients",
+        "etapes",
+    }
+)
+CLES_LIGNE = frozenset({"ingredient", "quantite_g", "preparation"})
+CLES_INGREDIENT = frozenset(
+    {
+        "id",
+        "nom",
+        "code_ciqual",
+        "nova",
+        "exception_nova4",
+        "rayon",
+        "fruit_legume_legumineuse",
+        "viande_rouge",
+        "quantite_min_g",
+        "quantite_max_g",
+    }
+)
+
+E = TypeVar("E", bound=StrEnum)
+
+
+class ErreurAnalyse(Exception):
+    """Données non conformes au schéma ; `erreurs` liste chaque problème."""
+
+    def __init__(self, erreurs: list[str]) -> None:
+        super().__init__("; ".join(erreurs))
+        self.erreurs = erreurs
+
+
+# --- Vérifications élémentaires (ajoutent à `erreurs`, renvoient None si invalide) ---
+
+
+def _verifier_cles(
+    donnees: Mapping[str, Any], attendues: frozenset[str], contexte: str, erreurs: list[str]
+) -> bool:
+    inconnues = sorted(set(donnees) - attendues)
+    manquantes = sorted(attendues - set(donnees))
+    for cle in inconnues:
+        erreurs.append(f"{contexte}clé inconnue : {cle}")
+    for cle in manquantes:
+        erreurs.append(f"{contexte}clé manquante : {cle}")
+    return not inconnues and not manquantes
+
+
+def _est_entier(valeur: object) -> bool:
+    return isinstance(valeur, int) and not isinstance(valeur, bool)
+
+
+def _texte(valeur: object, champ: str, erreurs: list[str], longueur_max: int | None = None) -> str:
+    if not isinstance(valeur, str) or not valeur.strip():
+        erreurs.append(f"{champ} : texte non vide attendu")
+        return ""
+    if longueur_max is not None and len(valeur) > longueur_max:
+        erreurs.append(f"{champ} : {len(valeur)} caractères, maximum {longueur_max}")
+    return valeur
+
+
+def _slug(valeur: object, champ: str, erreurs: list[str]) -> str:
+    if not isinstance(valeur, str) or not MOTIF_SLUG.fullmatch(valeur):
+        erreurs.append(f"{champ} : identifiant [a-z0-9_]+ attendu, reçu {valeur!r}")
+        return ""
+    return valeur
+
+
+def _entier_positif_ou_nul(valeur: object, champ: str, erreurs: list[str]) -> int:
+    if isinstance(valeur, bool) or not isinstance(valeur, int) or valeur < 0:
+        erreurs.append(f"{champ} : entier >= 0 attendu, reçu {valeur!r}")
+        return 0
+    return valeur
+
+
+def _nombre_strictement_positif(valeur: object, champ: str, erreurs: list[str]) -> float:
+    if isinstance(valeur, bool) or not isinstance(valeur, int | float) or valeur <= 0:
+        erreurs.append(f"{champ} : nombre > 0 attendu, reçu {valeur!r}")
+        return 0.0
+    return float(valeur)
+
+
+def _booleen(valeur: object, champ: str, erreurs: list[str]) -> bool:
+    if not isinstance(valeur, bool):
+        erreurs.append(f"{champ} : booléen attendu, reçu {valeur!r}")
+        return False
+    return valeur
+
+
+def _enum(classe: type[E], valeur: object, champ: str, erreurs: list[str]) -> E | None:
+    if isinstance(valeur, str):
+        try:
+            return classe(valeur)
+        except ValueError:
+            pass
+    permises = ", ".join(membre.value for membre in classe)
+    erreurs.append(f"{champ} : valeur inconnue {valeur!r} (permises : {permises})")
+    return None
+
+
+# --- Recettes ---
+
+
+def _analyser_ligne(donnees: object, rang: int, erreurs: list[str]) -> LigneIngredient | None:
+    contexte = f"ingredients[{rang}] : "
+    if not isinstance(donnees, Mapping):
+        erreurs.append(f"{contexte}objet attendu")
+        return None
+    if not _verifier_cles(donnees, CLES_LIGNE, contexte, erreurs):
+        return None
+    avant = len(erreurs)
+    ingredient = _slug(donnees["ingredient"], f"{contexte}ingredient", erreurs)
+    quantite = _nombre_strictement_positif(donnees["quantite_g"], f"{contexte}quantite_g", erreurs)
+    preparation = donnees["preparation"]
+    if preparation is not None:
+        preparation = _texte(preparation, f"{contexte}preparation", erreurs)
+    if len(erreurs) > avant:
+        return None
+    return LigneIngredient(ingredient=ingredient, quantite_g=quantite, preparation=preparation)
+
+
+def _analyser_lignes(valeur: object, erreurs: list[str]) -> tuple[LigneIngredient, ...]:
+    if not isinstance(valeur, list) or not valeur:
+        erreurs.append("ingredients : liste non vide attendue")
+        return ()
+    lignes = [_analyser_ligne(element, rang, erreurs) for rang, element in enumerate(valeur)]
+    vues: set[str] = set()
+    for ligne in lignes:
+        if ligne is None:
+            continue
+        if ligne.ingredient in vues:
+            erreurs.append(f"ingredients : ingrédient en double : {ligne.ingredient}")
+        vues.add(ligne.ingredient)
+    return tuple(ligne for ligne in lignes if ligne is not None)
+
+
+def _analyser_equipement(valeur: object, erreurs: list[str]) -> tuple[Equipement, ...]:
+    if not isinstance(valeur, list):
+        erreurs.append("equipement : liste attendue (vide si aucun appareil)")
+        return ()
+    resultat: list[Equipement] = []
+    for element in valeur:
+        equipement = _enum(Equipement, element, "equipement", erreurs)
+        if equipement is None:
+            continue
+        if equipement in resultat:
+            erreurs.append(f"equipement : en double : {equipement.value}")
+        else:
+            resultat.append(equipement)
+    return tuple(resultat)
+
+
+def _analyser_etapes(valeur: object, erreurs: list[str]) -> tuple[str, ...]:
+    if not isinstance(valeur, list) or not 1 <= len(valeur) <= NOMBRE_MAX_ETAPES:
+        erreurs.append(f"etapes : liste de 1 à {NOMBRE_MAX_ETAPES} étapes attendue")
+        return ()
+    return tuple(
+        _texte(etape, f"etapes[{rang}]", erreurs, LONGUEUR_MAX_ETAPE)
+        for rang, etape in enumerate(valeur)
+    )
+
+
+def analyser_recette(donnees: object) -> Recette:
+    """Convertit le JSON d'une recette en `Recette`, ou lève `ErreurAnalyse`."""
+    if not isinstance(donnees, Mapping):
+        raise ErreurAnalyse(["recette : objet JSON attendu"])
+    erreurs: list[str] = []
+    if not _verifier_cles(donnees, CLES_RECETTE, "", erreurs):
+        raise ErreurAnalyse(erreurs)
+
+    if donnees["version_schema"] != VERSION_SCHEMA or not _est_entier(donnees["version_schema"]):
+        erreurs.append(f"version_schema : {VERSION_SCHEMA} attendu")
+    identifiant = _slug(donnees["id"], "id", erreurs)
+    nom = _texte(donnees["nom"], "nom", erreurs)
+    resume = _texte(donnees["resume"], "resume", erreurs, LONGUEUR_MAX_RESUME)
+    cuisine = _enum(Cuisine, donnees["cuisine"], "cuisine", erreurs)
+    type_plat = _enum(TypePlat, donnees["type_plat"], "type_plat", erreurs)
+    preparation = _entier_positif_ou_nul(
+        donnees["temps_preparation_min"], "temps_preparation_min", erreurs
+    )
+    cuisson = _entier_positif_ou_nul(donnees["temps_cuisson_min"], "temps_cuisson_min", erreurs)
+    equipement = _analyser_equipement(donnees["equipement"], erreurs)
+    lignes = _analyser_lignes(donnees["ingredients"], erreurs)
+    etapes = _analyser_etapes(donnees["etapes"], erreurs)
+
+    if erreurs or cuisine is None or type_plat is None:
+        raise ErreurAnalyse(erreurs)
+    return Recette(
+        id=identifiant,
+        nom=nom,
+        resume=resume,
+        cuisine=cuisine,
+        type_plat=type_plat,
+        temps_preparation_min=preparation,
+        temps_cuisson_min=cuisson,
+        equipement=equipement,
+        ingredients=lignes,
+        etapes=etapes,
+    )
+
+
+# --- Référentiel d'ingrédients ---
+
+
+def analyser_ingredient(donnees: object) -> Ingredient:
+    """Convertit une entrée du référentiel en `Ingredient`, ou lève `ErreurAnalyse`."""
+    if not isinstance(donnees, Mapping):
+        raise ErreurAnalyse(["ingrédient : objet JSON attendu"])
+    erreurs: list[str] = []
+    if not _verifier_cles(donnees, CLES_INGREDIENT, "", erreurs):
+        raise ErreurAnalyse(erreurs)
+
+    identifiant = _slug(donnees["id"], "id", erreurs)
+    nom = _texte(donnees["nom"], "nom", erreurs)
+
+    code = donnees["code_ciqual"]
+    if not _est_entier(code) or code <= 0:
+        erreurs.append(f"code_ciqual : entier > 0 attendu, reçu {code!r}")
+
+    nova = donnees["nova"]
+    if not _est_entier(nova) or not 1 <= nova <= 4:
+        erreurs.append(f"nova : entier de 1 à 4 attendu, reçu {nova!r}")
+
+    exception = donnees["exception_nova4"]
+    if exception is not None:
+        exception = _texte(exception, "exception_nova4", erreurs)
+        if nova != 4:
+            erreurs.append("exception_nova4 : réservé aux ingrédients NOVA 4")
+
+    rayon = _enum(Rayon, donnees["rayon"], "rayon", erreurs)
+    flv = _booleen(donnees["fruit_legume_legumineuse"], "fruit_legume_legumineuse", erreurs)
+    viande_rouge = _booleen(donnees["viande_rouge"], "viande_rouge", erreurs)
+    minimum = _nombre_strictement_positif(donnees["quantite_min_g"], "quantite_min_g", erreurs)
+    maximum = _nombre_strictement_positif(donnees["quantite_max_g"], "quantite_max_g", erreurs)
+    if minimum and maximum and minimum > maximum:
+        erreurs.append(f"quantite_min_g ({minimum}) supérieure à quantite_max_g ({maximum})")
+
+    if erreurs or rayon is None:
+        raise ErreurAnalyse(erreurs)
+    return Ingredient(
+        id=identifiant,
+        nom=nom,
+        code_ciqual=code,
+        nova=nova,
+        exception_nova4=exception,
+        rayon=rayon,
+        fruit_legume_legumineuse=flv,
+        viande_rouge=viande_rouge,
+        quantite_min_g=minimum,
+        quantite_max_g=maximum,
+    )
