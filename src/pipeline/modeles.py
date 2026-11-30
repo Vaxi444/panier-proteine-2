@@ -61,7 +61,8 @@ class Ingredient:
 
     id: str
     nom: str
-    code_ciqual: int
+    code_ciqual: int | None
+    """None tant que l'ingrédient n'est pas relié à Ciqual : ses recettes sont rejetées."""
     nova: int
     exception_nova4: str | None
     rayon: Rayon

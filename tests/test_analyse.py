@@ -369,3 +369,9 @@ def test_absences_a_zero_doit_etre_un_objet() -> None:
     donnees = ingredient_valide()
     donnees["absences_a_zero"] = ["sel_g"]
     assert any("absences_a_zero" in e for e in erreurs_ingredient(donnees))
+
+
+def test_code_ciqual_vide_accepte_en_attendant_ciqual() -> None:
+    donnees = ingredient_valide()
+    donnees["code_ciqual"] = None
+    assert analyser_ingredient(donnees).code_ciqual is None

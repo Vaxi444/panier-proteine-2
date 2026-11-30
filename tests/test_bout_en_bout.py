@@ -17,7 +17,7 @@ def ecrire(chemin: Path, contenu: Any) -> None:
     chemin.write_text(json.dumps(contenu, ensure_ascii=False), encoding="utf-8")
 
 
-def ingredient(identifiant: str, code: int, **autres: Any) -> dict[str, Any]:
+def ingredient(identifiant: str, code: int | None, **autres: Any) -> dict[str, Any]:
     return {
         "id": identifiant,
         "nom": identifiant.capitalize(),
@@ -81,6 +81,7 @@ def racine(tmp_path: Path) -> Path:
             ingredient("poulet", 1),
             ingredient("courgette", 2, rayon="fruits_legumes", fruit_legume_legumineuse=True),
             ingredient("oeuf", 1, rayon="cremerie", poids_piece_g=50),
+            ingredient("quinoa", None, rayon="epicerie"),
         ],
     )
     ecrire(
@@ -170,3 +171,15 @@ def test_table_ciqual_absente(racine: Path, capsys: pytest.CaptureFixture[str]) 
     (racine / "data" / "generees" / "ciqual.json").unlink()
     assert main(["--racine", str(racine)]) == 2
     assert "ciqual.json" in capsys.readouterr().err
+
+
+def test_ingredient_non_relie_dans_le_rapport(racine: Path) -> None:
+    ecrire(
+        racine / "data" / "recettes" / "bowl_quinoa.json",
+        recette("bowl_quinoa", ("poulet", 150, "g"), ("quinoa", 60, "g")),
+    )
+    assert main(["--racine", str(racine)]) == 1
+    rapport = lire(racine / "data" / "generees" / "rapport.json")
+    assert rapport["ingredients_a_relier"] == [
+        {"ingredient": "quinoa", "recettes": ["bowl_quinoa"]}
+    ]

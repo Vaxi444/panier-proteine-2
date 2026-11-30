@@ -1,6 +1,11 @@
 """Tests de la construction des sorties : recettes pour l'appli et rapport."""
 
-from pipeline.export import construire_rapport, construire_recettes, ingredients_a_ajouter
+from pipeline.export import (
+    construire_rapport,
+    construire_recettes,
+    ingredients_a_ajouter,
+    ingredients_a_relier,
+)
 from pipeline.modeles import (
     Cuisine,
     Equipement,
@@ -19,11 +24,13 @@ from pipeline.modeles import (
 )
 
 
-def ingredient(identifiant: str, nom: str, poids_piece_g: float | None = None) -> Ingredient:
+def ingredient(
+    identifiant: str, nom: str, poids_piece_g: float | None = None, code: int | None = 1
+) -> Ingredient:
     return Ingredient(
         id=identifiant,
         nom=nom,
-        code_ciqual=1,
+        code_ciqual=code,
         nova=1,
         exception_nova4=None,
         rayon=Rayon.CREMERIE,
@@ -168,10 +175,12 @@ def test_rapport() -> None:
             Rejet("aa", ["tempeh : absent du référentiel d'ingrédients"], ["x"]),
         ],
         manquants=[{"ingredient": "tempeh", "recettes": ["aa"]}],
+        a_relier=[{"ingredient": "quinoa", "recettes": ["aa"]}],
     )
     assert rapport == {
         "resume": {"validees": 2, "rejetees": 2},
         "ingredients_a_ajouter": [{"ingredient": "tempeh", "recettes": ["aa"]}],
+        "ingredients_a_relier": [{"ingredient": "quinoa", "recettes": ["aa"]}],
         "rejets": [
             {
                 "id": "aa",
@@ -182,3 +191,20 @@ def test_rapport() -> None:
         ],
         "avertissements": [{"id": "ok", "avertissements": ["oeuf : 600 g hors bornes"]}],
     }
+
+
+def test_ingredients_a_relier() -> None:
+    referentiel = {
+        **REFERENTIEL,
+        "quinoa": ingredient("quinoa", "Quinoa", code=None),
+        "lentilles": ingredient("lentilles", "Lentilles", code=None),
+    }
+    recettes = [
+        recette("r1", ("quinoa", 60, Unite.GRAMME), ("oeuf", 2, Unite.PIECE)),
+        recette("r2", ("quinoa", 50, Unite.GRAMME), ("tempeh", 50, Unite.GRAMME)),
+    ]
+    # Seuls les ingrédients utilisés par une recette sont listés ; "tempeh",
+    # inconnu, relève de ingredients_a_ajouter.
+    assert ingredients_a_relier(recettes, referentiel) == [
+        {"ingredient": "quinoa", "recettes": ["r1", "r2"]}
+    ]

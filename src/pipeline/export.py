@@ -4,7 +4,7 @@ Fonctions pures : elles renvoient des structures prêtes à sérialiser, triées
 pour que la sortie soit déterministe (diffs lisibles).
 """
 
-from collections.abc import Iterable, Mapping, Sequence
+from collections.abc import Callable, Iterable, Mapping, Sequence
 from typing import Any
 
 from pipeline.modeles import Ingredient, Recette, RecetteValidee, Rejet
@@ -67,28 +67,46 @@ def construire_recettes(
     return sorted(sorties, key=lambda sortie: str(sortie["id"]))
 
 
-def ingredients_a_ajouter(
-    recettes: Iterable[Recette], referentiel: Mapping[str, Ingredient]
+def _ingredients_bloquants(
+    recettes: Iterable[Recette], bloque: Callable[[str], bool]
 ) -> list[dict[str, Any]]:
-    """Ingrédients absents du référentiel, avec les recettes qu'ils bloquent.
+    """Ingrédients pour lesquels `bloque` est vrai, avec les recettes concernées.
     Tri : les plus bloquants d'abord, puis par nom."""
     bloquees: dict[str, list[str]] = {}
     for recette in recettes:
         for ligne in recette.ingredients:
-            if ligne.ingredient not in referentiel:
+            if bloque(ligne.ingredient):
                 bloquees.setdefault(ligne.ingredient, []).append(recette.id)
     ordre = sorted(bloquees, key=lambda nom: (-len(bloquees[nom]), nom))
     return [{"ingredient": nom, "recettes": sorted(bloquees[nom])} for nom in ordre]
+
+
+def ingredients_a_ajouter(
+    recettes: Iterable[Recette], referentiel: Mapping[str, Ingredient]
+) -> list[dict[str, Any]]:
+    """Ingrédients absents du référentiel."""
+    return _ingredients_bloquants(recettes, lambda nom: nom not in referentiel)
+
+
+def ingredients_a_relier(
+    recettes: Iterable[Recette], referentiel: Mapping[str, Ingredient]
+) -> list[dict[str, Any]]:
+    """Ingrédients du référentiel sans code Ciqual, utilisés par au moins une recette."""
+    return _ingredients_bloquants(
+        recettes, lambda nom: nom in referentiel and referentiel[nom].code_ciqual is None
+    )
 
 
 def construire_rapport(
     validees: Sequence[RecetteValidee],
     rejets: Sequence[Rejet],
     manquants: list[dict[str, Any]],
+    a_relier: list[dict[str, Any]],
 ) -> dict[str, Any]:
     return {
         "resume": {"validees": len(validees), "rejetees": len(rejets)},
         "ingredients_a_ajouter": manquants,
+        "ingredients_a_relier": a_relier,
         "rejets": [
             {"id": rejet.recette_id, "motifs": rejet.motifs, "avertissements": rejet.avertissements}
             for rejet in sorted(rejets, key=lambda rejet: rejet.recette_id)

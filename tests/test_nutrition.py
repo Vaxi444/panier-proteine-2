@@ -57,7 +57,7 @@ TABLE = {
 
 def ingredient(
     identifiant: str,
-    code: int,
+    code: int,  # 0 : pas encore relié à Ciqual
     *,
     flv: bool = False,
     poids_piece_g: float | None = None,
@@ -67,7 +67,7 @@ def ingredient(
     return Ingredient(
         id=identifiant,
         nom=identifiant,
-        code_ciqual=code,
+        code_ciqual=code or None,
         nova=1,
         exception_nova4=None,
         rayon=Rayon.EPICERIE,
@@ -89,6 +89,7 @@ REFERENTIEL = {
     "oeuf": ingredient("oeuf", 1, poids_piece_g=50),
     "a_sans_poids": ingredient("a_sans_poids", 1),
     "pates": ingredient("pates", 1, rendement=2.5),
+    "non_relie": ingredient("non_relie", 0),
     "b_sans_sucres_declare": ingredient(
         "b_sans_sucres_declare", 3, absences_a_zero={"sucres_g": "pas de glucides"}
     ),
@@ -265,3 +266,8 @@ def test_toutes_les_erreurs_collectees() -> None:
     table = {2: aliment("Aliment B", VALEURS_B, sucres_g=None, sel_g=None)}
     messages = erreurs(recette(("a", 50), ("b", 50), ("inconnu", 10)), table)
     assert len(messages) == 4
+
+
+def test_ingredient_pas_encore_relie_a_ciqual() -> None:
+    messages = erreurs(recette(("a", 100), ("non_relie", 50)))
+    assert messages == ["non_relie : pas encore relié à Ciqual (code_ciqual vide)"]

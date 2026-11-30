@@ -91,6 +91,9 @@ def calculer_profil(
         if masse is None:
             erreurs.append(f"{ingredient.id} : quantité en pièces mais poids_piece_g non renseigné")
             continue
+        if ingredient.code_ciqual is None:
+            erreurs.append(f"{ingredient.id} : pas encore relié à Ciqual (code_ciqual vide)")
+            continue
         aliment = table.get(ingredient.code_ciqual)
         if aliment is None:
             erreurs.append(

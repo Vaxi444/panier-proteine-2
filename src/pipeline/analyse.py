@@ -278,8 +278,8 @@ def analyser_ingredient(donnees: object) -> Ingredient:
     nom = _texte(donnees["nom"], "nom", erreurs)
 
     code = donnees["code_ciqual"]
-    if not _est_entier(code) or code <= 0:
-        erreurs.append(f"code_ciqual : entier > 0 attendu, reçu {code!r}")
+    if code is not None and (not _est_entier(code) or code <= 0):
+        erreurs.append(f"code_ciqual : entier > 0 ou null attendu, reçu {code!r}")
 
     nova = donnees["nova"]
     if not _est_entier(nova) or not 1 <= nova <= 4:

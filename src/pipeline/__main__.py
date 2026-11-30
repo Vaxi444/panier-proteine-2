@@ -9,7 +9,12 @@ import sys
 from collections.abc import Sequence
 from pathlib import Path
 
-from pipeline.export import construire_rapport, construire_recettes, ingredients_a_ajouter
+from pipeline.export import (
+    construire_rapport,
+    construire_recettes,
+    ingredients_a_ajouter,
+    ingredients_a_relier,
+)
 from pipeline.fichiers import (
     ErreurDonnees,
     charger_recettes,
@@ -44,14 +49,18 @@ def main(arguments: Sequence[str] | None = None) -> int:
             validees.append(resultat)
 
     manquants = ingredients_a_ajouter(recettes, referentiel)
+    a_relier = ingredients_a_relier(recettes, referentiel)
     ecrire_json(donnees / "generees" / "recettes.json", construire_recettes(validees, referentiel))
     ecrire_json(
-        donnees / "generees" / "rapport.json", construire_rapport(validees, rejets, manquants)
+        donnees / "generees" / "rapport.json",
+        construire_rapport(validees, rejets, manquants, a_relier),
     )
 
     print(f"{len(validees)} recette(s) validée(s), {len(rejets)} rejetée(s).")
     for manquant in manquants:
         print(f"  ingrédient à ajouter : {manquant['ingredient']} ({len(manquant['recettes'])})")
+    if a_relier:
+        print(f"  {len(a_relier)} ingrédient(s) à relier à Ciqual (voir rapport.json)")
     return 1 if rejets else 0
 
 
