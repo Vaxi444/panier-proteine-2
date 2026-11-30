@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Outils
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Données brutes volumineuses (Ciqual, exports Open Prices) : téléchargées par le pipeline
+data/brutes/*
+!data/brutes/.gitkeep
+
+# Éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
