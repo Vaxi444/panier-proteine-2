@@ -1,7 +1,7 @@
-"""Tests du lecteur de la table Ciqual (format xlsx, en-têtes anglais).
+"""Tests du lecteur de la table Ciqual (format xlsx, en-têtes français).
 
 Les aliments et valeurs ci-dessous sont FICTIFS, seuls les en-têtes de
-colonnes reprennent ceux de la table Ciqual 2020 en anglais.
+colonnes reprennent ceux de la table Ciqual 2020 en français.
 """
 
 import json
@@ -13,6 +13,7 @@ from xml.sax.saxutils import escape
 import pytest
 
 from pipeline.ciqual import (
+    COLONNE_EAU,
     COLONNES,
     ErreurCiqual,
     analyser_valeur,
@@ -26,12 +27,12 @@ from pipeline.fichiers import charger_table_ciqual
 
 ENTETES = [
     "alim_code",
-    "alim_nom_eng",
+    "alim_nom_fr",
     *COLONNES.values(),
-    "Polyols (g/100g)",
-    "Alcohol (g/100g)",
-    "Organic acids (g/100g)",
-    "Water (g/100g)",
+    "Polyols totaux (g/100 g)",
+    "Alcool (g/100 g)",
+    "Acides organiques (g/100 g)",
+    COLONNE_EAU,
 ]
 
 
@@ -47,10 +48,12 @@ def ligne(code: str, nom: str, **valeurs: str | None) -> dict[str, str | None]:
         "ag_satures_g": "1",
         "fibres_g": "0",
         "sel_g": "0,2",
+        "eau_g": "70",
     }
     base.update(valeurs)
-    resultat: dict[str, str | None] = {"alim_code": code, "alim_nom_eng": nom}
-    resultat.update({COLONNES[champ]: valeur for champ, valeur in base.items()})
+    resultat: dict[str, str | None] = {"alim_code": code, "alim_nom_fr": nom}
+    colonnes = {**COLONNES, "eau_g": COLONNE_EAU}
+    resultat.update({colonnes[champ]: valeur for champ, valeur in base.items()})
     return resultat
 
 
@@ -145,7 +148,7 @@ def test_energie_presente_jamais_recalculee() -> None:
 
 def test_polyols_utilises_dans_le_calcul() -> None:
     donnees = ligne("2", "Food", energie_kj="-", energie_kcal="-")
-    donnees["Polyols (g/100g)"] = "10"
+    donnees["Polyols totaux (g/100 g)"] = "10"
     table = construire_table([donnees])
     assert table[2].pour_100g["energie_kj"] == pytest.approx(17 * 20 + 17 * 1.5 + 37 * 3 + 100)
 
@@ -155,7 +158,7 @@ def test_doublon_sans_conflit_fusionne() -> None:
     premiere = ligne("9621", "Wheat bran", energie_kj=None, energie_kcal=None)
     seconde: dict[str, str | None] = {
         "alim_code": "9621",
-        "alim_nom_eng": "Wheat bran",
+        "alim_nom_fr": "Wheat bran",
         COLONNES["energie_kj"]: "1160",
         COLONNES["energie_kcal"]: "280",
     }
@@ -168,9 +171,9 @@ def test_doublon_sans_conflit_fusionne() -> None:
 def test_doublon_divergent_sur_une_colonne_inutilisee_fusionne() -> None:
     # Cas réel (9621) : les deux lignes diffèrent par un nom de sous-groupe.
     premiere = ligne("9621", "Wheat bran")
-    premiere["alim_ssgrp_nom_eng"] = "cereal products"
+    premiere["alim_ssgrp_nom_fr"] = "cereal products"
     seconde = ligne("9621", "Wheat bran")
-    seconde["alim_ssgrp_nom_eng"] = "-"
+    seconde["alim_ssgrp_nom_fr"] = "-"
     table = construire_table([premiere, seconde])
     assert table[9621].pour_100g["proteines_g"] == 20
 
@@ -185,7 +188,7 @@ def test_doublon_en_conflit_rejete() -> None:
 def test_en_tete_manquant() -> None:
     donnees = ligne("1", "Food")
     del donnees[COLONNES["sel_g"]]
-    with pytest.raises(ErreurCiqual, match="Salt"):
+    with pytest.raises(ErreurCiqual, match="Sel chlorure"):
         construire_table([donnees])
 
 
@@ -197,6 +200,18 @@ def test_code_non_numerique() -> None:
 def test_valeur_illisible_signalee_avec_code_et_colonne() -> None:
     with pytest.raises(ErreurCiqual, match=r"36018.*sel_g"):
         construire_table([ligne("36018", "Chicken", sel_g="beaucoup")])
+
+
+def test_teneur_en_eau_lue() -> None:
+    table = construire_table([ligne("1", "A", eau_g="12,4"), ligne("2", "B", eau_g="-")])
+    assert table[1].eau_g == 12.4
+    assert table[2].eau_g is None
+
+
+def test_espaces_du_nom_normalises() -> None:
+    # Deux noms de Ciqual 2020 contiennent une espace insécable.
+    table = construire_table([ligne("1", f" Riz,{chr(0xA0)}cru  ")])
+    assert table[1].nom == "Riz, cru"
 
 
 def test_compter_absences() -> None:
@@ -271,19 +286,29 @@ def test_lire_premiere_feuille(tmp_path: Path) -> None:
     chemin = tmp_path / "table.xlsx"
     ecrire_xlsx(
         chemin,
-        [["alim_code", "alim_nom_eng", "Protein (g/100g)"], ["36018", "Chicken & co", 23.5]],
+        [
+            ["alim_code", "alim_nom_fr", "Protéines, N x facteur de Jones (g/100 g)"],
+            ["36018", "Chicken & co", 23.5],
+        ],
     )
     assert lire_premiere_feuille(chemin) == [
-        {"alim_code": "36018", "alim_nom_eng": "Chicken & co", "Protein (g/100g)": "23.5"}
+        {
+            "alim_code": "36018",
+            "alim_nom_fr": "Chicken & co",
+            "Protéines, N x facteur de Jones (g/100 g)": "23.5",
+        }
     ]
 
 
 def test_lire_premiere_feuille_cellule_vide(tmp_path: Path) -> None:
     chemin = tmp_path / "table.xlsx"
-    ecrire_xlsx(chemin, [["alim_code", "alim_nom_eng", "Salt (g/100g)"], ["1", None, "0,2"]])
+    ecrire_xlsx(
+        chemin,
+        [["alim_code", "alim_nom_fr", "Sel chlorure de sodium (g/100 g)"], ["1", None, "0,2"]],
+    )
     [donnees] = lire_premiere_feuille(chemin)
-    assert donnees.get("alim_nom_eng") is None
-    assert donnees["Salt (g/100g)"] == "0,2"
+    assert donnees.get("alim_nom_fr") is None
+    assert donnees["Sel chlorure de sodium (g/100 g)"] == "0,2"
 
 
 # --- Ligne de commande : xlsx -> data/generees/ciqual.json ---
@@ -303,13 +328,14 @@ def test_conversion_complete(tmp_path: Path, capsys: pytest.CaptureFixture[str])
     table = charger_table_ciqual(sortie)
     assert table[36018].pour_100g["proteines_g"] == 20
     assert table[20585].energie_calculee is True
+    assert table[36018].eau_g == 70
     contenu = json.loads(sortie.read_text(encoding="utf-8"))
     assert contenu["source"] == "ciqual.xlsx"
     # Une ligne par aliment : fichier compact et diffs lisibles.
     texte = sortie.read_text(encoding="utf-8")
     lignes_aliments = [texte_ligne for texte_ligne in texte.splitlines() if '"nom"' in texte_ligne]
     assert len(lignes_aliments) == 2
-    assert all('"valeurs"' in t and '"energie_calculee"' in t for t in lignes_aliments)
+    assert all('"valeurs"' in t and '"eau_g"' in t for t in lignes_aliments)
     assert sortie.read_bytes().endswith(b"}\n")
     assert "2 aliments" in capsys.readouterr().out
 
@@ -317,3 +343,11 @@ def test_conversion_complete(tmp_path: Path, capsys: pytest.CaptureFixture[str])
 def test_conversion_fichier_absent(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:
     assert main([str(tmp_path / "absent.xlsx"), "--racine", str(tmp_path)]) == 2
     assert "absent.xlsx" in capsys.readouterr().err
+
+
+def test_conversion_ancien_format_xls(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    # Fichier .xls (format binaire OLE2) renommé en .xlsx.
+    xls = tmp_path / "ciqual.xlsx"
+    xls.write_bytes(bytes.fromhex("d0cf11e0a1b11ae1") + bytes(100))
+    assert main([str(xls), "--racine", str(tmp_path)]) == 2
+    assert ".xls" in capsys.readouterr().err

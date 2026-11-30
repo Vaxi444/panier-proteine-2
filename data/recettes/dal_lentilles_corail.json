@@ -15,7 +15,8 @@
       "ingredient": "lentilles_corail",
       "quantite": 90,
       "unite": "g",
-      "preparation": "rincées"
+      "preparation": "rincées",
+      "dans_le_liquide": true
     },
     {
       "ingredient": "tomates_concassees",
@@ -76,6 +77,12 @@
       "quantite": 3,
       "unite": "g",
       "preparation": "ciselée"
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 250,
+      "unite": "g",
+      "preparation": null
     }
   ],
   "etapes": [

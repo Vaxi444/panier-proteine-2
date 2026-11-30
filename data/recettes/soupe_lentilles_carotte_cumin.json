@@ -16,7 +16,8 @@
       "ingredient": "lentilles_corail",
       "quantite": 70,
       "unite": "g",
-      "preparation": "rincées"
+      "preparation": "rincées",
+      "dans_le_liquide": true
     },
     {
       "ingredient": "carotte",
@@ -43,12 +44,6 @@
       "preparation": null
     },
     {
-      "ingredient": "sel",
-      "quantite": 0.8,
-      "unite": "g",
-      "preparation": null
-    },
-    {
       "ingredient": "citron",
       "quantite": 10,
       "unite": "g",
@@ -59,12 +54,18 @@
       "quantite": 100,
       "unite": "g",
       "preparation": null
+    },
+    {
+      "ingredient": "bouillon_legumes",
+      "quantite": 400,
+      "unite": "g",
+      "preparation": null
     }
   ],
   "etapes": [
     "Faire revenir l'oignon et le cumin dans l'huile 3 min.",
-    "Ajouter les lentilles, la carotte et 400 ml d'eau, cuire 20 min.",
-    "Mixer, saler et ajouter le jus de citron.",
+    "Ajouter les lentilles, la carotte et 400 ml de bouillon, cuire 20 min.",
+    "Mixer et ajouter le jus de citron.",
     "Servir avec le fromage blanc."
   ]
 }

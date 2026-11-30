@@ -60,7 +60,7 @@ def charger_referentiel(chemin: Path) -> dict[str, Ingredient]:
 def charger_table_ciqual(chemin: Path) -> dict[int, AlimentCiqual]:
     """Lit la table produite par `python -m pipeline.ciqual` :
     {"source": ..., "champs": [...], "aliments": {"<code>": {"nom": ..., "valeurs": [...],
-    "energie_calculee": ...}}}, `valeurs` dans l'ordre de `champs`."""
+    "eau_g": ..., "energie_calculee": ...}}}, `valeurs` dans l'ordre de `champs`."""
     donnees = _lire_reference(chemin)
     if not isinstance(donnees, dict) or not isinstance(donnees.get("aliments"), dict):
         raise ErreurDonnees([f"{chemin} : objet {{'aliments': {{...}}}} attendu"])
@@ -77,6 +77,8 @@ def charger_table_ciqual(chemin: Path) -> dict[int, AlimentCiqual]:
             or len(valeurs) != len(champs)
             or not all(v is None or isinstance(v, int | float) for v in valeurs)
             or not isinstance(aliment.get("energie_calculee"), bool)
+            or "eau_g" not in aliment
+            or not (aliment["eau_g"] is None or isinstance(aliment["eau_g"], int | float))
         ):
             erreurs.append(f"{chemin.name} : aliment {code} mal formé")
             continue
@@ -84,6 +86,7 @@ def charger_table_ciqual(chemin: Path) -> dict[int, AlimentCiqual]:
             nom=str(aliment.get("nom", "")),
             pour_100g=dict(zip(champs, valeurs, strict=True)),
             energie_calculee=aliment["energie_calculee"],
+            eau_g=aliment["eau_g"],
         )
     if erreurs:
         raise ErreurDonnees(erreurs)

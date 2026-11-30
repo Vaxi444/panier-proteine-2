@@ -3,7 +3,10 @@
 Les quantités sont dans l'état d'achat (cru, sec...), comme l'aliment Ciqual
 associé : les nutriments par portion sont la somme des ingrédients. La masse du
 plat cuit, base du "pour 100 g" du Nutri-Score, est estimée avec le rendement
-de cuisson de chaque ingrédient (référentiel).
+de cuisson de chaque ingrédient : rapport des matières sèches de l'aliment Ciqual
+cru et de l'aliment cuit correspondant (`code_ciqual_cuit`), en supposant la
+matière sèche conservée à la cuisson. Un ingrédient cuit dans un liquide listé
+dans la recette (`dans_le_liquide`) garde sa masse : l'eau échangée reste dans le plat.
 
 Valeurs absentes de Ciqual :
 - composante négative du Nutri-Score : erreur, sauf `absences_a_zero` justifiée ;
@@ -42,6 +45,38 @@ def masse_ligne_g(ligne: LigneIngredient, ingredient: Ingredient) -> float | Non
     if ingredient.poids_piece_g is None:
         return None
     return ligne.quantite * ingredient.poids_piece_g
+
+
+def rendement_cuisson(cru: AlimentCiqual, cuit: AlimentCiqual) -> float | None:
+    """Masse cuite / masse crue à matière sèche constante ; None si une teneur en eau manque."""
+    if cru.eau_g is None or cuit.eau_g is None:
+        return None
+    return (100 - cru.eau_g) / (100 - cuit.eau_g)
+
+
+def _rendement(
+    ingredient: Ingredient,
+    aliment: AlimentCiqual,
+    table: Mapping[int, AlimentCiqual],
+    erreurs: list[str],
+) -> float:
+    if ingredient.code_ciqual_cuit is None:
+        return 1.0
+    cuit = table.get(ingredient.code_ciqual_cuit)
+    if cuit is None:
+        erreurs.append(
+            f"{ingredient.id} : code cuit {ingredient.code_ciqual_cuit} absent de la table Ciqual"
+        )
+        return 1.0
+    rendement = rendement_cuisson(aliment, cuit)
+    if rendement is None:
+        code = ingredient.code_ciqual if aliment.eau_g is None else ingredient.code_ciqual_cuit
+        erreurs.append(
+            f"{ingredient.id} : teneur en eau absente de Ciqual (code {code}),"
+            " rendement de cuisson incalculable"
+        )
+        return 1.0
+    return rendement
 
 
 def _nutriments(totaux: Mapping[str, float | None], facteur: float) -> Nutriments:
@@ -124,7 +159,10 @@ def calculer_profil(
                 totaux[champ] = total + valeur * masse / 100
 
         masse_crue += masse
-        masse_plat += masse * ingredient.rendement_cuisson
+        rendement = (
+            1.0 if ligne.dans_le_liquide else _rendement(ingredient, aliment, table, erreurs)
+        )
+        masse_plat += masse * rendement
         if ingredient.fruit_legume_legumineuse:
             masse_flv += masse
 

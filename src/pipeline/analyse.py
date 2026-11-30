@@ -44,6 +44,7 @@ CLES_RECETTE = frozenset(
     }
 )
 CLES_LIGNE = frozenset({"ingredient", "quantite", "unite", "preparation"})
+CLES_LIGNE_FACULTATIVES = frozenset({"dans_le_liquide"})
 CLES_INGREDIENT = frozenset(
     {
         "id",
@@ -57,8 +58,7 @@ CLES_INGREDIENT = frozenset(
         "quantite_min_g",
         "quantite_max_g",
         "poids_piece_g",
-        "rendement_cuisson",
-        "source_rendement",
+        "code_ciqual_cuit",
         "approximation",
         "absences_a_zero",
     }
@@ -79,9 +79,13 @@ class ErreurAnalyse(Exception):
 
 
 def _verifier_cles(
-    donnees: Mapping[str, Any], attendues: frozenset[str], contexte: str, erreurs: list[str]
+    donnees: Mapping[str, Any],
+    attendues: frozenset[str],
+    contexte: str,
+    erreurs: list[str],
+    facultatives: frozenset[str] = frozenset(),
 ) -> bool:
-    inconnues = sorted(set(donnees) - attendues)
+    inconnues = sorted(set(donnees) - attendues - facultatives)
     manquantes = sorted(attendues - set(donnees))
     for cle in inconnues:
         erreurs.append(f"{contexte}clé inconnue : {cle}")
@@ -154,17 +158,24 @@ def _analyser_ligne(donnees: object, rang: int, erreurs: list[str]) -> LigneIngr
     if not isinstance(donnees, Mapping):
         erreurs.append(f"{contexte}objet attendu")
         return None
-    if not _verifier_cles(donnees, CLES_LIGNE, contexte, erreurs):
+    if not _verifier_cles(donnees, CLES_LIGNE, contexte, erreurs, CLES_LIGNE_FACULTATIVES):
         return None
     avant = len(erreurs)
     ingredient = _slug(donnees["ingredient"], f"{contexte}ingredient", erreurs)
     quantite = _nombre_strictement_positif(donnees["quantite"], f"{contexte}quantite", erreurs)
     unite = _enum(Unite, donnees["unite"], f"{contexte}unite", erreurs)
     preparation = _texte_ou_null(donnees["preparation"], f"{contexte}preparation", erreurs)
+    dans_le_liquide = _booleen(
+        donnees.get("dans_le_liquide", False), f"{contexte}dans_le_liquide", erreurs
+    )
     if len(erreurs) > avant or unite is None:
         return None
     return LigneIngredient(
-        ingredient=ingredient, quantite=quantite, unite=unite, preparation=preparation
+        ingredient=ingredient,
+        quantite=quantite,
+        unite=unite,
+        preparation=preparation,
+        dans_le_liquide=dans_le_liquide,
     )
 
 
@@ -300,12 +311,14 @@ def analyser_ingredient(donnees: object) -> Ingredient:
     poids_piece = donnees["poids_piece_g"]
     if poids_piece is not None:
         poids_piece = _nombre_strictement_positif(poids_piece, "poids_piece_g", erreurs)
-    rendement = _nombre_strictement_positif(
-        donnees["rendement_cuisson"], "rendement_cuisson", erreurs
-    )
-    source_rendement = _texte_ou_null(donnees["source_rendement"], "source_rendement", erreurs)
-    if rendement and rendement != 1 and source_rendement is None:
-        erreurs.append("source_rendement : obligatoire quand rendement_cuisson est différent de 1")
+    code_cuit = donnees["code_ciqual_cuit"]
+    if code_cuit is not None:
+        if not _est_entier(code_cuit) or code_cuit <= 0:
+            erreurs.append(f"code_ciqual_cuit : entier > 0 ou null attendu, reçu {code_cuit!r}")
+        elif code is None:
+            erreurs.append("code_ciqual_cuit : exige un code_ciqual (aliment cru)")
+        elif code_cuit == code:
+            erreurs.append("code_ciqual_cuit : identique à code_ciqual")
     approximation = _texte_ou_null(donnees["approximation"], "approximation", erreurs)
     absences = _analyser_absences(donnees["absences_a_zero"], erreurs)
 
@@ -323,8 +336,7 @@ def analyser_ingredient(donnees: object) -> Ingredient:
         quantite_min_g=minimum,
         quantite_max_g=maximum,
         poids_piece_g=poids_piece,
-        rendement_cuisson=rendement,
-        source_rendement=source_rendement,
+        code_ciqual_cuit=code_cuit,
         approximation=approximation,
         absences_a_zero=absences,
     )

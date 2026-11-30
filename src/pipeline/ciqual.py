@@ -1,7 +1,7 @@
-"""Lecture de la table Ciqual (xlsx, en-têtes anglais) et conversion en
+"""Lecture de la table Ciqual (xlsx, en-têtes français) et conversion en
 data/generees/ciqual.json.
 
-Usage : python -m pipeline.ciqual "data/brutes/Table Ciqual 2020_ENG_2020 07 07.xlsx"
+Usage : python -m pipeline.ciqual "data/brutes/Table Ciqual 2020_FR_2020 07 07.xlsx"
 
 Règles (journal des décisions, SPEC section 12) :
 - "traces" vaut 0, "< x" vaut x, "-" ou cellule vide : valeur absente (None) ;
@@ -23,25 +23,34 @@ from typing import Any
 from pipeline.modeles import CHAMPS_NUTRIMENTS, AlimentCiqual
 
 COLONNE_CODE = "alim_code"
-COLONNE_NOM = "alim_nom_eng"
+COLONNE_NOM = "alim_nom_fr"
 COLONNES: dict[str, str] = {
-    "energie_kj": "Energy, Regulation EU No 1169/2011 (kJ/100g)",
-    "energie_kcal": "Energy, Regulation EU No 1169/2011 (kcal/100g)",
-    "proteines_g": "Protein (g/100g)",
-    "glucides_g": "Carbohydrate (g/100g)",
-    "sucres_g": "Sugars (g/100g)",
-    "lipides_g": "Fat (g/100g)",
-    "ag_satures_g": "FA saturated (g/100g)",
-    "fibres_g": "Fibres (g/100g)",
-    "sel_g": "Salt (g/100g)",
+    "energie_kj": "Energie, Règlement UE N° 1169/2011 (kJ/100 g)",
+    "energie_kcal": "Energie, Règlement UE N° 1169/2011 (kcal/100 g)",
+    "proteines_g": "Protéines, N x facteur de Jones (g/100 g)",
+    "glucides_g": "Glucides (g/100 g)",
+    "sucres_g": "Sucres (g/100 g)",
+    "lipides_g": "Lipides (g/100 g)",
+    "ag_satures_g": "AG saturés (g/100 g)",
+    "fibres_g": "Fibres alimentaires (g/100 g)",
+    "sel_g": "Sel chlorure de sodium (g/100 g)",
 }
+# Teneur en eau : pas un nutriment, sert au rendement de cuisson (matière sèche cru/cuit).
+COLONNE_EAU = "Eau (g/100 g)"
 # Colonnes facultatives, utilisées seulement pour recalculer l'énergie.
 COLONNES_ENERGIE = {
-    "polyols": "Polyols (g/100g)",
-    "alcool": "Alcohol (g/100g)",
-    "acides_organiques": "Organic acids (g/100g)",
+    "polyols": "Polyols totaux (g/100 g)",
+    "alcool": "Alcool (g/100 g)",
+    "acides_organiques": "Acides organiques (g/100 g)",
 }
-COLONNES_UTILES = (COLONNE_NOM, *COLONNES.values(), *COLONNES_ENERGIE.values())
+COLONNES_UTILES = (
+    COLONNE_NOM,
+    *COLONNES.values(),
+    COLONNE_EAU,
+    *COLONNES_ENERGIE.values(),
+)
+# Signature d'un fichier .xls (format binaire OLE2), illisible ici.
+SIGNATURE_XLS = bytes.fromhex("d0cf11e0a1b11ae1")
 
 # Annexe XIV du règlement (UE) 1169/2011 : (kJ/g, kcal/g).
 COEFFICIENTS_ENERGIE = {
@@ -165,10 +174,18 @@ def _aliment(code: int, ligne: Mapping[str, str | None], erreurs: list[str]) -> 
             valeurs["energie_kcal"] = round(kcal, 1)
         energie_calculee = True
 
+    eau: float | None = None
+    try:
+        eau = analyser_valeur(ligne.get(COLONNE_EAU))
+    except ValueError as erreur:
+        erreurs.append(f"aliment {code}, eau_g : {erreur}")
+
     return AlimentCiqual(
-        nom=(ligne.get(COLONNE_NOM) or "").strip(),
+        # split() sans argument retire aussi les espaces insécables.
+        nom=" ".join((ligne.get(COLONNE_NOM) or "").split()),
         pour_100g=valeurs,
         energie_calculee=energie_calculee,
+        eau_g=eau,
     )
 
 
@@ -204,6 +221,7 @@ def table_en_json(table: Mapping[int, AlimentCiqual], source: str) -> dict[str, 
             str(code): {
                 "nom": aliment.nom,
                 "valeurs": [aliment.pour_100g[champ] for champ in CHAMPS_NUTRIMENTS],
+                "eau_g": aliment.eau_g,
                 "energie_calculee": aliment.energie_calculee,
             }
             for code, aliment in sorted(table.items())
@@ -290,13 +308,21 @@ def lire_premiere_feuille(chemin: Path) -> list[dict[str, str | None]]:
 
 def main(arguments: Sequence[str] | None = None) -> int:
     analyseur = argparse.ArgumentParser(prog="pipeline.ciqual", description=__doc__)
-    analyseur.add_argument("xlsx", type=Path, help="table Ciqual au format xlsx (en anglais)")
+    analyseur.add_argument("xlsx", type=Path, help="table Ciqual au format xlsx (en français)")
     analyseur.add_argument("--racine", type=Path, default=Path("."), help="racine du dépôt")
     options = analyseur.parse_args(arguments)
 
     if not options.xlsx.is_file():
         print(f"Erreur bloquante : {options.xlsx} introuvable", file=sys.stderr)
         return 2
+    with options.xlsx.open("rb") as fichier:
+        if fichier.read(len(SIGNATURE_XLS)) == SIGNATURE_XLS:
+            print(
+                f"Erreur bloquante : {options.xlsx} est un ancien fichier .xls ;"
+                " l'ouvrir dans Excel et l'enregistrer au format .xlsx",
+                file=sys.stderr,
+            )
+            return 2
     try:
         table = construire_table(lire_premiere_feuille(options.xlsx))
     except (ErreurCiqual, zipfile.BadZipFile, KeyError, ET.ParseError) as erreur:

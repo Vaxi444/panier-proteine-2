@@ -5,6 +5,7 @@ les calculs vérifiables de tête, elles ne viennent pas de Ciqual.
 """
 
 from collections.abc import Mapping
+from dataclasses import replace
 
 import pytest
 
@@ -45,13 +46,18 @@ VALEURS_B = Nutriments(
 )
 
 
-def aliment(nom: str, valeurs: Nutriments, **absentes: None) -> AlimentCiqual:
-    return AlimentCiqual(nom=nom, pour_100g={**valeurs.en_dict(), **absentes})
+def aliment(
+    nom: str, valeurs: Nutriments, eau_g: float | None = None, **absentes: None
+) -> AlimentCiqual:
+    return AlimentCiqual(nom=nom, pour_100g={**valeurs.en_dict(), **absentes}, eau_g=eau_g)
 
 
 TABLE = {
-    1: aliment("Aliment A", VALEURS_A),
+    1: aliment("Aliment A", VALEURS_A, eau_g=60),
     2: aliment("Aliment B", VALEURS_B),
+    # A cuit : matière sèche 40 % cru, 16 % cuit, donc rendement 40 / 16 = 2,5.
+    10: aliment("Aliment A cuit", VALEURS_A, eau_g=84),
+    11: aliment("Aliment A cuit, eau inconnue", VALEURS_A),
 }
 
 
@@ -61,7 +67,7 @@ def ingredient(
     *,
     flv: bool = False,
     poids_piece_g: float | None = None,
-    rendement: float = 1.0,
+    code_cuit: int | None = None,
     absences_a_zero: Mapping[str, str] | None = None,
 ) -> Ingredient:
     return Ingredient(
@@ -76,8 +82,7 @@ def ingredient(
         quantite_min_g=1,
         quantite_max_g=1000,
         poids_piece_g=poids_piece_g,
-        rendement_cuisson=rendement,
-        source_rendement=None if rendement == 1 else "test",
+        code_ciqual_cuit=code_cuit,
         approximation=None,
         absences_a_zero=absences_a_zero or {},
     )
@@ -88,7 +93,10 @@ REFERENTIEL = {
     "b": ingredient("b", 2),
     "oeuf": ingredient("oeuf", 1, poids_piece_g=50),
     "a_sans_poids": ingredient("a_sans_poids", 1),
-    "pates": ingredient("pates", 1, rendement=2.5),
+    "pates": ingredient("pates", 1, code_cuit=10),
+    "pates_cuit_inconnu": ingredient("pates_cuit_inconnu", 1, code_cuit=99),
+    "pates_cuit_sans_eau": ingredient("pates_cuit_sans_eau", 1, code_cuit=11),
+    "b_cuit": ingredient("b_cuit", 2, code_cuit=10),
     "non_relie": ingredient("non_relie", 0),
     "b_sans_sucres_declare": ingredient(
         "b_sans_sucres_declare", 3, absences_a_zero={"sucres_g": "pas de glucides"}
@@ -199,6 +207,28 @@ def test_rendement_par_ingredient() -> None:
     profil = calculer_profil(recette(("pates", 100), ("b", 50)), REFERENTIEL, TABLE)
     assert profil.masse_plat_g == pytest.approx(300.0)
     assert profil.pour_100g.energie_kj == pytest.approx((400 + 400) / 3)
+
+
+def test_ingredient_cuit_dans_le_liquide_du_plat_garde_sa_masse() -> None:
+    # Les pâtes absorbent l'eau listée dans la recette : ne pas la compter deux fois.
+    base = recette(("pates", 100), ("b", 50))
+    lignes = (replace(base.ingredients[0], dans_le_liquide=True), base.ingredients[1])
+    profil = calculer_profil(replace(base, ingredients=lignes), REFERENTIEL, TABLE)
+    assert profil.masse_plat_g == pytest.approx(150.0)
+
+
+def test_code_cuit_absent_de_la_table() -> None:
+    assert erreurs(recette(("pates_cuit_inconnu", 100))) == [
+        "pates_cuit_inconnu : code cuit 99 absent de la table Ciqual"
+    ]
+
+
+def test_teneur_en_eau_absente_pour_le_rendement() -> None:
+    assert erreurs(recette(("pates_cuit_sans_eau", 100), ("b_cuit", 10))) == [
+        "pates_cuit_sans_eau : teneur en eau absente de Ciqual (code 11),"
+        " rendement de cuisson incalculable",
+        "b_cuit : teneur en eau absente de Ciqual (code 2), rendement de cuisson incalculable",
+    ]
 
 
 def test_part_flv_sur_les_masses_crues() -> None:

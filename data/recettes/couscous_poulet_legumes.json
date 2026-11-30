@@ -15,13 +15,15 @@
       "ingredient": "blanc_poulet",
       "quantite": 120,
       "unite": "g",
-      "preparation": "en morceaux"
+      "preparation": "en morceaux",
+      "dans_le_liquide": true
     },
     {
       "ingredient": "semoule",
       "quantite": 60,
       "unite": "g",
-      "preparation": null
+      "preparation": null,
+      "dans_le_liquide": true
     },
     {
       "ingredient": "courgette",
@@ -72,16 +74,22 @@
       "preparation": null
     },
     {
-      "ingredient": "sel",
-      "quantite": 0.8,
+      "ingredient": "bouillon_legumes",
+      "quantite": 200,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 70,
       "unite": "g",
       "preparation": null
     }
   ],
   "etapes": [
     "Dorer le poulet et l'oignon dans l'huile 5 min avec les épices.",
-    "Ajouter la carotte, les tomates et 200 ml d'eau, cuire 10 min.",
-    "Ajouter la courgette et les pois chiches, saler et cuire encore 10 min.",
+    "Ajouter la carotte, les tomates et 200 ml de bouillon, cuire 10 min.",
+    "Ajouter la courgette et les pois chiches et cuire encore 10 min.",
     "Verser 70 ml d'eau bouillante sur la semoule, couvrir 5 min puis égrainer.",
     "Servir la semoule avec le poulet et les légumes."
   ]

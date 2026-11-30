@@ -79,8 +79,7 @@ def ingredient(
         quantite_min_g=5,
         quantite_max_g=250,
         poids_piece_g=poids_piece_g,
-        rendement_cuisson=1.0,
-        source_rendement=None,
+        code_ciqual_cuit=None,
         approximation=None,
         absences_a_zero={},
     )

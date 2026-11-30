@@ -46,8 +46,7 @@ def ingredient_valide() -> dict[str, Any]:
         "quantite_min_g": 50,
         "quantite_max_g": 250,
         "poids_piece_g": None,
-        "rendement_cuisson": 1,
-        "source_rendement": None,
+        "code_ciqual_cuit": None,
         "approximation": None,
         "absences_a_zero": {},
     }
@@ -169,6 +168,22 @@ def test_demi_piece_acceptee() -> None:
     donnees = recette_valide()
     donnees["ingredients"][1]["quantite"] = 0.5
     assert analyser_recette(donnees).ingredients[1].quantite == 0.5
+
+
+def test_dans_le_liquide_faux_par_defaut() -> None:
+    assert analyser_recette(recette_valide()).ingredients[0].dans_le_liquide is False
+
+
+def test_dans_le_liquide() -> None:
+    donnees = recette_valide()
+    donnees["ingredients"][0]["dans_le_liquide"] = True
+    assert analyser_recette(donnees).ingredients[0].dans_le_liquide is True
+
+
+def test_dans_le_liquide_non_booleen() -> None:
+    donnees = recette_valide()
+    donnees["ingredients"][0]["dans_le_liquide"] = "oui"
+    assert any("dans_le_liquide" in e for e in erreurs_recette(donnees))
 
 
 def test_ligne_ingredient_cle_inconnue() -> None:
@@ -304,16 +319,14 @@ def test_ingredient_nouveaux_champs_analyses() -> None:
     donnees.update(
         {
             "poids_piece_g": 50,
-            "rendement_cuisson": 2.5,
-            "source_rendement": "indication paquet",
+            "code_ciqual_cuit": 20507,
             "approximation": "aliment Ciqual le plus proche",
             "absences_a_zero": {"sucres_g": "viande crue, pas de glucides"},
         }
     )
     ingredient = analyser_ingredient(donnees)
     assert ingredient.poids_piece_g == 50.0
-    assert ingredient.rendement_cuisson == 2.5
-    assert ingredient.source_rendement == "indication paquet"
+    assert ingredient.code_ciqual_cuit == 20507
     assert ingredient.approximation == "aliment Ciqual le plus proche"
     assert ingredient.absences_a_zero == {"sucres_g": "viande crue, pas de glucides"}
 
@@ -321,7 +334,7 @@ def test_ingredient_nouveaux_champs_analyses() -> None:
 def test_valeurs_par_defaut_du_referentiel() -> None:
     ingredient = analyser_ingredient(ingredient_valide())
     assert ingredient.poids_piece_g is None
-    assert ingredient.rendement_cuisson == 1.0
+    assert ingredient.code_ciqual_cuit is None
     assert ingredient.approximation is None
     assert ingredient.absences_a_zero == {}
 
@@ -333,17 +346,24 @@ def test_poids_piece_invalide(poids: object) -> None:
     assert any("poids_piece_g" in e for e in erreurs_ingredient(donnees))
 
 
-@pytest.mark.parametrize("rendement", [0, -1, "2.5", None])
-def test_rendement_invalide(rendement: object) -> None:
+@pytest.mark.parametrize("code", [0, -3, "20507", 1.5])
+def test_code_ciqual_cuit_invalide(code: object) -> None:
     donnees = ingredient_valide()
-    donnees["rendement_cuisson"] = rendement
-    assert any("rendement_cuisson" in e for e in erreurs_ingredient(donnees))
+    donnees["code_ciqual_cuit"] = code
+    assert any("code_ciqual_cuit" in e for e in erreurs_ingredient(donnees))
 
 
-def test_rendement_different_de_1_exige_une_source() -> None:
+def test_code_ciqual_cuit_identique_au_code_cru() -> None:
     donnees = ingredient_valide()
-    donnees["rendement_cuisson"] = 2.5
-    assert any("source_rendement" in e for e in erreurs_ingredient(donnees))
+    donnees["code_ciqual_cuit"] = donnees["code_ciqual"]
+    assert any("code_ciqual_cuit" in e for e in erreurs_ingredient(donnees))
+
+
+def test_code_ciqual_cuit_sans_code_cru() -> None:
+    donnees = ingredient_valide()
+    donnees["code_ciqual"] = None
+    donnees["code_ciqual_cuit"] = 20507
+    assert any("code_ciqual_cuit" in e for e in erreurs_ingredient(donnees))
 
 
 def test_approximation_vide_refusee() -> None:

@@ -49,6 +49,8 @@ class Rayon(StrEnum):
     CONSERVES = "conserves"
     SURGELES = "surgeles"
     BOULANGERIE = "boulangerie"
+    AUCUN = "aucun"
+    """Ne s'achète pas (eau du robinet) : absent de la liste de courses."""
 
 
 class Unite(StrEnum):
@@ -73,9 +75,9 @@ class Ingredient:
     quantite_max_g: float
     poids_piece_g: float | None
     """Partie comestible d'une pièce (ex. un oeuf), pour les quantités en pièces."""
-    rendement_cuisson: float
-    """Masse cuite / masse à l'achat, pour la masse du plat (Nutri-Score pour 100 g)."""
-    source_rendement: str | None
+    code_ciqual_cuit: int | None
+    """Aliment Ciqual cuit correspondant : le rendement de cuisson (masse cuite / masse
+    à l'achat) en est calculé, à matière sèche constante. None : rendement 1."""
     approximation: str | None
     """Renseigné quand l'aliment Ciqual n'est qu'un équivalent proche de l'ingrédient."""
     absences_a_zero: Mapping[str, str]
@@ -91,6 +93,9 @@ class LigneIngredient:
     quantite: float
     unite: Unite
     preparation: str | None
+    dans_le_liquide: bool = False
+    """Cuit dans un liquide listé dans la recette (eau, bouillon) : l'eau absorbée ou
+    perdue reste dans le plat, le rendement de cuisson ne s'applique pas."""
 
 
 @dataclass(frozen=True)
@@ -149,6 +154,8 @@ class AlimentCiqual:
     pour_100g: Mapping[str, float | None]
     energie_calculee: bool = False
     """Énergie absente de Ciqual, calculée depuis les macronutriments (règlement UE)."""
+    eau_g: float | None = None
+    """Teneur en eau (g/100 g) : sert au rendement de cuisson, pas au Nutri-Score."""
 
 
 class LettreNutriscore(StrEnum):

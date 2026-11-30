@@ -129,7 +129,7 @@
       "fibres_g": 12.8,
       "sel_g": 1.7
     },
-    "masse_plat_g": 488,
+    "masse_plat_g": 550,
     "nutriscore": {
       "lettre": "A",
       "score": -2
@@ -238,7 +238,7 @@
       "fibres_g": 4.6,
       "sel_g": 1.8
     },
-    "masse_plat_g": 371,
+    "masse_plat_g": 443,
     "nutriscore": {
       "lettre": "A",
       "score": 0
@@ -339,7 +339,7 @@
       "fibres_g": 7.5,
       "sel_g": 1.2
     },
-    "masse_plat_g": 532,
+    "masse_plat_g": 470,
     "nutriscore": {
       "lettre": "A",
       "score": -1
@@ -466,7 +466,7 @@
       "fibres_g": 15.5,
       "sel_g": 2.0
     },
-    "masse_plat_g": 530,
+    "masse_plat_g": 501,
     "nutriscore": {
       "lettre": "A",
       "score": -4
@@ -576,37 +576,46 @@
         "preparation": null
       },
       {
-        "id": "sel",
-        "nom": "Sel",
-        "quantite": 0.8,
+        "id": "bouillon_legumes",
+        "nom": "Bouillon de légumes bio sans exhausteur de goût",
+        "quantite": 200.0,
         "unite": "g",
-        "masse_g": 0.8,
+        "masse_g": 200.0,
         "rayon": "epicerie",
+        "preparation": null
+      },
+      {
+        "id": "eau",
+        "nom": "Eau du robinet",
+        "quantite": 70.0,
+        "unite": "g",
+        "masse_g": 70.0,
+        "rayon": "aucun",
         "preparation": null
       }
     ],
     "etapes": [
       "Dorer le poulet et l'oignon dans l'huile 5 min avec les épices.",
-      "Ajouter la carotte, les tomates et 200 ml d'eau, cuire 10 min.",
-      "Ajouter la courgette et les pois chiches, saler et cuire encore 10 min.",
+      "Ajouter la carotte, les tomates et 200 ml de bouillon, cuire 10 min.",
+      "Ajouter la courgette et les pois chiches et cuire encore 10 min.",
       "Verser 70 ml d'eau bouillante sur la semoule, couvrir 5 min puis égrainer.",
       "Servir la semoule avec le poulet et les légumes."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2471.7,
-      "energie_kcal": 586.4,
-      "proteines_g": 43.6,
-      "glucides_g": 69.8,
-      "sucres_g": 15.7,
-      "lipides_g": 11.5,
-      "ag_satures_g": 1.9,
+      "energie_kj": 2517.1,
+      "energie_kcal": 597.2,
+      "proteines_g": 44.3,
+      "glucides_g": 71.1,
+      "sucres_g": 16.1,
+      "lipides_g": 11.9,
+      "ag_satures_g": 2.2,
       "fibres_g": 13.2,
-      "sel_g": 1.5
+      "sel_g": 2.0
     },
-    "masse_plat_g": 600,
+    "masse_plat_g": 869,
     "nutriscore": {
       "lettre": "A",
-      "score": -3
+      "score": -2
     }
   },
   {
@@ -720,6 +729,15 @@
         "masse_g": 3.0,
         "rayon": "fruits_legumes",
         "preparation": "ciselée"
+      },
+      {
+        "id": "eau",
+        "nom": "Eau du robinet",
+        "quantite": 250.0,
+        "unite": "g",
+        "masse_g": 250.0,
+        "rayon": "aucun",
+        "preparation": null
       }
     ],
     "etapes": [
@@ -739,10 +757,10 @@
       "fibres_g": 20.3,
       "sel_g": 1.1
     },
-    "masse_plat_g": 365,
+    "masse_plat_g": 615,
     "nutriscore": {
       "lettre": "A",
-      "score": -9
+      "score": -4
     }
   },
   {
@@ -930,10 +948,10 @@
       "fibres_g": 6.4,
       "sel_g": 1.0
     },
-    "masse_plat_g": 416,
+    "masse_plat_g": 520,
     "nutriscore": {
       "lettre": "A",
-      "score": -1
+      "score": -2
     }
   },
   {
@@ -1030,7 +1048,7 @@
       "fibres_g": 7.9,
       "sel_g": 1.4
     },
-    "masse_plat_g": 330,
+    "masse_plat_g": 470,
     "nutriscore": {
       "lettre": "A",
       "score": -2
@@ -1148,7 +1166,7 @@
       "fibres_g": 4.7,
       "sel_g": 0.9
     },
-    "masse_plat_g": 533,
+    "masse_plat_g": 585,
     "nutriscore": {
       "lettre": "A",
       "score": -4
@@ -1285,10 +1303,10 @@
       "fibres_g": 6.7,
       "sel_g": 1.2
     },
-    "masse_plat_g": 483,
+    "masse_plat_g": 551,
     "nutriscore": {
       "lettre": "A",
-      "score": -3
+      "score": -2
     }
   },
   {
@@ -1385,10 +1403,10 @@
       "fibres_g": 6.7,
       "sel_g": 1.9
     },
-    "masse_plat_g": 363,
+    "masse_plat_g": 460,
     "nutriscore": {
       "lettre": "A",
-      "score": -1
+      "score": 0
     }
   },
   {
@@ -1485,10 +1503,10 @@
       "fibres_g": 14.6,
       "sel_g": 0.9
     },
-    "masse_plat_g": 264,
+    "masse_plat_g": 373,
     "nutriscore": {
       "lettre": "A",
-      "score": -4
+      "score": -3
     }
   },
   {
@@ -1718,10 +1736,10 @@
       "fibres_g": 2.8,
       "sel_g": 0.8
     },
-    "masse_plat_g": 440,
+    "masse_plat_g": 407,
     "nutriscore": {
       "lettre": "A",
-      "score": -4
+      "score": -3
     }
   },
   {
@@ -1818,10 +1836,10 @@
       "fibres_g": 10.8,
       "sel_g": 1.1
     },
-    "masse_plat_g": 498,
+    "masse_plat_g": 476,
     "nutriscore": {
       "lettre": "A",
-      "score": 0
+      "score": -1
     }
   },
   {
@@ -2011,15 +2029,6 @@
         "preparation": null
       },
       {
-        "id": "sel",
-        "nom": "Sel",
-        "quantite": 0.8,
-        "unite": "g",
-        "masse_g": 0.8,
-        "rayon": "epicerie",
-        "preparation": null
-      },
-      {
         "id": "citron",
         "nom": "Jus de citron pressé",
         "quantite": 10.0,
@@ -2036,29 +2045,38 @@
         "masse_g": 100.0,
         "rayon": "cremerie",
         "preparation": null
+      },
+      {
+        "id": "bouillon_legumes",
+        "nom": "Bouillon de légumes bio sans exhausteur de goût",
+        "quantite": 400.0,
+        "unite": "g",
+        "masse_g": 400.0,
+        "rayon": "epicerie",
+        "preparation": null
       }
     ],
     "etapes": [
       "Faire revenir l'oignon et le cumin dans l'huile 3 min.",
-      "Ajouter les lentilles, la carotte et 400 ml d'eau, cuire 20 min.",
-      "Mixer, saler et ajouter le jus de citron.",
+      "Ajouter les lentilles, la carotte et 400 ml de bouillon, cuire 20 min.",
+      "Mixer et ajouter le jus de citron.",
       "Servir avec le fromage blanc."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1777.9,
-      "energie_kcal": 422.9,
-      "proteines_g": 29.0,
-      "glucides_g": 46.5,
-      "sucres_g": 13.0,
-      "lipides_g": 10.1,
-      "ag_satures_g": 3.1,
+      "energie_kj": 1868.7,
+      "energie_kcal": 444.4,
+      "proteines_g": 30.4,
+      "glucides_g": 49.1,
+      "sucres_g": 13.8,
+      "lipides_g": 10.7,
+      "ag_satures_g": 3.7,
       "fibres_g": 14.6,
-      "sel_g": 1.2
+      "sel_g": 2.8
     },
-    "masse_plat_g": 338,
+    "masse_plat_g": 737,
     "nutriscore": {
       "lettre": "A",
-      "score": -4
+      "score": 0
     }
   },
   {
@@ -2164,7 +2182,7 @@
       "fibres_g": 7.2,
       "sel_g": 2.0
     },
-    "masse_plat_g": 430,
+    "masse_plat_g": 516,
     "nutriscore": {
       "lettre": "A",
       "score": -1
@@ -2264,7 +2282,7 @@
       "fibres_g": 5.4,
       "sel_g": 2.6
     },
-    "masse_plat_g": 385,
+    "masse_plat_g": 488,
     "nutriscore": {
       "lettre": "A",
       "score": -1
