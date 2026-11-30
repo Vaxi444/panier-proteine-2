@@ -61,6 +61,7 @@ CLES_INGREDIENT = frozenset(
         "code_ciqual_cuit",
         "approximation",
         "absences_a_zero",
+        "prix_kg_plausible",
     }
 )
 
@@ -277,6 +278,23 @@ def _analyser_absences(valeur: object, erreurs: list[str]) -> dict[str, str]:
     return absences
 
 
+def _analyser_fourchette(valeur: object, erreurs: list[str]) -> tuple[float, float] | None:
+    """{"min": a, "max": b} en euros par kg, 0 < a <= b ; ou null."""
+    if valeur is None:
+        return None
+    if not isinstance(valeur, Mapping) or set(valeur) != {"min", "max"}:
+        erreurs.append('prix_kg_plausible : objet {"min", "max"} ou null attendu')
+        return None
+    avant = len(erreurs)
+    minimum = _nombre_strictement_positif(valeur["min"], "prix_kg_plausible.min", erreurs)
+    maximum = _nombre_strictement_positif(valeur["max"], "prix_kg_plausible.max", erreurs)
+    if len(erreurs) == avant and minimum > maximum:
+        erreurs.append(f"prix_kg_plausible : min ({minimum}) supérieur à max ({maximum})")
+    if len(erreurs) > avant:
+        return None
+    return float(minimum), float(maximum)
+
+
 def analyser_ingredient(donnees: object) -> Ingredient:
     """Convertit une entrée du référentiel en `Ingredient`, ou lève `ErreurAnalyse`."""
     if not isinstance(donnees, Mapping):
@@ -321,6 +339,7 @@ def analyser_ingredient(donnees: object) -> Ingredient:
             erreurs.append("code_ciqual_cuit : identique à code_ciqual")
     approximation = _texte_ou_null(donnees["approximation"], "approximation", erreurs)
     absences = _analyser_absences(donnees["absences_a_zero"], erreurs)
+    fourchette = _analyser_fourchette(donnees["prix_kg_plausible"], erreurs)
 
     if erreurs or rayon is None:
         raise ErreurAnalyse(erreurs)
@@ -339,4 +358,5 @@ def analyser_ingredient(donnees: object) -> Ingredient:
         code_ciqual_cuit=code_cuit,
         approximation=approximation,
         absences_a_zero=absences,
+        prix_kg_plausible=fourchette,
     )

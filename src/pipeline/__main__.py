@@ -1,12 +1,14 @@
 """`python -m pipeline` : valide les recettes et écrit les sorties de l'appli.
 
 Codes de retour : 0 toutes les recettes sont validées, 1 au moins un rejet
-(la CI échoue), 2 fichier de référence inutilisable (référentiel, table Ciqual).
+(la CI échoue), 2 fichier de référence inutilisable (référentiel, table Ciqual,
+prix). Un problème de prix ne rejette pas de recette : il est listé dans le rapport.
 """
 
 import argparse
 import sys
 from collections.abc import Sequence
+from datetime import date
 from pathlib import Path
 
 from pipeline.export import (
@@ -17,24 +19,34 @@ from pipeline.export import (
 )
 from pipeline.fichiers import (
     ErreurDonnees,
+    charger_prix,
     charger_recettes,
     charger_referentiel,
     charger_table_ciqual,
     ecrire_json,
 )
 from pipeline.modeles import RecetteValidee, Rejet
+from pipeline.prix import cout_recette, problemes_prix
 from pipeline.validation import valider_recette
 
 
 def main(arguments: Sequence[str] | None = None) -> int:
     analyseur = argparse.ArgumentParser(prog="pipeline", description=__doc__)
     analyseur.add_argument("--racine", type=Path, default=Path("."), help="racine du dépôt")
+    analyseur.add_argument(
+        "--date",
+        type=date.fromisoformat,
+        default=date.today(),
+        help="date de référence pour la péremption des prix (AAAA-MM-JJ), aujourd'hui par défaut",
+    )
     options = analyseur.parse_args(arguments)
+    aujourd_hui: date = options.date
     donnees = options.racine / "data"
 
     try:
         referentiel = charger_referentiel(donnees / "ingredients.json")
         table = charger_table_ciqual(donnees / "generees" / "ciqual.json")
+        prix = charger_prix(donnees / "prix.json", referentiel)
     except ErreurDonnees as erreur:
         print(f"Erreur bloquante :\n{erreur}", file=sys.stderr)
         return 2
@@ -50,10 +62,19 @@ def main(arguments: Sequence[str] | None = None) -> int:
 
     manquants = ingredients_a_ajouter(recettes, referentiel)
     a_relier = ingredients_a_relier(recettes, referentiel)
-    ecrire_json(donnees / "generees" / "recettes.json", construire_recettes(validees, referentiel))
+    couts = {
+        validee.recette.id: cout_recette(validee.recette, referentiel, prix, aujourd_hui)
+        for validee in validees
+    }
+    synthese_prix = problemes_prix(
+        [validee.recette for validee in validees], referentiel, prix, aujourd_hui
+    )
+    ecrire_json(
+        donnees / "generees" / "recettes.json", construire_recettes(validees, referentiel, couts)
+    )
     ecrire_json(
         donnees / "generees" / "rapport.json",
-        construire_rapport(validees, rejets, manquants, a_relier),
+        construire_rapport(validees, rejets, manquants, a_relier, synthese_prix),
     )
 
     print(f"{len(validees)} recette(s) validée(s), {len(rejets)} rejetée(s).")
@@ -61,6 +82,13 @@ def main(arguments: Sequence[str] | None = None) -> int:
         print(f"  ingrédient à ajouter : {manquant['ingredient']} ({len(manquant['recettes'])})")
     if a_relier:
         print(f"  {len(a_relier)} ingrédient(s) à relier à Ciqual (voir rapport.json)")
+    incomplets = sum(not cout.complet for cout in couts.values())
+    if incomplets:
+        print(f"  {incomplets} recette(s) au coût incomplet (voir rapport.json, section prix)")
+    for categorie, ingredients in synthese_prix.items():
+        if ingredients:
+            noms = ", ".join(i["ingredient"] for i in ingredients)
+            print(f"  {categorie} : {noms}")
     return 1 if rejets else 0
 
 

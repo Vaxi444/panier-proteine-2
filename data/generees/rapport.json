@@ -129,5 +129,208 @@
         "brocoli (Ciqual 20057, Brocoli, cru) : énergie absente de Ciqual, calculée depuis les macronutriments (règlement UE 1169/2011)"
       ]
     }
-  ]
+  ],
+  "prix": {
+    "prix_absents": [],
+    "prix_perimes": [
+      {
+        "ingredient": "escalope_dinde",
+        "recettes": [
+          "bowl_mexicain_dinde_haricots",
+          "chili_dinde_haricots_rouges",
+          "poelee_dinde_courgette_riz"
+        ]
+      }
+    ],
+    "prix_a_controler": [
+      {
+        "ingredient": "sel",
+        "recettes": [
+          "bowl_mexicain_dinde_haricots",
+          "cabillaud_four_pommes_de_terre_epinards",
+          "chili_dinde_haricots_rouges",
+          "dal_lentilles_corail",
+          "omelette_epinards_feta",
+          "pates_poulet_champignons",
+          "pates_thon_tomate",
+          "poelee_dinde_courgette_riz",
+          "poulet_curry_tomate_riz",
+          "salade_lentilles_oeuf",
+          "salade_pois_chiches_thon",
+          "salade_poulet_cesar_legere",
+          "saumon_patate_douce_brocoli",
+          "shakshuka"
+        ]
+      },
+      {
+        "ingredient": "ail",
+        "recettes": [
+          "cabillaud_four_pommes_de_terre_epinards",
+          "chili_dinde_haricots_rouges",
+          "dal_lentilles_corail",
+          "pates_poulet_champignons",
+          "pates_thon_tomate",
+          "poelee_dinde_courgette_riz",
+          "poulet_curry_tomate_riz",
+          "salade_poulet_cesar_legere",
+          "shakshuka",
+          "tofu_saute_legumes_riz",
+          "wok_crevettes_brocoli"
+        ]
+      },
+      {
+        "ingredient": "cumin",
+        "recettes": [
+          "bowl_mexicain_dinde_haricots",
+          "chili_dinde_haricots_rouges",
+          "couscous_poulet_legumes",
+          "dal_lentilles_corail",
+          "shakshuka",
+          "soupe_lentilles_carotte_cumin"
+        ]
+      },
+      {
+        "ingredient": "paprika",
+        "recettes": [
+          "bowl_mexicain_dinde_haricots",
+          "chili_dinde_haricots_rouges",
+          "couscous_poulet_legumes",
+          "poelee_dinde_courgette_riz",
+          "saumon_patate_douce_brocoli",
+          "shakshuka"
+        ]
+      },
+      {
+        "ingredient": "blanc_poulet",
+        "recettes": [
+          "couscous_poulet_legumes",
+          "pates_poulet_champignons",
+          "poulet_curry_tomate_riz",
+          "riz_saute_poulet_petits_pois",
+          "salade_poulet_cesar_legere"
+        ]
+      },
+      {
+        "ingredient": "gingembre",
+        "recettes": [
+          "bowl_saumon_riz_avocat",
+          "dal_lentilles_corail",
+          "poulet_curry_tomate_riz",
+          "tofu_saute_legumes_riz",
+          "wok_crevettes_brocoli"
+        ]
+      },
+      {
+        "ingredient": "brocoli",
+        "recettes": [
+          "saumon_patate_douce_brocoli",
+          "tofu_saute_legumes_riz",
+          "wok_crevettes_brocoli"
+        ]
+      },
+      {
+        "ingredient": "poivron_rouge",
+        "recettes": [
+          "chili_dinde_haricots_rouges",
+          "shakshuka",
+          "tofu_saute_legumes_riz"
+        ]
+      },
+      {
+        "ingredient": "avocat",
+        "recettes": [
+          "bowl_mexicain_dinde_haricots",
+          "bowl_saumon_riz_avocat"
+        ]
+      },
+      {
+        "ingredient": "concombre",
+        "recettes": [
+          "bowl_saumon_riz_avocat",
+          "salade_pois_chiches_thon"
+        ]
+      },
+      {
+        "ingredient": "curry_poudre",
+        "recettes": [
+          "dal_lentilles_corail",
+          "poulet_curry_tomate_riz"
+        ]
+      },
+      {
+        "ingredient": "epinards",
+        "recettes": [
+          "cabillaud_four_pommes_de_terre_epinards",
+          "omelette_epinards_feta"
+        ]
+      },
+      {
+        "ingredient": "haricots_rouges",
+        "recettes": [
+          "bowl_mexicain_dinde_haricots",
+          "chili_dinde_haricots_rouges"
+        ]
+      },
+      {
+        "ingredient": "lentilles_corail",
+        "recettes": [
+          "dal_lentilles_corail",
+          "soupe_lentilles_carotte_cumin"
+        ]
+      },
+      {
+        "ingredient": "pois_chiches",
+        "recettes": [
+          "couscous_poulet_legumes",
+          "salade_pois_chiches_thon"
+        ]
+      },
+      {
+        "ingredient": "thon_naturel",
+        "recettes": [
+          "pates_thon_tomate",
+          "salade_pois_chiches_thon"
+        ]
+      },
+      {
+        "ingredient": "mais_doux",
+        "recettes": [
+          "bowl_mexicain_dinde_haricots"
+        ]
+      },
+      {
+        "ingredient": "petits_pois",
+        "recettes": [
+          "riz_saute_poulet_petits_pois"
+        ]
+      }
+    ],
+    "conversions_manquantes": [],
+    "unites_vente_manquantes": [
+      {
+        "ingredient": "escalope_dinde",
+        "recettes": [
+          "bowl_mexicain_dinde_haricots",
+          "chili_dinde_haricots_rouges",
+          "poelee_dinde_courgette_riz"
+        ]
+      }
+    ],
+    "prix_hors_fourchette": [
+      {
+        "ingredient": "coriandre",
+        "prix_kg": 100.0,
+        "fourchette": [
+          10.0,
+          80.0
+        ],
+        "recettes": [
+          "dal_lentilles_corail",
+          "poulet_curry_tomate_riz",
+          "salade_pois_chiches_thon",
+          "shakshuka"
+        ]
+      }
+    ]
+  }
 }

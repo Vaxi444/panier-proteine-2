@@ -22,6 +22,7 @@ from pipeline.modeles import (
     TypePlat,
     Unite,
 )
+from pipeline.prix import CoutRecette
 
 
 def ingredient(
@@ -97,8 +98,20 @@ def validee(identifiant: str, avertissements: list[str] | None = None) -> Recett
     )
 
 
+def _cout_omelette() -> CoutRecette:
+    return CoutRecette(
+        cout_portion_eur=0.9012,
+        complet=False,
+        par_ingredient={"oeuf": 0.9012, "epinards": None},
+        avertissements=("epinards : prix absent, coût non calculé",),
+    )
+
+
+COUTS = {identifiant: _cout_omelette() for identifiant in ("omelette", "a", "b", "c")}
+
+
 def test_recette_exportee_pour_l_appli() -> None:
-    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL)
+    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL, COUTS)
     assert sortie["id"] == "omelette"
     assert sortie["cuisine"] == "francaise"
     assert sortie["type_plat"] == "omelette"
@@ -109,7 +122,7 @@ def test_recette_exportee_pour_l_appli() -> None:
 
 
 def test_ingredients_exportes_avec_unite_et_masse() -> None:
-    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL)
+    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL, COUTS)
     assert sortie["ingredients"] == [
         {
             "id": "oeuf",
@@ -119,6 +132,7 @@ def test_ingredients_exportes_avec_unite_et_masse() -> None:
             "masse_g": 150,
             "rayon": "cremerie",
             "preparation": None,
+            "cout_eur": 0.9,
         },
         {
             "id": "epinards",
@@ -128,12 +142,13 @@ def test_ingredients_exportes_avec_unite_et_masse() -> None:
             "masse_g": 100,
             "rayon": "cremerie",
             "preparation": None,
+            "cout_eur": None,
         },
     ]
 
 
 def test_nutriments_arrondis_a_une_decimale_et_none_conserve() -> None:
-    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL)
+    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL, COUTS)
     assert sortie["nutrition_par_portion"] == {
         "energie_kj": 1234.6,
         "energie_kcal": None,
@@ -149,7 +164,7 @@ def test_nutriments_arrondis_a_une_decimale_et_none_conserve() -> None:
 
 
 def test_recettes_triees_par_id() -> None:
-    sorties = construire_recettes([validee("b"), validee("a"), validee("c")], REFERENTIEL)
+    sorties = construire_recettes([validee("b"), validee("a"), validee("c")], REFERENTIEL, COUTS)
     assert [s["id"] for s in sorties] == ["a", "b", "c"]
 
 
@@ -175,6 +190,7 @@ def test_rapport() -> None:
         ],
         manquants=[{"ingredient": "tempeh", "recettes": ["aa"]}],
         a_relier=[{"ingredient": "quinoa", "recettes": ["aa"]}],
+        prix={"prix_absents": [{"ingredient": "epinards", "recettes": ["ok"]}]},
     )
     assert rapport == {
         "resume": {"validees": 2, "rejetees": 2},
@@ -189,6 +205,7 @@ def test_rapport() -> None:
             {"id": "zz", "motifs": ["protéines : 10 g"], "avertissements": []},
         ],
         "avertissements": [{"id": "ok", "avertissements": ["oeuf : 600 g hors bornes"]}],
+        "prix": {"prix_absents": [{"ingredient": "epinards", "recettes": ["ok"]}]},
     }
 
 
@@ -207,3 +224,12 @@ def test_ingredients_a_relier() -> None:
     assert ingredients_a_relier(recettes, referentiel) == [
         {"ingredient": "quinoa", "recettes": ["r1", "r2"]}
     ]
+
+
+def test_cout_par_portion_exporte() -> None:
+    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL, COUTS)
+    assert sortie["cout_portion"] == {
+        "eur": 0.9,
+        "complet": False,
+        "ingredients_sans_cout": ["epinards"],
+    }

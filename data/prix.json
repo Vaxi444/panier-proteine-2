@@ -1,0 +1,963 @@
+{
+  "open_prices": {
+    "source": "Open Prices (Open Food Facts), exports quotidiens",
+    "licence": "ODbL ; attribution : contributeurs d'Open Prices et d'Open Food Facts",
+    "periode": {
+      "debut": "2025-11-30",
+      "fin": "2026-11-29"
+    }
+  },
+  "ingredients": {
+    "ail": {
+      "prix": {
+        "valeur": 14.95,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-08-28",
+        "date_mediane": "2026-06-20",
+        "reference": null,
+        "nb_prix": 19,
+        "perimetre": "france",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": null,
+        "unite": "au_poids",
+        "source": "open_prices",
+        "nb_produits": null
+      },
+      "masse_utile": null
+    },
+    "avocat": {
+      "prix": {
+        "valeur": 1.59,
+        "unite": "piece",
+        "source": "open_prices",
+        "date_recente": "2026-11-19",
+        "date_mediane": "2026-06-26",
+        "reference": null,
+        "nb_prix": 28,
+        "perimetre": "france",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": 1,
+        "unite": "piece",
+        "source": "open_prices",
+        "nb_produits": null
+      },
+      "masse_utile": {
+        "grammes": 100,
+        "source": "chair par pièce : \"2 pièces / 300 g\" x 2/3 de chair"
+      }
+    },
+    "blanc_poulet": {
+      "prix": {
+        "valeur": 12.3,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-11",
+        "date_mediane": "2026-04-02",
+        "reference": null,
+        "nb_prix": 15,
+        "perimetre": "leclerc",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": 300,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 3
+      },
+      "masse_utile": null
+    },
+    "bouillon_legumes": {
+      "prix": {
+        "valeur": 20.39,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-21",
+        "date_mediane": "2026-08-23",
+        "reference": null,
+        "nb_prix": 101,
+        "perimetre": "france",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 80,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 7
+      },
+      "masse_utile": {
+        "grammes": 50000,
+        "source": "bouillon reconstitué par kg de cubes : cube de 10 g pour 500 ml"
+      }
+    },
+    "brocoli": {
+      "prix": {
+        "valeur": 4.79,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-18",
+        "date_mediane": "2026-02-12",
+        "reference": null,
+        "nb_prix": 26,
+        "perimetre": "france",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": 1000,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 3
+      },
+      "masse_utile": null
+    },
+    "cabillaud": {
+      "prix": {
+        "valeur": 23.2,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-02",
+        "date_mediane": "2026-02-15",
+        "reference": null,
+        "nb_prix": 23,
+        "perimetre": "leclerc",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 400,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 6
+      },
+      "masse_utile": null
+    },
+    "carotte": {
+      "prix": {
+        "valeur": 3.19,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-09-02",
+        "date_mediane": "2026-02-21",
+        "reference": null,
+        "nb_prix": 11,
+        "perimetre": "leclerc",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 400,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 6
+      },
+      "masse_utile": null
+    },
+    "champignons": {
+      "prix": {
+        "valeur": 4.75,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-09-02",
+        "date_mediane": "2026-03-02",
+        "reference": null,
+        "nb_prix": 13,
+        "perimetre": "leclerc",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 1000,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 7
+      },
+      "masse_utile": null
+    },
+    "citron": {
+      "prix": {
+        "valeur": 3.99,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-23",
+        "date_mediane": "2026-07-02",
+        "reference": null,
+        "nb_prix": 42,
+        "perimetre": "france",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": null,
+        "unite": "au_poids",
+        "source": "open_prices",
+        "nb_produits": null
+      },
+      "masse_utile": {
+        "grammes": 300,
+        "source": "jus par kg de citrons : ordre de grandeur, confiance faible"
+      }
+    },
+    "concombre": {
+      "prix": {
+        "valeur": 1.89,
+        "unite": "piece",
+        "source": "open_prices",
+        "date_recente": "2026-10-16",
+        "date_mediane": "2026-06-15",
+        "reference": null,
+        "nb_prix": 28,
+        "perimetre": "france",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": 1,
+        "unite": "piece",
+        "source": "open_prices",
+        "nb_produits": null
+      },
+      "masse_utile": {
+        "grammes": 350,
+        "source": "poids par pièce : étiquette \"360 g\""
+      }
+    },
+    "coriandre": {
+      "prix": {
+        "valeur": 2.0,
+        "unite": "piece",
+        "source": "manuel",
+        "date_recente": "2026-11-30",
+        "date_mediane": "2026-11-30",
+        "reference": "Les Jardins de l'Authiers, botte de coriandre fraîche d'environ 20 g à 2,00 EUR (https://www.lesjardinsdelauthiers.fr/product-page/botte-de-coriandre-fra%C3%AEche), consulté le 30/11/2026",
+        "nb_prix": null,
+        "perimetre": null,
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 1,
+        "unite": "piece",
+        "source": "manuel",
+        "nb_produits": null
+      },
+      "masse_utile": {
+        "grammes": 20,
+        "source": "Les Jardins de l'Authiers, botte de coriandre fraîche d'environ 20 g à 2,00 EUR (https://www.lesjardinsdelauthiers.fr/product-page/botte-de-coriandre-fra%C3%AEche), consulté le 30/11/2026"
+      }
+    },
+    "courgette": {
+      "prix": {
+        "valeur": 2.89,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-26",
+        "date_mediane": "2026-06-23",
+        "reference": null,
+        "nb_prix": 53,
+        "perimetre": "france",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 1000,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 5
+      },
+      "masse_utile": null
+    },
+    "crevettes": {
+      "prix": {
+        "valeur": 27.0,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-19",
+        "date_mediane": "2026-02-07",
+        "reference": null,
+        "nb_prix": 52,
+        "perimetre": "leclerc",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 100,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 14
+      },
+      "masse_utile": null
+    },
+    "cumin": {
+      "prix": {
+        "valeur": 69.88,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-21",
+        "date_mediane": "2026-08-19",
+        "reference": null,
+        "nb_prix": 46,
+        "perimetre": "france",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": 40,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 4
+      },
+      "masse_utile": null
+    },
+    "curry_poudre": {
+      "prix": {
+        "valeur": 42.07,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-28",
+        "date_mediane": "2026-08-25",
+        "reference": null,
+        "nb_prix": 49,
+        "perimetre": "france",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": 100,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 6
+      },
+      "masse_utile": null
+    },
+    "epinards": {
+      "prix": {
+        "valeur": 7.38,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-02",
+        "date_mediane": "2026-03-21",
+        "reference": null,
+        "nb_prix": 17,
+        "perimetre": "france",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": null,
+        "unite": "au_poids",
+        "source": "open_prices",
+        "nb_produits": null
+      },
+      "masse_utile": null
+    },
+    "escalope_dinde": {
+      "prix": {
+        "valeur": 13.81,
+        "unite": "kg",
+        "source": "manuel",
+        "date_recente": "2023-12-31",
+        "date_mediane": "2023-07-01",
+        "reference": "Kantar Worldpanel pour FranceAgriMer, prix moyen 2023 de l'escalope de dinde, cité par Réussir (https://www.reussir.fr/lesmarches/dinde-comment-expliquer-la-deconsommation) ; à remplacer par un relevé récent",
+        "nb_prix": null,
+        "perimetre": null,
+        "a_controler": false
+      },
+      "unite_vente": null,
+      "masse_utile": null
+    },
+    "feta": {
+      "prix": {
+        "valeur": 12.27,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-09-29",
+        "date_mediane": "2026-03-27",
+        "reference": null,
+        "nb_prix": 16,
+        "perimetre": "leclerc",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 150,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 11
+      },
+      "masse_utile": null
+    },
+    "fromage_blanc": {
+      "prix": {
+        "valeur": 3.12,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-09-21",
+        "date_mediane": "2026-03-24",
+        "reference": null,
+        "nb_prix": 61,
+        "perimetre": "leclerc",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 1000,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 26
+      },
+      "masse_utile": null
+    },
+    "gingembre": {
+      "prix": {
+        "valeur": 7.69,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-23",
+        "date_mediane": "2026-06-29",
+        "reference": null,
+        "nb_prix": 29,
+        "perimetre": "france",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": null,
+        "unite": "au_poids",
+        "source": "open_prices",
+        "nb_produits": null
+      },
+      "masse_utile": null
+    },
+    "haricots_rouges": {
+      "prix": {
+        "valeur": 4.2,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-09-14",
+        "date_mediane": "2026-02-20",
+        "reference": null,
+        "nb_prix": 29,
+        "perimetre": "leclerc",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": 400,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 9
+      },
+      "masse_utile": {
+        "grammes": 625,
+        "source": "égoutté / net : boîte 400 g, 250 g égouttés"
+      }
+    },
+    "huile_olive": {
+      "prix": {
+        "valeur": 10.59,
+        "unite": "l",
+        "source": "open_prices",
+        "date_recente": "2026-11-03",
+        "date_mediane": "2026-03-08",
+        "reference": null,
+        "nb_prix": 89,
+        "perimetre": "leclerc",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 750,
+        "unite": "ml",
+        "source": "open_prices",
+        "nb_produits": 54
+      },
+      "masse_utile": {
+        "grammes": 915,
+        "source": "masse volumique : Codex CXS 33-1981, densité relative 0,910 à 0,916 à 20 °C"
+      }
+    },
+    "laitue": {
+      "prix": {
+        "valeur": 1.19,
+        "unite": "piece",
+        "source": "open_prices",
+        "date_recente": "2026-09-30",
+        "date_mediane": "2026-04-03",
+        "reference": null,
+        "nb_prix": 75,
+        "perimetre": "france",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 1,
+        "unite": "piece",
+        "source": "open_prices",
+        "nb_produits": null
+      },
+      "masse_utile": {
+        "grammes": 300,
+        "source": "poids par pièce : ordre de grandeur, confiance faible"
+      }
+    },
+    "lentilles_corail": {
+      "prix": {
+        "valeur": 5.18,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-21",
+        "date_mediane": "2026-06-07",
+        "reference": null,
+        "nb_prix": 27,
+        "perimetre": "france",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": 500,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 13
+      },
+      "masse_utile": null
+    },
+    "lentilles_vertes": {
+      "prix": {
+        "valeur": 3.32,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-10-28",
+        "date_mediane": "2026-03-30",
+        "reference": null,
+        "nb_prix": 40,
+        "perimetre": "leclerc",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 500,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 28
+      },
+      "masse_utile": null
+    },
+    "mais_doux": {
+      "prix": {
+        "valeur": 4.33,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-10-16",
+        "date_mediane": "2026-03-05",
+        "reference": null,
+        "nb_prix": 88,
+        "perimetre": "leclerc",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": 285,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 14
+      },
+      "masse_utile": {
+        "grammes": 950,
+        "source": "égoutté / net : 300 g, 285 g égouttés (conditionnement sous vide)"
+      }
+    },
+    "oeuf": {
+      "prix": {
+        "valeur": 0.29,
+        "unite": "piece",
+        "source": "open_prices",
+        "date_recente": "2026-11-26",
+        "date_mediane": "2026-02-17",
+        "reference": null,
+        "nb_prix": 173,
+        "perimetre": "leclerc",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 6,
+        "unite": "piece",
+        "source": "open_prices",
+        "nb_produits": 57
+      },
+      "masse_utile": null
+    },
+    "oignon": {
+      "prix": {
+        "valeur": 2.95,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-23",
+        "date_mediane": "2026-06-06",
+        "reference": null,
+        "nb_prix": 62,
+        "perimetre": "france",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 1000,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 7
+      },
+      "masse_utile": null
+    },
+    "paprika": {
+      "prix": {
+        "valeur": 55.4,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-21",
+        "date_mediane": "2026-08-15",
+        "reference": null,
+        "nb_prix": 32,
+        "perimetre": "france",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": 40,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 8
+      },
+      "masse_utile": null
+    },
+    "parmesan": {
+      "prix": {
+        "valeur": 31.62,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-03-28",
+        "date_mediane": "2026-03-08",
+        "reference": null,
+        "nb_prix": 10,
+        "perimetre": "leclerc",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 200,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 7
+      },
+      "masse_utile": null
+    },
+    "patate_douce": {
+      "prix": {
+        "valeur": 2.99,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-09-20",
+        "date_mediane": "2026-06-20",
+        "reference": null,
+        "nb_prix": 30,
+        "perimetre": "france",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": null,
+        "unite": "au_poids",
+        "source": "open_prices",
+        "nb_produits": null
+      },
+      "masse_utile": null
+    },
+    "pates_completes": {
+      "prix": {
+        "valeur": 2.0,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-20",
+        "date_mediane": "2026-04-28",
+        "reference": null,
+        "nb_prix": 52,
+        "perimetre": "leclerc",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 500,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 30
+      },
+      "masse_utile": null
+    },
+    "petits_pois": {
+      "prix": {
+        "valeur": 4.7,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-14",
+        "date_mediane": "2026-02-07",
+        "reference": null,
+        "nb_prix": 17,
+        "perimetre": "france",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": 600,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 4
+      },
+      "masse_utile": null
+    },
+    "pois_chiches": {
+      "prix": {
+        "valeur": 4.12,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-25",
+        "date_mediane": "2026-02-21",
+        "reference": null,
+        "nb_prix": 48,
+        "perimetre": "leclerc",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": 265,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 5
+      },
+      "masse_utile": {
+        "grammes": 660,
+        "source": "égoutté / net : boîte 400 g, 265 g égouttés"
+      }
+    },
+    "poivron_rouge": {
+      "prix": {
+        "valeur": 5.09,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-23",
+        "date_mediane": "2026-06-09",
+        "reference": null,
+        "nb_prix": 24,
+        "perimetre": "france",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": null,
+        "unite": "au_poids",
+        "source": "open_prices",
+        "nb_produits": null
+      },
+      "masse_utile": null
+    },
+    "pomme_de_terre": {
+      "prix": {
+        "valeur": 1.97,
+        "unite": "kg",
+        "source": "manuel",
+        "date_recente": "2026-10-15",
+        "date_mediane": "2026-10-15",
+        "reference": "INSEE, série 000641360 \"Prix moyens mensuels de vente au détail en métropole - Pommes de terre de conservation (1 kg)\", octobre 2026 (date : milieu du mois), API BDM consultée le 30/11/2026",
+        "nb_prix": null,
+        "perimetre": null,
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 2000,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 4
+      },
+      "masse_utile": null
+    },
+    "quinoa": {
+      "prix": {
+        "valeur": 6.22,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-10",
+        "date_mediane": "2026-05-16",
+        "reference": null,
+        "nb_prix": 11,
+        "perimetre": "leclerc",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 500,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 9
+      },
+      "masse_utile": null
+    },
+    "riz_basmati": {
+      "prix": {
+        "valeur": 2.55,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-10",
+        "date_mediane": "2026-03-05",
+        "reference": null,
+        "nb_prix": 16,
+        "perimetre": "leclerc",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 500,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 32
+      },
+      "masse_utile": null
+    },
+    "sauce_soja": {
+      "prix": {
+        "valeur": 16.15,
+        "unite": "l",
+        "source": "open_prices",
+        "date_recente": "2026-07-27",
+        "date_mediane": "2026-03-14",
+        "reference": null,
+        "nb_prix": 37,
+        "perimetre": "leclerc",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 150,
+        "unite": "ml",
+        "source": "open_prices",
+        "nb_produits": 11
+      },
+      "masse_utile": {
+        "grammes": 1100,
+        "source": "masse volumique : ordre de grandeur, confiance faible"
+      }
+    },
+    "saumon": {
+      "prix": {
+        "valeur": 23.68,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-02",
+        "date_mediane": "2026-02-15",
+        "reference": null,
+        "nb_prix": 26,
+        "perimetre": "leclerc",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 250,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 11
+      },
+      "masse_utile": null
+    },
+    "sel": {
+      "prix": {
+        "valeur": 5.4,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-10",
+        "date_mediane": "2026-02-07",
+        "reference": null,
+        "nb_prix": 27,
+        "perimetre": "leclerc",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": 250,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 16
+      },
+      "masse_utile": null
+    },
+    "semoule": {
+      "prix": {
+        "valeur": 1.94,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-10",
+        "date_mediane": "2026-04-29",
+        "reference": null,
+        "nb_prix": 24,
+        "perimetre": "leclerc",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 500,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 26
+      },
+      "masse_utile": null
+    },
+    "thon_naturel": {
+      "prix": {
+        "valeur": 13.66,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-10-21",
+        "date_mediane": "2026-02-21",
+        "reference": null,
+        "nb_prix": 97,
+        "perimetre": "leclerc",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": 160,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 19
+      },
+      "masse_utile": {
+        "grammes": 700,
+        "source": "égoutté / net : étiquette type \"160 g (112 g net égoutté)\""
+      }
+    },
+    "tofu": {
+      "prix": {
+        "valeur": 10.36,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-28",
+        "date_mediane": "2026-08-31",
+        "reference": null,
+        "nb_prix": 70,
+        "perimetre": "france",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 200,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 10
+      },
+      "masse_utile": null
+    },
+    "tomate": {
+      "prix": {
+        "valeur": 4.99,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-23",
+        "date_mediane": "2026-07-04",
+        "reference": null,
+        "nb_prix": 75,
+        "perimetre": "france",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": null,
+        "unite": "au_poids",
+        "source": "open_prices",
+        "nb_produits": null
+      },
+      "masse_utile": null
+    },
+    "tomates_concassees": {
+      "prix": {
+        "valeur": 3.38,
+        "unite": "kg",
+        "source": "open_prices",
+        "date_recente": "2026-11-17",
+        "date_mediane": "2026-05-09",
+        "reference": null,
+        "nb_prix": 47,
+        "perimetre": "france",
+        "a_controler": false
+      },
+      "unite_vente": {
+        "quantite": 400,
+        "unite": "g",
+        "source": "open_prices",
+        "nb_produits": 8
+      },
+      "masse_utile": null
+    }
+  }
+}

@@ -22,8 +22,8 @@
           "en:poultries"
         ],
         "motif_nom": "\\b(filet|blanc|escalope|aiguillette)s?\\b.*poulet|poulet.*\\b(filet|blanc)s?\\b",
-        "exclusions": "roti|cuit|pane|nugget|cordon|fume|tranche|knack|saucisse|marine|curry|kebab|taboule|yakitori|tandoori|jambon|plat|cuisine|salade|sandwich|wrap|sauce|soupe|veloute|gratin|tarte|quiche|surgel",
-        "produits_relies": 29,
+        "exclusions": "roti|cuit|pane|nugget|cordon|fume|tranche|knack|saucisse|marine|curry|kebab|taboule|yakitori|tandoori|jambon|entier|provencal|plat|cuisine|salade|sandwich|wrap|sauce|soupe|veloute|gratin|tarte|quiche|surgel",
+        "produits_relies": 17,
         "exemples": [
           "Filets de poulet",
           "Blanc de Poulet",
@@ -31,34 +31,106 @@
         ]
       },
       "prix": {
-        "total": 41,
+        "total": 29,
         "vrac": 0,
-        "produits": 41,
-        "leclerc": 23,
-        "lidl": 3,
+        "produits": 29,
+        "leclerc": 15,
+        "lidl": 2,
         "en_promotion": 1,
         "produits_bio": 0,
-        "sans_prix_unitaire": 4
+        "sans_prix_unitaire": 0
       },
       "prix_unitaire": {
         "kg": {
-          "n": 37,
-          "mediane": 12.5,
-          "p10": 5.87,
+          "n": 29,
+          "mediane": 13.71,
+          "p10": 9.85,
           "p90": 20.24,
-          "p90_sur_p10": 3.45
+          "p90_sur_p10": 2.05
         }
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 21,
+          "n": 15,
           "mediane": 12.3,
-          "p10": 5.87,
-          "p90": 20.24,
-          "p90_sur_p10": 3.45
+          "p10": 9.9,
+          "p90": 21.14,
+          "p90_sur_p10": 2.13
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Blanc de Poulet",
+          "format": "160 g",
+          "nb_prix": 5,
+          "mediane": 10.94,
+          "unite": "kg"
+        },
+        {
+          "produit": "Filets de poulet",
+          "format": "300 g",
+          "nb_prix": 5,
+          "mediane": 12.3,
+          "unite": "kg"
+        },
+        {
+          "produit": "Aiguillettes de poulet - 25% de Sel*",
+          "format": "150 g",
+          "nb_prix": 2,
+          "mediane": 21.93,
+          "unite": "kg"
+        },
+        {
+          "produit": "L'Aiguillette de Poulet",
+          "format": "210 g",
+          "nb_prix": 2,
+          "mediane": 20.24,
+          "unite": "kg"
+        },
+        {
+          "produit": "Émincés d'aiguillettes de poulet",
+          "format": "150 g",
+          "nb_prix": 2,
+          "mediane": 16.93,
+          "unite": "kg"
+        },
+        {
+          "produit": "Filet de Poulet Blanc",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 9.59,
+          "unite": "kg"
+        },
+        {
+          "produit": "Filet de poulet jaune sans peau",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 9.49,
+          "unite": "kg"
+        },
+        {
+          "produit": "Filets de poulet blanc",
+          "format": "500 g",
+          "nb_prix": 1,
+          "mediane": 19.98,
+          "unite": "kg"
+        },
+        {
+          "produit": "Filets de poulet blanc",
+          "format": "720 g",
+          "nb_prix": 1,
+          "mediane": 17.36,
+          "unite": "kg"
+        },
+        {
+          "produit": "Brochette de filet de poulet au cumin et paprika, 3 pièces, 450g",
+          "format": "450 g",
+          "nb_prix": 1,
+          "mediane": 20.27,
+          "unite": "kg"
+        }
+      ]
     },
     "escalope_dinde": {
       "nom": "Escalope de dinde",
@@ -106,7 +178,51 @@
           "p90_sur_p10": 1.75
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Escalope de dinde",
+          "format": "250 g",
+          "nb_prix": 1,
+          "mediane": 25.08,
+          "unite": "kg"
+        },
+        {
+          "produit": "Cubes de filet de dinde",
+          "format": "600 g",
+          "nb_prix": 1,
+          "mediane": 12.58,
+          "unite": "kg"
+        },
+        {
+          "produit": "Escalope de dinde",
+          "format": "720 g",
+          "nb_prix": 1,
+          "mediane": 16.79,
+          "unite": "kg"
+        },
+        {
+          "produit": "escalopes de dinde extra-tendres x2 pf s/at",
+          "format": "250 g",
+          "nb_prix": 1,
+          "mediane": 17.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "2 Escalopes de Dinde à la Normande",
+          "format": "200 g",
+          "nb_prix": 1,
+          "mediane": 9.25,
+          "unite": "kg"
+        },
+        {
+          "produit": "Escalopes de dinde extra fines x2",
+          "format": "240 g",
+          "nb_prix": 1,
+          "mediane": 14.54,
+          "unite": "kg"
+        }
+      ]
     },
     "oeuf": {
       "nom": "Oeuf",
@@ -153,7 +269,79 @@
           "p90_sur_p10": 2.5
         }
       },
-      "note": "prix par boîte ramené à la pièce (nombre lu dans le nom)"
+      "note": "prix par boîte ramené à la pièce (nombre lu dans le nom)",
+      "produits_principaux": [
+        {
+          "produit": "6 Gros Œufs",
+          "format": "6 piece",
+          "nb_prix": 14,
+          "mediane": 0.32,
+          "unite": "piece"
+        },
+        {
+          "produit": "Œufs bio x6",
+          "format": "6 piece",
+          "nb_prix": 14,
+          "mediane": 0.35,
+          "unite": "piece"
+        },
+        {
+          "produit": "10 Œufs frais de poules élevées au sol calibre gros",
+          "format": "10 piece",
+          "nb_prix": 11,
+          "mediane": 0.18,
+          "unite": "piece"
+        },
+        {
+          "produit": "10 oeufs frais",
+          "format": "10 piece",
+          "nb_prix": 11,
+          "mediane": 0.2,
+          "unite": "piece"
+        },
+        {
+          "produit": "6 Gros œufs datés du jour de ponte Extra-Frais (poules en cage)",
+          "format": "6 piece",
+          "nb_prix": 10,
+          "mediane": 0.27,
+          "unite": "piece"
+        },
+        {
+          "produit": "Gros oeufs plein air x6",
+          "format": "6 piece",
+          "nb_prix": 10,
+          "mediane": 0.36,
+          "unite": "piece"
+        },
+        {
+          "produit": "OEUF VILLAGE ENGAGE P.AIR X12",
+          "format": "12 piece",
+          "nb_prix": 8,
+          "mediane": 0.29,
+          "unite": "piece"
+        },
+        {
+          "produit": "10 Œuf frais",
+          "format": "10 piece",
+          "nb_prix": 8,
+          "mediane": 0.34,
+          "unite": "piece"
+        },
+        {
+          "produit": "6 oeufs fermiers bio de",
+          "format": "6 piece",
+          "nb_prix": 7,
+          "mediane": 0.67,
+          "unite": "piece"
+        },
+        {
+          "produit": "6 oeufs fermiers label rouge de",
+          "format": "6 piece",
+          "nb_prix": 7,
+          "mediane": 0.45,
+          "unite": "piece"
+        }
+      ]
     },
     "saumon": {
       "nom": "Pavé de saumon",
@@ -200,7 +388,79 @@
           "p90_sur_p10": 2.44
         }
       },
-      "note": "frais et surgelés confondus"
+      "note": "frais et surgelés confondus",
+      "produits_principaux": [
+        {
+          "produit": "Filets Saumon rose du Pacifique MSC",
+          "format": "440 g",
+          "nb_prix": 7,
+          "mediane": 26.98,
+          "unite": "kg"
+        },
+        {
+          "produit": "2 pavés de saumon atlantique",
+          "format": "250 g",
+          "nb_prix": 5,
+          "mediane": 19.96,
+          "unite": "kg"
+        },
+        {
+          "produit": "Filets de Saumon Rose du Pacifique",
+          "format": "400 g",
+          "nb_prix": 5,
+          "mediane": 28.9,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pavés de saumon rose du Pacifique sauvage",
+          "format": "400 g",
+          "nb_prix": 4,
+          "mediane": 17.48,
+          "unite": "kg"
+        },
+        {
+          "produit": "Filet de saumon, des Fjords, Salmo Salar, élevé en Norvège, barquette, 500g",
+          "format": "500 g",
+          "nb_prix": 2,
+          "mediane": 24.85,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pavés de SAUMON kéta du Pacifique",
+          "format": "250 g",
+          "nb_prix": 2,
+          "mediane": 19.12,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pavé de Saumon",
+          "format": "500 g",
+          "nb_prix": 2,
+          "mediane": 22.39,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pavés de saumon Atlantique",
+          "format": "200 g",
+          "nb_prix": 2,
+          "mediane": 43.6,
+          "unite": "kg"
+        },
+        {
+          "produit": "Filets de saumon",
+          "format": "500 g",
+          "nb_prix": 2,
+          "mediane": 24.68,
+          "unite": "kg"
+        },
+        {
+          "produit": "3 Filets de saumon sauvage",
+          "format": "375 g",
+          "nb_prix": 2,
+          "mediane": 26.64,
+          "unite": "kg"
+        }
+      ]
     },
     "cabillaud": {
       "nom": "Dos de cabillaud",
@@ -212,8 +472,8 @@
           "en:cod-fillets"
         ],
         "motif_nom": null,
-        "exclusions": "pane|croustibat|batonnet|brandade|acra|foie|fume|meuniere|plat|cuisine|sauce|gratin",
-        "produits_relies": 25,
+        "exclusions": "pane|croustibat|batonnet|brandade|acra|foie|fume|meuniere|plat|cuisine|sauce|gratin|morue",
+        "produits_relies": 20,
         "exemples": [
           "6 Filets de Cabillaud",
           "4 Filets de Cabillaud MSC",
@@ -221,10 +481,10 @@
         ]
       },
       "prix": {
-        "total": 44,
+        "total": 38,
         "vrac": 0,
-        "produits": 44,
-        "leclerc": 30,
+        "produits": 38,
+        "leclerc": 27,
         "lidl": 0,
         "en_promotion": 3,
         "produits_bio": 1,
@@ -232,23 +492,95 @@
       },
       "prix_unitaire": {
         "kg": {
-          "n": 40,
+          "n": 34,
           "mediane": 23.7,
-          "p10": 14.99,
-          "p90": 35.77,
-          "p90_sur_p10": 2.39
+          "p10": 14.98,
+          "p90": 29.88,
+          "p90_sur_p10": 1.99
         }
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 27,
-          "mediane": 23.2,
+          "n": 24,
+          "mediane": 23.06,
           "p10": 14.97,
-          "p90": 28.13,
-          "p90_sur_p10": 1.88
+          "p90": 26.57,
+          "p90_sur_p10": 1.77
         }
       },
-      "note": "frais et surgelés confondus"
+      "note": "frais et surgelés confondus",
+      "produits_principaux": [
+        {
+          "produit": "4 Filets de Cabillaud MSC",
+          "format": "400 g",
+          "nb_prix": 5,
+          "mediane": 25.48,
+          "unite": "kg"
+        },
+        {
+          "produit": "4 portions de filet de Cabillaud",
+          "format": "400 g",
+          "nb_prix": 4,
+          "mediane": 17.8,
+          "unite": "kg"
+        },
+        {
+          "produit": "6 Filets de Cabillaud",
+          "format": "600 g",
+          "nb_prix": 4,
+          "mediane": 25.82,
+          "unite": "kg"
+        },
+        {
+          "produit": "Filets de cabillaud",
+          "format": "800 g",
+          "nb_prix": 3,
+          "mediane": 14.97,
+          "unite": "kg"
+        },
+        {
+          "produit": "DOS DE CABILLAUD",
+          "format": "300 g",
+          "nb_prix": 2,
+          "mediane": 24.2,
+          "unite": "kg"
+        },
+        {
+          "produit": "Dos de Cabillaud MSC",
+          "format": "440 g",
+          "nb_prix": 2,
+          "mediane": 28.43,
+          "unite": "kg"
+        },
+        {
+          "produit": "Tranches de filet de cabillaud nature 4x100g",
+          "format": "400 g",
+          "nb_prix": 1,
+          "mediane": 18.68,
+          "unite": "kg"
+        },
+        {
+          "produit": "3 Cœurs de filet Cabillaud",
+          "format": "300 g",
+          "nb_prix": 1,
+          "mediane": 37.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "10 Tranches Cabillaud",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 16.79,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pomme de terre du Centre-Val de Loire Tomate de Nouvelle-Aquitaine Cabillaud sauvage",
+          "format": "400 g",
+          "nb_prix": 1,
+          "mediane": 8.0,
+          "unite": "kg"
+        }
+      ]
     },
     "crevettes": {
       "nom": "Crevettes crues décortiquées",
@@ -303,7 +635,79 @@
           "p90_sur_p10": 2.5
         }
       },
-      "note": "crues et cuites confondues : peu de produits précisent l'état"
+      "note": "crues et cuites confondues : peu de produits précisent l'état",
+      "produits_principaux": [
+        {
+          "produit": "Petite gambas à la bretonne",
+          "format": "310 g",
+          "nb_prix": 4,
+          "mediane": 15.68,
+          "unite": "kg"
+        },
+        {
+          "produit": "Gambas rose géantes",
+          "format": "800 g",
+          "nb_prix": 3,
+          "mediane": 31.12,
+          "unite": "kg"
+        },
+        {
+          "produit": "Crevettes du Pacifique",
+          "format": "700 g",
+          "nb_prix": 3,
+          "mediane": 30.43,
+          "unite": "kg"
+        },
+        {
+          "produit": "Crevettes nordiques",
+          "format": "90 g",
+          "nb_prix": 2,
+          "mediane": 73.83,
+          "unite": "kg"
+        },
+        {
+          "produit": "Queues de crevettes decortiquees crues 300g asc",
+          "format": "300 g",
+          "nb_prix": 2,
+          "mediane": 19.05,
+          "unite": "kg"
+        },
+        {
+          "produit": "Queues de crevettes cuites décortiquées 300g",
+          "format": "300 g",
+          "nb_prix": 2,
+          "mediane": 25.57,
+          "unite": "kg"
+        },
+        {
+          "produit": "Crevette cuite, penaeus vannameï, calibre 50/70, élevée en AmériqueduSud ou Centrale, barquette 200g",
+          "format": "200 g",
+          "nb_prix": 2,
+          "mediane": 15.38,
+          "unite": "kg"
+        },
+        {
+          "produit": "Crevettes d'Equateur",
+          "format": "250 g",
+          "nb_prix": 2,
+          "mediane": 42.92,
+          "unite": "kg"
+        },
+        {
+          "produit": "Crevettes d'équateur cuites",
+          "format": "300 g",
+          "nb_prix": 2,
+          "mediane": 29.97,
+          "unite": "kg"
+        },
+        {
+          "produit": "CREVETTES SAUVAGES",
+          "format": "145 g",
+          "nb_prix": 2,
+          "mediane": 27.62,
+          "unite": "kg"
+        }
+      ]
     },
     "thon_naturel": {
       "nom": "Thon au naturel (conserve)",
@@ -350,7 +754,79 @@
           "p90_sur_p10": 2.97
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Morceaux de Thon Listao",
+          "format": "130 g",
+          "nb_prix": 12,
+          "mediane": 7.62,
+          "unite": "kg"
+        },
+        {
+          "produit": "Thon entier listao",
+          "format": "140 g",
+          "nb_prix": 11,
+          "mediane": 9.43,
+          "unite": "kg"
+        },
+        {
+          "produit": "Morceaux de thon listao au naturel",
+          "format": "280 g",
+          "nb_prix": 11,
+          "mediane": 7.46,
+          "unite": "kg"
+        },
+        {
+          "produit": "Thon entier au nature",
+          "format": "140 g",
+          "nb_prix": 5,
+          "mediane": 16.14,
+          "unite": "kg"
+        },
+        {
+          "produit": "Thon entier au naturel",
+          "format": "112 g",
+          "nb_prix": 5,
+          "mediane": 24.2,
+          "unite": "kg"
+        },
+        {
+          "produit": "thon",
+          "format": "279 g",
+          "nb_prix": 5,
+          "mediane": 14.3,
+          "unite": "kg"
+        },
+        {
+          "produit": "Le thon blanc au naturel germon",
+          "format": "190 g",
+          "nb_prix": 4,
+          "mediane": 20.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "Filets de thon au naturel",
+          "format": "81 g",
+          "nb_prix": 4,
+          "mediane": 29.44,
+          "unite": "kg"
+        },
+        {
+          "produit": "Thon entier au naturel",
+          "format": "190 g",
+          "nb_prix": 4,
+          "mediane": 12.11,
+          "unite": "kg"
+        },
+        {
+          "produit": "Thon blanc au naturel Germon",
+          "format": "132 g",
+          "nb_prix": 3,
+          "mediane": 20.08,
+          "unite": "kg"
+        }
+      ]
     },
     "lentilles_corail": {
       "nom": "Lentilles corail sèches",
@@ -361,8 +837,8 @@
           "en:lentils"
         ],
         "motif_nom": "corail",
-        "exclusions": "pate|chips|soupe|cuisine|cuite|salade|dal|dahl|veloute|galette|farine",
-        "produits_relies": 22,
+        "exclusions": "pate|chips|soupe|cuisine|cuite|salade|dal|dahl|veloute|galette|farine|tomate|epice",
+        "produits_relies": 21,
         "exemples": [
           "Lentilles Corail Top Chrono",
           "Lentilles corail",
@@ -370,10 +846,10 @@
         ]
       },
       "prix": {
-        "total": 30,
+        "total": 29,
         "vrac": 0,
-        "produits": 30,
-        "leclerc": 6,
+        "produits": 29,
+        "leclerc": 5,
         "lidl": 1,
         "en_promotion": 0,
         "produits_bio": 11,
@@ -381,23 +857,95 @@
       },
       "prix_unitaire": {
         "kg": {
-          "n": 28,
+          "n": 27,
           "mediane": 5.18,
           "p10": 3.44,
-          "p90": 8.32,
-          "p90_sur_p10": 2.42
+          "p90": 7.96,
+          "p90_sur_p10": 2.31
         }
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 4,
+          "n": 3,
           "mediane": 3.44,
-          "p10": 3.15,
-          "p90": 6.83,
-          "p90_sur_p10": 2.17
+          "p10": 3.1,
+          "p90": 3.44,
+          "p90_sur_p10": 1.11
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Lentilles Corail Top Chrono",
+          "format": "500 g",
+          "nb_prix": 3,
+          "mediane": 4.4,
+          "unite": "kg"
+        },
+        {
+          "produit": "Lentilles corail bio 500g",
+          "format": "500 g",
+          "nb_prix": 2,
+          "mediane": 4.95,
+          "unite": "kg"
+        },
+        {
+          "produit": "Lentilles corail",
+          "format": "500 g",
+          "nb_prix": 2,
+          "mediane": 5.22,
+          "unite": "kg"
+        },
+        {
+          "produit": "Lentilles corail",
+          "format": "500 g",
+          "nb_prix": 2,
+          "mediane": 7.66,
+          "unite": "kg"
+        },
+        {
+          "produit": "Lentilles corail",
+          "format": "450 g",
+          "nb_prix": 2,
+          "mediane": 5.74,
+          "unite": "kg"
+        },
+        {
+          "produit": "Lentilles corail",
+          "format": "500 g",
+          "nb_prix": 2,
+          "mediane": 3.44,
+          "unite": "kg"
+        },
+        {
+          "produit": "Lentilles corail Bio",
+          "format": "450 g",
+          "nb_prix": 1,
+          "mediane": 8.87,
+          "unite": "kg"
+        },
+        {
+          "produit": "Lentilles corail",
+          "format": "450 g",
+          "nb_prix": 1,
+          "mediane": 7.29,
+          "unite": "kg"
+        },
+        {
+          "produit": "LENTILLE CORAIL 500g",
+          "format": "500 g",
+          "nb_prix": 1,
+          "mediane": 5.06,
+          "unite": "kg"
+        },
+        {
+          "produit": "Lentilles corail",
+          "format": "450 g",
+          "nb_prix": 1,
+          "mediane": 4.78,
+          "unite": "kg"
+        }
+      ]
     },
     "lentilles_vertes": {
       "nom": "Lentilles vertes sèches",
@@ -444,7 +992,79 @@
           "p90_sur_p10": 1.38
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Lentilles vertes",
+          "format": "500 g",
+          "nb_prix": 12,
+          "mediane": 3.32,
+          "unite": "kg"
+        },
+        {
+          "produit": "Lentilles vertes",
+          "format": "1000 g",
+          "nb_prix": 10,
+          "mediane": 3.44,
+          "unite": "kg"
+        },
+        {
+          "produit": "Lentilles vertes",
+          "format": "1000 g",
+          "nb_prix": 8,
+          "mediane": 2.76,
+          "unite": "kg"
+        },
+        {
+          "produit": "Lentilles vertes",
+          "format": "500 g",
+          "nb_prix": 7,
+          "mediane": 3.72,
+          "unite": "kg"
+        },
+        {
+          "produit": "Lentilles vertes",
+          "format": "500 g",
+          "nb_prix": 5,
+          "mediane": 3.98,
+          "unite": "kg"
+        },
+        {
+          "produit": "Lentilles Vertes Bio & équitable",
+          "format": "500 g",
+          "nb_prix": 4,
+          "mediane": 7.4,
+          "unite": "kg"
+        },
+        {
+          "produit": "Lentilles vertes ORIGINE FRANCE",
+          "format": "500 g",
+          "nb_prix": 3,
+          "mediane": 4.36,
+          "unite": "kg"
+        },
+        {
+          "produit": "Lentilles vertes faciles",
+          "format": "300 g",
+          "nb_prix": 3,
+          "mediane": 7.37,
+          "unite": "kg"
+        },
+        {
+          "produit": "SAINT ELOI lentilles vertes étui 500gr (F/NL)",
+          "format": "500 g",
+          "nb_prix": 2,
+          "mediane": 3.56,
+          "unite": "kg"
+        },
+        {
+          "produit": "Lentille verte 500g bio",
+          "format": "500 g",
+          "nb_prix": 2,
+          "mediane": 4.47,
+          "unite": "kg"
+        }
+      ]
     },
     "pois_chiches": {
       "nom": "Pois chiches (conserve, égouttés)",
@@ -491,7 +1111,79 @@
           "p90_sur_p10": 4.18
         }
       },
-      "note": "poids total du bocal ou de la boîte (souvent le poids net, pas l'égoutté)"
+      "note": "poids total du bocal ou de la boîte (souvent le poids net, pas l'égoutté)",
+      "produits_principaux": [
+        {
+          "produit": "Pois chiches Sultanines 265g",
+          "format": "265 g",
+          "nb_prix": 13,
+          "mediane": 4.08,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pois Chiches Très peu de jus 1/2",
+          "format": "265 g",
+          "nb_prix": 10,
+          "mediane": 6.09,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pois chiches sans sel ajouté Bio engagé d'aucy 340g",
+          "format": "340 g",
+          "nb_prix": 7,
+          "mediane": 9.94,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pois Chiches",
+          "format": "530 g",
+          "nb_prix": 7,
+          "mediane": 2.25,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pois chiches Sultanines 530g",
+          "format": "530 g",
+          "nb_prix": 6,
+          "mediane": 3.26,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pois chiches HVE Bien cultivés d'aucy 250g",
+          "format": "250 g",
+          "nb_prix": 5,
+          "mediane": 9.16,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pois chiches cuisson vapeur Cultivés en France d'aucy cart.2x130g",
+          "format": "260 g",
+          "nb_prix": 4,
+          "mediane": 7.54,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pois chiches très peu de jus 1/4x2",
+          "format": "260 g",
+          "nb_prix": 4,
+          "mediane": 7.46,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pois chiches",
+          "format": "390 g",
+          "nb_prix": 4,
+          "mediane": 4.23,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pois chiches",
+          "format": "240 g",
+          "nb_prix": 3,
+          "mediane": 10.46,
+          "unite": "kg"
+        }
+      ]
     },
     "haricots_rouges": {
       "nom": "Haricots rouges (conserve, égouttés)",
@@ -503,8 +1195,8 @@
           "en:cooked-red-kidney-beans"
         ],
         "motif_nom": null,
-        "exclusions": "chili|sauce|cuisine|salade",
-        "produits_relies": 35,
+        "exclusions": "chili|sauce|cuisine|salade|mexicain",
+        "produits_relies": 34,
         "exemples": [
           "Haricots rouges Très peu de jus 1/2",
           "Haricots Rouges Jus Nature 1/2",
@@ -512,10 +1204,10 @@
         ]
       },
       "prix": {
-        "total": 92,
+        "total": 89,
         "vrac": 0,
-        "produits": 92,
-        "leclerc": 39,
+        "produits": 89,
+        "leclerc": 36,
         "lidl": 1,
         "en_promotion": 2,
         "produits_bio": 13,
@@ -523,23 +1215,95 @@
       },
       "prix_unitaire": {
         "kg": {
-          "n": 84,
-          "mediane": 4.68,
+          "n": 81,
+          "mediane": 4.88,
           "p10": 2.11,
-          "p90": 8.31,
-          "p90_sur_p10": 3.93
+          "p90": 8.36,
+          "p90_sur_p10": 3.96
         }
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 32,
+          "n": 29,
           "mediane": 4.2,
-          "p10": 1.44,
-          "p90": 5.36,
-          "p90_sur_p10": 3.72
+          "p10": 1.38,
+          "p90": 5.93,
+          "p90_sur_p10": 4.31
         }
       },
-      "note": "poids total du bocal ou de la boîte (souvent le poids net, pas l'égoutté)"
+      "note": "poids total du bocal ou de la boîte (souvent le poids net, pas l'égoutté)",
+      "produits_principaux": [
+        {
+          "produit": "Haricots rouges Très peu de jus 1/2",
+          "format": "250 g",
+          "nb_prix": 14,
+          "mediane": 6.44,
+          "unite": "kg"
+        },
+        {
+          "produit": "Haricots rouges d'aucy 250g",
+          "format": "250 g",
+          "nb_prix": 6,
+          "mediane": 5.5,
+          "unite": "kg"
+        },
+        {
+          "produit": "Haricots Rouges Jus Nature 1/2",
+          "format": "250 g",
+          "nb_prix": 6,
+          "mediane": 5.36,
+          "unite": "kg"
+        },
+        {
+          "produit": "Boite de haricots rouges 400g",
+          "format": "400 g",
+          "nb_prix": 5,
+          "mediane": 1.38,
+          "unite": "kg"
+        },
+        {
+          "produit": "Haricots Rouges",
+          "format": "250 g",
+          "nb_prix": 4,
+          "mediane": 8.28,
+          "unite": "kg"
+        },
+        {
+          "produit": "Haricots rouges 1/2",
+          "format": "250 g",
+          "nb_prix": 4,
+          "mediane": 3.36,
+          "unite": "kg"
+        },
+        {
+          "produit": "Haricots rouges d'aucy 500g",
+          "format": "500 g",
+          "nb_prix": 3,
+          "mediane": 4.52,
+          "unite": "kg"
+        },
+        {
+          "produit": "Haricots rouges",
+          "format": "400 g",
+          "nb_prix": 3,
+          "mediane": 2.73,
+          "unite": "kg"
+        },
+        {
+          "produit": "Haricots rouges",
+          "format": "400 g",
+          "nb_prix": 3,
+          "mediane": 2.62,
+          "unite": "kg"
+        },
+        {
+          "produit": "Haricots rouges",
+          "format": "800 g",
+          "nb_prix": 3,
+          "mediane": 2.11,
+          "unite": "kg"
+        }
+      ]
     },
     "tofu": {
       "nom": "Tofu nature",
@@ -551,8 +1315,8 @@
           "xx:tofu"
         ],
         "motif_nom": "tofu",
-        "exclusions": "fume|soyeux|marine|galette|saucisse|ravioli|soupe|pane|nugget|epice|basilic|olive|curry|tomate|herbe",
-        "produits_relies": 40,
+        "exclusions": "fume|soyeux|marine|galette|saucisse|ravioli|soupe|pane|nugget|epice|basilic|olive|curry|tomate|herbe|sriracha|chil+i",
+        "produits_relies": 39,
         "exemples": [
           "Tofu nature à cuisiner",
           "Tofu nature",
@@ -560,10 +1324,10 @@
         ]
       },
       "prix": {
-        "total": 75,
+        "total": 73,
         "vrac": 0,
-        "produits": 75,
-        "leclerc": 6,
+        "produits": 73,
+        "leclerc": 5,
         "lidl": 0,
         "en_promotion": 1,
         "produits_bio": 55,
@@ -571,23 +1335,95 @@
       },
       "prix_unitaire": {
         "kg": {
-          "n": 73,
-          "mediane": 10.56,
-          "p10": 5.04,
-          "p90": 19.45,
-          "p90_sur_p10": 3.86
+          "n": 71,
+          "mediane": 10.36,
+          "p10": 5.0,
+          "p90": 19.5,
+          "p90_sur_p10": 3.9
         }
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 6,
+          "n": 5,
           "mediane": 10.32,
-          "p10": 8.84,
-          "p90": 10.95,
+          "p10": 8.66,
+          "p90": 10.75,
           "p90_sur_p10": 1.24
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Tofu nature à cuisiner",
+          "format": "250 g",
+          "nb_prix": 14,
+          "mediane": 10.46,
+          "unite": "kg"
+        },
+        {
+          "produit": "Tofu nature",
+          "format": "400 g",
+          "nb_prix": 8,
+          "mediane": 8.07,
+          "unite": "kg"
+        },
+        {
+          "produit": "Tofu Nature",
+          "format": "500 g",
+          "nb_prix": 4,
+          "mediane": 7.98,
+          "unite": "kg"
+        },
+        {
+          "produit": "Tofu Super Ef 500G",
+          "format": "500 g",
+          "nb_prix": 3,
+          "mediane": 5.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "Brouillade de Tofu",
+          "format": "200 g",
+          "nb_prix": 2,
+          "mediane": 19.73,
+          "unite": "kg"
+        },
+        {
+          "produit": "Tofu",
+          "format": "800 g",
+          "nb_prix": 2,
+          "mediane": 2.94,
+          "unite": "kg"
+        },
+        {
+          "produit": "Tofu bio nature",
+          "format": "200 g",
+          "nb_prix": 2,
+          "mediane": 13.3,
+          "unite": "kg"
+        },
+        {
+          "produit": "Tofu grillé sésame gingembre",
+          "format": "140 g",
+          "nb_prix": 2,
+          "mediane": 23.57,
+          "unite": "kg"
+        },
+        {
+          "produit": "Tofu traditionnel",
+          "format": "500 g",
+          "nb_prix": 2,
+          "mediane": 4.95,
+          "unite": "kg"
+        },
+        {
+          "produit": "Very veggie tofu nature",
+          "format": "250 g",
+          "nb_prix": 2,
+          "mediane": 10.62,
+          "unite": "kg"
+        }
+      ]
     },
     "fromage_blanc": {
       "nom": "Fromage blanc nature",
@@ -599,8 +1435,8 @@
           "fr:fromages-blancs"
         ],
         "motif_nom": null,
-        "exclusions": "fruit|aromatise|vanille|brebis|\\bail\\b|herbe|ciboulette|concombre|fraise|framboise|citron|sucre|miel|saveur|stracciatella",
-        "produits_relies": 95,
+        "exclusions": "fruit|aromatise|vanille|brebis|\\bail\\b|herbe|ciboulette|concombre|fraise|framboise|citron|sucre|miel|saveur|stracciatella|chevre|gervita|light and free|proteine",
+        "produits_relies": 86,
         "exemples": [
           "Fromage blanc Nature 0%",
           "Fromage blanc au lait demi-écrémé",
@@ -608,34 +1444,106 @@
         ]
       },
       "prix": {
-        "total": 176,
+        "total": 152,
         "vrac": 0,
-        "produits": 176,
-        "leclerc": 71,
+        "produits": 152,
+        "leclerc": 61,
         "lidl": 1,
         "en_promotion": 12,
-        "produits_bio": 17,
-        "sans_prix_unitaire": 4
+        "produits_bio": 15,
+        "sans_prix_unitaire": 3
       },
       "prix_unitaire": {
         "kg": {
-          "n": 172,
-          "mediane": 3.18,
+          "n": 149,
+          "mediane": 2.8,
           "p10": 1.79,
-          "p90": 6.57,
-          "p90_sur_p10": 3.67
+          "p90": 5.73,
+          "p90_sur_p10": 3.2
         }
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 70,
-          "mediane": 3.5,
+          "n": 61,
+          "mediane": 3.12,
           "p10": 1.79,
-          "p90": 5.78,
-          "p90_sur_p10": 3.23
+          "p90": 5.38,
+          "p90_sur_p10": 3.0
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Fromage blanc Nature 0%",
+          "format": "1000 g",
+          "nb_prix": 7,
+          "mediane": 2.15,
+          "unite": "kg"
+        },
+        {
+          "produit": "Fromage blanc au lait demi-écrémé",
+          "format": "1000 g",
+          "nb_prix": 7,
+          "mediane": 1.79,
+          "unite": "kg"
+        },
+        {
+          "produit": "Fromage blanc 0%",
+          "format": "1000 g",
+          "nb_prix": 4,
+          "mediane": 1.79,
+          "unite": "kg"
+        },
+        {
+          "produit": "Fromage Blanc Nature 0%",
+          "format": "1000 g",
+          "nb_prix": 4,
+          "mediane": 2.09,
+          "unite": "kg"
+        },
+        {
+          "produit": "Fromage Blanc Nature 3%",
+          "format": "1000 g",
+          "nb_prix": 4,
+          "mediane": 2.25,
+          "unite": "kg"
+        },
+        {
+          "produit": "Faisselle",
+          "format": "400 g",
+          "nb_prix": 3,
+          "mediane": 5.78,
+          "unite": "kg"
+        },
+        {
+          "produit": "La Faisselle et sa crème de marron",
+          "format": "240 g",
+          "nb_prix": 3,
+          "mediane": 9.46,
+          "unite": "kg"
+        },
+        {
+          "produit": "Fromage Blanc nature",
+          "format": "500 g",
+          "nb_prix": 3,
+          "mediane": 3.3,
+          "unite": "kg"
+        },
+        {
+          "produit": "Fromage frais Nature Malo 20% *Matières grasses sur extrait sec soit 3% de matières grasses sur produit fini",
+          "format": "400 g",
+          "nb_prix": 3,
+          "mediane": 3.98,
+          "unite": "kg"
+        },
+        {
+          "produit": "Fromage frais à la noix de coco Malo",
+          "format": "400 g",
+          "nb_prix": 3,
+          "mediane": 5.38,
+          "unite": "kg"
+        }
+      ]
     },
     "feta": {
       "nom": "Feta",
@@ -684,7 +1592,79 @@
           "p90_sur_p10": 1.41
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Feta",
+          "format": "150 g",
+          "nb_prix": 11,
+          "mediane": 12.27,
+          "unite": "kg"
+        },
+        {
+          "produit": "FETA AOP GRECQUE",
+          "format": "150 g",
+          "nb_prix": 3,
+          "mediane": 19.6,
+          "unite": "kg"
+        },
+        {
+          "produit": "Feta grecque",
+          "format": "150 g",
+          "nb_prix": 2,
+          "mediane": 15.07,
+          "unite": "kg"
+        },
+        {
+          "produit": "Feta affinée en fût",
+          "format": "200 g",
+          "nb_prix": 2,
+          "mediane": 21.45,
+          "unite": "kg"
+        },
+        {
+          "produit": "Féta grecque AOP au lait de brebis pasteurisé 24,2%mg, 200g",
+          "format": "200 g",
+          "nb_prix": 2,
+          "mediane": 13.25,
+          "unite": "kg"
+        },
+        {
+          "produit": "Feta",
+          "format": "280 g",
+          "nb_prix": 2,
+          "mediane": 12.52,
+          "unite": "kg"
+        },
+        {
+          "produit": "Feta biologique",
+          "format": "150 g",
+          "nb_prix": 2,
+          "mediane": 21.93,
+          "unite": "kg"
+        },
+        {
+          "produit": "Authentic greek feta",
+          "format": "100 g",
+          "nb_prix": 2,
+          "mediane": 19.9,
+          "unite": "kg"
+        },
+        {
+          "produit": "Feta AOP au lait de chèvre et de brebis sans lactose",
+          "format": "150 g",
+          "nb_prix": 2,
+          "mediane": 26.8,
+          "unite": "kg"
+        },
+        {
+          "produit": "Feta grecque aop 200g",
+          "format": "180 g",
+          "nb_prix": 1,
+          "mediane": 13.61,
+          "unite": "kg"
+        }
+      ]
     },
     "parmesan": {
       "nom": "Parmesan",
@@ -731,7 +1711,79 @@
           "p90_sur_p10": 1.37
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Parmigiano Reggiano râpé AOP",
+          "format": "60 g",
+          "nb_prix": 7,
+          "mediane": 31.67,
+          "unite": "kg"
+        },
+        {
+          "produit": "8010883003953",
+          "format": "100 g",
+          "nb_prix": 4,
+          "mediane": 34.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "Parmigiano reggiano",
+          "format": "200 g",
+          "nb_prix": 3,
+          "mediane": 33.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "Parmigiano Reggiano",
+          "format": "60 g",
+          "nb_prix": 3,
+          "mediane": 25.83,
+          "unite": "kg"
+        },
+        {
+          "produit": "Parmesan copeaux",
+          "format": "80 g",
+          "nb_prix": 3,
+          "mediane": 17.25,
+          "unite": "kg"
+        },
+        {
+          "produit": "Queso rallado parmesano",
+          "format": "100 g",
+          "nb_prix": 2,
+          "mediane": 20.4,
+          "unite": "kg"
+        },
+        {
+          "produit": "Parmigiano reggiano",
+          "format": "200 g",
+          "nb_prix": 2,
+          "mediane": 18.45,
+          "unite": "kg"
+        },
+        {
+          "produit": "Parmesan",
+          "format": "50 g",
+          "nb_prix": 2,
+          "mediane": 34.8,
+          "unite": "kg"
+        },
+        {
+          "produit": "Parmigiano reggiano",
+          "format": "60 g",
+          "nb_prix": 2,
+          "mediane": 32.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "Parmigiano reggiano aop rape 12 mois lc 60g",
+          "format": "60 g",
+          "nb_prix": 1,
+          "mediane": 21.83,
+          "unite": "kg"
+        }
+      ]
     },
     "pates_completes": {
       "nom": "Pâtes complètes sèches",
@@ -744,8 +1796,8 @@
           "en:whole-or-semi-whole-durum-wheat-pasta"
         ],
         "motif_nom": null,
-        "exclusions": "semi|fraiche|farcie|ravioli",
-        "produits_relies": 37,
+        "exclusions": "semi|fraiche|farcie|ravioli|quinoa|tomate",
+        "produits_relies": 35,
         "exemples": [
           "Penne Rigate au blé complet",
           "Coquillettes",
@@ -753,34 +1805,106 @@
         ]
       },
       "prix": {
-        "total": 112,
+        "total": 106,
         "vrac": 0,
-        "produits": 112,
-        "leclerc": 54,
+        "produits": 106,
+        "leclerc": 53,
         "lidl": 0,
         "en_promotion": 2,
-        "produits_bio": 34,
+        "produits_bio": 28,
         "sans_prix_unitaire": 1
       },
       "prix_unitaire": {
         "kg": {
-          "n": 111,
-          "mediane": 2.38,
+          "n": 105,
+          "mediane": 2.3,
           "p10": 1.98,
-          "p90": 4.32,
-          "p90_sur_p10": 2.18
+          "p90": 3.87,
+          "p90_sur_p10": 1.95
         }
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 54,
+          "n": 53,
           "mediane": 2.0,
           "p10": 1.92,
-          "p90": 2.6,
-          "p90_sur_p10": 1.35
+          "p90": 2.53,
+          "p90_sur_p10": 1.32
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Penne Rigate au blé complet",
+          "format": "500 g",
+          "nb_prix": 16,
+          "mediane": 1.98,
+          "unite": "kg"
+        },
+        {
+          "produit": "Coquillettes",
+          "format": "500 g",
+          "nb_prix": 12,
+          "mediane": 2.16,
+          "unite": "kg"
+        },
+        {
+          "produit": "Torsades au blé complet",
+          "format": "500 g",
+          "nb_prix": 9,
+          "mediane": 2.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "Spaghetti au blé complet",
+          "format": "500 g",
+          "nb_prix": 8,
+          "mediane": 1.9,
+          "unite": "kg"
+        },
+        {
+          "produit": "Whole Wheat Penne Rigate",
+          "format": "500 g",
+          "nb_prix": 6,
+          "mediane": 2.98,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pâtes spaghetti au blé complet integral 500g",
+          "format": "500 g",
+          "nb_prix": 5,
+          "mediane": 2.74,
+          "unite": "kg"
+        },
+        {
+          "produit": "Torsades complètes",
+          "format": "500 g",
+          "nb_prix": 4,
+          "mediane": 2.52,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pâtes Pennes complètes boîte en carton de 500g",
+          "format": "500 g",
+          "nb_prix": 3,
+          "mediane": 3.06,
+          "unite": "kg"
+        },
+        {
+          "produit": "Coquillettes complètes bio",
+          "format": "500 g",
+          "nb_prix": 3,
+          "mediane": 3.9,
+          "unite": "kg"
+        },
+        {
+          "produit": "PENNE RIGATE Blé complet",
+          "format": "500 g",
+          "nb_prix": 3,
+          "mediane": 3.46,
+          "unite": "kg"
+        }
+      ]
     },
     "riz_basmati": {
       "nom": "Riz basmati sec",
@@ -791,43 +1915,115 @@
           "en:basmati-rices"
         ],
         "motif_nom": null,
-        "exclusions": "express|micro|pret|cuisine|poelee|cuit|salade",
-        "produits_relies": 66,
+        "exclusions": "express|micro|pret|cuisine|poelee|cuit|salade|doypack|citron",
+        "produits_relies": 56,
         "exemples": [
           "Riz Basmati",
-          "Riz Basmati",
-          "Riz basmati du Penjab"
+          "Riz basmati du Penjab",
+          "Basmati du Penjab"
         ]
       },
       "prix": {
-        "total": 136,
+        "total": 104,
         "vrac": 0,
-        "produits": 136,
-        "leclerc": 28,
-        "lidl": 1,
+        "produits": 104,
+        "leclerc": 16,
+        "lidl": 0,
         "en_promotion": 8,
-        "produits_bio": 42,
-        "sans_prix_unitaire": 3
+        "produits_bio": 41,
+        "sans_prix_unitaire": 0
       },
       "prix_unitaire": {
         "kg": {
-          "n": 133,
-          "mediane": 5.23,
-          "p10": 2.98,
-          "p90": 8.49,
-          "p90_sur_p10": 2.85
+          "n": 104,
+          "mediane": 4.34,
+          "p10": 2.9,
+          "p90": 7.84,
+          "p90_sur_p10": 2.7
         }
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 27,
-          "mediane": 4.54,
+          "n": 16,
+          "mediane": 2.55,
           "p10": 1.94,
-          "p90": 7.91,
-          "p90_sur_p10": 4.08
+          "p90": 4.77,
+          "p90_sur_p10": 2.47
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Riz Basmati",
+          "format": "1000 g",
+          "nb_prix": 7,
+          "mediane": 1.94,
+          "unite": "kg"
+        },
+        {
+          "produit": "Riz basmati du Penjab",
+          "format": "500 g",
+          "nb_prix": 6,
+          "mediane": 5.39,
+          "unite": "kg"
+        },
+        {
+          "produit": "Riz basmati 500g",
+          "format": "500 g",
+          "nb_prix": 5,
+          "mediane": 3.56,
+          "unite": "kg"
+        },
+        {
+          "produit": "Riz Basmati",
+          "format": "500 g",
+          "nb_prix": 4,
+          "mediane": 3.65,
+          "unite": "kg"
+        },
+        {
+          "produit": "Riz basmati",
+          "format": "500 g",
+          "nb_prix": 3,
+          "mediane": 3.28,
+          "unite": "kg"
+        },
+        {
+          "produit": "Basmati du Penjab",
+          "format": "1000 g",
+          "nb_prix": 3,
+          "mediane": 4.05,
+          "unite": "kg"
+        },
+        {
+          "produit": "Riz Basmati Demi-Complet",
+          "format": "500 g",
+          "nb_prix": 3,
+          "mediane": 8.58,
+          "unite": "kg"
+        },
+        {
+          "produit": "Riz basmati",
+          "format": "450 g",
+          "nb_prix": 3,
+          "mediane": 6.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "SAINT ELOI riz basmati 4X125gr (F/NL)",
+          "format": "500 g",
+          "nb_prix": 2,
+          "mediane": 4.44,
+          "unite": "kg"
+        },
+        {
+          "produit": "Riz long basmati paquet aluminisé de 500g",
+          "format": "500 g",
+          "nb_prix": 2,
+          "mediane": 3.38,
+          "unite": "kg"
+        }
+      ]
     },
     "quinoa": {
       "nom": "Quinoa sec",
@@ -838,8 +2034,8 @@
           "en:quinoa"
         ],
         "motif_nom": null,
-        "exclusions": "salade|cuisine|pret|express|souffle|chocolat|snack|cuit|galette|pate",
-        "produits_relies": 40,
+        "exclusions": "salade|cuisine|pret|express|souffle|chocolat|snack|cuit|galette|pate|melange|boulgour|duo|pois|lentille|cereale",
+        "produits_relies": 30,
         "exemples": [
           "Quinoa Gourmand",
           "Quinoa au naturel",
@@ -847,34 +2043,106 @@
         ]
       },
       "prix": {
-        "total": 80,
+        "total": 63,
         "vrac": 0,
-        "produits": 80,
-        "leclerc": 21,
-        "lidl": 1,
+        "produits": 63,
+        "leclerc": 17,
+        "lidl": 0,
         "en_promotion": 3,
-        "produits_bio": 40,
-        "sans_prix_unitaire": 9
+        "produits_bio": 33,
+        "sans_prix_unitaire": 7
       },
       "prix_unitaire": {
         "kg": {
-          "n": 71,
-          "mediane": 8.87,
-          "p10": 5.7,
-          "p90": 15.0,
-          "p90_sur_p10": 2.63
+          "n": 56,
+          "mediane": 9.45,
+          "p10": 6.31,
+          "p90": 15.92,
+          "p90_sur_p10": 2.52
         }
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 15,
-          "mediane": 6.1,
-          "p10": 5.12,
-          "p90": 15.09,
-          "p90_sur_p10": 2.94
+          "n": 12,
+          "mediane": 6.31,
+          "p10": 5.73,
+          "p90": 17.5,
+          "p90_sur_p10": 3.06
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Quinoa Gourmand",
+          "format": "400 g",
+          "nb_prix": 12,
+          "mediane": 7.7,
+          "unite": "kg"
+        },
+        {
+          "produit": "Quinoa au naturel",
+          "format": "220 g",
+          "nb_prix": 8,
+          "mediane": 10.11,
+          "unite": "kg"
+        },
+        {
+          "produit": "Quinoa",
+          "format": "400 g",
+          "nb_prix": 3,
+          "mediane": 10.43,
+          "unite": "kg"
+        },
+        {
+          "produit": "Quinoa",
+          "format": "500 g",
+          "nb_prix": 3,
+          "mediane": 5.72,
+          "unite": "kg"
+        },
+        {
+          "produit": "Quinoa Facile",
+          "format": "300 g",
+          "nb_prix": 3,
+          "mediane": 10.83,
+          "unite": "kg"
+        },
+        {
+          "produit": "QUINOA BLOND BIO 500g",
+          "format": "500 g",
+          "nb_prix": 2,
+          "mediane": 6.97,
+          "unite": "kg"
+        },
+        {
+          "produit": "Quinoa d'Anjou",
+          "format": "450 g",
+          "nb_prix": 2,
+          "mediane": 8.78,
+          "unite": "kg"
+        },
+        {
+          "produit": "Quinoa et boulghour",
+          "format": "400 g",
+          "nb_prix": 2,
+          "mediane": 6.31,
+          "unite": "kg"
+        },
+        {
+          "produit": "Quinoa selection",
+          "format": "200 g",
+          "nb_prix": 2,
+          "mediane": 18.3,
+          "unite": "kg"
+        },
+        {
+          "produit": "Quinoa graines gourmandes",
+          "format": "220 g",
+          "nb_prix": 2,
+          "mediane": 16.45,
+          "unite": "kg"
+        }
+      ]
     },
     "semoule": {
       "nom": "Couscous (semoule de blé dur précuite)",
@@ -885,8 +2153,8 @@
           "en:durum-wheat-semolinas-for-couscous"
         ],
         "motif_nom": null,
-        "exclusions": "cuisine|pret|epice|taboule|legume|poulet|salade|parfum|marocaine",
-        "produits_relies": 60,
+        "exclusions": "cuisine|pret|epice|taboule|legume|poulet|salade|parfum|marocaine|volaille|merguez|perle|ebly",
+        "produits_relies": 58,
         "exemples": [
           "Couscous grain moyen",
           "Couscous Grain Moyen",
@@ -894,10 +2162,10 @@
         ]
       },
       "prix": {
-        "total": 105,
+        "total": 100,
         "vrac": 0,
-        "produits": 105,
-        "leclerc": 29,
+        "produits": 100,
+        "leclerc": 25,
         "lidl": 1,
         "en_promotion": 2,
         "produits_bio": 16,
@@ -905,23 +2173,95 @@
       },
       "prix_unitaire": {
         "kg": {
-          "n": 100,
-          "mediane": 3.15,
-          "p10": 1.14,
-          "p90": 4.99,
-          "p90_sur_p10": 4.38
+          "n": 95,
+          "mediane": 3.08,
+          "p10": 1.1,
+          "p90": 4.7,
+          "p90_sur_p10": 4.29
         }
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 28,
-          "mediane": 2.43,
+          "n": 24,
+          "mediane": 1.94,
           "p10": 1.05,
-          "p90": 3.77,
-          "p90_sur_p10": 3.59
+          "p90": 3.5,
+          "p90_sur_p10": 3.33
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Couscous grain moyen",
+          "format": "1000 g",
+          "nb_prix": 9,
+          "mediane": 1.05,
+          "unite": "kg"
+        },
+        {
+          "produit": "Couscous Grain Moyen",
+          "format": "500 g",
+          "nb_prix": 7,
+          "mediane": 3.3,
+          "unite": "kg"
+        },
+        {
+          "produit": "Couscous sachet cuisson",
+          "format": "500 g",
+          "nb_prix": 6,
+          "mediane": 4.05,
+          "unite": "kg"
+        },
+        {
+          "produit": "Couscous, fin",
+          "format": "1000 g",
+          "nb_prix": 5,
+          "mediane": 3.99,
+          "unite": "kg"
+        },
+        {
+          "produit": "Graine couscous grains moyens étui de 500g",
+          "format": "500 g",
+          "nb_prix": 4,
+          "mediane": 2.28,
+          "unite": "kg"
+        },
+        {
+          "produit": "Couscous Grain Fin",
+          "format": "500 g",
+          "nb_prix": 3,
+          "mediane": 3.9,
+          "unite": "kg"
+        },
+        {
+          "produit": "Couscous semi-complet",
+          "format": "500 g",
+          "nb_prix": 3,
+          "mediane": 4.56,
+          "unite": "kg"
+        },
+        {
+          "produit": "Couscous grain moyens semi-complet",
+          "format": "500 g",
+          "nb_prix": 3,
+          "mediane": 3.5,
+          "unite": "kg"
+        },
+        {
+          "produit": "Ferrero couscous moyen sc 5x100g",
+          "format": "500 g",
+          "nb_prix": 2,
+          "mediane": 4.12,
+          "unite": "kg"
+        },
+        {
+          "produit": "Couscous moyen",
+          "format": "1000 g",
+          "nb_prix": 2,
+          "mediane": 2.5,
+          "unite": "kg"
+        }
+      ]
     },
     "pomme_de_terre": {
       "nom": "Pomme de terre",
@@ -934,31 +2274,31 @@
           "en:potatoes"
         ],
         "motif_nom": null,
-        "exclusions": "frite|chips|puree|gratin|dauphine|rissol|noisette|potatoes|sautee|vapeur|express|pops|crousti|cuite|salade|four|plat|cuisine|salade|sandwich|wrap|sauce|soupe|veloute|gratin|tarte|quiche|surgel",
-        "produits_relies": 46,
+        "exclusions": "frite|chips|puree|gratin|dauphine|rissol|noisette|potatoes|sautee|vapeur|express|pops|crousti|cuite|salade|four|grenaille|sarlad|salard|echirlete|ancien|piment|crisper|prefrit|lamelle|4/4|ecrase|rotissoire|plat|cuisine|salade|sandwich|wrap|sauce|soupe|veloute|gratin|tarte|quiche|surgel",
+        "produits_relies": 10,
         "exemples": [
-          "Pommes de terre grenaille",
-          "Pommes de terre grenaille",
-          "Pommes de terre coupees a l'ancienn"
+          "Princesse Amandine",
+          "Pomme de terre",
+          "Pommes de terres"
         ]
       },
       "prix": {
-        "total": 179,
+        "total": 91,
         "vrac": 78,
-        "produits": 101,
-        "leclerc": 60,
-        "lidl": 11,
-        "en_promotion": 12,
-        "produits_bio": 9,
-        "sans_prix_unitaire": 5
+        "produits": 13,
+        "leclerc": 7,
+        "lidl": 10,
+        "en_promotion": 8,
+        "produits_bio": 0,
+        "sans_prix_unitaire": 0
       },
       "prix_unitaire": {
         "kg": {
-          "n": 169,
-          "mediane": 3.2,
-          "p10": 1.29,
-          "p90": 7.28,
-          "p90_sur_p10": 5.64
+          "n": 86,
+          "mediane": 1.99,
+          "p10": 1.0,
+          "p90": 3.35,
+          "p90_sur_p10": 3.35
         },
         "piece": {
           "n": 5,
@@ -970,14 +2310,86 @@
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 59,
-          "mediane": 5.92,
-          "p10": 2.65,
-          "p90": 8.09,
-          "p90_sur_p10": 3.06
+          "n": 7,
+          "mediane": 2.19,
+          "p10": 1.29,
+          "p90": 2.94,
+          "p90_sur_p10": 2.28
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 68,
+          "mediane": 2.24,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pommes de terres",
+          "format": "2000 g",
+          "nb_prix": 2,
+          "mediane": 1.88,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pomme de terre",
+          "format": "2000 g",
+          "nb_prix": 2,
+          "mediane": 1.45,
+          "unite": "kg"
+        },
+        {
+          "produit": "Princesse Amandine",
+          "format": "2000 g",
+          "nb_prix": 2,
+          "mediane": 2.12,
+          "unite": "kg"
+        },
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 2,
+          "mediane": 3.47,
+          "unite": "piece"
+        },
+        {
+          "produit": "Pommes de terre",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 3.2,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pommes de terre ratte du Touquet",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 2.99,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pomme de terre",
+          "format": "1500 g",
+          "nb_prix": 1,
+          "mediane": 0.66,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pommes de terre",
+          "format": "1100 g",
+          "nb_prix": 1,
+          "mediane": 1.35,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pomme de terre variété Amandine",
+          "format": "1500 g",
+          "nb_prix": 1,
+          "mediane": 2.33,
+          "unite": "kg"
+        }
+      ]
     },
     "patate_douce": {
       "nom": "Patate douce",
@@ -990,8 +2402,8 @@
           "en:sweet-potatoes"
         ],
         "motif_nom": null,
-        "exclusions": "frite|chips|puree|plat|cuisine|salade|sandwich|wrap|sauce|soupe|veloute|gratin|tarte|quiche|surgel",
-        "produits_relies": 6,
+        "exclusions": "frite|chips|puree|\\bpot\\b|aubergine|plat|cuisine|salade|sandwich|wrap|sauce|soupe|veloute|gratin|tarte|quiche|surgel",
+        "produits_relies": 4,
         "exemples": [
           "Patates douces en morceaux",
           "La patate douce",
@@ -999,22 +2411,22 @@
         ]
       },
       "prix": {
-        "total": 34,
+        "total": 32,
         "vrac": 28,
-        "produits": 6,
+        "produits": 4,
         "leclerc": 4,
         "lidl": 6,
         "en_promotion": 2,
-        "produits_bio": 3,
+        "produits_bio": 1,
         "sans_prix_unitaire": 0
       },
       "prix_unitaire": {
         "kg": {
-          "n": 33,
+          "n": 31,
           "mediane": 2.99,
-          "p10": 2.2,
-          "p90": 6.93,
-          "p90_sur_p10": 3.15
+          "p10": 2.15,
+          "p90": 5.49,
+          "p90_sur_p10": 2.55
         },
         "piece": {
           "n": 1,
@@ -1033,7 +2445,37 @@
           "p90_sur_p10": 1.14
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 27,
+          "mediane": 2.99,
+          "unite": "kg"
+        },
+        {
+          "produit": "Patate douce",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 2.15,
+          "unite": "kg"
+        },
+        {
+          "produit": "La patate douce",
+          "format": "750 g",
+          "nb_prix": 1,
+          "mediane": 3.31,
+          "unite": "kg"
+        },
+        {
+          "produit": "Patates douces en morceaux",
+          "format": "600 g",
+          "nb_prix": 1,
+          "mediane": 3.47,
+          "unite": "kg"
+        }
+      ]
     },
     "tomate": {
       "nom": "Tomate",
@@ -1047,18 +2489,18 @@
         ],
         "motif_nom": null,
         "exclusions": "pelee|concentre|coulis|seche|pulpe|puree|cerise|ketchup|gazpacho|concass|jus|confit|plat|cuisine|salade|sandwich|wrap|sauce|soupe|veloute|gratin|tarte|quiche|surgel",
-        "produits_relies": 5,
+        "produits_relies": 4,
         "exemples": [
-          "Sušená rajčata",
           "Tomate Ronde en Grappe",
-          "Tomates anciennes"
+          "Tomates anciennes",
+          "Tomates rondes"
         ]
       },
       "prix": {
-        "total": 84,
+        "total": 82,
         "vrac": 78,
-        "produits": 6,
-        "leclerc": 6,
+        "produits": 4,
+        "leclerc": 5,
         "lidl": 4,
         "en_promotion": 4,
         "produits_bio": 3,
@@ -1066,11 +2508,11 @@
       },
       "prix_unitaire": {
         "kg": {
-          "n": 81,
+          "n": 79,
           "mediane": 4.99,
-          "p10": 2.79,
+          "p10": 2.75,
           "p90": 6.99,
-          "p90_sur_p10": 2.51
+          "p90_sur_p10": 2.54
         },
         "piece": {
           "n": 3,
@@ -1082,11 +2524,11 @@
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 5,
-          "mediane": 5.9,
-          "p10": 3.31,
-          "p90": 17.99,
-          "p90_sur_p10": 5.44
+          "n": 4,
+          "mediane": 4.85,
+          "p10": 3.23,
+          "p90": 5.96,
+          "p90_sur_p10": 1.85
         },
         "piece": {
           "n": 1,
@@ -1096,7 +2538,51 @@
           "p90_sur_p10": 1.0
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 71,
+          "mediane": 4.95,
+          "unite": "kg"
+        },
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 3,
+          "mediane": 4.05,
+          "unite": "piece"
+        },
+        {
+          "produit": "Tomate Ronde",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 1.89,
+          "unite": "kg"
+        },
+        {
+          "produit": "Tomates anciennes",
+          "format": "500 g",
+          "nb_prix": 1,
+          "mediane": 7.98,
+          "unite": "kg"
+        },
+        {
+          "produit": "Tomates rondes",
+          "format": "500 g",
+          "nb_prix": 1,
+          "mediane": 5.98,
+          "unite": "kg"
+        },
+        {
+          "produit": "Tomate Ronde en Grappe",
+          "format": "600 g",
+          "nb_prix": 1,
+          "mediane": 6.65,
+          "unite": "kg"
+        }
+      ]
     },
     "tomates_concassees": {
       "nom": "Pulpe de tomates (conserve)",
@@ -1145,7 +2631,79 @@
           "p90_sur_p10": 2.46
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Pulpe de tomates Au jus",
+          "format": "1200 g",
+          "nb_prix": 8,
+          "mediane": 1.88,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pulpe de tomate",
+          "format": "500 g",
+          "nb_prix": 7,
+          "mediane": 5.8,
+          "unite": "kg"
+        },
+        {
+          "produit": "Concassé de tomate au jus",
+          "format": "400 g",
+          "nb_prix": 6,
+          "mediane": 4.46,
+          "unite": "kg"
+        },
+        {
+          "produit": "Tomate concassees bio",
+          "format": "400 g",
+          "nb_prix": 4,
+          "mediane": 3.12,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pulpe de tomates sans sel ajouté",
+          "format": "390 g",
+          "nb_prix": 3,
+          "mediane": 2.33,
+          "unite": "kg"
+        },
+        {
+          "produit": "Concassé de tomates",
+          "format": "400 g",
+          "nb_prix": 2,
+          "mediane": 3.48,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pulpe de tomates concassées nature",
+          "format": "390 g",
+          "nb_prix": 2,
+          "mediane": 4.15,
+          "unite": "kg"
+        },
+        {
+          "produit": "Tomates concassées 240g",
+          "format": "240 g",
+          "nb_prix": 2,
+          "mediane": 5.62,
+          "unite": "kg"
+        },
+        {
+          "produit": "Polpa Tomates concassées fines",
+          "format": "1200 g",
+          "nb_prix": 2,
+          "mediane": 2.28,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pulpe de tomate",
+          "format": "400 g",
+          "nb_prix": 1,
+          "mediane": 3.38,
+          "unite": "kg"
+        }
+      ]
     },
     "courgette": {
       "nom": "Courgette",
@@ -1208,7 +2766,79 @@
           "p90_sur_p10": 1.0
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 43,
+          "mediane": 2.89,
+          "unite": "kg"
+        },
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 4,
+          "mediane": 3.12,
+          "unite": "piece"
+        },
+        {
+          "produit": "COURGETTES RONDELLES 1kg",
+          "format": "1000 g",
+          "nb_prix": 2,
+          "mediane": 1.48,
+          "unite": "kg"
+        },
+        {
+          "produit": "Courgettes bio 600g",
+          "format": "600 g",
+          "nb_prix": 1,
+          "mediane": 3.93,
+          "unite": "kg"
+        },
+        {
+          "produit": "Courgettes",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 1.69,
+          "unite": "kg"
+        },
+        {
+          "produit": "Courgettes en rondelles",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 3.9,
+          "unite": "kg"
+        },
+        {
+          "produit": "Courgettes en rondelles",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 1.29,
+          "unite": "kg"
+        },
+        {
+          "produit": "Courgettes",
+          "format": "600 g",
+          "nb_prix": 1,
+          "mediane": 5.08,
+          "unite": "kg"
+        },
+        {
+          "produit": "Courgette",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 1.29,
+          "unite": "kg"
+        },
+        {
+          "produit": "Courgettes bio en rondelles",
+          "format": "600 g",
+          "nb_prix": 1,
+          "mediane": 3.32,
+          "unite": "kg"
+        }
+      ]
     },
     "poivron_rouge": {
       "nom": "Poivron rouge",
@@ -1247,7 +2877,16 @@
         }
       },
       "prix_unitaire_leclerc": {},
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 24,
+          "mediane": 5.09,
+          "unite": "kg"
+        }
+      ]
     },
     "oignon": {
       "nom": "Oignon",
@@ -1262,38 +2901,31 @@
           "en:yellow-onions"
         ],
         "motif_nom": null,
-        "exclusions": "frit|confit|rouge|blanc|nouveau|grelot|vinaigre|deshydrat|cebette|echalote|plat|cuisine|salade|sandwich|wrap|sauce|soupe|veloute|gratin|tarte|quiche|surgel",
-        "produits_relies": 16,
+        "exclusions": "frit|confit|rouge|blanc|nouveau|grelot|vinaigre|deshydrat|cebette|echalot|semoule|petits oignons|plat|cuisine|salade|sandwich|wrap|sauce|soupe|veloute|gratin|tarte|quiche|surgel",
+        "produits_relies": 9,
         "exemples": [
-          "Petits oignons",
           "Oignons jaunes",
-          "Oignon semoule"
+          "Oignon",
+          "Oignons émincés"
         ]
       },
       "prix": {
-        "total": 79,
+        "total": 69,
         "vrac": 59,
-        "produits": 20,
-        "leclerc": 8,
+        "produits": 10,
+        "leclerc": 5,
         "lidl": 2,
         "en_promotion": 3,
-        "produits_bio": 3,
-        "sans_prix_unitaire": 1
+        "produits_bio": 2,
+        "sans_prix_unitaire": 0
       },
       "prix_unitaire": {
         "kg": {
-          "n": 72,
+          "n": 65,
           "mediane": 2.95,
-          "p10": 1.7,
-          "p90": 6.32,
-          "p90_sur_p10": 3.73
-        },
-        "l": {
-          "n": 2,
-          "mediane": 2.93,
-          "p10": 2.38,
-          "p90": 3.48,
-          "p90_sur_p10": 1.46
+          "p10": 1.69,
+          "p90": 4.34,
+          "p90_sur_p10": 2.57
         },
         "piece": {
           "n": 4,
@@ -1305,18 +2937,11 @@
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 5,
-          "mediane": 3.5,
-          "p10": 1.85,
-          "p90": 13.37,
-          "p90_sur_p10": 7.24
-        },
-        "l": {
-          "n": 2,
-          "mediane": 2.93,
-          "p10": 2.38,
-          "p90": 3.48,
-          "p90_sur_p10": 1.46
+          "n": 4,
+          "mediane": 2.75,
+          "p10": 1.82,
+          "p90": 3.56,
+          "p90_sur_p10": 1.95
         },
         "piece": {
           "n": 1,
@@ -1326,7 +2951,79 @@
           "p90_sur_p10": 1.0
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 52,
+          "mediane": 2.95,
+          "unite": "kg"
+        },
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 4,
+          "mediane": 1.06,
+          "unite": "piece"
+        },
+        {
+          "produit": "Oignons jaunes",
+          "format": "1000 g",
+          "nb_prix": 2,
+          "mediane": 2.49,
+          "unite": "kg"
+        },
+        {
+          "produit": "Oignon jaune BIO, calibre 50/70, catégorie 2, filet 1kg",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 3.59,
+          "unite": "kg"
+        },
+        {
+          "produit": "Oignons jaunes",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 2.99,
+          "unite": "kg"
+        },
+        {
+          "produit": "Oignon",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 2.99,
+          "unite": "kg"
+        },
+        {
+          "produit": "Oignon jaune",
+          "format": "500 g",
+          "nb_prix": 1,
+          "mediane": 5.58,
+          "unite": "kg"
+        },
+        {
+          "produit": "Oignons émincés",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 1.75,
+          "unite": "kg"
+        },
+        {
+          "produit": "Oignon jaune",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 1.99,
+          "unite": "kg"
+        },
+        {
+          "produit": "Oignons",
+          "format": "500 g",
+          "nb_prix": 1,
+          "mediane": 5.98,
+          "unite": "kg"
+        }
+      ]
     },
     "ail": {
       "nom": "Ail (gousse)",
@@ -1340,30 +3037,28 @@
         ],
         "motif_nom": null,
         "exclusions": "semoule|poudre|deshydrat|confit|noir|puree|ours|hache|moulin|creme|pate|lamelle|plat|cuisine|salade|sandwich|wrap|sauce|soupe|veloute|gratin|tarte|quiche|surgel",
-        "produits_relies": 4,
+        "produits_relies": 1,
         "exemples": [
-          "Ail Première Saveur",
-          "Ail 3 têtes",
-          "Ail blanc"
+          "Kimbitos"
         ]
       },
       "prix": {
-        "total": 27,
+        "total": 20,
         "vrac": 19,
-        "produits": 8,
+        "produits": 1,
         "leclerc": 0,
         "lidl": 1,
         "en_promotion": 0,
         "produits_bio": 0,
-        "sans_prix_unitaire": 3
+        "sans_prix_unitaire": 0
       },
       "prix_unitaire": {
         "kg": {
-          "n": 23,
-          "mediane": 15.9,
-          "p10": 11.87,
-          "p90": 249.47,
-          "p90_sur_p10": 21.02
+          "n": 19,
+          "mediane": 14.95,
+          "p10": 11.47,
+          "p90": 19.18,
+          "p90_sur_p10": 1.67
         },
         "piece": {
           "n": 1,
@@ -1374,7 +3069,30 @@
         }
       },
       "prix_unitaire_leclerc": {},
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 18,
+          "mediane": 14.97,
+          "unite": "kg"
+        },
+        {
+          "produit": "Kimbitos",
+          "format": "185 g",
+          "nb_prix": 1,
+          "mediane": 11.84,
+          "unite": "kg"
+        },
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 1,
+          "mediane": 36.5,
+          "unite": "piece"
+        }
+      ]
     },
     "carotte": {
       "nom": "Carotte",
@@ -1387,31 +3105,31 @@
           "en:carrots"
         ],
         "motif_nom": null,
-        "exclusions": "rape|conserve|jus|puree|petits pois|plat|cuisine|salade|sandwich|wrap|sauce|soupe|veloute|gratin|tarte|quiche|surgel",
-        "produits_relies": 41,
+        "exclusions": "rape|conserve|jus|puree|petits pois|rondelle|baby|duo|celeri|ratatouille|plat|cuisine|salade|sandwich|wrap|sauce|soupe|veloute|gratin|tarte|quiche|surgel",
+        "produits_relies": 29,
         "exemples": [
-          "Carottes en rondelles d'aucy 240g",
           "Carottes",
-          "Franprix carottes extra fin"
+          "Franprix carottes extra fin",
+          "Carottes"
         ]
       },
       "prix": {
-        "total": 127,
+        "total": 104,
         "vrac": 64,
-        "produits": 63,
-        "leclerc": 18,
+        "produits": 40,
+        "leclerc": 11,
         "lidl": 3,
         "en_promotion": 6,
-        "produits_bio": 10,
-        "sans_prix_unitaire": 2
+        "produits_bio": 8,
+        "sans_prix_unitaire": 0
       },
       "prix_unitaire": {
         "kg": {
-          "n": 123,
-          "mediane": 2.49,
-          "p10": 1.69,
-          "p90": 7.1,
-          "p90_sur_p10": 4.2
+          "n": 102,
+          "mediane": 2.38,
+          "p10": 1.51,
+          "p90": 3.94,
+          "p90_sur_p10": 2.61
         },
         "piece": {
           "n": 2,
@@ -1423,14 +3141,86 @@
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 18,
-          "mediane": 3.28,
-          "p10": 1.96,
-          "p90": 8.19,
-          "p90_sur_p10": 4.18
+          "n": 11,
+          "mediane": 3.19,
+          "p10": 1.89,
+          "p90": 6.04,
+          "p90_sur_p10": 3.2
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 58,
+          "mediane": 2.21,
+          "unite": "kg"
+        },
+        {
+          "produit": "Carottes",
+          "format": "2000 g",
+          "nb_prix": 5,
+          "mediane": 1.5,
+          "unite": "kg"
+        },
+        {
+          "produit": "Franprix carottes extra fin",
+          "format": "400 g",
+          "nb_prix": 3,
+          "mediane": 2.38,
+          "unite": "kg"
+        },
+        {
+          "produit": "Carottes extra fines - 1/2",
+          "format": "400 g",
+          "nb_prix": 2,
+          "mediane": 2.45,
+          "unite": "kg"
+        },
+        {
+          "produit": "Carottes",
+          "format": "300 g",
+          "nb_prix": 2,
+          "mediane": 2.3,
+          "unite": "kg"
+        },
+        {
+          "produit": "Carottes extra-fines",
+          "format": "400 g",
+          "nb_prix": 2,
+          "mediane": 2.55,
+          "unite": "kg"
+        },
+        {
+          "produit": "Carottes",
+          "format": "530 g",
+          "nb_prix": 2,
+          "mediane": 3.19,
+          "unite": "kg"
+        },
+        {
+          "produit": "Carottes",
+          "format": "265 g",
+          "nb_prix": 2,
+          "mediane": 3.28,
+          "unite": "kg"
+        },
+        {
+          "produit": "carottes lactofermentées",
+          "format": "275 g",
+          "nb_prix": 1,
+          "mediane": 12.36,
+          "unite": "kg"
+        },
+        {
+          "produit": "Carottes Bio",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 2.59,
+          "unite": "kg"
+        }
+      ]
     },
     "brocoli": {
       "nom": "Brocoli",
@@ -1443,8 +3233,8 @@
           "en:broccoli"
         ],
         "motif_nom": null,
-        "exclusions": "puree|poelee|plat|cuisine|salade|sandwich|wrap|sauce|soupe|veloute|gratin|tarte|quiche|surgel",
-        "produits_relies": 12,
+        "exclusions": "puree|poelee|cuit|plat|cuisine|salade|sandwich|wrap|sauce|soupe|veloute|gratin|tarte|quiche|surgel",
+        "produits_relies": 10,
         "exemples": [
           "Brocolis en fleurettes",
           "Brocoli en Fleurettes",
@@ -1452,18 +3242,18 @@
         ]
       },
       "prix": {
-        "total": 42,
+        "total": 39,
         "vrac": 20,
-        "produits": 22,
-        "leclerc": 8,
-        "lidl": 1,
+        "produits": 19,
+        "leclerc": 6,
+        "lidl": 0,
         "en_promotion": 1,
         "produits_bio": 5,
         "sans_prix_unitaire": 3
       },
       "prix_unitaire": {
         "kg": {
-          "n": 30,
+          "n": 27,
           "mediane": 4.72,
           "p10": 2.21,
           "p90": 5.95,
@@ -1479,14 +3269,86 @@
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 8,
-          "mediane": 2.39,
+          "n": 6,
+          "mediane": 3.54,
           "p10": 2.21,
-          "p90": 4.88,
-          "p90_sur_p10": 2.21
+          "p90": 4.89,
+          "p90_sur_p10": 2.22
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 11,
+          "mediane": 5.59,
+          "unite": "kg"
+        },
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 9,
+          "mediane": 1.59,
+          "unite": "piece"
+        },
+        {
+          "produit": "Brocoli en Fleurettes",
+          "format": "750 g",
+          "nb_prix": 3,
+          "mediane": 4.87,
+          "unite": "kg"
+        },
+        {
+          "produit": "Brocolis en fleurettes",
+          "format": "900 g",
+          "nb_prix": 3,
+          "mediane": 2.21,
+          "unite": "kg"
+        },
+        {
+          "produit": "Brocolis en fleurettes",
+          "format": "1000 g",
+          "nb_prix": 2,
+          "mediane": 4.72,
+          "unite": "kg"
+        },
+        {
+          "produit": "Fleurettes de brocoli",
+          "format": "1000 g",
+          "nb_prix": 2,
+          "mediane": 5.8,
+          "unite": "kg"
+        },
+        {
+          "produit": "Brocolis En fleurettes",
+          "format": "540 g",
+          "nb_prix": 2,
+          "mediane": 4.63,
+          "unite": "kg"
+        },
+        {
+          "produit": "n",
+          "format": "600 g",
+          "nb_prix": 1,
+          "mediane": 4.33,
+          "unite": "kg"
+        },
+        {
+          "produit": "Brocoli",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 2.6,
+          "unite": "kg"
+        },
+        {
+          "produit": "Brocolis bouquet",
+          "format": "500 g",
+          "nb_prix": 1,
+          "mediane": 3.98,
+          "unite": "kg"
+        }
+      ]
     },
     "epinards": {
       "nom": "Épinards frais",
@@ -1501,8 +3363,8 @@
           "en:spinachs"
         ],
         "motif_nom": null,
-        "exclusions": "creme|hache|conserve|lasagne|ravioli|tortellini|galette|plat|cuisine|salade|sandwich|wrap|sauce|soupe|veloute|gratin|tarte|quiche|surgel",
-        "produits_relies": 7,
+        "exclusions": "creme|hache|conserve|lasagne|pesto|ravioli|tortellini|galette|plat|cuisine|salade|sandwich|wrap|sauce|soupe|veloute|gratin|tarte|quiche|surgel",
+        "produits_relies": 6,
         "exemples": [
           "Jeunes Pousses d'épinard",
           "Jeunes pousses d'epinard",
@@ -1510,9 +3372,9 @@
         ]
       },
       "prix": {
-        "total": 23,
+        "total": 22,
         "vrac": 12,
-        "produits": 11,
+        "produits": 10,
         "leclerc": 4,
         "lidl": 0,
         "en_promotion": 4,
@@ -1521,11 +3383,11 @@
       },
       "prix_unitaire": {
         "kg": {
-          "n": 22,
-          "mediane": 7.44,
-          "p10": 5.03,
-          "p90": 19.76,
-          "p90_sur_p10": 3.93
+          "n": 21,
+          "mediane": 7.38,
+          "p10": 5.0,
+          "p90": 14.0,
+          "p90_sur_p10": 2.8
         },
         "piece": {
           "n": 1,
@@ -1544,7 +3406,65 @@
           "p90_sur_p10": 1.65
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 7,
+          "mediane": 6.6,
+          "unite": "kg"
+        },
+        {
+          "produit": "Jeunes pousses d'epinard",
+          "format": "125 g",
+          "nb_prix": 2,
+          "mediane": 10.32,
+          "unite": "kg"
+        },
+        {
+          "produit": "Epinards en branche",
+          "format": "340 g",
+          "nb_prix": 2,
+          "mediane": 10.96,
+          "unite": "kg"
+        },
+        {
+          "produit": "Jeunes Pousses d'épinard",
+          "format": "100 g",
+          "nb_prix": 2,
+          "mediane": 14.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "Auchan epinards en branches en portions 1000 gr",
+          "format": "1000 g",
+          "nb_prix": 2,
+          "mediane": 1.38,
+          "unite": "kg"
+        },
+        {
+          "produit": "Jeunes Pousses d'epinard 100g",
+          "format": "100 g",
+          "nb_prix": 1,
+          "mediane": 20.4,
+          "unite": "kg"
+        },
+        {
+          "produit": "Jeunes pousses",
+          "format": "80 g",
+          "nb_prix": 1,
+          "mediane": 24.25,
+          "unite": "kg"
+        },
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 1,
+          "mediane": 2.79,
+          "unite": "piece"
+        }
+      ]
     },
     "champignons": {
       "nom": "Champignons de Paris",
@@ -1607,7 +3527,79 @@
           "p90_sur_p10": 1.0
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 15,
+          "mediane": 7.39,
+          "unite": "kg"
+        },
+        {
+          "produit": "Champignons de Paris frais",
+          "format": "400 g",
+          "nb_prix": 3,
+          "mediane": 7.22,
+          "unite": "kg"
+        },
+        {
+          "produit": "Champignons de Paris",
+          "format": "500 g",
+          "nb_prix": 3,
+          "mediane": 5.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "Champignon de Paris",
+          "format": "250 g",
+          "nb_prix": 3,
+          "mediane": 3.96,
+          "unite": "kg"
+        },
+        {
+          "produit": "Champignons blancs",
+          "format": "200 g",
+          "nb_prix": 2,
+          "mediane": 7.45,
+          "unite": "kg"
+        },
+        {
+          "produit": "Champignons de Paris émincés",
+          "format": "1000 g",
+          "nb_prix": 2,
+          "mediane": 2.52,
+          "unite": "kg"
+        },
+        {
+          "produit": "Champignons de Paris",
+          "format": "250 g",
+          "nb_prix": 1,
+          "mediane": 8.76,
+          "unite": "kg"
+        },
+        {
+          "produit": "Champignons de Paris",
+          "format": "500 g",
+          "nb_prix": 1,
+          "mediane": 5.98,
+          "unite": "kg"
+        },
+        {
+          "produit": "Champignons de Paris émincés épais",
+          "format": "600 g",
+          "nb_prix": 1,
+          "mediane": 5.93,
+          "unite": "kg"
+        },
+        {
+          "produit": "Champignons eminces 1 kg",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 2.25,
+          "unite": "kg"
+        }
+      ]
     },
     "concombre": {
       "nom": "Concombre",
@@ -1662,7 +3654,23 @@
           "p90_sur_p10": 1.0
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 28,
+          "mediane": 1.89,
+          "unite": "piece"
+        },
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 4,
+          "mediane": 2.9,
+          "unite": "kg"
+        }
+      ]
     },
     "laitue": {
       "nom": "Laitue",
@@ -1726,7 +3734,79 @@
           "p90_sur_p10": 1.21
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 75,
+          "mediane": 1.19,
+          "unite": "piece"
+        },
+        {
+          "produit": "Florette Batavia 200g",
+          "format": "200 g",
+          "nb_prix": 3,
+          "mediane": 9.5,
+          "unite": "kg"
+        },
+        {
+          "produit": "Coeur de Laitue 200g",
+          "format": "200 g",
+          "nb_prix": 3,
+          "mediane": 9.7,
+          "unite": "kg"
+        },
+        {
+          "produit": "Laitue Iceberg 175g",
+          "format": "175 g",
+          "nb_prix": 3,
+          "mediane": 8.86,
+          "unite": "kg"
+        },
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 3,
+          "mediane": 14.95,
+          "unite": "kg"
+        },
+        {
+          "produit": "Coeur de Laitue",
+          "format": "150 g",
+          "nb_prix": 2,
+          "mediane": 12.57,
+          "unite": "kg"
+        },
+        {
+          "produit": "Laitue Iceberg - Sachet 500g",
+          "format": "500 g",
+          "nb_prix": 2,
+          "mediane": 3.84,
+          "unite": "kg"
+        },
+        {
+          "produit": "Cœur de Laitue",
+          "format": "200 g",
+          "nb_prix": 2,
+          "mediane": 10.85,
+          "unite": "kg"
+        },
+        {
+          "produit": "Florette Laitue Iceberg 300g",
+          "format": "300 g",
+          "nb_prix": 2,
+          "mediane": 7.22,
+          "unite": "kg"
+        },
+        {
+          "produit": "Laitue Iceberg, 300g",
+          "format": "300 g",
+          "nb_prix": 1,
+          "mediane": 2.93,
+          "unite": "kg"
+        }
+      ]
     },
     "avocat": {
       "nom": "Avocat",
@@ -1789,7 +3869,37 @@
           "p90_sur_p10": 1.0
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 28,
+          "mediane": 1.59,
+          "unite": "piece"
+        },
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 7,
+          "mediane": 5.98,
+          "unite": "kg"
+        },
+        {
+          "produit": "Avocats",
+          "format": "400 g",
+          "nb_prix": 2,
+          "mediane": 5.85,
+          "unite": "kg"
+        },
+        {
+          "produit": "Avocat bio",
+          "format": "196 g",
+          "nb_prix": 1,
+          "mediane": 9.13,
+          "unite": "kg"
+        }
+      ]
     },
     "mais_doux": {
       "nom": "Maïs doux (conserve)",
@@ -1801,42 +3911,114 @@
         ],
         "motif_nom": null,
         "exclusions": "cuisine|epice|salade|grille|\\bepis?\\b|pop",
-        "produits_relies": 56,
+        "produits_relies": 47,
         "exemples": [
           "Maïs doux en grains sous vide",
-          "Extra croquant",
-          "Maïs extra tendre"
+          "Maïs extra tendre",
+          "Maïs SRP 1/4 x3"
         ]
       },
       "prix": {
-        "total": 190,
+        "total": 168,
         "vrac": 0,
-        "produits": 190,
-        "leclerc": 100,
-        "lidl": 1,
-        "en_promotion": 5,
-        "produits_bio": 40,
-        "sans_prix_unitaire": 6
+        "produits": 168,
+        "leclerc": 89,
+        "lidl": 0,
+        "en_promotion": 4,
+        "produits_bio": 39,
+        "sans_prix_unitaire": 0
       },
       "prix_unitaire": {
         "kg": {
-          "n": 184,
-          "mediane": 5.06,
-          "p10": 3.05,
-          "p90": 9.18,
-          "p90_sur_p10": 3.01
+          "n": 168,
+          "mediane": 4.82,
+          "p10": 2.98,
+          "p90": 7.46,
+          "p90_sur_p10": 2.5
         }
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 95,
-          "mediane": 4.36,
+          "n": 89,
+          "mediane": 4.33,
           "p10": 2.7,
-          "p90": 7.78,
-          "p90_sur_p10": 2.88
+          "p90": 7.11,
+          "p90_sur_p10": 2.63
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Maïs doux en grains sous vide",
+          "format": "285 g",
+          "nb_prix": 14,
+          "mediane": 2.67,
+          "unite": "kg"
+        },
+        {
+          "produit": "Maïs extra tendre",
+          "format": "420 g",
+          "nb_prix": 11,
+          "mediane": 6.67,
+          "unite": "kg"
+        },
+        {
+          "produit": "Maïs SRP 1/4 x3",
+          "format": "420 g",
+          "nb_prix": 10,
+          "mediane": 6.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "Maïs doux L'Original Ultra Tendre",
+          "format": "300 g",
+          "nb_prix": 8,
+          "mediane": 4.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "Maïs SSA 1/2",
+          "format": "285 g",
+          "nb_prix": 8,
+          "mediane": 3.96,
+          "unite": "kg"
+        },
+        {
+          "produit": "Maïs BIO Français SSA 1/2",
+          "format": "285 g",
+          "nb_prix": 8,
+          "mediane": 6.61,
+          "unite": "kg"
+        },
+        {
+          "produit": "Maïs Croquant",
+          "format": "420 g",
+          "nb_prix": 8,
+          "mediane": 4.42,
+          "unite": "kg"
+        },
+        {
+          "produit": "Maïs croquant Sans résidu de pesticides d'aucy 285g",
+          "format": "285 g",
+          "nb_prix": 7,
+          "mediane": 3.72,
+          "unite": "kg"
+        },
+        {
+          "produit": "Maïs SRP 1/2",
+          "format": "285 g",
+          "nb_prix": 7,
+          "mediane": 4.81,
+          "unite": "kg"
+        },
+        {
+          "produit": "Maïs croquant Sans résidu de pesticides d'aucy cart.3x140g",
+          "format": "420 g",
+          "nb_prix": 6,
+          "mediane": 5.69,
+          "unite": "kg"
+        }
+      ]
     },
     "petits_pois": {
       "nom": "Petits pois surgelés",
@@ -1883,7 +4065,79 @@
           "p90_sur_p10": 3.06
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Petits pois",
+          "format": "600 g",
+          "nb_prix": 5,
+          "mediane": 5.32,
+          "unite": "kg"
+        },
+        {
+          "produit": "Petits pois doux bio",
+          "format": "600 g",
+          "nb_prix": 2,
+          "mediane": 4.68,
+          "unite": "kg"
+        },
+        {
+          "produit": "petit pois bio",
+          "format": "450 g",
+          "nb_prix": 2,
+          "mediane": 5.67,
+          "unite": "kg"
+        },
+        {
+          "produit": "Petits pois doux précuits vapeur",
+          "format": "750 g",
+          "nb_prix": 1,
+          "mediane": 4.59,
+          "unite": "kg"
+        },
+        {
+          "produit": "Petits Pois SRP 750G",
+          "format": "750 g",
+          "nb_prix": 1,
+          "mediane": 5.49,
+          "unite": "kg"
+        },
+        {
+          "produit": "petits pois doux surgelés",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 1.91,
+          "unite": "kg"
+        },
+        {
+          "produit": "Petit pois doux",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 1.5,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pois doux ''garden peas'' - 600 g '",
+          "format": "600 g",
+          "nb_prix": 1,
+          "mediane": 2.82,
+          "unite": "kg"
+        },
+        {
+          "produit": "Petits pois doux très fins",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 1.79,
+          "unite": "kg"
+        },
+        {
+          "produit": "PETITS POIS SURGELES",
+          "format": "600 g",
+          "nb_prix": 1,
+          "mediane": 4.75,
+          "unite": "kg"
+        }
+      ]
     },
     "gingembre": {
       "nom": "Gingembre frais",
@@ -1896,38 +4150,31 @@
           "en:ginger"
         ],
         "motif_nom": null,
-        "exclusions": "poudre|moulu|confit|sirop|biscuit|pain|\\bthe\\b|infusion|boisson|shot|jus|bonbon|pate|puree|marine|sushi|kombucha|limonade|chocolat|biere|curry|epice|lamelle",
-        "produits_relies": 9,
+        "exclusions": "poudre|moulu|confit|sirop|biscuit|pain|\\bthe\\b|infusion|boisson|shot|jus|bonbon|pate|puree|marine|sushi|kombucha|limonade|chocolat|biere|curry|epice|lamelle|concentre|saumure|suchi|gimber",
+        "produits_relies": 3,
         "exemples": [
+          "Ginger from Fresh Rhizomes",
           "Gingembre",
-          "Gingembre",
-          "Gimber N°1 Original - Concentré de gingembre biologique"
+          "Gingembre"
         ]
       },
       "prix": {
-        "total": 37,
+        "total": 31,
         "vrac": 28,
-        "produits": 9,
+        "produits": 3,
         "leclerc": 3,
         "lidl": 2,
         "en_promotion": 2,
-        "produits_bio": 4,
-        "sans_prix_unitaire": 1
+        "produits_bio": 1,
+        "sans_prix_unitaire": 0
       },
       "prix_unitaire": {
         "kg": {
-          "n": 35,
-          "mediane": 7.99,
+          "n": 31,
+          "mediane": 7.78,
           "p10": 4.95,
-          "p90": 12.87,
-          "p90_sur_p10": 2.6
-        },
-        "l": {
-          "n": 1,
-          "mediane": 51.25,
-          "p10": 51.25,
-          "p90": 51.25,
-          "p90_sur_p10": 1.0
+          "p90": 11.99,
+          "p90_sur_p10": 2.42
         }
       },
       "prix_unitaire_leclerc": {
@@ -1939,7 +4186,37 @@
           "p90_sur_p10": 1.48
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 26,
+          "mediane": 6.99,
+          "unite": "kg"
+        },
+        {
+          "produit": "Gingembre",
+          "format": "250 g",
+          "nb_prix": 1,
+          "mediane": 11.96,
+          "unite": "kg"
+        },
+        {
+          "produit": "Gingembre",
+          "format": "200 g",
+          "nb_prix": 1,
+          "mediane": 9.95,
+          "unite": "kg"
+        },
+        {
+          "produit": "Ginger from Fresh Rhizomes",
+          "format": "200 g",
+          "nb_prix": 1,
+          "mediane": 12.75,
+          "unite": "kg"
+        }
+      ]
     },
     "coriandre": {
       "nom": "Coriandre fraîche",
@@ -1996,7 +4273,65 @@
           "p90_sur_p10": 2.37
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Coriandre de France feuilles",
+          "format": "8 g",
+          "nb_prix": 5,
+          "mediane": 230.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "Coriandre de France",
+          "format": "7 g",
+          "nb_prix": 3,
+          "mediane": 298.57,
+          "unite": "kg"
+        },
+        {
+          "produit": "Coriandre en Feuilles",
+          "format": "12 g",
+          "nb_prix": 3,
+          "mediane": 258.33,
+          "unite": "kg"
+        },
+        {
+          "produit": "Coriandre feuille",
+          "format": "3 g",
+          "nb_prix": 3,
+          "mediane": 1136.67,
+          "unite": "kg"
+        },
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 2,
+          "mediane": 1.95,
+          "unite": "piece"
+        },
+        {
+          "produit": "Coriandre Feuilles",
+          "format": "7 g",
+          "nb_prix": 1,
+          "mediane": 204.29,
+          "unite": "kg"
+        },
+        {
+          "produit": "Coriandre coupee",
+          "format": "50 g",
+          "nb_prix": 1,
+          "mediane": 27.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "Coriandre",
+          "format": "20 g",
+          "nb_prix": 1,
+          "mediane": 64.5,
+          "unite": "kg"
+        }
+      ]
     },
     "citron": {
       "nom": "Jus de citron pressé",
@@ -2052,7 +4387,30 @@
           "p90_sur_p10": 1.0
         }
       },
-      "note": "l'ingrédient est du jus de citron pressé : on mesure le prix des citrons"
+      "note": "l'ingrédient est du jus de citron pressé : on mesure le prix des citrons",
+      "produits_principaux": [
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 41,
+          "mediane": 3.99,
+          "unite": "kg"
+        },
+        {
+          "produit": "vrac",
+          "format": null,
+          "nb_prix": 13,
+          "mediane": 0.79,
+          "unite": "piece"
+        },
+        {
+          "produit": "Citrons",
+          "format": "200 g",
+          "nb_prix": 1,
+          "mediane": 24.45,
+          "unite": "kg"
+        }
+      ]
     },
     "huile_olive": {
       "nom": "Huile d'olive",
@@ -2106,7 +4464,79 @@
           "p90_sur_p10": 2.27
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Huile dolives",
+          "format": "1000 ml",
+          "nb_prix": 13,
+          "mediane": 8.99,
+          "unite": "l"
+        },
+        {
+          "produit": "Huile d'olive vierge extra",
+          "format": "1000 ml",
+          "nb_prix": 12,
+          "mediane": 6.53,
+          "unite": "l"
+        },
+        {
+          "produit": "Huile d'olive",
+          "format": "1500 ml",
+          "nb_prix": 12,
+          "mediane": 8.6,
+          "unite": "l"
+        },
+        {
+          "produit": "EXTRA VIRGIN OLIVE OIL",
+          "format": "750 ml",
+          "nb_prix": 10,
+          "mediane": 13.03,
+          "unite": "l"
+        },
+        {
+          "produit": "Huile d'Olive Vierge Extra",
+          "format": "500 ml",
+          "nb_prix": 9,
+          "mediane": 15.1,
+          "unite": "l"
+        },
+        {
+          "produit": "Gran fruttato 100% italienne",
+          "format": "750 ml",
+          "nb_prix": 9,
+          "mediane": 19.13,
+          "unite": "l"
+        },
+        {
+          "produit": "Huile d'Olive Vierge Extra",
+          "format": "250 ml",
+          "nb_prix": 8,
+          "mediane": 16.42,
+          "unite": "l"
+        },
+        {
+          "produit": "Huile d'olive vierge extra",
+          "format": "1000 ml",
+          "nb_prix": 7,
+          "mediane": 15.45,
+          "unite": "l"
+        },
+        {
+          "produit": "Huile d'Olive Vierge Extra",
+          "format": "750 ml",
+          "nb_prix": 6,
+          "mediane": 14.83,
+          "unite": "l"
+        },
+        {
+          "produit": "Huile d'olive vierge extra",
+          "format": "250 ml",
+          "nb_prix": 6,
+          "mediane": 16.5,
+          "unite": "l"
+        }
+      ]
     },
     "sauce_soja": {
       "nom": "Sauce soja",
@@ -2167,7 +4597,79 @@
           "p90_sur_p10": 3.02
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Sojasaus",
+          "format": "150 ml",
+          "nb_prix": 20,
+          "mediane": 33.27,
+          "unite": "l"
+        },
+        {
+          "produit": "Sauce Soja à teneur en sel réduite",
+          "format": "150 ml",
+          "nb_prix": 18,
+          "mediane": 32.8,
+          "unite": "l"
+        },
+        {
+          "produit": "Sauce soja",
+          "format": "200 ml",
+          "nb_prix": 13,
+          "mediane": 16.15,
+          "unite": "l"
+        },
+        {
+          "produit": "Sauce Soja",
+          "format": "250 ml",
+          "nb_prix": 12,
+          "mediane": 20.84,
+          "unite": "l"
+        },
+        {
+          "produit": "8715035250109",
+          "format": "150 ml",
+          "nb_prix": 11,
+          "mediane": 33.27,
+          "unite": "l"
+        },
+        {
+          "produit": "Sauce soja sans sel ajouté",
+          "format": "143 ml",
+          "nb_prix": 9,
+          "mediane": 16.85,
+          "unite": "l"
+        },
+        {
+          "produit": "Sauce soja salée",
+          "format": "250 ml",
+          "nb_prix": 8,
+          "mediane": 13.9,
+          "unite": "l"
+        },
+        {
+          "produit": "Sauce soja salée",
+          "format": "135 ml",
+          "nb_prix": 8,
+          "mediane": 15.48,
+          "unite": "l"
+        },
+        {
+          "produit": "Sauce Soja (réduite en sel -40%)",
+          "format": "200 ml",
+          "nb_prix": 6,
+          "mediane": 15.57,
+          "unite": "l"
+        },
+        {
+          "produit": "Sauce soja Salée",
+          "format": "125 ml",
+          "nb_prix": 6,
+          "mediane": 11.12,
+          "unite": "l"
+        }
+      ]
     },
     "curry_poudre": {
       "nom": "Curry en poudre",
@@ -2221,7 +4723,79 @@
           "p90_sur_p10": 4.45
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Curry Korma n°2 Doux",
+          "format": "42 g",
+          "nb_prix": 4,
+          "mediane": 59.29,
+          "unite": "kg"
+        },
+        {
+          "produit": "Curry Madras",
+          "format": "50 g",
+          "nb_prix": 4,
+          "mediane": 81.9,
+          "unite": "kg"
+        },
+        {
+          "produit": "Curry",
+          "format": "42 g",
+          "nb_prix": 4,
+          "mediane": 20.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "Curry balti médium",
+          "format": "39 g",
+          "nb_prix": 3,
+          "mediane": 73.08,
+          "unite": "kg"
+        },
+        {
+          "produit": "Curry Madras",
+          "format": "45 g",
+          "nb_prix": 3,
+          "mediane": 57.33,
+          "unite": "kg"
+        },
+        {
+          "produit": "Curry format classique 40g",
+          "format": "40 g",
+          "nb_prix": 3,
+          "mediane": 15.75,
+          "unite": "kg"
+        },
+        {
+          "produit": "CURRY",
+          "format": "35 g",
+          "nb_prix": 3,
+          "mediane": 99.71,
+          "unite": "kg"
+        },
+        {
+          "produit": "Curry en poudre bio",
+          "format": "36 g",
+          "nb_prix": 2,
+          "mediane": 77.64,
+          "unite": "kg"
+        },
+        {
+          "produit": "Curry Madras",
+          "format": "55 g",
+          "nb_prix": 2,
+          "mediane": 38.18,
+          "unite": "kg"
+        },
+        {
+          "produit": "CURRY MADRAS FORT \"COOK\" 35g*",
+          "format": "100 ml",
+          "nb_prix": 2,
+          "mediane": 31.5,
+          "unite": "l"
+        }
+      ]
     },
     "cumin": {
       "nom": "Cumin moulu",
@@ -2269,7 +4843,79 @@
           "p90_sur_p10": 3.53
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Cumin Moulu",
+          "format": "40 g",
+          "nb_prix": 6,
+          "mediane": 78.88,
+          "unite": "kg"
+        },
+        {
+          "produit": "Cumin moulu",
+          "format": "45 g",
+          "nb_prix": 5,
+          "mediane": 94.44,
+          "unite": "kg"
+        },
+        {
+          "produit": "Cumin moulu",
+          "format": "40 g",
+          "nb_prix": 4,
+          "mediane": 72.25,
+          "unite": "kg"
+        },
+        {
+          "produit": "Cumin moulu",
+          "format": "30 g",
+          "nb_prix": 4,
+          "mediane": 100.67,
+          "unite": "kg"
+        },
+        {
+          "produit": "Cumin moulu",
+          "format": "75 g",
+          "nb_prix": 4,
+          "mediane": 67.4,
+          "unite": "kg"
+        },
+        {
+          "produit": "CUMIN moulu",
+          "format": "40 g",
+          "nb_prix": 4,
+          "mediane": 98.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "Cumin",
+          "format": "40 g",
+          "nb_prix": 4,
+          "mediane": 63.62,
+          "unite": "kg"
+        },
+        {
+          "produit": "Cumin moulu format classique, 36g",
+          "format": "36 g",
+          "nb_prix": 3,
+          "mediane": 24.17,
+          "unite": "kg"
+        },
+        {
+          "produit": "Cumin moulu",
+          "format": "50 g",
+          "nb_prix": 3,
+          "mediane": 46.6,
+          "unite": "kg"
+        },
+        {
+          "produit": "Cumin moulu - flacon",
+          "format": "32 g",
+          "nb_prix": 3,
+          "mediane": 18.44,
+          "unite": "kg"
+        }
+      ]
     },
     "paprika": {
       "nom": "Paprika",
@@ -2316,7 +4962,79 @@
           "p90_sur_p10": 3.79
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Paprika doux",
+          "format": "40 g",
+          "nb_prix": 5,
+          "mediane": 63.25,
+          "unite": "kg"
+        },
+        {
+          "produit": "Paprika doux",
+          "format": "40 g",
+          "nb_prix": 4,
+          "mediane": 14.75,
+          "unite": "kg"
+        },
+        {
+          "produit": "Paprika de hongrie",
+          "format": "48 g",
+          "nb_prix": 3,
+          "mediane": 81.04,
+          "unite": "kg"
+        },
+        {
+          "produit": "Paprika doux mou",
+          "format": "40 g",
+          "nb_prix": 3,
+          "mediane": 100.75,
+          "unite": "kg"
+        },
+        {
+          "produit": "Paprika moulu",
+          "format": "50 g",
+          "nb_prix": 2,
+          "mediane": 41.5,
+          "unite": "kg"
+        },
+        {
+          "produit": "Paprika fumé",
+          "format": "40 g",
+          "nb_prix": 2,
+          "mediane": 76.25,
+          "unite": "kg"
+        },
+        {
+          "produit": "Paprika Fumé au Bois de Chêne",
+          "format": "75 g",
+          "nb_prix": 2,
+          "mediane": 62.67,
+          "unite": "kg"
+        },
+        {
+          "produit": "Paprika doux",
+          "format": "75 g",
+          "nb_prix": 2,
+          "mediane": 28.27,
+          "unite": "kg"
+        },
+        {
+          "produit": "Paprika fume \"cook\"",
+          "format": "40 g",
+          "nb_prix": 2,
+          "mediane": 95.5,
+          "unite": "kg"
+        },
+        {
+          "produit": "Paprika doux moulu",
+          "format": "40 g",
+          "nb_prix": 2,
+          "mediane": 11.75,
+          "unite": "kg"
+        }
+      ]
     },
     "sel": {
       "nom": "Sel",
@@ -2329,8 +5047,8 @@
           "en:salts"
         ],
         "motif_nom": null,
-        "exclusions": "aromatis|herbe|celeri|\\bail\\b|piment|truffe|fleur de sel|\\bgros\\b|himalaya|\\brose\\b|fume|epice|chips|sans sel",
-        "produits_relies": 65,
+        "exclusions": "aromatis|herbe|celeri|\\bail\\b|piment|truffe|fleur de sel|\\bgros\\b|himalaya|\\brose\\b|fume|epice|chips|sans sel|sodium|mineraux",
+        "produits_relies": 63,
         "exemples": [
           "Sel fin iodé",
           "Sel de Mer Fin Iodé",
@@ -2338,10 +5056,10 @@
         ]
       },
       "prix": {
-        "total": 146,
+        "total": 138,
         "vrac": 0,
-        "produits": 146,
-        "leclerc": 31,
+        "produits": 138,
+        "leclerc": 29,
         "lidl": 0,
         "en_promotion": 1,
         "produits_bio": 9,
@@ -2349,23 +5067,95 @@
       },
       "prix_unitaire": {
         "kg": {
-          "n": 144,
-          "mediane": 5.84,
-          "p10": 1.17,
-          "p90": 28.16,
-          "p90_sur_p10": 24.03
+          "n": 136,
+          "mediane": 5.43,
+          "p10": 1.12,
+          "p90": 29.44,
+          "p90_sur_p10": 26.28
         }
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 29,
+          "n": 27,
           "mediane": 5.4,
           "p10": 0.92,
-          "p90": 14.16,
-          "p90_sur_p10": 15.39
+          "p90": 13.22,
+          "p90_sur_p10": 14.37
         }
       },
-      "note": null
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Sel fin iodé",
+          "format": "250 g",
+          "nb_prix": 10,
+          "mediane": 3.96,
+          "unite": "kg"
+        },
+        {
+          "produit": "Sel de Mer Fin Iodé",
+          "format": "250 g",
+          "nb_prix": 8,
+          "mediane": 2.34,
+          "unite": "kg"
+        },
+        {
+          "produit": "Sel fin iodé",
+          "format": "500 g",
+          "nb_prix": 5,
+          "mediane": 1.26,
+          "unite": "kg"
+        },
+        {
+          "produit": "Sel moulu de Guérande",
+          "format": "250 g",
+          "nb_prix": 5,
+          "mediane": 10.24,
+          "unite": "kg"
+        },
+        {
+          "produit": "Sel de mer fin iodé",
+          "format": "125 g",
+          "nb_prix": 4,
+          "mediane": 3.72,
+          "unite": "kg"
+        },
+        {
+          "produit": "Sel Fin",
+          "format": "550 g",
+          "nb_prix": 4,
+          "mediane": 1.97,
+          "unite": "kg"
+        },
+        {
+          "produit": "Sel de Guérande IGP",
+          "format": "250 g",
+          "nb_prix": 4,
+          "mediane": 8.06,
+          "unite": "kg"
+        },
+        {
+          "produit": "Sel fin iodé",
+          "format": "125 g",
+          "nb_prix": 4,
+          "mediane": 5.04,
+          "unite": "kg"
+        },
+        {
+          "produit": "Sel de Guérande",
+          "format": "250 g",
+          "nb_prix": 4,
+          "mediane": 8.46,
+          "unite": "kg"
+        },
+        {
+          "produit": "Sel de table",
+          "format": "750 g",
+          "nb_prix": 4,
+          "mediane": 0.79,
+          "unite": "kg"
+        }
+      ]
     },
     "bouillon_legumes": {
       "nom": "Bouillon de légumes bio sans exhausteur de goût",
@@ -2378,8 +5168,8 @@
           "en:vegetable-broths"
         ],
         "motif_nom": null,
-        "exclusions": "volaille|boeuf|poule|pot.au.feu|liquide|bouteille|brique|pret|veloute",
-        "produits_relies": 33,
+        "exclusions": "volaille|boeuf|poule|pot.au.feu|liquide|bouteille|brique|pret|veloute|court",
+        "produits_relies": 32,
         "exemples": [
           "MAGGI Bouillon KUB Légumes Réduit en sel de -25% 120g",
           "Bouillon cube légumes dégraissé",
@@ -2387,10 +5177,10 @@
         ]
       },
       "prix": {
-        "total": 116,
+        "total": 111,
         "vrac": 0,
-        "produits": 116,
-        "leclerc": 11,
+        "produits": 111,
+        "leclerc": 10,
         "lidl": 0,
         "en_promotion": 4,
         "produits_bio": 54,
@@ -2398,11 +5188,11 @@
       },
       "prix_unitaire": {
         "kg": {
-          "n": 110,
-          "mediane": 19.9,
-          "p10": 10.53,
-          "p90": 31.87,
-          "p90_sur_p10": 3.03
+          "n": 105,
+          "mediane": 20.23,
+          "p10": 10.49,
+          "p90": 32.07,
+          "p90_sur_p10": 3.06
         },
         "l": {
           "n": 6,
@@ -2414,11 +5204,11 @@
       },
       "prix_unitaire_leclerc": {
         "kg": {
-          "n": 10,
-          "mediane": 16.11,
-          "p10": 12.02,
-          "p90": 19.94,
-          "p90_sur_p10": 1.66
+          "n": 9,
+          "mediane": 16.29,
+          "p10": 11.32,
+          "p90": 20.0,
+          "p90_sur_p10": 1.77
         },
         "l": {
           "n": 1,
@@ -2428,7 +5218,79 @@
           "p90_sur_p10": 1.0
         }
       },
-      "note": "prix au kg de cubes ou de poudre, pas de bouillon reconstitué"
+      "note": "prix au kg de cubes ou de poudre, pas de bouillon reconstitué",
+      "produits_principaux": [
+        {
+          "produit": "Bouillon cube légumes dégraissé",
+          "format": "90 g",
+          "nb_prix": 10,
+          "mediane": 28.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "MAGGI Bouillon KUB Légumes Réduit en sel de -25% 120g",
+          "format": "120 g",
+          "nb_prix": 9,
+          "mediane": 19.0,
+          "unite": "kg"
+        },
+        {
+          "produit": "Bouillon Légumes Méditerranéens",
+          "format": "132 g",
+          "nb_prix": 7,
+          "mediane": 13.56,
+          "unite": "kg"
+        },
+        {
+          "produit": "Bouillon cube Légumes sans sel sans gluten",
+          "format": "72 g",
+          "nb_prix": 6,
+          "mediane": 27.15,
+          "unite": "kg"
+        },
+        {
+          "produit": "MAGGI Bouillon Duo Légumes 105g",
+          "format": "105 g",
+          "nb_prix": 6,
+          "mediane": 17.38,
+          "unite": "kg"
+        },
+        {
+          "produit": "MAGGI Bouillon KUB BIO Légumes 80g",
+          "format": "80 g",
+          "nb_prix": 6,
+          "mediane": 27.81,
+          "unite": "kg"
+        },
+        {
+          "produit": "Bouillon Cube de légumes x15 - 150g",
+          "format": "150 g",
+          "nb_prix": 5,
+          "mediane": 5.27,
+          "unite": "kg"
+        },
+        {
+          "produit": "MAGGI KUB OR Herbes de Provence 32 cubes - 128g",
+          "format": "128 g",
+          "nb_prix": 5,
+          "mediane": 13.05,
+          "unite": "kg"
+        },
+        {
+          "produit": "MAGGI Bouillon Kub Or 128g Bio - 16 Cubes",
+          "format": "128 g",
+          "nb_prix": 5,
+          "mediane": 16.41,
+          "unite": "kg"
+        },
+        {
+          "produit": "Bouillon Légumes",
+          "format": "109 g",
+          "nb_prix": 5,
+          "mediane": 18.44,
+          "unite": "kg"
+        }
+      ]
     }
   }
 }

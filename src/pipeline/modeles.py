@@ -82,6 +82,9 @@ class Ingredient:
     """Renseigné quand l'aliment Ciqual n'est qu'un équivalent proche de l'ingrédient."""
     absences_a_zero: Mapping[str, str]
     """Nutriment négatif absent de Ciqual compté 0 pour cet aliment -> justification."""
+    prix_kg_plausible: tuple[float, float] | None = None
+    """Fourchette (min, max) en euros par kg tel que compté dans les recettes, saisie à
+    la main : un prix qui en sort est signalé dans le rapport."""
 
 
 @dataclass(frozen=True)

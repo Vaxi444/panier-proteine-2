@@ -1,11 +1,13 @@
 """Lecture et écriture des fichiers du pipeline (bordure I/O)."""
 
 import json
+from collections.abc import Mapping
 from pathlib import Path
 from typing import Any
 
 from pipeline.analyse import ErreurAnalyse, analyser_ingredient, analyser_recette
 from pipeline.modeles import CHAMPS_NUTRIMENTS, AlimentCiqual, Ingredient, Recette, Rejet
+from pipeline.prix import EntreePrix, analyser_prix
 
 
 class ErreurDonnees(Exception):
@@ -91,6 +93,18 @@ def charger_table_ciqual(chemin: Path) -> dict[int, AlimentCiqual]:
     if erreurs:
         raise ErreurDonnees(erreurs)
     return table
+
+
+def charger_prix(chemin: Path, referentiel: Mapping[str, Ingredient]) -> dict[str, EntreePrix]:
+    """Lit data/prix.json ; un ingrédient absent du référentiel est une erreur."""
+    try:
+        prix = analyser_prix(_lire_reference(chemin))
+    except ErreurAnalyse as erreur:
+        raise ErreurDonnees([f"{chemin.name} : {e}" for e in erreur.erreurs]) from erreur
+    inconnus = sorted(set(prix) - set(referentiel))
+    if inconnus:
+        raise ErreurDonnees([f"{chemin.name} : ingrédient inconnu : {nom}" for nom in inconnus])
+    return prix
 
 
 def charger_recettes(dossier: Path) -> tuple[list[Recette], list[Rejet]]:

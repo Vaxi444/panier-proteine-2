@@ -35,6 +35,7 @@ def ingredient(identifiant: str, code: int | None, **autres: Any) -> dict[str, A
         "code_ciqual_cuit": None,
         "approximation": None,
         "absences_a_zero": {},
+        "prix_kg_plausible": None,
         **autres,
     }
 
@@ -74,6 +75,30 @@ def aliment(nom: str, energie_kj: float, proteines_g: float, fibres_g: float) ->
     )
 
 
+def prix(valeur: float, unite: str) -> dict[str, Any]:
+    return {
+        "valeur": valeur,
+        "unite": unite,
+        "source": "manuel",
+        "date_recente": "2026-11-01",
+        "date_mediane": "2026-11-01",
+        "reference": "Relevé fictif",
+        "nb_prix": None,
+        "perimetre": None,
+        "a_controler": False,
+    }
+
+
+# Prix FICTIFS ; la courgette n'a pas de prix.
+PRIX: dict[str, Any] = {
+    "open_prices": None,
+    "ingredients": {
+        "poulet": {"prix": prix(12.0, "kg"), "unite_vente": None, "masse_utile": None},
+        "oeuf": {"prix": prix(0.3, "piece"), "unite_vente": None, "masse_utile": None},
+    },
+}
+
+
 @pytest.fixture
 def racine(tmp_path: Path) -> Path:
     ecrire(
@@ -92,6 +117,7 @@ def racine(tmp_path: Path) -> Path:
             source="fictive",
         ),
     )
+    ecrire(tmp_path / "data" / "prix.json", PRIX)
     recettes = tmp_path / "data" / "recettes"
     ecrire(
         recettes / "poulet_courgette.json",
@@ -111,7 +137,7 @@ def lire(chemin: Path) -> Any:
 
 
 def test_pipeline_complet(racine: Path) -> None:
-    code_retour = main(["--racine", str(racine)])
+    code_retour = main(["--racine", str(racine), "--date", "2026-11-30"])
     assert code_retour == 1  # des recettes sont rejetées
 
     recettes = lire(racine / "data" / "generees" / "recettes.json")
@@ -133,6 +159,16 @@ def test_pipeline_complet(racine: Path) -> None:
     assert any("JSON" in m for m in motifs["casse"])
     assert any("autre_id" in m for m in motifs["mauvais_nom"])
     assert any("protéines" in m for m in motifs["courgette_seule"])
+
+    # Coût : poulet 150 g a 12 euros/kg + 1 oeuf a 0,30 ; courgette sans prix.
+    assert plat["cout_portion"] == {
+        "eur": 2.1,
+        "complet": False,
+        "ingredients_sans_cout": ["courgette"],
+    }
+    assert rapport["prix"]["prix_absents"] == [
+        {"ingredient": "courgette", "recettes": ["poulet_courgette"]}
+    ]
 
 
 def test_sortie_deterministe_et_lisible(racine: Path) -> None:
@@ -181,3 +217,30 @@ def test_ingredient_non_relie_dans_le_rapport(racine: Path) -> None:
     assert rapport["ingredients_a_relier"] == [
         {"ingredient": "quinoa", "recettes": ["bowl_quinoa"]}
     ]
+
+
+def test_prix_perime_signale_selon_la_date(racine: Path) -> None:
+    main(["--racine", str(racine), "--date", "2027-12-01"])
+    rapport = lire(racine / "data" / "generees" / "rapport.json")
+    assert {p["ingredient"] for p in rapport["prix"]["prix_perimes"]} == {"poulet", "oeuf"}
+
+
+def test_prix_absent_ne_rejette_pas(racine: Path) -> None:
+    ecrire(racine / "data" / "prix.json", {"open_prices": None, "ingredients": {}})
+    main(["--racine", str(racine), "--date", "2026-11-30"])
+    recettes = lire(racine / "data" / "generees" / "recettes.json")
+    assert [r["id"] for r in recettes] == ["poulet_courgette"]
+    assert recettes[0]["cout_portion"]["complet"] is False
+
+
+def test_fichier_prix_absent_bloque(racine: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    (racine / "data" / "prix.json").unlink()
+    assert main(["--racine", str(racine)]) == 2
+    assert "prix.json" in capsys.readouterr().err
+
+
+def test_prix_d_un_ingredient_inconnu(racine: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    contenu = {"open_prices": None, "ingredients": {"tofu": PRIX["ingredients"]["poulet"]}}
+    ecrire(racine / "data" / "prix.json", contenu)
+    assert main(["--racine", str(racine)]) == 2
+    assert "tofu" in capsys.readouterr().err
