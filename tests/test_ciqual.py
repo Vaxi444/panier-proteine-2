@@ -192,6 +192,25 @@ def test_en_tete_manquant() -> None:
         construire_table([donnees])
 
 
+def test_en_tetes_format_2025_reconnus() -> None:
+    """Ciqual 2025 coupe ses en-têtes par des retours à la ligne, qui remplacent
+    aussi les "/" ("Sel\\nchlorure\\nde\\nsodium\\n(g\\n100 g)")."""
+    donnees = ligne("1", "Food", sel_g="0,7", eau_g="65")
+    format_2025 = {
+        cle.replace("/", "\n").replace(" ", "\n"): valeur for cle, valeur in donnees.items()
+    }
+    table = construire_table([format_2025])
+    assert table[1].pour_100g["sel_g"] == 0.7
+    assert table[1].eau_g == 65.0
+
+
+def test_en_tete_proche_mais_different_non_reconnu() -> None:
+    donnees = ligne("1", "Food")
+    donnees["Sel (g/100 g)"] = donnees.pop(COLONNES["sel_g"])
+    with pytest.raises(ErreurCiqual, match="Sel chlorure"):
+        construire_table([donnees])
+
+
 def test_code_non_numerique() -> None:
     with pytest.raises(ErreurCiqual, match="abc"):
         construire_table([ligne("abc", "Food")])

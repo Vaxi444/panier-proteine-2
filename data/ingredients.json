@@ -323,7 +323,7 @@
     "id": "riz_basmati",
     "nom": "Riz basmati sec",
     "code_ciqual": 9119,
-    "code_ciqual_cuit": 9120,
+    "code_ciqual_cuit": 9125,
     "nova": 1,
     "exception_nova4": null,
     "rayon": "epicerie",
@@ -422,7 +422,7 @@
   {
     "id": "tomate",
     "nom": "Tomate",
-    "code_ciqual": 20047,
+    "code_ciqual": 20385,
     "code_ciqual_cuit": null,
     "nova": 1,
     "exception_nova4": null,

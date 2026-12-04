@@ -130,17 +130,17 @@
       "Disposer tous les éléments dans un bol et arroser de jus de citron."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2618.6,
-      "energie_kcal": 622.8,
-      "proteines_g": 40.0,
-      "glucides_g": 66.1,
-      "sucres_g": 7.5,
-      "lipides_g": 18.7,
+      "energie_kj": 2603.1,
+      "energie_kcal": 619.1,
+      "proteines_g": 38.9,
+      "glucides_g": 66.9,
+      "sucres_g": 6.6,
+      "lipides_g": 19.1,
       "ag_satures_g": 3.9,
-      "fibres_g": 12.8,
-      "sel_g": 1.7
+      "fibres_g": 12.7,
+      "sel_g": 1.8
     },
-    "masse_plat_g": 550,
+    "masse_plat_g": 531,
     "nutriscore": {
       "lettre": "A",
       "score": -2
@@ -252,17 +252,17 @@
       "Disposer le riz, le saumon et les légumes dans un bol, arroser de sauce."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2308.9,
-      "energie_kcal": 551.9,
-      "proteines_g": 30.7,
-      "glucides_g": 45.8,
-      "sucres_g": 5.0,
-      "lipides_g": 26.0,
+      "energie_kj": 2281.5,
+      "energie_kcal": 544.2,
+      "proteines_g": 30.5,
+      "glucides_g": 44.6,
+      "sucres_g": 4.2,
+      "lipides_g": 25.9,
       "ag_satures_g": 5.0,
-      "fibres_g": 4.6,
-      "sel_g": 1.8
+      "fibres_g": 4.7,
+      "sel_g": 1.3
     },
-    "masse_plat_g": 443,
+    "masse_plat_g": 427,
     "nutriscore": {
       "lettre": "A",
       "score": 0
@@ -365,17 +365,17 @@
       "Faire tomber les épinards 2 min à la poêle avec l'ail et le reste d'huile, puis servir."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1756.9,
-      "energie_kcal": 416.5,
-      "proteines_g": 37.3,
-      "glucides_g": 43.9,
-      "sucres_g": 2.5,
-      "lipides_g": 7.9,
+      "energie_kj": 1769.6,
+      "energie_kcal": 419.4,
+      "proteines_g": 37.0,
+      "glucides_g": 44.7,
+      "sucres_g": 2.7,
+      "lipides_g": 7.6,
       "ag_satures_g": 1.2,
-      "fibres_g": 7.5,
+      "fibres_g": 8.7,
       "sel_g": 1.2
     },
-    "masse_plat_g": 470,
+    "masse_plat_g": 467,
     "nutriscore": {
       "lettre": "A",
       "score": -1
@@ -507,20 +507,20 @@
       "Laisser mijoter 15 min à couvert."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1733.0,
-      "energie_kcal": 412.0,
-      "proteines_g": 43.0,
-      "glucides_g": 31.3,
-      "sucres_g": 12.7,
-      "lipides_g": 9.8,
+      "energie_kj": 1693.7,
+      "energie_kcal": 403.1,
+      "proteines_g": 42.5,
+      "glucides_g": 30.6,
+      "sucres_g": 12.3,
+      "lipides_g": 10.1,
       "ag_satures_g": 1.8,
       "fibres_g": 15.5,
-      "sel_g": 2.0
+      "sel_g": 2.1
     },
-    "masse_plat_g": 501,
+    "masse_plat_g": 499,
     "nutriscore": {
       "lettre": "A",
-      "score": -4
+      "score": -3
     },
     "cout_portion": {
       "eur": 3.89,
@@ -670,14 +670,14 @@
       "Servir la semoule avec le poulet et les légumes."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2498.9,
-      "energie_kcal": 592.9,
-      "proteines_g": 44.0,
-      "glucides_g": 70.6,
-      "sucres_g": 15.9,
+      "energie_kj": 2439.3,
+      "energie_kcal": 579.4,
+      "proteines_g": 44.3,
+      "glucides_g": 67.9,
+      "sucres_g": 15.1,
       "lipides_g": 11.7,
-      "ag_satures_g": 2.1,
-      "fibres_g": 13.2,
+      "ag_satures_g": 2.2,
+      "fibres_g": 13.4,
       "sel_g": 1.5
     },
     "masse_plat_g": 869,
@@ -832,13 +832,13 @@
       "Saler et servir avec le fromage blanc et la coriandre."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1959.8,
-      "energie_kcal": 466.1,
-      "proteines_g": 32.6,
-      "glucides_g": 52.6,
-      "sucres_g": 10.4,
+      "energie_kj": 1937.3,
+      "energie_kcal": 459.8,
+      "proteines_g": 32.3,
+      "glucides_g": 52.8,
+      "sucres_g": 10.6,
       "lipides_g": 9.5,
-      "ag_satures_g": 2.2,
+      "ag_satures_g": 2.1,
       "fibres_g": 20.3,
       "sel_g": 1.1
     },
@@ -924,14 +924,14 @@
       "Plier l'omelette en deux et servir."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1498.2,
-      "energie_kcal": 360.2,
-      "proteines_g": 26.2,
-      "glucides_g": 2.9,
-      "sucres_g": 0.7,
-      "lipides_g": 26.5,
+      "energie_kj": 1515.0,
+      "energie_kcal": 364.5,
+      "proteines_g": 26.4,
+      "glucides_g": 3.3,
+      "sucres_g": 0.6,
+      "lipides_g": 26.4,
       "ag_satures_g": 9.7,
-      "fibres_g": 2.4,
+      "fibres_g": 2.7,
       "sel_g": 1.6
     },
     "masse_plat_g": 284,
@@ -1046,20 +1046,20 @@
       "Mélanger avec les pâtes égouttées."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2376.2,
-      "energie_kcal": 565.0,
-      "proteines_g": 46.7,
-      "glucides_g": 58.4,
-      "sucres_g": 7.2,
+      "energie_kj": 2330.1,
+      "energie_kcal": 554.2,
+      "proteines_g": 45.5,
+      "glucides_g": 56.8,
+      "sucres_g": 6.1,
       "lipides_g": 13.9,
-      "ag_satures_g": 5.0,
+      "ag_satures_g": 4.9,
       "fibres_g": 6.4,
       "sel_g": 1.0
     },
-    "masse_plat_g": 520,
+    "masse_plat_g": 461,
     "nutriscore": {
       "lettre": "A",
-      "score": -2
+      "score": -1
     },
     "cout_portion": {
       "eur": 2.85,
@@ -1158,17 +1158,17 @@
       "Mélanger avec les pâtes égouttées et servir avec le parmesan."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2111.3,
-      "energie_kcal": 501.5,
+      "energie_kj": 2195.3,
+      "energie_kcal": 522.2,
       "proteines_g": 36.1,
-      "glucides_g": 60.5,
+      "glucides_g": 60.6,
       "sucres_g": 6.3,
-      "lipides_g": 10.9,
-      "ag_satures_g": 3.2,
+      "lipides_g": 13.8,
+      "ag_satures_g": 3.9,
       "fibres_g": 7.9,
       "sel_g": 1.4
     },
-    "masse_plat_g": 470,
+    "masse_plat_g": 406,
     "nutriscore": {
       "lettre": "A",
       "score": -2
@@ -1290,17 +1290,17 @@
       "Mélanger avec le riz et arroser de jus de citron."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1905.3,
-      "energie_kcal": 450.9,
-      "proteines_g": 41.6,
-      "glucides_g": 47.6,
-      "sucres_g": 7.5,
-      "lipides_g": 9.1,
+      "energie_kj": 1893.1,
+      "energie_kcal": 448.6,
+      "proteines_g": 40.3,
+      "glucides_g": 48.5,
+      "sucres_g": 7.8,
+      "lipides_g": 9.8,
       "ag_satures_g": 1.6,
-      "fibres_g": 4.7,
-      "sel_g": 0.9
+      "fibres_g": 4.4,
+      "sel_g": 1.1
     },
-    "masse_plat_g": 585,
+    "masse_plat_g": 566,
     "nutriscore": {
       "lettre": "A",
       "score": -4
@@ -1443,17 +1443,17 @@
       "Hors du feu, incorporer le fromage blanc, parsemer de coriandre et servir avec le riz."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2271.9,
-      "energie_kcal": 538.8,
-      "proteines_g": 47.1,
-      "glucides_g": 58.2,
-      "sucres_g": 9.3,
-      "lipides_g": 11.1,
-      "ag_satures_g": 2.8,
-      "fibres_g": 6.7,
+      "energie_kj": 2240.7,
+      "energie_kcal": 531.6,
+      "proteines_g": 46.3,
+      "glucides_g": 58.8,
+      "sucres_g": 9.4,
+      "lipides_g": 11.0,
+      "ag_satures_g": 2.7,
+      "fibres_g": 6.8,
       "sel_g": 1.2
     },
-    "masse_plat_g": 551,
+    "masse_plat_g": 531,
     "nutriscore": {
       "lettre": "A",
       "score": -2
@@ -1555,20 +1555,20 @@
       "Pousser le riz sur le côté, brouiller l'oeuf 1 min, mélanger et ajouter la sauce soja."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2341.8,
-      "energie_kcal": 555.6,
-      "proteines_g": 40.9,
-      "glucides_g": 65.0,
-      "sucres_g": 5.9,
-      "lipides_g": 12.7,
+      "energie_kj": 2341.0,
+      "energie_kcal": 555.7,
+      "proteines_g": 40.6,
+      "glucides_g": 65.8,
+      "sucres_g": 5.4,
+      "lipides_g": 12.5,
       "ag_satures_g": 2.8,
-      "fibres_g": 6.7,
-      "sel_g": 1.9
+      "fibres_g": 6.8,
+      "sel_g": 1.5
     },
-    "masse_plat_g": 460,
+    "masse_plat_g": 437,
     "nutriscore": {
       "lettre": "A",
-      "score": 0
+      "score": -1
     },
     "cout_portion": {
       "eur": 2.4,
@@ -1667,14 +1667,14 @@
       "Assembler lentilles, carotte et oignon, ajouter la sauce et l'oeuf coupé en quartiers."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1777.0,
-      "energie_kcal": 424.0,
-      "proteines_g": 24.9,
-      "glucides_g": 40.7,
-      "sucres_g": 8.3,
+      "energie_kj": 1733.2,
+      "energie_kcal": 413.6,
+      "proteines_g": 25.1,
+      "glucides_g": 38.2,
+      "sucres_g": 7.1,
       "lipides_g": 14.8,
-      "ag_satures_g": 2.8,
-      "fibres_g": 14.6,
+      "ag_satures_g": 2.9,
+      "fibres_g": 14.8,
       "sel_g": 0.9
     },
     "masse_plat_g": 373,
@@ -1796,20 +1796,20 @@
       "Assembler tous les ingrédients, arroser de sauce et parsemer de coriandre."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1566.3,
-      "energie_kcal": 373.7,
-      "proteines_g": 28.3,
-      "glucides_g": 29.9,
-      "sucres_g": 6.8,
-      "lipides_g": 12.9,
-      "ag_satures_g": 1.9,
-      "fibres_g": 10.8,
+      "energie_kj": 1649.7,
+      "energie_kcal": 393.8,
+      "proteines_g": 28.0,
+      "glucides_g": 31.6,
+      "sucres_g": 7.8,
+      "lipides_g": 15.3,
+      "ag_satures_g": 2.4,
+      "fibres_g": 10.4,
       "sel_g": 1.6
     },
     "masse_plat_g": 476,
     "nutriscore": {
       "lettre": "A",
-      "score": -6
+      "score": -5
     },
     "cout_portion": {
       "eur": 3.85,
@@ -1928,14 +1928,14 @@
       "Napper de sauce et ajouter les copeaux de parmesan."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1383.7,
-      "energie_kcal": 330.1,
-      "proteines_g": 43.0,
-      "glucides_g": 6.8,
-      "sucres_g": 5.7,
-      "lipides_g": 13.0,
-      "ag_satures_g": 5.0,
-      "fibres_g": 2.8,
+      "energie_kj": 1381.6,
+      "energie_kcal": 329.4,
+      "proteines_g": 42.4,
+      "glucides_g": 8.4,
+      "sucres_g": 6.8,
+      "lipides_g": 13.3,
+      "ag_satures_g": 4.9,
+      "fibres_g": 2.5,
       "sel_g": 0.8
     },
     "masse_plat_g": 407,
@@ -2040,20 +2040,20 @@
       "Arroser de jus de citron avant de servir."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2253.6,
-      "energie_kcal": 538.9,
-      "proteines_g": 35.8,
-      "glucides_g": 39.6,
-      "sucres_g": 14.1,
-      "lipides_g": 23.3,
-      "ag_satures_g": 4.0,
-      "fibres_g": 10.8,
-      "sel_g": 1.1
+      "energie_kj": 2182.2,
+      "energie_kcal": 521.1,
+      "proteines_g": 34.3,
+      "glucides_g": 37.9,
+      "sucres_g": 11.3,
+      "lipides_g": 22.9,
+      "ag_satures_g": 3.8,
+      "fibres_g": 10.6,
+      "sel_g": 1.2
     },
-    "masse_plat_g": 476,
+    "masse_plat_g": 489,
     "nutriscore": {
       "lettre": "A",
-      "score": -1
+      "score": 0
     },
     "cout_portion": {
       "eur": 4.66,
@@ -2182,11 +2182,11 @@
       "Parsemer de coriandre et servir dans la poêle."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1566.1,
-      "energie_kcal": 375.3,
-      "proteines_g": 23.8,
-      "glucides_g": 17.3,
-      "sucres_g": 13.1,
+      "energie_kj": 1523.8,
+      "energie_kcal": 365.9,
+      "proteines_g": 23.9,
+      "glucides_g": 17.0,
+      "sucres_g": 12.8,
       "lipides_g": 22.2,
       "ag_satures_g": 4.9,
       "fibres_g": 8.1,
@@ -2315,14 +2315,14 @@
       "Servir avec le fromage blanc."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1834.6,
-      "energie_kcal": 436.3,
-      "proteines_g": 29.9,
-      "glucides_g": 48.1,
-      "sucres_g": 13.5,
+      "energie_kj": 1783.0,
+      "energie_kcal": 423.3,
+      "proteines_g": 29.3,
+      "glucides_g": 45.8,
+      "sucres_g": 12.8,
       "lipides_g": 10.5,
-      "ag_satures_g": 3.5,
-      "fibres_g": 14.6,
+      "ag_satures_g": 3.6,
+      "fibres_g": 14.8,
       "sel_g": 1.9
     },
     "masse_plat_g": 737,
@@ -2437,17 +2437,17 @@
       "Remettre le tofu, ajouter la sauce soja et servir avec le riz."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2361.3,
-      "energie_kcal": 563.1,
-      "proteines_g": 33.8,
-      "glucides_g": 51.7,
-      "sucres_g": 6.7,
-      "lipides_g": 21.7,
-      "ag_satures_g": 3.4,
-      "fibres_g": 7.2,
-      "sel_g": 2.0
+      "energie_kj": 2323.8,
+      "energie_kcal": 553.3,
+      "proteines_g": 32.4,
+      "glucides_g": 52.3,
+      "sucres_g": 6.4,
+      "lipides_g": 21.5,
+      "ag_satures_g": 3.3,
+      "fibres_g": 6.9,
+      "sel_g": 1.5
     },
-    "masse_plat_g": 516,
+    "masse_plat_g": 499,
     "nutriscore": {
       "lettre": "A",
       "score": -1
@@ -2549,17 +2549,17 @@
       "Déglacer à la sauce soja et servir avec le riz."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1991.6,
-      "energie_kcal": 471.0,
-      "proteines_g": 41.1,
-      "glucides_g": 55.5,
-      "sucres_g": 2.9,
-      "lipides_g": 7.6,
+      "energie_kj": 1957.0,
+      "energie_kcal": 463.0,
+      "proteines_g": 39.2,
+      "glucides_g": 56.4,
+      "sucres_g": 2.7,
+      "lipides_g": 7.3,
       "ag_satures_g": 1.3,
-      "fibres_g": 5.4,
-      "sel_g": 2.6
+      "fibres_g": 5.1,
+      "sel_g": 2.1
     },
-    "masse_plat_g": 488,
+    "masse_plat_g": 468,
     "nutriscore": {
       "lettre": "A",
       "score": -1
