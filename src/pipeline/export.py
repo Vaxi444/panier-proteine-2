@@ -9,16 +9,22 @@ from typing import Any
 
 from pipeline.modeles import Ingredient, Recette, RecetteValidee, Rejet
 from pipeline.nutrition import masse_ligne_g
+from pipeline.prix import CoutRecette
 
 DECIMALES_AFFICHAGE = 1
+DECIMALES_EUROS = 2
 
 
 def _arrondi(valeur: float | None) -> float | None:
     return None if valeur is None else round(valeur, DECIMALES_AFFICHAGE)
 
 
+def _euros(valeur: float | None) -> float | None:
+    return None if valeur is None else round(valeur, DECIMALES_EUROS)
+
+
 def _exporter_recette(
-    validee: RecetteValidee, referentiel: Mapping[str, Ingredient]
+    validee: RecetteValidee, referentiel: Mapping[str, Ingredient], cout: CoutRecette
 ) -> dict[str, Any]:
     recette = validee.recette
     ingredients = []
@@ -33,6 +39,7 @@ def _exporter_recette(
                 "masse_g": masse_ligne_g(ligne, ingredient),
                 "rayon": ingredient.rayon.value,
                 "preparation": ligne.preparation,
+                "cout_eur": _euros(cout.par_ingredient[ligne.ingredient]),
             }
         )
     return {
@@ -56,14 +63,26 @@ def _exporter_recette(
             "lettre": validee.nutriscore.lettre.value,
             "score": validee.nutriscore.score,
         },
+        "cout_portion": {
+            "eur": _euros(cout.cout_portion_eur),
+            "complet": cout.complet,
+            "ingredients_sans_cout": sorted(
+                nom for nom, valeur in cout.par_ingredient.items() if valeur is None
+            ),
+        },
     }
 
 
 def construire_recettes(
-    validees: Iterable[RecetteValidee], referentiel: Mapping[str, Ingredient]
+    validees: Iterable[RecetteValidee],
+    referentiel: Mapping[str, Ingredient],
+    couts: Mapping[str, CoutRecette],
 ) -> list[dict[str, Any]]:
-    """Recettes validées au format lu par l'appli, triées par id."""
-    sorties = [_exporter_recette(validee, referentiel) for validee in validees]
+    """Recettes validées au format lu par l'appli, triées par id. Le coût par
+    portion est partiel (`complet` faux) quand un ingrédient n'a pas de coût."""
+    sorties = [
+        _exporter_recette(validee, referentiel, couts[validee.recette.id]) for validee in validees
+    ]
     return sorted(sorties, key=lambda sortie: str(sortie["id"]))
 
 
@@ -102,6 +121,7 @@ def construire_rapport(
     rejets: Sequence[Rejet],
     manquants: list[dict[str, Any]],
     a_relier: list[dict[str, Any]],
+    prix: Mapping[str, list[dict[str, Any]]],
 ) -> dict[str, Any]:
     return {
         "resume": {"validees": len(validees), "rejetees": len(rejets)},
@@ -116,4 +136,5 @@ def construire_rapport(
             for validee in sorted(validees, key=lambda validee: validee.recette.id)
             if validee.avertissements
         ],
+        "prix": dict(prix),
     }

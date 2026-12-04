@@ -1,13 +1,17 @@
-"""Sondage jetable : couverture d'Open Prices pour les ingrédients du référentiel.
+"""Mise à jour de data/prix.json depuis Open Prices.
 
-Mesure, pour chaque ingrédient de data/ingredients.json, les prix trouvés en France
-sur les 12 derniers mois (dont Leclerc et Lidl), le prix médian au kg (ou au litre,
-ou à la pièce) et sa dispersion. Ne modifie pas le pipeline principal.
+Pour chaque ingrédient de data/ingredients.json, relie les prix trouvés en France sur
+les 12 derniers mois et applique la stratégie du journal des décisions (SPEC section 12) :
+promotions exclues, médiane Leclerc s'il y a au moins 10 prix Leclerc, sinon médiane
+France ; `a_controler` si moins de 30 prix, p90 / p10 > 4 ou conserve (poids net et
+égoutté mélangés). Moins de 10 prix : pas de prix (avertissement dans le pipeline).
+Les prix et unités de vente `manuel` et les masses utiles sont préservés.
+Écrit aussi data/generees/sondage_prix.json (couverture détaillée).
 
 Source : exports quotidiens d'Open Prices (Open Food Facts), licence ODbL.
 Usage :
-    python scripts/sondage_prix.py --telecharger   # exports dans data/brutes/open_prices/
-    python scripts/sondage_prix.py                 # écrit data/generees/sondage_prix.json
+    python -m pipeline.open_prices --telecharger   # exports dans data/brutes/open_prices/
+    python -m pipeline.open_prices                 # met à jour data/prix.json
 
 Liaison d'un ingrédient générique à des prix, deux voies :
 - prix "vrac" (sans code-barres) : catégorie Open Food Facts du prix (fruits, légumes) ;
@@ -31,9 +35,14 @@ from typing import Any
 
 URL_EXPORTS = "https://prices.openfoodfacts.org/data/{nom}.jsonl.gz"
 EXPORTS = ("prices", "products", "locations")
-AGENT = "panier-proteine-sondage/0.1"
+AGENT = "panier-proteine-prix/0.2"
 PAYS = "FR"
 ENSEIGNES = ("leclerc", "lidl")
+MIN_PRIX = 10
+MIN_PRIX_LECLERC = 10
+MIN_PRIX_FIABLE = 30
+DISPERSION_MAX = 4.0
+MIN_PRODUITS_FORMAT = 3
 
 # Caractères typographiques interdits dans les fichiers générés -> équivalent simple.
 REMPLACEMENTS = {
@@ -67,7 +76,29 @@ class Regle:
     """Prix sans code-barres : catégories acceptées."""
     unite: str = "kg"
     """Unité de prix attendue : kg, l ou piece."""
+    quantite_min: float | None = None
+    """Produits à code-barres : quantité minimale (g ou ml), écarte les petits formats."""
+    quantite_max: float | None = None
+    """Quantité maximale (g ou ml), écarte par exemple les volailles entières."""
+    a_controler: bool = False
+    """Prix toujours à contrôler (conserves : poids net et égoutté mélangés dans OFF)."""
     note: str | None = None
+
+
+@dataclass(frozen=True)
+class Observation:
+    """Un prix relié à un ingrédient, ramené à une unité de prix."""
+
+    valeur: float
+    unite: str
+    enseigne: str | None
+    promo: bool
+    format_vente: tuple[float, str] | None
+    """Quantité et unité (g, ml) du produit vendu ; None pour le vrac."""
+    produit: str | None
+    """Code-barres ; None pour le vrac."""
+    jour: date
+    """Date du relevé."""
 
 
 PLATS = r"plat|cuisine|salade|sandwich|wrap|sauce|soupe|veloute|gratin|tarte|quiche|surgel"
@@ -77,7 +108,8 @@ REGLES: dict[str, Regle] = {
         categories=("en:chickens", "en:chicken-and-its-products", "en:poultries"),
         nom=r"\b(filet|blanc|escalope|aiguillette)s?\b.*poulet|poulet.*\b(filet|blanc)s?\b",
         exclure=r"roti|cuit|pane|nugget|cordon|fume|tranche|knack|saucisse|marine|curry|kebab|"
-        r"taboule|yakitori|tandoori|jambon|" + PLATS,
+        r"taboule|yakitori|tandoori|jambon|entier|provencal|" + PLATS,
+        quantite_max=1000,
         exclure_categories=(
             "en:cooked-poultries",
             "en:cooked-chicken",
@@ -115,7 +147,7 @@ REGLES: dict[str, Regle] = {
     ),
     "cabillaud": Regle(
         categories=("en:cods", "en:cod-fillets"),
-        exclure=r"pane|croustibat|batonnet|brandade|acra|foie|fume|meuniere|plat|cuisine|sauce|gratin",
+        exclure=r"pane|croustibat|batonnet|brandade|acra|foie|fume|meuniere|plat|cuisine|sauce|gratin|morue",
         exclure_categories=("en:breaded-cod-fish", "en:cod-livers", "en:meals-with-cod"),
         note="frais et surgelés confondus",
     ),
@@ -134,11 +166,13 @@ REGLES: dict[str, Regle] = {
     "thon_naturel": Regle(
         categories=("en:tunas-in-brine",),
         exclure=r"huile|tomate|sauce|salade|rillette|cuisine|citron|epice",
+        a_controler=True,
     ),
     "lentilles_corail": Regle(
         categories=("en:lentils",),
         nom=r"corail",
-        exclure=r"pate|chips|soupe|cuisine|cuite|salade|dal|dahl|veloute|galette|farine",
+        exclure=r"pate|chips|soupe|cuisine|cuite|salade|dal|dahl|veloute|galette|farine|"
+        r"tomate|epice",
         exclure_categories=("en:prepared-lentils", "en:canned-lentils", "en:lentil-dishes"),
     ),
     "lentilles_vertes": Regle(
@@ -151,18 +185,20 @@ REGLES: dict[str, Regle] = {
     "pois_chiches": Regle(
         categories=("en:canned-chickpeas",),
         exclure=r"cuisine|epice|houmous|hummus|curry|salade",
+        a_controler=True,
         note="poids total du bocal ou de la boîte (souvent le poids net, pas l'égoutté)",
     ),
     "haricots_rouges": Regle(
         categories=("en:canned-red-kidney-beans", "en:cooked-red-kidney-beans"),
-        exclure=r"chili|sauce|cuisine|salade",
+        exclure=r"chili|sauce|cuisine|salade|mexicain",
+        a_controler=True,
         note="poids total du bocal ou de la boîte (souvent le poids net, pas l'égoutté)",
     ),
     "tofu": Regle(
         categories=("en:plain-tofu", "xx:tofu"),
         nom=r"tofu",
         exclure=r"fume|soyeux|marine|galette|saucisse|ravioli|soupe|pane|nugget|epice|basilic|"
-        r"olive|curry|tomate|herbe",
+        r"olive|curry|tomate|herbe|sriracha|chil+i",
         exclure_categories=(
             "en:smoked-tofu",
             "en:silken-tofu",
@@ -173,7 +209,7 @@ REGLES: dict[str, Regle] = {
     "fromage_blanc": Regle(
         categories=("fr:fromages-blancs-natures", "fr:fromages-blancs"),
         exclure=r"fruit|aromatise|vanille|brebis|\bail\b|herbe|ciboulette|concombre|"
-        r"fraise|framboise|citron|sucre|miel|saveur|stracciatella",
+        r"fraise|framboise|citron|sucre|miel|saveur|stracciatella|chevre|gervita|light and free|proteine",
         exclure_categories=("fr:fromages-blancs-aromatises", "en:fromages-blancs-with-fruits"),
     ),
     "feta": Regle(
@@ -188,33 +224,38 @@ REGLES: dict[str, Regle] = {
             "en:dried-wholemeal-pasta",
             "en:whole-or-semi-whole-durum-wheat-pasta",
         ),
-        exclure=r"semi|fraiche|farcie|ravioli",
+        exclure=r"semi|fraiche|farcie|ravioli|quinoa|tomate",
         exclure_categories=("en:semi-whole-durum-wheat-pasta",),
     ),
     "riz_basmati": Regle(
         categories=("en:basmati-rices",),
-        exclure=r"express|micro|pret|cuisine|poelee|cuit|salade",
+        exclure=r"express|micro|pret|cuisine|poelee|cuit|salade|doypack|citron",
         exclure_categories=("en:prepared-rices",),
+        quantite_min=400,
     ),
     "quinoa": Regle(
         categories=("en:quinoa",),
-        exclure=r"salade|cuisine|pret|express|souffle|chocolat|snack|cuit|galette|pate",
+        exclure=r"salade|cuisine|pret|express|souffle|chocolat|snack|cuit|galette|pate|"
+        r"melange|boulgour|duo|pois|lentille|cereale",
         exclure_categories=("en:quinoa-dishes",),
     ),
     "semoule": Regle(
         categories=("en:durum-wheat-semolinas-for-couscous",),
-        exclure=r"cuisine|pret|epice|taboule|legume|poulet|salade|parfum|marocaine",
+        exclure=r"cuisine|pret|epice|taboule|legume|poulet|salade|parfum|marocaine|"
+        r"volaille|merguez|perle|ebly",
     ),
     "pomme_de_terre": Regle(
         vrac=("en:potatoes",),
         categories=("en:potatoes",),
         exclure=r"frite|chips|puree|gratin|dauphine|rissol|noisette|potatoes|sautee|vapeur|express|pops|crousti|"
-        r"cuite|salade|four|" + PLATS,
+        r"cuite|salade|four|grenaille|sarlad|salard|echirlete|ancien|piment|crisper|"
+        r"prefrit|lamelle|4/4|ecrase|rotissoire|" + PLATS,
+        quantite_min=1000,
     ),
     "patate_douce": Regle(
         vrac=("en:sweet-potatoes",),
         categories=("en:sweet-potatoes",),
-        exclure=r"frite|chips|puree|" + PLATS,
+        exclure=r"frite|chips|puree|\bpot\b|aubergine|" + PLATS,
     ),
     "tomate": Regle(
         vrac=("en:tomatoes",),
@@ -222,6 +263,7 @@ REGLES: dict[str, Regle] = {
         exclure=r"pelee|concentre|coulis|seche|pulpe|puree|cerise|ketchup|gazpacho|concass|"
         r"jus|confit|" + PLATS,
         exclure_categories=("en:canned-tomatoes", "en:cherry-tomatoes", "en:tomato-sauces"),
+        quantite_min=250,
     ),
     "tomates_concassees": Regle(
         categories=("en:tomato-pulps", "en:canned-tomato-pulp", "en:canned-tomatoes"),
@@ -242,29 +284,32 @@ REGLES: dict[str, Regle] = {
     "oignon": Regle(
         vrac=("en:yellow-onions", "en:onions"),
         categories=("en:onions", "en:yellow-onions"),
-        exclure=r"frit|confit|rouge|blanc|nouveau|grelot|vinaigre|deshydrat|cebette|echalote|"
-        + PLATS,
+        exclure=r"frit|confit|rouge|blanc|nouveau|grelot|vinaigre|deshydrat|cebette|echalot|"
+        r"semoule|petits oignons|" + PLATS,
+        quantite_min=250,
     ),
     "ail": Regle(
         vrac=("en:garlic",),
         categories=("en:garlic",),
         exclure=r"semoule|poudre|deshydrat|confit|noir|puree|ours|hache|moulin|creme|pate|lamelle|"
         + PLATS,
+        quantite_min=100,
     ),
     "carotte": Regle(
         vrac=("en:carrots",),
         categories=("en:carrots",),
-        exclure=r"rape|conserve|jus|puree|petits pois|" + PLATS,
+        exclure=r"rape|conserve|jus|puree|petits pois|rondelle|baby|duo|celeri|ratatouille|"
+        + PLATS,
     ),
     "brocoli": Regle(
         vrac=("en:broccoli",),
         categories=("en:broccoli",),
-        exclure=r"puree|poelee|" + PLATS,
+        exclure=r"puree|poelee|cuit|" + PLATS,
     ),
     "epinards": Regle(
         vrac=("en:spinachs",),
         categories=("en:fresh-spinachs", "en:spinach-young-leaves", "en:spinachs"),
-        exclure=r"creme|hache|conserve|lasagne|ravioli|tortellini|galette|" + PLATS,
+        exclure=r"creme|hache|conserve|lasagne|pesto|ravioli|tortellini|galette|" + PLATS,
         exclure_categories=(
             "en:frozen-spinachs",
             "en:canned-spinachs",
@@ -301,6 +346,8 @@ REGLES: dict[str, Regle] = {
     "mais_doux": Regle(
         categories=("en:canned-sweet-corn",),
         exclure=r"cuisine|epice|salade|grille|\bepis?\b|pop",
+        quantite_min=200,
+        a_controler=True,
     ),
     "petits_pois": Regle(
         categories=("en:frozen-green-peas",),
@@ -310,7 +357,9 @@ REGLES: dict[str, Regle] = {
         vrac=("en:ginger",),
         categories=("en:ginger",),
         exclure=r"poudre|moulu|confit|sirop|biscuit|pain|\bthe\b|infusion|boisson|shot|jus|"
-        r"bonbon|pate|puree|marine|sushi|kombucha|limonade|chocolat|biere|curry|epice|lamelle",
+        r"bonbon|pate|puree|marine|sushi|kombucha|limonade|chocolat|biere|curry|epice|lamelle|"
+        r"concentre|saumure|suchi|gimber",
+        quantite_min=100,
     ),
     "coriandre": Regle(
         vrac=("en:coriander-leaves",),
@@ -344,7 +393,7 @@ REGLES: dict[str, Regle] = {
     "sel": Regle(
         categories=("en:fine-grained-salts", "en:table-salts", "en:salts"),
         exclure=r"aromatis|herbe|celeri|\bail\b|piment|truffe|fleur de sel|\bgros\b|himalaya|"
-        r"\brose\b|fume|epice|chips|sans sel",
+        r"\brose\b|fume|epice|chips|sans sel|sodium|mineraux",
         exclure_categories=(
             "en:flavoured-salts",
             "en:himalaya-salts",
@@ -358,7 +407,7 @@ REGLES: dict[str, Regle] = {
             "en:dehydrated-vegetables-bouillon",
             "en:vegetable-broths",
         ),
-        exclure=r"volaille|boeuf|poule|pot.au.feu|liquide|bouteille|brique|pret|veloute",
+        exclure=r"volaille|boeuf|poule|pot.au.feu|liquide|bouteille|brique|pret|veloute|court",
         note="prix au kg de cubes ou de poudre, pas de bouillon reconstitué",
     ),
 }
@@ -417,6 +466,14 @@ def correspond(regle: Regle, produit: Mapping[str, Any]) -> bool:
         return False
     if categories.intersection(regle.exclure_categories):
         return False
+    if regle.quantite_min is not None or regle.quantite_max is not None:
+        quantite = produit.get("product_quantity")
+        if not isinstance(quantite, int | float):
+            return False
+        if regle.quantite_min is not None and quantite < regle.quantite_min:
+            return False
+        if regle.quantite_max is not None and quantite > regle.quantite_max:
+            return False
     nom = normaliser(produit.get("product_name") or "")
     if regle.nom is not None and not re.search(regle.nom, nom):
         return False
@@ -459,6 +516,119 @@ def statistiques(valeurs: Sequence[float]) -> dict[str, float]:
     return resultat
 
 
+def _nombre(valeur: float) -> float | int:
+    return int(valeur) if float(valeur).is_integer() else valeur
+
+
+def choisir_prix(observations: Sequence[Observation], regle: Regle) -> dict[str, Any] | None:
+    """Prix retenu pour prix.json, ou None s'il y a moins de MIN_PRIX prix hors promotion."""
+    par_unite: dict[str, list[Observation]] = {}
+    for observation in observations:
+        if not observation.promo:
+            par_unite.setdefault(observation.unite, []).append(observation)
+    if not par_unite:
+        return None
+    unite = max(par_unite, key=lambda u: (len(par_unite[u]), u == regle.unite))
+    retenues = par_unite[unite]
+    if len(retenues) < MIN_PRIX:
+        return None
+    leclerc = [o for o in retenues if o.enseigne == "leclerc"]
+    echantillon = leclerc if len(leclerc) >= MIN_PRIX_LECLERC else retenues
+    stats = statistiques([o.valeur for o in echantillon])
+    a_controler = (
+        regle.a_controler
+        or len(retenues) < MIN_PRIX_FIABLE
+        or stats.get("p90_sur_p10", DISPERSION_MAX + 1) > DISPERSION_MAX
+    )
+    return {
+        "valeur": stats["mediane"],
+        "unite": unite,
+        "source": "open_prices",
+        "date_recente": max(o.jour for o in echantillon).isoformat(),
+        "date_mediane": statistics.median_low(sorted(o.jour for o in echantillon)).isoformat(),
+        "reference": None,
+        "nb_prix": len(echantillon),
+        "perimetre": "leclerc" if echantillon is leclerc else "france",
+        "a_controler": a_controler,
+    }
+
+
+def choisir_unite_vente(
+    observations: Sequence[Observation], unite_prix: str
+) -> dict[str, Any] | None:
+    """Format vendu le plus courant parmi les prix dans l'unité du prix retenu.
+
+    Format emballé : celui qui compte le plus de produits distincts, s'il en compte au
+    moins MIN_PRODUITS_FORMAT ; sinon vrac (au poids, ou à la pièce pour un prix à la
+    pièce) s'il y a des prix vrac ; sinon None (unité de vente à saisir à la main).
+    """
+    dans_l_unite = [o for o in observations if o.unite == unite_prix]
+    produits: dict[tuple[float, str], set[str]] = {}
+    nombre: dict[tuple[float, str], int] = {}
+    for o in dans_l_unite:
+        if o.format_vente is not None and o.produit is not None:
+            produits.setdefault(o.format_vente, set()).add(o.produit)
+            nombre[o.format_vente] = nombre.get(o.format_vente, 0) + 1
+    if produits:
+        meilleur = max(produits, key=lambda f: (len(produits[f]), nombre[f], -f[0]))
+        if len(produits[meilleur]) >= MIN_PRODUITS_FORMAT:
+            return {
+                "quantite": _nombre(meilleur[0]),
+                "unite": meilleur[1],
+                "source": "open_prices",
+                "nb_produits": len(produits[meilleur]),
+            }
+    if not any(o.produit is None for o in dans_l_unite):
+        return None
+    if unite_prix == "piece":
+        return {"quantite": 1, "unite": "piece", "source": "open_prices", "nb_produits": None}
+    return {"quantite": None, "unite": "au_poids", "source": "open_prices", "nb_produits": None}
+
+
+def produits_principaux(
+    observations: Sequence[Observation], noms: Mapping[str, str], n: int = 10
+) -> list[dict[str, Any]]:
+    """Les n produits (ou le vrac) qui fournissent le plus de prix hors promotion :
+    pour repérer les formes différentes (sec/frais, premium, petits formats)."""
+    groupes: dict[tuple[str | None, str], list[Observation]] = {}
+    for o in observations:
+        if not o.promo:
+            groupes.setdefault((o.produit, o.unite), []).append(o)
+    tries = sorted(groupes.items(), key=lambda g: (-len(g[1]), str(g[0][0])))[:n]
+    resultat = []
+    for (produit, unite), groupe in tries:
+        format_ = groupe[0].format_vente
+        resultat.append(
+            {
+                "produit": "vrac" if produit is None else noms.get(produit, produit),
+                "format": None if format_ is None else f"{_nombre(format_[0])} {format_[1]}",
+                "nb_prix": len(groupe),
+                "mediane": round(statistics.median(o.valeur for o in groupe), 2),
+                "unite": unite,
+            }
+        )
+    return resultat
+
+
+def fusionner(
+    ancien: Mapping[str, Mapping[str, Any]], nouveau: Mapping[str, Mapping[str, Any]]
+) -> dict[str, dict[str, Any]]:
+    """Entrées de prix.json mises à jour : les valeurs `manuel` et les masses utiles
+    de l'ancien fichier sont gardées, le reste vient d'Open Prices (None si absent)."""
+    fusion: dict[str, dict[str, Any]] = {}
+    for ident in sorted(set(ancien) | set(nouveau)):
+        avant = ancien.get(ident, {})
+        apres = nouveau.get(ident, {})
+        entree: dict[str, Any] = {}
+        for cle in ("prix", "unite_vente"):
+            precedent = avant.get(cle)
+            manuel = precedent is not None and precedent.get("source") == "manuel"
+            entree[cle] = precedent if manuel or ident not in nouveau else apres.get(cle)
+        entree["masse_utile"] = avant.get("masse_utile")
+        fusion[ident] = entree
+    return fusion
+
+
 # --- Entrées / sorties ---
 
 
@@ -495,7 +665,10 @@ def _prix_unitaire(
     )
 
 
-def sonder(dossier: Path, referentiel: Sequence[Mapping[str, Any]], fin: date) -> dict[str, Any]:
+def sonder(
+    dossier: Path, referentiel: Sequence[Mapping[str, Any]], fin: date
+) -> tuple[dict[str, Any], dict[str, dict[str, Any]]]:
+    """Rapport de couverture et nouvelles entrées de prix.json (prix, unité de vente)."""
     debut = debut_periode(fin)
     lieux = {lieu["id"]: lieu for lieu in lire_export(dossier, "locations")}
     produits = {p["code"]: p for p in lire_export(dossier, "products")}
@@ -535,12 +708,26 @@ def sonder(dossier: Path, referentiel: Sequence[Mapping[str, Any]], fin: date) -
             retenus[ident].append({**prix, "_enseigne": enseigne(lieu)})
 
     resultats = {}
+    entrees: dict[str, dict[str, Any]] = {}
     for ingredient in referentiel:
         ident = ingredient["id"]
         if ident in SANS_PRIX:
             continue
         resultats[ident] = _resume(ingredient, regles[ident], retenus[ident], produits)
-    return {
+        relies = observations(regles[ident], retenus[ident], produits)
+        noms = {
+            o.produit: texte_propre(produits[o.produit].get("product_name") or o.produit)
+            for o in relies
+            if o.produit is not None
+        }
+        resultats[ident]["produits_principaux"] = produits_principaux(relies, noms)
+        prix_retenu = choisir_prix(relies, regles[ident])
+        unite_prix = regles[ident].unite if prix_retenu is None else prix_retenu["unite"]
+        entrees[ident] = {
+            "prix": prix_retenu,
+            "unite_vente": choisir_unite_vente(relies, unite_prix),
+        }
+    rapport = {
         "source": "Open Prices (Open Food Facts), exports quotidiens",
         "licence": "ODbL ; attribution : contributeurs d'Open Prices et d'Open Food Facts",
         "pays": PAYS,
@@ -549,6 +736,47 @@ def sonder(dossier: Path, referentiel: Sequence[Mapping[str, Any]], fin: date) -
         "ingredients_sans_prix": sorted(SANS_PRIX),
         "ingredients": resultats,
     }
+    return rapport, entrees
+
+
+def format_vente(produit: Mapping[str, Any] | None, regle: Regle) -> tuple[float, str] | None:
+    """Format du produit vendu : (6, "piece") pour une boîte de 6 oeufs, (500, "g")..."""
+    if produit is None:
+        return None
+    if regle.unite == "piece":
+        pieces = nombre_de_pieces(produit.get("product_name") or "")
+        return None if pieces is None else (pieces, "piece")
+    quantite = produit.get("product_quantity")
+    unite = produit.get("product_quantity_unit")
+    if unite not in ("g", "ml") or not isinstance(quantite, int | float) or quantite <= 0:
+        return None
+    return float(quantite), str(unite)
+
+
+def observations(
+    regle: Regle,
+    prix_retenus: Sequence[Mapping[str, Any]],
+    produits: Mapping[str, Mapping[str, Any]],
+) -> list[Observation]:
+    """Prix retenus ramenés à l'unité de prix ; ceux sans prix unitaire sont écartés."""
+    resultat = []
+    for prix in prix_retenus:
+        produit = produits.get(prix["product_code"] or "")
+        unitaire = _prix_unitaire(prix, produit, regle)
+        if unitaire is None:
+            continue
+        resultat.append(
+            Observation(
+                valeur=unitaire[0],
+                unite=unitaire[1],
+                enseigne=prix["_enseigne"],
+                promo=bool(prix["price_is_discounted"]),
+                format_vente=format_vente(produit, regle),
+                produit=prix["product_code"] if produit is not None else None,
+                jour=date.fromisoformat(prix["date"]),
+            )
+        )
+    return resultat
 
 
 def _resume(
@@ -635,10 +863,24 @@ def main(arguments: Sequence[str] | None = None) -> int:
     if manquantes:
         print(f"Ingrédients sans règle de liaison : {manquantes}", file=sys.stderr)
         return 2
-    rapport = sonder(dossier, referentiel, fin)
-    sortie = options.racine / "data" / "generees" / "sondage_prix.json"
-    ecrire_rapport(sortie, rapport)
-    print(f"{len(rapport['ingredients'])} ingrédients sondés -> {sortie}")
+    rapport, entrees = sonder(dossier, referentiel, fin)
+    ecrire_rapport(options.racine / "data" / "generees" / "sondage_prix.json", rapport)
+
+    chemin_prix = options.racine / "data" / "prix.json"
+    ancien: dict[str, Any] = {}
+    if chemin_prix.is_file():
+        ancien = json.loads(chemin_prix.read_text("utf-8"))["ingredients"]
+    prix = {
+        "open_prices": {
+            "source": rapport["source"],
+            "licence": rapport["licence"],
+            "periode": rapport["periode"],
+        },
+        "ingredients": fusionner(ancien, entrees),
+    }
+    ecrire_rapport(chemin_prix, prix)
+    sans_prix = sorted(i for i, e in prix["ingredients"].items() if e["prix"] is None)
+    print(f"{len(entrees)} ingrédients -> {chemin_prix} ; sans prix : {', '.join(sans_prix)}")
     return 0
 
 

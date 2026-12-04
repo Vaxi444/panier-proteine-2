@@ -49,6 +49,7 @@ def ingredient_valide() -> dict[str, Any]:
         "code_ciqual_cuit": None,
         "approximation": None,
         "absences_a_zero": {},
+        "prix_kg_plausible": None,
     }
 
 
@@ -395,3 +396,19 @@ def test_code_ciqual_vide_accepte_en_attendant_ciqual() -> None:
     donnees = ingredient_valide()
     donnees["code_ciqual"] = None
     assert analyser_ingredient(donnees).code_ciqual is None
+
+
+def test_fourchette_de_prix() -> None:
+    donnees = ingredient_valide()
+    donnees["prix_kg_plausible"] = {"min": 1.5, "max": 6}
+    assert analyser_ingredient(donnees).prix_kg_plausible == (1.5, 6.0)
+
+
+@pytest.mark.parametrize(
+    "valeur",
+    [{"min": 6, "max": 1.5}, {"min": 0, "max": 3}, {"min": 1}, {"min": 1, "max": "2"}, [1, 2]],
+)
+def test_fourchette_de_prix_invalide(valeur: object) -> None:
+    donnees = ingredient_valide()
+    donnees["prix_kg_plausible"] = valeur
+    assert any("prix_kg_plausible" in e for e in erreurs_ingredient(donnees))

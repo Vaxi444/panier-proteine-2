@@ -95,7 +95,7 @@ Pas de profil, pas de calories cibles, pas d'objectif prise de masse/sèche en v
   - schéma JSON valide ;
   - chaque ingrédient relié à un aliment Ciqual ;
   - critères "sain" de la section 5 respectés ;
-  - prix calculable ;
+  - prix calculable : avertissement, pas rejet (coût par portion marqué incomplet) ;
   - quantités plausibles (bornes par ingrédient pour 1 portion) : avertissement, pas rejet ;
   - pas de doublon (similarité des listes d'ingrédients).
 - Pas de validation humaine. En remplacement :
@@ -113,6 +113,8 @@ Pas de profil, pas de calories cibles, pas d'objectif prise de masse/sèche en v
 - Repli : prix moyen saisi à la main quand Open Prices ne couvre pas l'ingrédient.
 - Rafraîchissement périodique automatique.
 - Chaque prix porte sa source et sa date.
+- Fichier `data/prix.json` : prix, unité de vente et masse utile par ingrédient ; mis à jour par `python -m pipeline.open_prices`, les prix manuels y sont saisis à la main et préservés.
+- Coût par portion de chaque recette dans `recettes.json` ; prix absent ou de plus de 12 mois : avertissement dans le rapport, jamais de prix inventé.
 
 ## 9. Choix techniques proposés
 
@@ -145,9 +147,9 @@ Une ligne par décision : date, décision, raison. Une règle ne change qu'avec 
 
 | Date | Décision | Raison |
 |---|---|---|
-| 30/11/2026 | Seuil protéines abaissé de 20 g à 18 g par portion | [à préciser] |
-| 30/11/2026 | Nutri-Score C accepté (A, B ou C ; D et E exclus) | [à préciser] |
-| 30/11/2026 | Quantités hors bornes : avertissement au lieu d'un rejet | [à préciser] |
+| 30/11/2026 | Seuil protéines abaissé de 20 g à 18 g par portion | Ne pas perdre trop de recettes |
+| 30/11/2026 | Nutri-Score C accepté (A, B ou C ; D et E exclus) | Ne pas perdre trop de recettes |
+| 30/11/2026 | Quantités hors bornes : avertissement au lieu d'un rejet | Ne pas perdre trop de recettes |
 | 30/11/2026 | Quantités des recettes dans l'état d'achat (cru, sec), en g ou en pièces, avec rendement de cuisson par ingrédient | Liste de courses et prix directs ; masse du plat cuit correcte pour le Nutri-Score pour 100 g |
 | 30/11/2026 | Valeur absente de Ciqual : rejet pour une composante négative du Nutri-Score (sauf absence justifiée), 0 avec avertissement pour fibres et protéines | Une absence ne peut pas améliorer le score à tort |
 | 30/11/2026 | Table Ciqual 2020 (archive Zenodo) utilisée, site Ciqual en maintenance | Provisoire : passer à la version actuelle (recherche.data.gouv) dès que possible |
@@ -167,3 +169,16 @@ Une ligne par décision : date, décision, raison. Une règle ne change qu'avec 
 | 30/11/2026 | Lidl abandonné comme source de prix | Quasiment absent d'Open Prices : 574 prix en France sur 12 mois, au plus 11 par ingrédient |
 | 30/11/2026 | Ingrédients peu couverts ou trop dispersés : prix Open Prices contrôlé ou remplacé par un relevé manuel s'ils pèsent dans le panier ; sel et épices : médiane acceptée (coût par portion négligeable) ; escalope de dinde : prix manuel | Moins de 30 prix ou p90/p10 au-dessus de 4 pour 15 ingrédients ; 7 prix seulement pour la dinde |
 | 30/11/2026 | Conversions saisies à la main avec leur source : égoutté / net des conserves, jus par citron, bouillon par cube, poids d'une pièce (laitue, avocat, concombre), prix d'une botte de coriandre | Unité de vente différente de l'unité des recettes |
+| 30/11/2026 | Prix non calculable (prix absent, conversion manquante) : avertissement et coût par portion marqué incomplet, pas rejet ; remplace "prix calculable" dans les validations | Un prix manquant ne rend pas une recette moins saine ; aucun prix inventé pour combler |
+| 30/11/2026 | Prix de plus de 12 mois utilisé, avec un avertissement | Un prix ancien vaut mieux qu'aucun ; le rapport le signale pour un relevé |
+| 30/11/2026 | Moins de 10 prix hors promotion dans l'unité retenue : pas de prix Open Prices, prix manuel attendu | Médiane trop fragile ; cas de l'escalope de dinde (7 prix) |
+| 30/11/2026 | Conserves (thon, pois chiches, haricots rouges, maïs) toujours `a_controler` | La quantité produit d'Open Food Facts mélange poids net et poids égoutté |
+| 30/11/2026 | Unité de vente : format emballé le plus courant dans l'unité du prix, s'il compte au moins 3 produits distincts ; sinon vrac (au poids ou à la pièce) ; sinon à saisir à la main ; oeufs comptés en pièces | Un format vu sur un seul produit n'est pas représentatif (ail 19 g, riz 220 g avec la préférence Leclerc, abandonnée) |
+| 30/11/2026 | Masses utiles par unité de prix : thon 700 g égoutté par kg net, pois chiches 660, haricots rouges 625, maïs 950 ; huile d'olive 915 g/L (Codex CXS 33-1981), sauce soja 1 100 g/L ; bouillon 50 kg reconstitué par kg de cubes ; citron 300 g de jus par kg ; concombre 350 g, avocat 100 g de chair, laitue 300 g par pièce | Sources dans data/prix.json ; sauce soja, citron et laitue : confiance faible |
+| 30/11/2026 | Sélection des produits Open Prices resserrée après relevé des 10 produits principaux par ingrédient : exclusions par nom (précuits, plats, formes sèches, premium aromatisés) et taille de produit minimale ou maximale (riz 400 g, pommes de terre 1 kg, oignon 250 g, tomate 250 g, ail et gingembre 100 g, maïs 200 g ; poulet 1 kg au plus) ; les 10 produits principaux restent visibles dans data/generees/sondage_prix.json | Formes différentes mélangées : riz en doypack précuit 220 g, pommes de terre grenaille et sarladaise, poulets entiers, coriandre sèche en pots de 3 à 12 g ; riz 4,54 -> 2,55 EUR/kg, pommes de terre (Open Prices) 5,92 -> environ 2,2 EUR/kg |
+| 30/11/2026 | Prix daté par la date du relevé le plus récent et la date médiane des relevés ; la péremption (plus de 12 mois) se juge sur le relevé le plus récent | La fin de période ne disait pas l'âge réel des prix |
+| 30/11/2026 | Prix manuel : référence obligatoire (d'où vient la valeur) | Traçabilité ; un prix manuel sans source n'est pas défendable |
+| 30/11/2026 | Prix manuels : pommes de terre 1,97 EUR/kg (INSEE, série 000641360, octobre 2026) ; escalope de dinde 13,81 EUR/kg (Kantar pour FranceAgriMer, 2023, signalé périmé jusqu'à un relevé récent) ; coriandre fraîche 2,00 EUR la botte d'environ 20 g (vente en ligne, 30/11/2026) | Open Prices : grenaille et plats préparés pour la pomme de terre, 6 prix pour la dinde, uniquement de la coriandre sèche |
+| 30/11/2026 | Fourchette de prix plausible par ingrédient (`prix_kg_plausible`, euros par kg tel que compté dans les recettes : égoutté, chair, jus...), saisie à la main dans le référentiel ; prix hors fourchette signalé dans le rapport, pas de rejet | Garde-fou contre les prix aberrants ; fourchettes larges, ordres de grandeur du commerce de détail, à relire |
+| 04/12/2026 | Escalope de dinde : prix moyen national gardé (13,81 EUR/kg, Kantar pour FranceAgriMer, 2023), toujours signalé périmé | Aucune moyenne nationale plus récente trouvée avec une source vérifiable ; Open Prices sous 10 prix |
+| 04/12/2026 | Prix manuels et prix Open Prices mis à jour plus tard par des relevés en magasin lors des courses | Relevé réel plus fiable qu'une moyenne ; les avertissements du rapport disent quoi relever |

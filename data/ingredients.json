@@ -13,7 +13,11 @@
     "quantite_max_g": 250,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 8,
+      "max": 20
+    }
   },
   {
     "id": "escalope_dinde",
@@ -29,7 +33,11 @@
     "quantite_max_g": 250,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 9,
+      "max": 20
+    }
   },
   {
     "id": "oeuf",
@@ -45,7 +53,11 @@
     "quantite_max_g": 200,
     "poids_piece_g": 50,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 3,
+      "max": 12
+    }
   },
   {
     "id": "saumon",
@@ -61,7 +73,11 @@
     "quantite_max_g": 200,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 15,
+      "max": 40
+    }
   },
   {
     "id": "cabillaud",
@@ -77,7 +93,11 @@
     "quantite_max_g": 250,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 12,
+      "max": 35
+    }
   },
   {
     "id": "crevettes",
@@ -93,7 +113,11 @@
     "quantite_max_g": 250,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 12,
+      "max": 40
+    }
   },
   {
     "id": "thon_naturel",
@@ -109,7 +133,11 @@
     "quantite_max_g": 200,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 10,
+      "max": 30
+    }
   },
   {
     "id": "lentilles_corail",
@@ -125,7 +153,11 @@
     "quantite_max_g": 120,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 2.5,
+      "max": 8
+    }
   },
   {
     "id": "lentilles_vertes",
@@ -141,7 +173,11 @@
     "quantite_max_g": 120,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 2,
+      "max": 7
+    }
   },
   {
     "id": "pois_chiches",
@@ -157,7 +193,11 @@
     "quantite_max_g": 250,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 2,
+      "max": 9
+    }
   },
   {
     "id": "haricots_rouges",
@@ -173,7 +213,11 @@
     "quantite_max_g": 250,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 2,
+      "max": 9
+    }
   },
   {
     "id": "tofu",
@@ -189,7 +233,11 @@
     "quantite_max_g": 250,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 5,
+      "max": 16
+    }
   },
   {
     "id": "fromage_blanc",
@@ -205,7 +253,11 @@
     "quantite_max_g": 200,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 1.5,
+      "max": 6
+    }
   },
   {
     "id": "feta",
@@ -221,7 +273,11 @@
     "quantite_max_g": 60,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 8,
+      "max": 25
+    }
   },
   {
     "id": "parmesan",
@@ -237,7 +293,11 @@
     "quantite_max_g": 30,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 18,
+      "max": 45
+    }
   },
   {
     "id": "pates_completes",
@@ -253,7 +313,11 @@
     "quantite_max_g": 120,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 1.2,
+      "max": 5
+    }
   },
   {
     "id": "riz_basmati",
@@ -269,7 +333,11 @@
     "quantite_max_g": 100,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 1.5,
+      "max": 6
+    }
   },
   {
     "id": "quinoa",
@@ -285,7 +353,11 @@
     "quantite_max_g": 100,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 4,
+      "max": 14
+    }
   },
   {
     "id": "semoule",
@@ -301,7 +373,11 @@
     "quantite_max_g": 100,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 1,
+      "max": 5
+    }
   },
   {
     "id": "pomme_de_terre",
@@ -317,7 +393,11 @@
     "quantite_max_g": 350,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 0.8,
+      "max": 3
+    }
   },
   {
     "id": "patate_douce",
@@ -333,7 +413,11 @@
     "quantite_max_g": 350,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 1.5,
+      "max": 5
+    }
   },
   {
     "id": "tomate",
@@ -349,7 +433,11 @@
     "quantite_max_g": 300,
     "poids_piece_g": 120,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 1.5,
+      "max": 6
+    }
   },
   {
     "id": "tomates_concassees",
@@ -365,7 +453,11 @@
     "quantite_max_g": 300,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 1,
+      "max": 5
+    }
   },
   {
     "id": "courgette",
@@ -381,7 +473,11 @@
     "quantite_max_g": 300,
     "poids_piece_g": 200,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 1.5,
+      "max": 5
+    }
   },
   {
     "id": "poivron_rouge",
@@ -397,7 +493,11 @@
     "quantite_max_g": 250,
     "poids_piece_g": 150,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 2,
+      "max": 7
+    }
   },
   {
     "id": "oignon",
@@ -413,7 +513,11 @@
     "quantite_max_g": 150,
     "poids_piece_g": 100,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 1,
+      "max": 4
+    }
   },
   {
     "id": "ail",
@@ -429,7 +533,11 @@
     "quantite_max_g": 20,
     "poids_piece_g": 5,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 5,
+      "max": 20
+    }
   },
   {
     "id": "carotte",
@@ -445,7 +553,11 @@
     "quantite_max_g": 250,
     "poids_piece_g": 100,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 0.8,
+      "max": 3.5
+    }
   },
   {
     "id": "brocoli",
@@ -461,7 +573,11 @@
     "quantite_max_g": 300,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 2,
+      "max": 7
+    }
   },
   {
     "id": "epinards",
@@ -477,7 +593,11 @@
     "quantite_max_g": 300,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 2,
+      "max": 15
+    }
   },
   {
     "id": "champignons",
@@ -493,7 +613,11 @@
     "quantite_max_g": 250,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 3,
+      "max": 10
+    }
   },
   {
     "id": "concombre",
@@ -509,7 +633,11 @@
     "quantite_max_g": 250,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 2,
+      "max": 8
+    }
   },
   {
     "id": "laitue",
@@ -525,7 +653,11 @@
     "quantite_max_g": 200,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 2,
+      "max": 8
+    }
   },
   {
     "id": "avocat",
@@ -541,7 +673,11 @@
     "quantite_max_g": 150,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 8,
+      "max": 30
+    }
   },
   {
     "id": "mais_doux",
@@ -557,7 +693,11 @@
     "quantite_max_g": 150,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 2.5,
+      "max": 9
+    }
   },
   {
     "id": "petits_pois",
@@ -573,7 +713,11 @@
     "quantite_max_g": 200,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 1.5,
+      "max": 7
+    }
   },
   {
     "id": "gingembre",
@@ -589,7 +733,11 @@
     "quantite_max_g": 20,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 4,
+      "max": 15
+    }
   },
   {
     "id": "coriandre",
@@ -605,7 +753,11 @@
     "quantite_max_g": 15,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 10,
+      "max": 80
+    }
   },
   {
     "id": "citron",
@@ -621,7 +773,11 @@
     "quantite_max_g": 30,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 5,
+      "max": 25
+    }
   },
   {
     "id": "huile_olive",
@@ -637,7 +793,11 @@
     "quantite_max_g": 20,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 6,
+      "max": 20
+    }
   },
   {
     "id": "sauce_soja",
@@ -653,7 +813,11 @@
     "quantite_max_g": 20,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 4,
+      "max": 35
+    }
   },
   {
     "id": "curry_poudre",
@@ -669,7 +833,11 @@
     "quantite_max_g": 10,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 10,
+      "max": 120
+    }
   },
   {
     "id": "cumin",
@@ -685,7 +853,11 @@
     "quantite_max_g": 10,
     "poids_piece_g": null,
     "approximation": "Ciqual ne donne que le cumin en graines ; le cumin moulu est la même graine broyée",
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 10,
+      "max": 120
+    }
   },
   {
     "id": "paprika",
@@ -701,7 +873,11 @@
     "quantite_max_g": 10,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 10,
+      "max": 120
+    }
   },
   {
     "id": "sel",
@@ -717,7 +893,11 @@
     "quantite_max_g": 3,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 0.2,
+      "max": 6
+    }
   },
   {
     "id": "eau",
@@ -733,7 +913,8 @@
     "quantite_max_g": 600,
     "poids_piece_g": null,
     "approximation": null,
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": null
   },
   {
     "id": "bouillon_legumes",
@@ -749,6 +930,10 @@
     "quantite_max_g": 500,
     "poids_piece_g": null,
     "approximation": "Ciqual : bouillon de légumes déshydraté reconstitué, sans précision de produit ; quantité exprimée en bouillon reconstitué",
-    "absences_a_zero": {}
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 0.1,
+      "max": 1
+    }
   }
 ]
