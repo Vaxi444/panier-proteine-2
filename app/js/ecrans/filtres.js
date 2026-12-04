@@ -1,0 +1,306 @@
+// Écran "Ce soir" : filtres (maquette Main.dc.html). Budget en 2,50 / 3 / 4 € / Libre.
+
+import { el, icone, ICONES } from "../dom.js";
+import {
+  LIBELLES_CUISINES,
+  LIBELLES_EQUIPEMENT,
+  LIBELLES_TYPES,
+  formaterTemps,
+  jourDuSoir,
+  libelleBudget,
+} from "../affichage.js";
+import { ingredientsDisponibles } from "../recommandation.js";
+
+const BUDGETS = [2.5, 3, 4, null];
+const TEMPS = [15, 30, 45];
+
+// État d'interface seulement (non mémorisé) : le frigo est replié par défaut.
+let frigoOuvert = false;
+let equipementOuvert = false;
+let messageFrigo = "";
+
+function basculer(liste, valeur) {
+  return liste.includes(valeur) ? liste.filter((v) => v !== valeur) : [...liste, valeur];
+}
+
+/** Minuscules, sans accents : "Épinards" et "epinards" se valent. */
+function normaliser(texte) {
+  return texte.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
+}
+
+/** Valeurs d'un libellé présentes dans les recettes, dans l'ordre des libellés. */
+function presentes(recettes, cle, libelles) {
+  const vues = new Set(recettes.map((recette) => recette[cle]));
+  return Object.keys(libelles).filter((valeur) => vues.has(valeur));
+}
+
+function puceEnvie(id, libelle, active, surClic) {
+  return el("button", { type: "button", id, class: "puce", "aria-pressed": String(active), onclick: surClic }, libelle);
+}
+
+function sectionEnvie(app) {
+  const { etat } = app;
+  const f = etat.filtres;
+  const changer = (groupe, valeur) => () => {
+    f[groupe] = basculer(f[groupe], valeur);
+    app.enregistrerFiltres();
+    app.rafraichir();
+  };
+  const cuisines = presentes(etat.recettes, "cuisine", LIBELLES_CUISINES).map((c) =>
+    puceEnvie(`envie-${c}`, LIBELLES_CUISINES[c], f.cuisines.includes(c), changer("cuisines", c)),
+  );
+  const types = presentes(etat.recettes, "type_plat", LIBELLES_TYPES).map((t) =>
+    puceEnvie(`envie-${t}`, LIBELLES_TYPES[t], f.types.includes(t), changer("types", t)),
+  );
+  return el(
+    "section",
+    { class: "section", "aria-labelledby": "titre-envie" },
+    el("h2", { class: "section__titre", id: "titre-envie" }, "Envie"),
+    el("div", { class: "puces puces--rangee", role: "group", "aria-label": "Cuisines" }, cuisines),
+    el("div", { class: "puces puces--rangee", role: "group", "aria-label": "Types de plat" }, types),
+  );
+}
+
+function ajouterAuFrigo(app, texte) {
+  const cherche = normaliser(texte);
+  if (!cherche) return;
+  const disponibles = ingredientsDisponibles(app.etat.recettes);
+  const exact = disponibles.find((i) => normaliser(i.nom) === cherche);
+  const debut = disponibles.filter((i) => normaliser(i.nom).startsWith(cherche));
+  const trouve = exact ?? (debut.length === 1 ? debut[0] : null);
+  if (!trouve) {
+    messageFrigo = debut.length > 1 ? "Précise l'ingrédient." : "Aucune recette n'utilise cet ingrédient.";
+  } else {
+    messageFrigo = "";
+    if (!app.etat.frigo.includes(trouve.id)) app.etat.frigo = [...app.etat.frigo, trouve.id];
+    app.enregistrerFiltres();
+  }
+  app.rafraichir();
+  document.getElementById("frigo-champ")?.focus({ preventScroll: true });
+}
+
+function sectionFrigo(app) {
+  const { etat } = app;
+  const disponibles = ingredientsDisponibles(etat.recettes);
+  const noms = new Map(disponibles.map((i) => [i.id, i.nom]));
+  const nombre = etat.frigo.length;
+  const libelle = frigoOuvert
+    ? "- Masquer mon frigo"
+    : `+ Partir de ce que j'ai dans le frigo${nombre ? ` (${nombre})` : ""}`;
+  const bouton = el(
+    "button",
+    {
+      type: "button",
+      id: "frigo-bouton",
+      class: "frigo__bouton",
+      "aria-expanded": String(frigoOuvert),
+      "aria-controls": "frigo-contenu",
+      onclick: () => {
+        frigoOuvert = !frigoOuvert;
+        app.rafraichir();
+      },
+    },
+    el("span", {}, libelle),
+    el("span", { class: "note" }, "optionnel"),
+  );
+  if (!frigoOuvert) return el("section", { class: "section" }, bouton);
+
+  const champ = el("input", {
+    id: "frigo-champ",
+    class: "champ",
+    type: "text",
+    list: "frigo-suggestions",
+    placeholder: "Ajouter un ingrédient",
+    autocomplete: "off",
+    enterkeyhint: "done",
+    onchange: (e) => ajouterAuFrigo(app, e.target.value),
+    onkeydown: (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        ajouterAuFrigo(app, e.target.value);
+      }
+    },
+  });
+  const suggestions = el(
+    "datalist",
+    { id: "frigo-suggestions" },
+    disponibles.filter((i) => !etat.frigo.includes(i.id)).map((i) => el("option", { value: i.nom })),
+  );
+  const puces = etat.frigo.map((id) =>
+    el(
+      "span",
+      { class: "puce-frigo" },
+      noms.get(id) ?? id,
+      el(
+        "button",
+        {
+          type: "button",
+          "aria-label": `Retirer ${noms.get(id) ?? id}`,
+          onclick: () => {
+            etat.frigo = etat.frigo.filter((autre) => autre !== id);
+            app.enregistrerFiltres();
+            app.rafraichir();
+            document.getElementById("frigo-champ")?.focus({ preventScroll: true });
+          },
+        },
+        icone(ICONES.croix, { taille: 14, epaisseur: 2.4 }),
+      ),
+    ),
+  );
+  return el(
+    "section",
+    { class: "section" },
+    bouton,
+    el(
+      "div",
+      { id: "frigo-contenu", class: "section" },
+      el("label", { for: "frigo-champ", class: "visuellement-cache" }, "Ajouter un ingrédient"),
+      champ,
+      suggestions,
+      el("p", { class: "note", "aria-live": "polite", style: messageFrigo ? false : "display: none" }, messageFrigo),
+      puces.length ? el("div", { class: "puces" }, puces) : null,
+    ),
+  );
+}
+
+function segments(app, { titre, idTitre, valeurs, courante, libelle, choisir, colonnes, prefixe }) {
+  return el(
+    "section",
+    { class: "section", "aria-labelledby": idTitre },
+    el("h2", { class: "section__titre", id: idTitre }, titre),
+    el(
+      "div",
+      { class: `segments segments--${colonnes}`, role: "group", "aria-labelledby": idTitre },
+      valeurs.map((valeur) =>
+        el(
+          "button",
+          {
+            type: "button",
+            id: `${prefixe}-${valeur ?? "libre"}`,
+            class: "segment",
+            "aria-pressed": String(courante === valeur),
+            onclick: () => {
+              choisir(valeur);
+              app.enregistrerFiltres();
+              app.rafraichir();
+            },
+          },
+          libelle(valeur),
+        ),
+      ),
+    ),
+  );
+}
+
+function sectionEquipement(app) {
+  const f = app.etat.filtres;
+  const choisis = Object.keys(LIBELLES_EQUIPEMENT).filter((e) => f.equipement.includes(e));
+  const resume = choisis.length
+    ? choisis.map((e, rang) => (rang === 0 ? LIBELLES_EQUIPEMENT[e] : LIBELLES_EQUIPEMENT[e].toLowerCase())).join(", ")
+    : "Aucun équipement";
+  const liste = equipementOuvert
+    ? el(
+        "div",
+        { class: "puces", id: "equipement-liste", role: "group", "aria-label": "Équipement disponible" },
+        Object.entries(LIBELLES_EQUIPEMENT).map(([valeur, nom]) =>
+          puceEnvie(`equipement-${valeur}`, nom, f.equipement.includes(valeur), () => {
+            f.equipement = basculer(f.equipement, valeur);
+            app.enregistrerFiltres();
+            app.rafraichir();
+          }),
+        ),
+      )
+    : null;
+  return el(
+    "section",
+    { class: "section", "aria-labelledby": "titre-equipement" },
+    el(
+      "div",
+      { class: "section__entete" },
+      el("h2", { class: "section__titre", id: "titre-equipement" }, "Équipement"),
+      el("span", { class: "note" }, "mémorisé"),
+    ),
+    el(
+      "p",
+      { class: "resume-equipement" },
+      el("span", {}, resume),
+      el(
+        "button",
+        {
+          type: "button",
+          id: "equipement-modifier",
+          class: "lien-bouton",
+          "aria-expanded": String(equipementOuvert),
+          "aria-controls": "equipement-liste",
+          onclick: () => {
+            equipementOuvert = !equipementOuvert;
+            app.rafraichir();
+          },
+        },
+        equipementOuvert ? "Fermer" : "Modifier",
+      ),
+    ),
+    liste,
+  );
+}
+
+export function afficherFiltres(conteneur, app) {
+  const f = app.etat.filtres;
+  conteneur.append(
+    el(
+      "div",
+      { class: "contenu" },
+      el(
+        "div",
+        { class: "section", style: "gap: 4px" },
+        el("p", { class: "surtitre" }, jourDuSoir(new Date())),
+        el("h1", { class: "titre" }, "Qu'est-ce que je mange ?"),
+      ),
+      sectionEnvie(app),
+      sectionFrigo(app),
+      segments(app, {
+        titre: "Budget max par portion",
+        idTitre: "titre-budget",
+        valeurs: BUDGETS,
+        courante: f.budgetMax,
+        libelle: libelleBudget,
+        choisir: (valeur) => {
+          f.budgetMax = valeur;
+        },
+        colonnes: 4,
+        prefixe: "budget",
+      }),
+      segments(app, {
+        titre: f.tempsMax === null ? "Temps (sans limite)" : "Temps",
+        idTitre: "titre-temps",
+        valeurs: TEMPS,
+        courante: f.tempsMax,
+        libelle: formaterTemps,
+        // Un second appui sur le temps choisi enlève la limite.
+        choisir: (valeur) => {
+          f.tempsMax = f.tempsMax === valeur ? null : valeur;
+        },
+        colonnes: 3,
+        prefixe: "temps",
+      }),
+      sectionEquipement(app),
+    ),
+    el(
+      "div",
+      { class: "pied" },
+      el(
+        "button",
+        {
+          type: "button",
+          class: "bouton",
+          onclick: () => {
+            app.nouvellePile();
+            app.aller("pile");
+          },
+        },
+        "Voir 5 idées",
+      ),
+      el("p", { class: "mentions" }, "Prix : Open Prices (ODbL) · Nutriments : Ciqual, Anses"),
+    ),
+  );
+}

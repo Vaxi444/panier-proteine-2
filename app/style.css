@@ -1,0 +1,322 @@
+/* Panier Protéiné : styles d'après docs/maquettes (repères visuels du README). */
+
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/inter-latin.woff2") format("woff2");
+  font-weight: 400 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("fonts/space-grotesk-latin.woff2") format("woff2");
+  font-weight: 500 700;
+  font-display: swap;
+}
+
+:root {
+  --fond: #F6F5F1;
+  --carte: #FFFFFF;
+  --bordure: #E2E0D8;
+  --bordure-forte: #D6D4CC;
+  --texte: #1C1C1A;
+  --texte-secondaire: #5C5B57;
+  --accent: #1E6B45;
+  --accent-survol: #164F33;
+  --accent-clair: #E3EFE7;
+  --segment: #ECEAE3;
+  --nutri-a: #1E6B45;
+  --nutri-b: #9CCB5B;
+  --nutri-c: #F4C430;
+  --nutri-d: #E8862A;
+  --nutri-e: #D9531E;
+  --police: "Inter", system-ui, -apple-system, sans-serif;
+  --police-titre: "Space Grotesk", "Inter", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: var(--police);
+  -webkit-text-size-adjust: 100%;
+}
+
+button { font-family: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--accent-survol); }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.visuellement-cache {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* --- Cadre : écran défilant, navigation basse --- */
+
+.appli {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  max-width: 480px;
+  margin: 0 auto;
+  padding-top: env(safe-area-inset-top);
+}
+
+/* L'écran ne défile pas : seul .contenu défile, le pied (bouton principal) reste visible. */
+.ecran {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  outline: none;
+}
+
+.chargement, .erreur {
+  margin: auto;
+  padding: 20px;
+  color: var(--texte-secondaire);
+  text-align: center;
+}
+
+.contenu {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 28px 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.pied {
+  padding: 12px 20px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.navigation {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--bordure);
+  background: var(--carte);
+  height: calc(64px + env(safe-area-inset-bottom));
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.navigation__lien {
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--texte-secondaire);
+  cursor: pointer;
+  min-height: 44px;
+}
+
+.navigation__lien[aria-current="page"] { font-weight: 600; color: var(--accent); }
+
+/* --- Textes --- */
+
+.surtitre { margin: 0; font-size: 13px; color: var(--texte-secondaire); font-weight: 500; }
+
+.titre {
+  margin: 0;
+  font-family: var(--police-titre);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.titre--moyen { font-size: 26px; line-height: 1.15; }
+
+.section { display: flex; flex-direction: column; gap: 10px; }
+
+.section__titre { margin: 0; font-size: 14px; font-weight: 600; }
+
+.section__entete { display: flex; justify-content: space-between; align-items: baseline; }
+
+.note { font-size: 12px; color: var(--texte-secondaire); }
+
+.mentions { margin: 0; font-size: 11px; color: var(--texte-secondaire); text-align: center; }
+
+/* --- Boutons --- */
+
+.bouton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 52px;
+  border-radius: 14px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+}
+
+.bouton:hover { background: var(--accent-survol); border-color: var(--accent-survol); }
+
+.bouton--secondaire { height: 48px; background: transparent; color: var(--accent); font-size: 15px; }
+.bouton--secondaire:hover { background: var(--accent-clair); color: var(--accent-survol); }
+
+.bouton--fait { background: var(--accent-clair); border-color: var(--accent-clair); color: var(--accent-survol); }
+.bouton--fait:hover { background: var(--accent-clair); }
+
+.bouton-texte {
+  min-height: 44px;
+  border: none;
+  background: transparent;
+  color: var(--texte-secondaire);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.lien-bouton {
+  border: none;
+  background: transparent;
+  padding: 0;
+  color: var(--accent);
+  font-size: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 44px;
+}
+
+/* --- Puces (envie, frigo, équipement) --- */
+
+.puces { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* Une rangée qui défile horizontalement (cuisines, types de plat). */
+.puces--rangee {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  margin: 0 -20px;
+  padding: 0 20px;
+  scrollbar-width: none;
+}
+
+.puces--rangee::-webkit-scrollbar { display: none; }
+.puces--rangee .puce { flex-shrink: 0; }
+
+.puce {
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 18px;
+  border: 1px solid var(--bordure-forte);
+  background: var(--carte);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.puce[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+
+.puce-frigo {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 4px 0 12px;
+  border-radius: 16px;
+  background: var(--accent-clair);
+  color: var(--accent-survol);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.puce-frigo button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 14px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* --- Frigo --- */
+
+.frigo__bouton {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 44px;
+  padding: 0 14px;
+  border: 1px dashed #B9B7AE;
+  border-radius: 12px;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.champ {
+  height: 44px;
+  border: 1px solid var(--bordure-forte);
+  border-radius: 12px;
+  padding: 0 14px;
+  font-size: 16px; /* 16 px : pas de zoom automatique sur iPhone */
+  font-family: inherit;
+  background: var(--carte);
+  color: var(--texte);
+  width: 100%;
+}
+
+/* --- Sélecteur segmenté (budget, temps) --- */
+
+.segments {
+  display: grid;
+  gap: 6px;
+  background: var(--segment);
+  border-radius: 12px;
+  padding: 4px;
+}
+
+.segments--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.segments--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.segment {
+  height: 40px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--texte-secondaire);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.segment[aria-pressed="true"] {
+  background: var(--carte);
+  color: var(--texte);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+.resume-equipement {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--texte-secondaire);
+}
