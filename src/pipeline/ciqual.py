@@ -1,7 +1,7 @@
 """Lecture de la table Ciqual (xlsx, en-têtes français) et conversion en
 data/generees/ciqual.json.
 
-Usage : python -m pipeline.ciqual "data/brutes/Table Ciqual 2020_FR_2020 07 07.xlsx"
+Usage : python -m pipeline.ciqual "data/brutes/Table Ciqual 2025_FR_2025_11_03.xlsx"
 
 Règles (journal des décisions, SPEC section 12) :
 - "traces" vaut 0, "< x" vaut x, "-" ou cellule vide : valeur absente (None) ;
@@ -189,9 +189,23 @@ def _aliment(code: int, ligne: Mapping[str, str | None], erreurs: list[str]) -> 
     )
 
 
+def _cle_entete(entete: str) -> str:
+    """En-tête sans blancs ni "/" : Ciqual 2025 coupe ses en-têtes par des retours à
+    la ligne, qui remplacent aussi les "/" de la version 2020."""
+    return re.sub(r"[\s/]", "", entete)
+
+
+ENTETES_CONNUS = {_cle_entete(colonne): colonne for colonne in (COLONNE_CODE, *COLONNES_UTILES)}
+
+
+def _entetes_normalises(ligne: Mapping[str, str | None]) -> dict[str, str | None]:
+    return {ENTETES_CONNUS.get(_cle_entete(cle), cle): valeur for cle, valeur in ligne.items()}
+
+
 def construire_table(lignes: Sequence[Mapping[str, str | None]]) -> dict[int, AlimentCiqual]:
     """Lignes de la feuille Ciqual (clés = en-têtes) -> table par code."""
     erreurs: list[str] = []
+    lignes = [_entetes_normalises(ligne) for ligne in lignes]
     if lignes:
         presentes = set().union(*(ligne.keys() for ligne in lignes))
         attendues = [COLONNE_CODE, COLONNE_NOM, *COLONNES.values()]
