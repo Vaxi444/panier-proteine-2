@@ -137,17 +137,18 @@ def cout(total: float, complet: bool = True, **par_ingredient: float | None) -> 
 def test_repartition_par_tranche_bornes_incluses() -> None:
     couts = {
         "a": cout(1.5),
-        "b": cout(2.0),
-        "c": cout(2.004),  # arrondi au centime : 2,00 EUR, tranche "jusqu'à 2"
-        "d": cout(3.0),
-        "e": cout(3.5),
-        "f": cout(4.0),
-        "g": cout(4.01),
+        "b": cout(2.5),
+        "c": cout(2.504),  # arrondi au centime : 2,50 EUR, tranche "jusqu'à 2,50"
+        "d": cout(2.51),
+        "e": cout(3.0),
+        "f": cout(3.5),
+        "g": cout(4.0),
+        "h": cout(4.01),
     }
     synthese = synthese_budget(couts, {})
     assert synthese["repartition"] == {
-        "jusqu_a_2_eur": 3,
-        "de_2_a_3_eur": 1,
+        "jusqu_a_2_50_eur": 3,
+        "de_2_50_a_3_eur": 2,
         "de_3_a_4_eur": 2,
         "plus_de_4_eur": 1,
     }
@@ -159,23 +160,28 @@ def test_mediane_nombre_pair_de_recettes() -> None:
 
 
 def test_objectifs_atteints() -> None:
-    # 10 recettes : 4 à 1,80 (40 %), 5 à 2,50, 1 à 4,50 (10 %) ; médiane 2,50.
-    couts = {f"r{i}": cout(1.8) for i in range(4)}
-    couts |= {f"s{i}": cout(2.5) for i in range(5)}
+    # 10 recettes : 5 à 2,40 (50 % <= 2,50), 4 à 2,60, 1 à 4,50 (10 %) ;
+    # médiane = moyenne des 5e et 6e = (2,40 + 2,60) / 2 = 2,50.
+    couts = {f"r{i}": cout(2.4) for i in range(5)}
+    couts |= {f"s{i}": cout(2.6) for i in range(4)}
     couts["t"] = cout(4.5)
     objectifs = synthese_budget(couts, {})["objectifs"]
     assert objectifs == {
         "mediane_max_eur": {"cible": 2.5, "valeur": 2.5, "atteint": True},
-        "part_min_jusqu_a_2_eur": {"cible": 0.4, "valeur": 0.4, "atteint": True},
+        "part_min_jusqu_a_2_50_eur": {"cible": 0.4, "valeur": 0.5, "atteint": True},
         "part_max_plus_de_4_eur": {"cible": 0.15, "valeur": 0.1, "atteint": True},
     }
 
 
 def test_objectifs_manques() -> None:
-    couts = {"a": cout(1.9), "b": cout(3.0), "c": cout(4.2), "d": cout(5.0)}
+    couts = {"a": cout(2.4), "b": cout(3.0), "c": cout(4.2), "d": cout(5.0)}
     objectifs = synthese_budget(couts, {})["objectifs"]
     assert objectifs["mediane_max_eur"] == {"cible": 2.5, "valeur": 3.6, "atteint": False}
-    assert objectifs["part_min_jusqu_a_2_eur"]["atteint"] is False
+    assert objectifs["part_min_jusqu_a_2_50_eur"] == {
+        "cible": 0.4,
+        "valeur": 0.25,
+        "atteint": False,
+    }
     assert objectifs["part_max_plus_de_4_eur"] == {"cible": 0.15, "valeur": 0.5, "atteint": False}
 
 

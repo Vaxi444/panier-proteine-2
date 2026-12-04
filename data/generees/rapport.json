@@ -223,8 +223,8 @@
     "recettes_comptees": 20,
     "couts_incomplets": [],
     "repartition": {
-      "jusqu_a_2_eur": 2,
-      "de_2_a_3_eur": 6,
+      "jusqu_a_2_50_eur": 5,
+      "de_2_50_a_3_eur": 3,
       "de_3_a_4_eur": 7,
       "plus_de_4_eur": 5
     },
@@ -235,9 +235,9 @@
         "valeur": 3.44,
         "atteint": false
       },
-      "part_min_jusqu_a_2_eur": {
+      "part_min_jusqu_a_2_50_eur": {
         "cible": 0.4,
-        "valeur": 0.1,
+        "valeur": 0.25,
         "atteint": false
       },
       "part_max_plus_de_4_eur": {

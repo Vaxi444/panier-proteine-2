@@ -2,7 +2,7 @@
 objectifs de budget et sources de protéines de chaque recette.
 
 Règles (journal des décisions, SPEC section 12) :
-- objectifs : coût médian <= 2,50 EUR, au moins 40 % des recettes <= 2 EUR,
+- objectifs : coût médian <= 2,50 EUR, au moins 40 % des recettes <= 2,50 EUR,
   au plus 15 % au-dessus de 4 EUR ; information du rapport, jamais un rejet ;
 - source de protéines : ingrédient qui apporte au moins 30 % des protéines du
   plat, calculé depuis Ciqual (protéine absente comptée 0) ;
@@ -23,13 +23,13 @@ SEUIL_SOURCE_PROTEINES = 0.30
 """Part minimale des protéines du plat apportée par un ingrédient source."""
 
 TRANCHES: tuple[tuple[float | None, str], ...] = (
-    (2.0, "jusqu_a_2_eur"),
-    (3.0, "de_2_a_3_eur"),
+    (2.5, "jusqu_a_2_50_eur"),
+    (3.0, "de_2_50_a_3_eur"),
     (4.0, "de_3_a_4_eur"),
     (None, "plus_de_4_eur"),
 )
 OBJECTIF_MEDIANE_MAX_EUR = 2.50
-OBJECTIF_PART_MIN_JUSQU_A_2_EUR = 0.40
+OBJECTIF_PART_MIN_JUSQU_A_2_50_EUR = 0.40
 OBJECTIF_PART_MAX_PLUS_DE_4_EUR = 0.15
 
 DECIMALES_EUROS = 2
@@ -135,7 +135,7 @@ def synthese_budget(
 
     nombre = len(complets)
     mediane = round(statistics.median(complets.values()), DECIMALES_EUROS) if complets else None
-    part_2 = _part(repartition["jusqu_a_2_eur"], nombre)
+    part_2_50 = _part(repartition["jusqu_a_2_50_eur"], nombre)
     part_4 = _part(repartition["plus_de_4_eur"], nombre)
 
     ordre = sorted(couts, key=lambda i: (-couts[i].cout_portion_eur, i))
@@ -150,10 +150,10 @@ def synthese_budget(
                 mediane,
                 mediane is not None and mediane <= OBJECTIF_MEDIANE_MAX_EUR,
             ),
-            "part_min_jusqu_a_2_eur": _objectif(
-                OBJECTIF_PART_MIN_JUSQU_A_2_EUR,
-                part_2,
-                part_2 is not None and part_2 >= OBJECTIF_PART_MIN_JUSQU_A_2_EUR,
+            "part_min_jusqu_a_2_50_eur": _objectif(
+                OBJECTIF_PART_MIN_JUSQU_A_2_50_EUR,
+                part_2_50,
+                part_2_50 is not None and part_2_50 >= OBJECTIF_PART_MIN_JUSQU_A_2_50_EUR,
             ),
             "part_max_plus_de_4_eur": _objectif(
                 OBJECTIF_PART_MAX_PLUS_DE_4_EUR,
