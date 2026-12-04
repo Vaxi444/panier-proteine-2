@@ -191,6 +191,7 @@ def test_rapport() -> None:
         manquants=[{"ingredient": "tempeh", "recettes": ["aa"]}],
         a_relier=[{"ingredient": "quinoa", "recettes": ["aa"]}],
         prix={"prix_absents": [{"ingredient": "epinards", "recettes": ["ok"]}]},
+        budget={"mediane_eur": 2.1},
     )
     assert rapport == {
         "resume": {"validees": 2, "rejetees": 2},
@@ -206,6 +207,7 @@ def test_rapport() -> None:
         ],
         "avertissements": [{"id": "ok", "avertissements": ["oeuf : 600 g hors bornes"]}],
         "prix": {"prix_absents": [{"ingredient": "epinards", "recettes": ["ok"]}]},
+        "budget": {"mediane_eur": 2.1},
     }
 
 

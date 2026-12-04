@@ -11,13 +11,13 @@
   "ingredients": [
     {
       "ingredient": "pois_chiches",
-      "quantite": 150,
+      "quantite": 120,
       "unite": "g",
       "preparation": "rincés"
     },
     {
       "ingredient": "thon_naturel",
-      "quantite": 60,
+      "quantite": 50,
       "unite": "g",
       "preparation": "égoutté"
     },

@@ -11,6 +11,7 @@ from collections.abc import Sequence
 from datetime import date
 from pathlib import Path
 
+from pipeline.budget import sources_proteines, synthese_budget
 from pipeline.export import (
     construire_rapport,
     construire_recettes,
@@ -69,12 +70,19 @@ def main(arguments: Sequence[str] | None = None) -> int:
     synthese_prix = problemes_prix(
         [validee.recette for validee in validees], referentiel, prix, aujourd_hui
     )
+    budget = synthese_budget(
+        couts,
+        {
+            validee.recette.id: sources_proteines(validee.recette, referentiel, table)
+            for validee in validees
+        },
+    )
     ecrire_json(
         donnees / "generees" / "recettes.json", construire_recettes(validees, referentiel, couts)
     )
     ecrire_json(
         donnees / "generees" / "rapport.json",
-        construire_rapport(validees, rejets, manquants, a_relier, synthese_prix),
+        construire_rapport(validees, rejets, manquants, a_relier, synthese_prix, budget),
     )
 
     print(f"{len(validees)} recette(s) validée(s), {len(rejets)} rejetée(s).")
@@ -85,6 +93,12 @@ def main(arguments: Sequence[str] | None = None) -> int:
     incomplets = sum(not cout.complet for cout in couts.values())
     if incomplets:
         print(f"  {incomplets} recette(s) au coût incomplet (voir rapport.json, section prix)")
+    mediane = budget["mediane_eur"]
+    manques = [nom for nom, objectif in budget["objectifs"].items() if not objectif["atteint"]]
+    print(
+        f"  budget : médiane {mediane} EUR par portion ; objectifs non atteints : "
+        + (", ".join(manques) if manques else "aucun")
+    )
     for categorie, ingredients in synthese_prix.items():
         if ingredients:
             noms = ", ".join(i["ingredient"] for i in ingredients)

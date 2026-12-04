@@ -13,7 +13,7 @@
   "ingredients": [
     {
       "ingredient": "escalope_dinde",
-      "quantite": 140,
+      "quantite": 80,
       "unite": "g",
       "preparation": "en dés"
     },
@@ -30,10 +30,10 @@
       "preparation": "en dés"
     },
     {
-      "ingredient": "tomate",
-      "quantite": 1,
-      "unite": "piece",
-      "preparation": "en dés"
+      "ingredient": "tomates_concassees",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
     },
     {
       "ingredient": "ail",
@@ -69,7 +69,7 @@
   "etapes": [
     "Cuire le riz 11 min dans l'eau bouillante, puis l'égoutter.",
     "Dorer la dinde 5 min dans l'huile avec le paprika.",
-    "Ajouter la courgette, la tomate et l'ail, cuire 6 min et saler.",
+    "Ajouter la courgette, les tomates concassées et l'ail, cuire 6 min et saler.",
     "Mélanger avec le riz et arroser de jus de citron."
   ]
 }

@@ -170,6 +170,22 @@ def test_pipeline_complet(racine: Path) -> None:
         {"ingredient": "courgette", "recettes": ["poulet_courgette"]}
     ]
 
+    # Budget : coût incomplet (courgette sans prix), hors statistiques ; le poulet
+    # apporte 34,5 g des 48 g de protéines, l'oeuf 11,5 g (24 %, sous le seuil).
+    budget = rapport["budget"]
+    assert budget["recettes_comptees"] == 0
+    assert budget["couts_incomplets"] == ["poulet_courgette"]
+    assert budget["recettes"] == [
+        {
+            "id": "poulet_courgette",
+            "cout_eur": 2.1,
+            "sources_proteines": [
+                {"ingredient": "poulet", "part_proteines": 0.72, "cout_eur": 1.8}
+            ],
+            "part_cout_sources": 0.86,
+        }
+    ]
+
 
 def test_sortie_deterministe_et_lisible(racine: Path) -> None:
     main(["--racine", str(racine)])

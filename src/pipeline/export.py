@@ -122,6 +122,7 @@ def construire_rapport(
     manquants: list[dict[str, Any]],
     a_relier: list[dict[str, Any]],
     prix: Mapping[str, list[dict[str, Any]]],
+    budget: Mapping[str, Any],
 ) -> dict[str, Any]:
     return {
         "resume": {"validees": len(validees), "rejetees": len(rejets)},
@@ -137,4 +138,5 @@ def construire_rapport(
             if validee.avertissements
         ],
         "prix": dict(prix),
+        "budget": dict(budget),
     }

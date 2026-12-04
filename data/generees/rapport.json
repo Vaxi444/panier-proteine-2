@@ -14,7 +14,6 @@
         "ingredient": "escalope_dinde",
         "recettes": [
           "bowl_mexicain_dinde_haricots",
-          "chili_dinde_haricots_rouges",
           "poelee_dinde_courgette_riz"
         ]
       }
@@ -24,8 +23,8 @@
         "ingredient": "sel",
         "recettes": [
           "bowl_mexicain_dinde_haricots",
-          "cabillaud_four_pommes_de_terre_epinards",
-          "chili_dinde_haricots_rouges",
+          "chili_lentilles_haricots_rouges",
+          "colin_four_pommes_de_terre_epinards",
           "dal_lentilles_corail",
           "omelette_epinards_feta",
           "pates_poulet_champignons",
@@ -42,8 +41,8 @@
       {
         "ingredient": "ail",
         "recettes": [
-          "cabillaud_four_pommes_de_terre_epinards",
-          "chili_dinde_haricots_rouges",
+          "chili_lentilles_haricots_rouges",
+          "colin_four_pommes_de_terre_epinards",
           "dal_lentilles_corail",
           "pates_poulet_champignons",
           "pates_thon_tomate",
@@ -59,8 +58,8 @@
         "ingredient": "cumin",
         "recettes": [
           "bowl_mexicain_dinde_haricots",
-          "chili_dinde_haricots_rouges",
-          "couscous_poulet_legumes",
+          "chili_lentilles_haricots_rouges",
+          "couscous_legumes_pois_chiches",
           "dal_lentilles_corail",
           "shakshuka",
           "soupe_lentilles_carotte_cumin"
@@ -70,21 +69,11 @@
         "ingredient": "paprika",
         "recettes": [
           "bowl_mexicain_dinde_haricots",
-          "chili_dinde_haricots_rouges",
-          "couscous_poulet_legumes",
+          "chili_lentilles_haricots_rouges",
+          "couscous_legumes_pois_chiches",
           "poelee_dinde_courgette_riz",
           "saumon_patate_douce_brocoli",
           "shakshuka"
-        ]
-      },
-      {
-        "ingredient": "blanc_poulet",
-        "recettes": [
-          "couscous_poulet_legumes",
-          "pates_poulet_champignons",
-          "poulet_curry_tomate_riz",
-          "riz_saute_poulet_petits_pois",
-          "salade_poulet_cesar_legere"
         ]
       },
       {
@@ -98,6 +87,23 @@
         ]
       },
       {
+        "ingredient": "coriandre",
+        "recettes": [
+          "dal_lentilles_corail",
+          "poulet_curry_tomate_riz",
+          "salade_pois_chiches_thon",
+          "shakshuka"
+        ]
+      },
+      {
+        "ingredient": "blanc_poulet",
+        "recettes": [
+          "pates_poulet_champignons",
+          "poulet_curry_tomate_riz",
+          "salade_poulet_cesar_legere"
+        ]
+      },
+      {
         "ingredient": "brocoli",
         "recettes": [
           "saumon_patate_douce_brocoli",
@@ -108,7 +114,7 @@
       {
         "ingredient": "poivron_rouge",
         "recettes": [
-          "chili_dinde_haricots_rouges",
+          "chili_lentilles_haricots_rouges",
           "shakshuka",
           "tofu_saute_legumes_riz"
         ]
@@ -135,17 +141,10 @@
         ]
       },
       {
-        "ingredient": "epinards",
-        "recettes": [
-          "cabillaud_four_pommes_de_terre_epinards",
-          "omelette_epinards_feta"
-        ]
-      },
-      {
         "ingredient": "haricots_rouges",
         "recettes": [
           "bowl_mexicain_dinde_haricots",
-          "chili_dinde_haricots_rouges"
+          "chili_lentilles_haricots_rouges"
         ]
       },
       {
@@ -158,7 +157,7 @@
       {
         "ingredient": "pois_chiches",
         "recettes": [
-          "couscous_poulet_legumes",
+          "couscous_legumes_pois_chiches",
           "salade_pois_chiches_thon"
         ]
       },
@@ -178,7 +177,7 @@
       {
         "ingredient": "petits_pois",
         "recettes": [
-          "riz_saute_poulet_petits_pois"
+          "riz_saute_oeufs_petits_pois"
         ]
       }
     ],
@@ -188,7 +187,6 @@
         "ingredient": "escalope_dinde",
         "recettes": [
           "bowl_mexicain_dinde_haricots",
-          "chili_dinde_haricots_rouges",
           "poelee_dinde_courgette_riz"
         ]
       }
@@ -207,6 +205,291 @@
           "salade_pois_chiches_thon",
           "shakshuka"
         ]
+      }
+    ]
+  },
+  "budget": {
+    "recettes_comptees": 20,
+    "couts_incomplets": [],
+    "repartition": {
+      "jusqu_a_2_50_eur": 11,
+      "de_2_50_a_3_eur": 4,
+      "de_3_a_4_eur": 3,
+      "plus_de_4_eur": 2
+    },
+    "mediane_eur": 2.46,
+    "objectifs": {
+      "mediane_max_eur": {
+        "cible": 2.5,
+        "valeur": 2.46,
+        "atteint": true
+      },
+      "part_min_jusqu_a_2_50_eur": {
+        "cible": 0.4,
+        "valeur": 0.55,
+        "atteint": true
+      },
+      "part_max_plus_de_4_eur": {
+        "cible": 0.15,
+        "valeur": 0.1,
+        "atteint": true
+      }
+    },
+    "recettes": [
+      {
+        "id": "bowl_saumon_riz_avocat",
+        "cout_eur": 4.63,
+        "sources_proteines": [
+          {
+            "ingredient": "saumon",
+            "part_proteines": 0.81,
+            "cout_eur": 2.84
+          }
+        ],
+        "part_cout_sources": 0.61
+      },
+      {
+        "id": "saumon_patate_douce_brocoli",
+        "cout_eur": 4.42,
+        "sources_proteines": [
+          {
+            "ingredient": "saumon",
+            "part_proteines": 0.76,
+            "cout_eur": 2.84
+          }
+        ],
+        "part_cout_sources": 0.64
+      },
+      {
+        "id": "wok_crevettes_brocoli",
+        "cout_eur": 3.89,
+        "sources_proteines": [
+          {
+            "ingredient": "crevettes",
+            "part_proteines": 0.67,
+            "cout_eur": 2.7
+          }
+        ],
+        "part_cout_sources": 0.69
+      },
+      {
+        "id": "salade_pois_chiches_thon",
+        "cout_eur": 3.46,
+        "sources_proteines": [
+          {
+            "ingredient": "thon_naturel",
+            "part_proteines": 0.58,
+            "cout_eur": 0.98
+          },
+          {
+            "ingredient": "pois_chiches",
+            "part_proteines": 0.35,
+            "cout_eur": 0.75
+          }
+        ],
+        "part_cout_sources": 0.5
+      },
+      {
+        "id": "bowl_mexicain_dinde_haricots",
+        "cout_eur": 3.29,
+        "sources_proteines": [
+          {
+            "ingredient": "escalope_dinde",
+            "part_proteines": 0.57,
+            "cout_eur": 1.1
+          }
+        ],
+        "part_cout_sources": 0.34
+      },
+      {
+        "id": "salade_poulet_cesar_legere",
+        "cout_eur": 2.86,
+        "sources_proteines": [
+          {
+            "ingredient": "blanc_poulet",
+            "part_proteines": 0.74,
+            "cout_eur": 1.23
+          }
+        ],
+        "part_cout_sources": 0.43
+      },
+      {
+        "id": "poulet_curry_tomate_riz",
+        "cout_eur": 2.71,
+        "sources_proteines": [
+          {
+            "ingredient": "blanc_poulet",
+            "part_proteines": 0.65,
+            "cout_eur": 1.11
+          }
+        ],
+        "part_cout_sources": 0.41
+      },
+      {
+        "id": "tofu_saute_legumes_riz",
+        "cout_eur": 2.65,
+        "sources_proteines": [
+          {
+            "ingredient": "tofu",
+            "part_proteines": 0.68,
+            "cout_eur": 1.35
+          }
+        ],
+        "part_cout_sources": 0.51
+      },
+      {
+        "id": "shakshuka",
+        "cout_eur": 2.59,
+        "sources_proteines": [
+          {
+            "ingredient": "oeuf",
+            "part_proteines": 0.82,
+            "cout_eur": 0.87
+          }
+        ],
+        "part_cout_sources": 0.34
+      },
+      {
+        "id": "poelee_dinde_courgette_riz",
+        "cout_eur": 2.48,
+        "sources_proteines": [
+          {
+            "ingredient": "escalope_dinde",
+            "part_proteines": 0.71,
+            "cout_eur": 1.1
+          }
+        ],
+        "part_cout_sources": 0.44
+      },
+      {
+        "id": "couscous_legumes_pois_chiches",
+        "cout_eur": 2.44,
+        "sources_proteines": [
+          {
+            "ingredient": "pois_chiches",
+            "part_proteines": 0.44,
+            "cout_eur": 0.87
+          },
+          {
+            "ingredient": "semoule",
+            "part_proteines": 0.34,
+            "cout_eur": 0.12
+          }
+        ],
+        "part_cout_sources": 0.41
+      },
+      {
+        "id": "colin_four_pommes_de_terre_epinards",
+        "cout_eur": 2.42,
+        "sources_proteines": [
+          {
+            "ingredient": "colin_alaska",
+            "part_proteines": 0.66,
+            "cout_eur": 1.32
+          }
+        ],
+        "part_cout_sources": 0.55
+      },
+      {
+        "id": "chili_lentilles_haricots_rouges",
+        "cout_eur": 1.99,
+        "sources_proteines": [
+          {
+            "ingredient": "lentilles_vertes",
+            "part_proteines": 0.67,
+            "cout_eur": 0.23
+          }
+        ],
+        "part_cout_sources": 0.12
+      },
+      {
+        "id": "pates_poulet_champignons",
+        "cout_eur": 1.98,
+        "sources_proteines": [
+          {
+            "ingredient": "blanc_poulet",
+            "part_proteines": 0.55,
+            "cout_eur": 0.98
+          }
+        ],
+        "part_cout_sources": 0.5
+      },
+      {
+        "id": "pates_thon_tomate",
+        "cout_eur": 1.94,
+        "sources_proteines": [
+          {
+            "ingredient": "thon_naturel",
+            "part_proteines": 0.51,
+            "cout_eur": 0.98
+          },
+          {
+            "ingredient": "pates_completes",
+            "part_proteines": 0.36,
+            "cout_eur": 0.16
+          }
+        ],
+        "part_cout_sources": 0.59
+      },
+      {
+        "id": "dal_lentilles_corail",
+        "cout_eur": 1.89,
+        "sources_proteines": [
+          {
+            "ingredient": "lentilles_corail",
+            "part_proteines": 0.79,
+            "cout_eur": 0.47
+          }
+        ],
+        "part_cout_sources": 0.25
+      },
+      {
+        "id": "soupe_lentilles_carotte_cumin",
+        "cout_eur": 1.57,
+        "sources_proteines": [
+          {
+            "ingredient": "lentilles_corail",
+            "part_proteines": 0.66,
+            "cout_eur": 0.36
+          }
+        ],
+        "part_cout_sources": 0.23
+      },
+      {
+        "id": "riz_saute_oeufs_petits_pois",
+        "cout_eur": 1.55,
+        "sources_proteines": [
+          {
+            "ingredient": "oeuf",
+            "part_proteines": 0.52,
+            "cout_eur": 0.58
+          }
+        ],
+        "part_cout_sources": 0.37
+      },
+      {
+        "id": "omelette_epinards_feta",
+        "cout_eur": 1.5,
+        "sources_proteines": [
+          {
+            "ingredient": "oeuf",
+            "part_proteines": 0.73,
+            "cout_eur": 0.87
+          }
+        ],
+        "part_cout_sources": 0.58
+      },
+      {
+        "id": "salade_lentilles_oeuf",
+        "cout_eur": 1.14,
+        "sources_proteines": [
+          {
+            "ingredient": "lentilles_vertes",
+            "part_proteines": 0.7,
+            "cout_eur": 0.23
+          }
+        ],
+        "part_cout_sources": 0.2
       }
     ]
   }

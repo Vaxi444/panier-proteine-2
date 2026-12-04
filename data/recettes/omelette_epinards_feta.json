@@ -6,7 +6,7 @@
   "cuisine": "francaise",
   "type_plat": "omelette",
   "temps_preparation_min": 5,
-  "temps_cuisson_min": 8,
+  "temps_cuisson_min": 10,
   "equipement": [
     "plaques"
   ],
@@ -18,10 +18,10 @@
       "preparation": null
     },
     {
-      "ingredient": "epinards",
+      "ingredient": "epinards_surgeles",
       "quantite": 100,
       "unite": "g",
-      "preparation": "lavés"
+      "preparation": null
     },
     {
       "ingredient": "feta",
@@ -43,7 +43,7 @@
     }
   ],
   "etapes": [
-    "Faire tomber les épinards 2 min dans l'huile chaude.",
+    "Faire revenir les épinards surgelés 4 min dans l'huile chaude, jusqu'à évaporation de l'eau.",
     "Battre les oeufs avec le sel.",
     "Verser les oeufs sur les épinards, ajouter la feta et cuire 4 à 5 min à feu doux.",
     "Plier l'omelette en deux et servir."

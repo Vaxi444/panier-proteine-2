@@ -1,8 +1,8 @@
 {
   "version_schema": 1,
-  "id": "couscous_poulet_legumes",
-  "nom": "Couscous express au poulet et légumes",
-  "resume": "Couscous parfumé au cumin, prêt en 40 minutes.",
+  "id": "couscous_legumes_pois_chiches",
+  "nom": "Couscous express aux légumes et pois chiches",
+  "resume": "Couscous végétarien parfumé au cumin, prêt en 40 minutes.",
   "cuisine": "africaine",
   "type_plat": "mijote",
   "temps_preparation_min": 15,
@@ -11,13 +11,6 @@
     "plaques"
   ],
   "ingredients": [
-    {
-      "ingredient": "blanc_poulet",
-      "quantite": 120,
-      "unite": "g",
-      "preparation": "en morceaux",
-      "dans_le_liquide": true
-    },
     {
       "ingredient": "semoule",
       "quantite": 60,
@@ -39,7 +32,7 @@
     },
     {
       "ingredient": "pois_chiches",
-      "quantite": 60,
+      "quantite": 140,
       "unite": "g",
       "preparation": "rincés"
     },
@@ -87,10 +80,10 @@
     }
   ],
   "etapes": [
-    "Dorer le poulet et l'oignon dans l'huile 5 min avec les épices.",
+    "Faire revenir l'oignon 3 min dans l'huile avec les épices.",
     "Ajouter la carotte, les tomates, 120 ml de bouillon et 80 ml d'eau, cuire 10 min.",
     "Ajouter la courgette et les pois chiches et cuire encore 10 min.",
     "Verser 70 ml d'eau bouillante sur la semoule, couvrir 5 min puis égrainer.",
-    "Servir la semoule avec le poulet et les légumes."
+    "Servir la semoule avec les légumes et les pois chiches."
   ]
 }

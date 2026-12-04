@@ -19,13 +19,13 @@
     },
     {
       "ingredient": "blanc_poulet",
-      "quantite": 110,
+      "quantite": 80,
       "unite": "g",
       "preparation": "en lanières"
     },
     {
       "ingredient": "champignons",
-      "quantite": 150,
+      "quantite": 90,
       "unite": "g",
       "preparation": "émincés"
     },
@@ -37,13 +37,13 @@
     },
     {
       "ingredient": "fromage_blanc",
-      "quantite": 60,
+      "quantite": 40,
       "unite": "g",
       "preparation": null
     },
     {
       "ingredient": "parmesan",
-      "quantite": 10,
+      "quantite": 5,
       "unite": "g",
       "preparation": "râpé"
     },
