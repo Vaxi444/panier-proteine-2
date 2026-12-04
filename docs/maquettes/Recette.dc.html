@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Détail recette</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1E6B45;text-decoration:none}a:hover{color:#164F33}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #F6F5F1; font-family: Inter, system-ui, sans-serif; color: #1C1C1A; display: flex; flex-direction: column">
+  <div style="flex-grow: 1; padding: 20px 20px 12px; display: flex; flex-direction: column; gap: 14px; overflow: hidden">
+    <a href="Resultats.dc.html" style="display: inline-flex; align-items: center; gap: 4px; height: 44px; margin-left: -6px; font-size: 14px; font-weight: 500; color: #1C1C1A; align-self: flex-start">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1C1C1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+      Idées
+    </a>
+
+    <div style="display: flex; flex-direction: column; gap: 6px; margin-top: -6px">
+      <span style="font-size: 12px; font-weight: 600; color: #5C5B57; text-transform: uppercase; letter-spacing: 0.04em">Asiatique · 1 portion</span>
+      <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 700; line-height: 1.15">Riz sauté aux oeufs et épinards</h1>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 14px; padding: 12px 8px">
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 2px">
+        <span style="font-size: 16px; font-weight: 600">31 g</span>
+        <span style="font-size: 12px; color: #5C5B57">protéines</span>
+      </div>
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 2px">
+        <span style="font-size: 16px; font-weight: 600">1,80 €</span>
+        <span style="font-size: 12px; color: #5C5B57">portion</span>
+      </div>
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 2px">
+        <span style="font-size: 16px; font-weight: 600">15 min</span>
+        <span style="font-size: 12px; color: #5C5B57">temps</span>
+      </div>
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 2px">
+        <span aria-label="Nutri-Score A" style="display: flex; align-items: center; justify-content: center; width: 24px; height: 22px; border-radius: 6px; background: #1E6B45; color: #FFFFFF; font-size: 14px; font-weight: 700">A</span>
+        <span style="font-size: 12px; color: #5C5B57">Nutri-Score</span>
+      </div>
+    </div>
+
+    <section style="display: flex; flex-direction: column; gap: 8px">
+      <h2 style="margin: 0; font-size: 15px; font-weight: 600">Ingrédients</h2>
+      <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 14px">
+        <li style="display: flex; justify-content: space-between"><span>Riz basmati cuit</span><span style="color: #5C5B57">150 g</span></li>
+        <li style="display: flex; justify-content: space-between"><span>Oeufs</span><span style="color: #5C5B57">3</span></li>
+        <li style="display: flex; justify-content: space-between"><span>Épinards frais</span><span style="color: #5C5B57">80 g</span></li>
+        <li style="display: flex; justify-content: space-between"><span>Edamame surgelés</span><span style="color: #5C5B57">50 g</span></li>
+        <li style="display: flex; justify-content: space-between"><span>Sauce soja, ail, gingembre</span><span style="color: #5C5B57">au goût</span></li>
+      </ul>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 8px">
+      <h2 style="margin: 0; font-size: 15px; font-weight: 600">Étapes</h2>
+      <ol style="margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.4">
+        <li>Faire revenir l'ail et le gingembre 1 min.</li>
+        <li>Ajouter les épinards et les edamame, 3 min.</li>
+        <li>Pousser sur le côté, brouiller les oeufs.</li>
+        <li>Ajouter le riz et la sauce soja, sauter 3 min.</li>
+      </ol>
+    </section>
+  </div>
+
+  <div style="padding: 8px 20px 20px; display: flex; flex-direction: column; gap: 6px">
+    <button onClick="{{ajouter}}" style="{{boutonStyle}}">{{boutonTexte}}</button>
+    <button style="height: 44px; border: none; background: transparent; color: #5C5B57; font-size: 14px; font-weight: 500; font-family: inherit; cursor: pointer">Masquer cette recette</button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { ajoutee: false };
+  }
+  renderVals() {
+    const base = 'height: 52px; border-radius: 14px; font-size: 16px; font-weight: 600; font-family: inherit; cursor: pointer; ';
+    const ajoutee = this.state.ajoutee;
+    return {
+      boutonTexte: ajoutee ? 'Ajoutée aux courses' : 'Ajouter aux courses',
+      boutonStyle: ajoutee
+        ? base + 'background: #E3EFE7; color: #164F33; border: 1px solid #E3EFE7'
+        : base + 'background: #1E6B45; color: #FFFFFF; border: 1px solid #1E6B45',
+      ajouter: () => this.setState({ ajoutee: !ajoutee })
+    };
+  }
+}
+</script>
+</body>
+</html>

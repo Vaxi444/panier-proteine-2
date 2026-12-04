@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Ce soir : filtres</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1E6B45;text-decoration:none}a:hover{color:#164F33}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #F6F5F1; font-family: Inter, system-ui, sans-serif; color: #1C1C1A; display: flex; flex-direction: column">
+  <div style="flex-grow: 1; padding: 28px 20px 16px; display: flex; flex-direction: column; gap: 20px; overflow: hidden">
+    <div style="display: flex; flex-direction: column; gap: 4px">
+      <p style="margin: 0; font-size: 13px; color: #5C5B57; font-weight: 500">Lundi soir</p>
+      <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700; line-height: 1.1">Qu'est-ce que je mange ?</h1>
+    </div>
+
+    <section style="display: flex; flex-direction: column; gap: 10px">
+      <h2 style="margin: 0; font-size: 14px; font-weight: 600">Envie</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px">
+        <sc-for list="{{envies}}" as="e" hint-placeholder-count="8">
+          <button onClick="{{e.basculer}}" style="{{e.style}}">{{e.nom}}</button>
+        </sc-for>
+      </div>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 10px">
+      <button onClick="{{basculerFrigo}}" aria-expanded="{{frigoOuvert}}" style="display: flex; align-items: center; justify-content: space-between; height: 44px; padding: 0 14px; border: 1px dashed #B9B7AE; border-radius: 12px; background: transparent; font-family: inherit; font-size: 14px; font-weight: 500; color: #1C1C1A; cursor: pointer">
+        <span>{{frigoLibelle}}</span>
+        <span style="font-size: 12px; color: #5C5B57">optionnel</span>
+      </button>
+      <sc-if value="{{frigoOuvert}}" hint-placeholder-val="{{ false }}">
+        <label for="frigo" style="position: absolute; left: -9999px">Ajouter un ingrédient</label>
+        <input id="frigo" type="text" placeholder="Ajouter un ingrédient" style="height: 44px; box-sizing: border-box; border: 1px solid #D6D4CC; border-radius: 12px; padding: 0 14px; font-size: 15px; font-family: inherit; background: #FFFFFF">
+        <div style="display: flex; flex-wrap: wrap; gap: 8px">
+          <span style="display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border-radius: 16px; background: #E3EFE7; color: #164F33; font-size: 14px; font-weight: 500">Oeufs <span aria-hidden="true">x</span></span>
+          <span style="display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border-radius: 16px; background: #E3EFE7; color: #164F33; font-size: 14px; font-weight: 500">Riz <span aria-hidden="true">x</span></span>
+          <span style="display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border-radius: 16px; background: #E3EFE7; color: #164F33; font-size: 14px; font-weight: 500">Épinards <span aria-hidden="true">x</span></span>
+        </div>
+      </sc-if>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 10px">
+      <h2 style="margin: 0; font-size: 14px; font-weight: 600">Budget max par portion</h2>
+      <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; background: #ECEAE3; border-radius: 12px; padding: 4px">
+        <sc-for list="{{budgets}}" as="b" hint-placeholder-count="4">
+          <button onClick="{{b.choisir}}" style="{{b.style}}">{{b.nom}}</button>
+        </sc-for>
+      </div>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 10px">
+      <h2 style="margin: 0; font-size: 14px; font-weight: 600">Temps</h2>
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; background: #ECEAE3; border-radius: 12px; padding: 4px">
+        <sc-for list="{{temps}}" as="t" hint-placeholder-count="3">
+          <button onClick="{{t.choisir}}" style="{{t.style}}">{{t.nom}}</button>
+        </sc-for>
+      </div>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 8px">
+      <div style="display: flex; justify-content: space-between; align-items: baseline">
+        <h2 style="margin: 0; font-size: 14px; font-weight: 600">Équipement</h2>
+        <span style="font-size: 12px; color: #5C5B57">mémorisé</span>
+      </div>
+      <p style="margin: 0; font-size: 14px; color: #5C5B57">Plaques, micro-ondes, airfryer · <a href="#">Modifier</a></p>
+    </section>
+  </div>
+
+  <div style="padding: 12px 20px 8px; display: flex; flex-direction: column; gap: 10px">
+    <a href="Resultats.dc.html" style="display: flex; align-items: center; justify-content: center; height: 52px; border-radius: 14px; background: #1E6B45; color: #FFFFFF; font-size: 16px; font-weight: 600">Voir 5 idées</a>
+  </div>
+
+  <nav style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid #E2E0D8; background: #FFFFFF; height: 64px">
+    <a href="Main.dc.html" style="display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 600; color: #1E6B45">Ce soir</a>
+    <a href="Courses.dc.html" style="display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 500; color: #5C5B57">Courses (3)</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { envies: ['Asiatique'], budget: '3 €', temps: '30 min', frigoOuvert: false };
+  }
+  renderVals() {
+    const base = 'height: 36px; padding: 0 14px; border-radius: 18px; font-size: 14px; font-family: inherit; font-weight: 500; cursor: pointer; ';
+    const actif = base + 'background: #1E6B45; color: #FFFFFF; border: 1px solid #1E6B45';
+    const inactif = base + 'background: #FFFFFF; color: #1C1C1A; border: 1px solid #D6D4CC';
+    const seg = 'height: 40px; border: none; border-radius: 9px; font-size: 14px; font-family: inherit; font-weight: 500; cursor: pointer; ';
+    const segActif = seg + 'background: #FFFFFF; color: #1C1C1A; box-shadow: 0 1px 2px rgba(0,0,0,0.12)';
+    const segInactif = seg + 'background: transparent; color: #5C5B57';
+    const noms = ['Asiatique', 'Italien', 'Mexicain', 'Indien', 'Libanais', 'Bowl', 'Pâtes', 'Soupe'];
+    const frigoOuvert = this.state.frigoOuvert;
+    return {
+      frigoOuvert,
+      frigoLibelle: frigoOuvert ? '- Masquer mon frigo' : '+ Partir de ce que j\'ai dans le frigo',
+      basculerFrigo: () => this.setState({ frigoOuvert: !frigoOuvert }),
+      envies: noms.map((nom) => ({
+        nom,
+        style: this.state.envies.includes(nom) ? actif : inactif,
+        basculer: () => this.setState({
+          envies: this.state.envies.includes(nom)
+            ? this.state.envies.filter((n) => n !== nom)
+            : [...this.state.envies, nom]
+        })
+      })),
+      budgets: ['2 €', '3 €', '4 €', 'Libre'].map((nom) => ({
+        nom,
+        style: this.state.budget === nom ? segActif : segInactif,
+        choisir: () => this.setState({ budget: nom })
+      })),
+      temps: ['15 min', '30 min', '45 min'].map((nom) => ({
+        nom,
+        style: this.state.temps === nom ? segActif : segInactif,
+        choisir: () => this.setState({ temps: nom })
+      }))
+    };
+  }
+}
+</script>
+</body>
+</html>

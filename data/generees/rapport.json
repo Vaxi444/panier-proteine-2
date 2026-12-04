@@ -224,9 +224,9 @@
         "valeur": 2.46,
         "atteint": true
       },
-      "part_min_jusqu_a_2_50_eur": {
-        "cible": 0.4,
-        "valeur": 0.55,
+      "part_min_jusqu_a_2_eur": {
+        "cible": 0.25,
+        "valeur": 0.4,
         "atteint": true
       },
       "part_max_plus_de_4_eur": {

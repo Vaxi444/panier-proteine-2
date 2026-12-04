@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Cinq idées pour ce soir</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1E6B45;text-decoration:none}a:hover{color:#164F33}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; background: #F6F5F1; font-family: Inter, system-ui, sans-serif; color: #1C1C1A; display: flex; flex-direction: column">
+  <div style="flex-grow: 1; padding: 20px 20px 16px; display: flex; flex-direction: column; gap: 12px; overflow: hidden">
+    <div style="display: flex; align-items: center; gap: 8px">
+      <a href="Main.dc.html" aria-label="Retour aux filtres" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-left: -12px">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1C1C1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+      </a>
+      <h1 style="margin: 0; flex-grow: 1; font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700">Idées pour ce soir</h1>
+      <span style="font-size: 14px; font-weight: 600; color: #5C5B57">{{compteur}}</span>
+    </div>
+    <p style="margin: -6px 0 0; font-size: 13px; color: #5C5B57">Asiatique · 3 € max · 30 min</p>
+
+    <sc-if value="{{enCours}}" hint-placeholder-val="{{ true }}">
+      <div style="position: relative; height: 470px; margin-top: 8px">
+        <sc-if value="{{aDerriere2}}" hint-placeholder-val="{{ true }}">
+          <div aria-hidden="true" style="position: absolute; left: 24px; right: 24px; top: 24px; bottom: -8px; background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 20px; opacity: 0.6"></div>
+        </sc-if>
+        <sc-if value="{{aDerriere1}}" hint-placeholder-val="{{ true }}">
+          <div aria-hidden="true" style="position: absolute; left: 12px; right: 12px; top: 12px; bottom: 0; background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 20px; opacity: 0.85"></div>
+        </sc-if>
+        <article ref="{{refCarte}}" onPointerDown="{{debut}}" onPointerMove="{{bouge}}" onPointerUp="{{fin}}" onPointerCancel="{{fin}}" style="position: absolute; inset: 0; background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 20px; padding: 14px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 6px 18px rgba(28,28,26,0.08); touch-action: none; cursor: grab; user-select: none; will-change: transform">
+          <div style="height: 150px; border-radius: 14px; background: #E3EFE7; display: flex; align-items: flex-end; padding: 14px; box-sizing: border-box; position: relative">
+            <span style="font-size: 12px; font-weight: 600; color: #164F33; text-transform: uppercase; letter-spacing: 0.04em">{{carte.cuisine}} · photo à venir</span>
+            <span ref="{{refGarder}}" aria-hidden="true" style="position: absolute; top: 14px; left: 14px; padding: 4px 10px; border-radius: 8px; font-size: 15px; font-weight: 700; letter-spacing: 0.06em; border: 2px solid #1E6B45; color: #1E6B45; background: #FFFFFF; opacity: 0; transform: rotate(-8deg)">GARDER</span>
+            <span ref="{{refPasser}}" aria-hidden="true" style="position: absolute; top: 14px; right: 14px; padding: 4px 10px; border-radius: 8px; font-size: 15px; font-weight: 700; letter-spacing: 0.06em; border: 2px solid #5C5B57; color: #5C5B57; background: #FFFFFF; opacity: 0; transform: rotate(8deg)">PASSER</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px">
+            <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2">{{carte.nom}}</h2>
+            <span aria-label="Nutri-Score {{carte.nutri}}" style="{{carte.nutriStyle}}">{{carte.nutri}}</span>
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+            <div style="display: flex; flex-direction: column; gap: 2px">
+              <span style="font-size: 17px; font-weight: 600">{{carte.proteines}}</span>
+              <span style="font-size: 12px; color: #5C5B57">protéines</span>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 2px">
+              <span style="font-size: 17px; font-weight: 600">{{carte.prix}}</span>
+              <span style="font-size: 12px; color: #5C5B57">la portion</span>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 2px">
+              <span style="font-size: 17px; font-weight: 600">{{carte.temps}}</span>
+              <span style="font-size: 12px; color: #5C5B57">préparation</span>
+            </div>
+          </div>
+          <p style="margin: 0; font-size: 14px; color: #5C5B57; line-height: 1.4">{{carte.resume}}</p>
+          <a href="Recette.dc.html" style="margin-top: auto; font-size: 14px; font-weight: 600">Voir la recette</a>
+        </article>
+      </div>
+
+      <div style="display: flex; justify-content: center; gap: 28px; margin-top: 12px">
+        <button onClick="{{passer}}" aria-label="Passer" style="width: 60px; height: 60px; border-radius: 30px; border: 1px solid #D6D4CC; background: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5C5B57" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+        <button onClick="{{garder}}" aria-label="Garder et ajouter aux courses" style="width: 60px; height: 60px; border-radius: 30px; border: none; background: #1E6B45; display: flex; align-items: center; justify-content: center; cursor: pointer">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+        </button>
+      </div>
+      <p style="margin: 0; text-align: center; font-size: 12px; color: #5C5B57">Glisse à droite pour garder, à gauche pour passer</p>
+    </sc-if>
+
+    <sc-if value="{{termine}}" hint-placeholder-val="{{ false }}">
+      <div style="flex-grow: 1; display: flex; flex-direction: column; justify-content: center; gap: 16px">
+        <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 700">{{bilan}}</h2>
+        <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px">
+          <sc-for list="{{gardees}}" as="g" hint-placeholder-count="2">
+            <li style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 12px; padding: 12px 14px; font-size: 15px; font-weight: 500">{{g.nom}}</li>
+          </sc-for>
+        </ul>
+        <a href="Courses.dc.html" style="display: flex; align-items: center; justify-content: center; height: 52px; border-radius: 14px; background: #1E6B45; color: #FFFFFF; font-size: 16px; font-weight: 600">Voir mes courses</a>
+        <button onClick="{{recommencer}}" style="height: 48px; border-radius: 14px; border: 1px solid #1E6B45; background: transparent; color: #1E6B45; font-size: 15px; font-weight: 600; font-family: inherit; cursor: pointer">5 autres idées</button>
+      </div>
+    </sc-if>
+  </div>
+
+  <div role="status" aria-live="polite" style="{{toastStyle}}">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CCB5B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+    <span>{{toastTexte}}</span>
+  </div>
+
+  <nav style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid #E2E0D8; background: #FFFFFF; height: 64px">
+    <a href="Main.dc.html" style="display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 600; color: #1E6B45">Ce soir</a>
+    <a href="Courses.dc.html" style="display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 500; color: #5C5B57">Courses ({{nbCourses}})</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { index: 0, gardees: [], toastVisible: false };
+    this.carte = null;
+    this.tamponGarder = null;
+    this.tamponPasser = null;
+    this.glisse = false;
+    this.anime = false;
+    this.departX = 0;
+    this.dx = 0;
+    this.minuteurToast = null;
+  }
+  componentWillUnmount() {
+    clearTimeout(this.minuteurToast);
+  }
+  recettes() {
+    return [
+      { cuisine: 'Asiatique', nom: 'Riz sauté aux oeufs et épinards', nutri: 'A', proteines: '31 g', prix: '1,80 €', temps: '15 min', resume: 'Oeufs brouillés, épinards et edamame sautés avec le riz, sauce soja et gingembre.' },
+      { cuisine: 'Asiatique', nom: 'Bowl poulet teriyaki maison', nutri: 'B', proteines: '41 g', prix: '2,70 €', temps: '25 min', resume: 'Poulet laqué à la sauce teriyaki maison, riz, brocoli vapeur et sésame.' },
+      { cuisine: 'Asiatique', nom: 'Soupe miso, tofu et nouilles soba', nutri: 'A', proteines: '28 g', prix: '2,20 €', temps: '20 min', resume: 'Bouillon miso, tofu ferme, soba et épinards. Réconfortant et léger.' },
+      { cuisine: 'Asiatique', nom: 'Salade thaï au boeuf et nouilles de riz', nutri: 'B', proteines: '29 g', prix: '2,90 €', temps: '20 min', resume: 'Boeuf saisi, nouilles de riz, crudités, citron vert et coriandre.' },
+      { cuisine: 'Asiatique', nom: 'Nouilles sautées crevettes et brocoli', nutri: 'A', proteines: '34 g', prix: '2,95 €', temps: '15 min', resume: 'Crevettes, brocoli et nouilles sautés au wok, ail et sauce soja.' }
+    ];
+  }
+  // Affiche la position de la carte et l'intensité des tampons, sans re-rendu
+  poser(dx, transition) {
+    if (!this.carte) return;
+    this.carte.style.transition = transition;
+    this.carte.style.transform = 'translateX(' + dx + 'px) rotate(' + (dx / 18) + 'deg)';
+    const force = Math.min(Math.abs(dx) / 100, 1);
+    if (this.tamponGarder) this.tamponGarder.style.opacity = dx > 0 ? force : 0;
+    if (this.tamponPasser) this.tamponPasser.style.opacity = dx < 0 ? force : 0;
+  }
+  // Fait partir la carte hors de l'écran, puis passe à la suivante
+  envoler(sens) {
+    if (this.anime || !this.carte) return;
+    this.anime = true;
+    this.glisse = false;
+    this.poser(sens * 460, 'transform 0.32s cubic-bezier(0.3, 0.6, 0.4, 1)');
+    if (sens > 0 && this.tamponGarder) this.tamponGarder.style.opacity = 1;
+    if (sens < 0 && this.tamponPasser) this.tamponPasser.style.opacity = 1;
+    setTimeout(() => {
+      const recette = this.recettes()[this.state.index];
+      const garder = sens > 0;
+      this.setState({
+        index: this.state.index + 1,
+        gardees: garder ? [...this.state.gardees, recette] : this.state.gardees,
+        toastVisible: garder ? true : this.state.toastVisible
+      }, () => this.faireEntrer());
+      if (garder) {
+        clearTimeout(this.minuteurToast);
+        this.minuteurToast = setTimeout(() => this.setState({ toastVisible: false }), 1800);
+      }
+    }, 320);
+  }
+  // La carte suivante monte depuis la pile
+  faireEntrer() {
+    this.dx = 0;
+    this.anime = false;
+    if (!this.carte) return;
+    this.carte.style.transition = 'none';
+    this.carte.style.transform = 'translateY(12px) scale(0.96)';
+    if (this.tamponGarder) this.tamponGarder.style.opacity = 0;
+    if (this.tamponPasser) this.tamponPasser.style.opacity = 0;
+    void this.carte.offsetWidth;
+    this.carte.style.transition = 'transform 0.22s ease-out';
+    this.carte.style.transform = 'translateX(0px) rotate(0deg)';
+  }
+  renderVals() {
+    const liste = this.recettes();
+    const { index, gardees, toastVisible } = this.state;
+    const enCours = index < liste.length;
+    const badgeBase = 'display: flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 8px; font-size: 17px; font-weight: 700; flex-shrink: 0; ';
+    const badges = { A: badgeBase + 'background: #1E6B45; color: #FFFFFF', B: badgeBase + 'background: #9CCB5B; color: #1C1C1A' };
+    const carte = enCours ? { ...liste[index], nutriStyle: badges[liste[index].nutri] } : liste[0];
+    const toastBase = 'position: absolute; left: 50%; bottom: 80px; display: flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 22px; background: #1C1C1A; color: #FFFFFF; font-size: 14px; font-weight: 500; white-space: nowrap; pointer-events: none; transition: opacity 0.25s ease, transform 0.25s ease; ';
+    return {
+      enCours,
+      termine: !enCours,
+      compteur: enCours ? (index + 1) + ' / ' + liste.length : '',
+      aDerriere1: index + 1 < liste.length,
+      aDerriere2: index + 2 < liste.length,
+      carte,
+      refCarte: (el) => { this.carte = el; },
+      refGarder: (el) => { this.tamponGarder = el; },
+      refPasser: (el) => { this.tamponPasser = el; },
+      debut: (e) => {
+        if (this.anime || e.target.closest('a')) return;
+        e.currentTarget.setPointerCapture(e.pointerId);
+        this.glisse = true;
+        this.departX = e.clientX;
+        this.dx = 0;
+        this.poser(0, 'none');
+      },
+      bouge: (e) => {
+        if (!this.glisse) return;
+        this.dx = e.clientX - this.departX;
+        this.poser(this.dx, 'none');
+      },
+      fin: () => {
+        if (!this.glisse) return;
+        this.glisse = false;
+        if (this.dx > 100) this.envoler(1);
+        else if (this.dx < -100) this.envoler(-1);
+        else this.poser(0, 'transform 0.25s ease-out');
+      },
+      garder: () => this.envoler(1),
+      passer: () => this.envoler(-1),
+      gardees,
+      bilan: gardees.length === 0 ? 'Aucune recette gardée' : (gardees.length === 1 ? '1 recette gardée' : gardees.length + ' recettes gardées'),
+      recommencer: () => this.setState({ index: 0, gardees: [] }, () => this.faireEntrer()),
+      toastTexte: 'Recette ajoutée à la liste de courses',
+      toastStyle: toastBase + (toastVisible ? 'opacity: 1; transform: translate(-50%, 0)' : 'opacity: 0; transform: translate(-50%, 8px)'),
+      nbCourses: 3 + gardees.length
+    };
+  }
+}
+</script>
+</body>
+</html>
