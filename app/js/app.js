@@ -184,3 +184,10 @@ async function demarrer() {
 }
 
 demarrer();
+
+// Hors ligne : service worker (HTTPS ou localhost seulement).
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js").catch(() => {
+    // Pas de service worker (HTTP sur le réseau local, navigation privée) : l'appli marche en ligne.
+  });
+}

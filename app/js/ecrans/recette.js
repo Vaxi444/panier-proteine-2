@@ -128,6 +128,7 @@ export function afficherRecette(conteneur, app) {
       { class: "pied" },
       boutonCourses(app, recette),
       el("button", { type: "button", class: "bouton-texte", onclick: () => masquer(app, recette, retour) }, "Masquer cette recette"),
+      el("p", { class: "mentions" }, "Prix : Open Prices (ODbL) · Nutriments : Ciqual, Anses"),
     ),
   );
 }
