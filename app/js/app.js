@@ -6,6 +6,7 @@ import { marquerVues, proposer, purgerHistorique } from "./recommandation.js";
 import { afficherFiltres } from "./ecrans/filtres.js";
 import { afficherPile } from "./ecrans/pile.js";
 import { afficherRecette } from "./ecrans/recette.js";
+import { afficherCourses } from "./ecrans/courses.js";
 
 const EQUIPEMENT_COMPLET = ["plaques", "four", "micro_ondes", "airfryer", "mixeur"];
 const BUDGETS = [2.5, 3, 4, null];
@@ -53,6 +54,7 @@ const ecrans = {
   filtres: afficherFiltres,
   pile: afficherPile,
   recette: afficherRecette,
+  courses: afficherCourses,
 };
 
 let minuteurToast = null;
