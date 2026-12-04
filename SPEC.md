@@ -147,9 +147,9 @@ Une ligne par décision : date, décision, raison. Une règle ne change qu'avec 
 
 | Date | Décision | Raison |
 |---|---|---|
-| 30/11/2026 | Seuil protéines abaissé de 20 g à 18 g par portion | [à préciser] |
-| 30/11/2026 | Nutri-Score C accepté (A, B ou C ; D et E exclus) | [à préciser] |
-| 30/11/2026 | Quantités hors bornes : avertissement au lieu d'un rejet | [à préciser] |
+| 30/11/2026 | Seuil protéines abaissé de 20 g à 18 g par portion | Ne pas perdre trop de recettes |
+| 30/11/2026 | Nutri-Score C accepté (A, B ou C ; D et E exclus) | Ne pas perdre trop de recettes |
+| 30/11/2026 | Quantités hors bornes : avertissement au lieu d'un rejet | Ne pas perdre trop de recettes |
 | 30/11/2026 | Quantités des recettes dans l'état d'achat (cru, sec), en g ou en pièces, avec rendement de cuisson par ingrédient | Liste de courses et prix directs ; masse du plat cuit correcte pour le Nutri-Score pour 100 g |
 | 30/11/2026 | Valeur absente de Ciqual : rejet pour une composante négative du Nutri-Score (sauf absence justifiée), 0 avec avertissement pour fibres et protéines | Une absence ne peut pas améliorer le score à tort |
 | 30/11/2026 | Table Ciqual 2020 (archive Zenodo) utilisée, site Ciqual en maintenance | Provisoire : passer à la version actuelle (recherche.data.gouv) dès que possible |
@@ -180,3 +180,5 @@ Une ligne par décision : date, décision, raison. Une règle ne change qu'avec 
 | 30/11/2026 | Prix manuel : référence obligatoire (d'où vient la valeur) | Traçabilité ; un prix manuel sans source n'est pas défendable |
 | 30/11/2026 | Prix manuels : pommes de terre 1,97 EUR/kg (INSEE, série 000641360, octobre 2026) ; escalope de dinde 13,81 EUR/kg (Kantar pour FranceAgriMer, 2023, signalé périmé jusqu'à un relevé récent) ; coriandre fraîche 2,00 EUR la botte d'environ 20 g (vente en ligne, 30/11/2026) | Open Prices : grenaille et plats préparés pour la pomme de terre, 6 prix pour la dinde, uniquement de la coriandre sèche |
 | 30/11/2026 | Fourchette de prix plausible par ingrédient (`prix_kg_plausible`, euros par kg tel que compté dans les recettes : égoutté, chair, jus...), saisie à la main dans le référentiel ; prix hors fourchette signalé dans le rapport, pas de rejet | Garde-fou contre les prix aberrants ; fourchettes larges, ordres de grandeur du commerce de détail, à relire |
+| 04/12/2026 | Escalope de dinde : prix moyen national gardé (13,81 EUR/kg, Kantar pour FranceAgriMer, 2023), toujours signalé périmé | Aucune moyenne nationale plus récente trouvée avec une source vérifiable ; Open Prices sous 10 prix |
+| 04/12/2026 | Prix manuels et prix Open Prices mis à jour plus tard par des relevés en magasin lors des courses | Relevé réel plus fiable qu'une moyenne ; les avertissements du rapport disent quoi relever |
