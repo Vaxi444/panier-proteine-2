@@ -98,6 +98,15 @@
         ]
       },
       {
+        "ingredient": "coriandre",
+        "recettes": [
+          "dal_lentilles_corail",
+          "poulet_curry_tomate_riz",
+          "salade_pois_chiches_thon",
+          "shakshuka"
+        ]
+      },
+      {
         "ingredient": "brocoli",
         "recettes": [
           "saumon_patate_douce_brocoli",

@@ -935,5 +935,85 @@
       "min": 0.1,
       "max": 1
     }
+  },
+  {
+    "id": "colin_alaska",
+    "nom": "Filet de colin d'Alaska surgelé",
+    "code_ciqual": 26006,
+    "code_ciqual_cuit": 26015,
+    "nova": 1,
+    "exception_nova4": null,
+    "rayon": "surgeles",
+    "fruit_legume_legumineuse": false,
+    "viande_rouge": false,
+    "quantite_min_g": 100,
+    "quantite_max_g": 250,
+    "poids_piece_g": null,
+    "approximation": "Aliment cuit : lieu noir cuit (Ciqual 26015), Ciqual n'a pas de colin d'Alaska cuit ; sert seulement au rendement de cuisson",
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 6,
+      "max": 20
+    }
+  },
+  {
+    "id": "pois_chiches_secs",
+    "nom": "Pois chiches secs",
+    "code_ciqual": 20516,
+    "code_ciqual_cuit": 20507,
+    "nova": 1,
+    "exception_nova4": null,
+    "rayon": "epicerie",
+    "fruit_legume_legumineuse": true,
+    "viande_rouge": false,
+    "quantite_min_g": 30,
+    "quantite_max_g": 120,
+    "poids_piece_g": null,
+    "approximation": null,
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 2,
+      "max": 7
+    }
+  },
+  {
+    "id": "epinards_surgeles",
+    "nom": "Épinards surgelés (branches ou hachés)",
+    "code_ciqual": 20059,
+    "code_ciqual_cuit": null,
+    "nova": 1,
+    "exception_nova4": null,
+    "rayon": "surgeles",
+    "fruit_legume_legumineuse": true,
+    "viande_rouge": false,
+    "quantite_min_g": 50,
+    "quantite_max_g": 300,
+    "poids_piece_g": null,
+    "approximation": "Épinards crus (Ciqual 20059) : Ciqual n'a pas d'épinards surgelés ; blanchis avant surgélation, teneur en eau proche du cru",
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 1.5,
+      "max": 6
+    }
+  },
+  {
+    "id": "brocoli_surgele",
+    "nom": "Brocoli surgelé en fleurettes",
+    "code_ciqual": 20204,
+    "code_ciqual_cuit": null,
+    "nova": 1,
+    "exception_nova4": null,
+    "rayon": "surgeles",
+    "fruit_legume_legumineuse": true,
+    "viande_rouge": false,
+    "quantite_min_g": 50,
+    "quantite_max_g": 300,
+    "poids_piece_g": null,
+    "approximation": null,
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 1.5,
+      "max": 6
+    }
   }
 ]

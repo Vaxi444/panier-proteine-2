@@ -151,6 +151,14 @@ REGLES: dict[str, Regle] = {
         exclure_categories=("en:breaded-cod-fish", "en:cod-livers", "en:meals-with-cod"),
         note="frais et surgelés confondus",
     ),
+    "colin_alaska": Regle(
+        categories=("en:fishes",),
+        nom=r"colin d.alaska|lieu d.alaska",
+        exclure=r"pane|meuniere|croust|fish|chips|batonnet|cereale|graine|herbe|delice|tomate|"
+        r"penne|fume|beignet|ail|sauce|riz|plat|cuisine",
+        exclure_categories=("en:breaded-products", "en:fish-preparations", "en:meals"),
+        note="filets et dos nature, surgelés pour la plupart",
+    ),
     "crevettes": Regle(
         categories=("en:shrimps", "en:prawns"),
         exclure=r"chips|beignet|nem|gyoza|ravioli|cocktail|surimi|pane|tempura|samoussa|croustill|"
@@ -187,6 +195,10 @@ REGLES: dict[str, Regle] = {
         exclure=r"cuisine|epice|houmous|hummus|curry|salade",
         a_controler=True,
         note="poids total du bocal ou de la boîte (souvent le poids net, pas l'égoutté)",
+    ),
+    "pois_chiches_secs": Regle(
+        categories=("en:dried-chickpeas",),
+        exclure=r"farine|grille|apero|snack",
     ),
     "haricots_rouges": Regle(
         categories=("en:canned-red-kidney-beans", "en:cooked-red-kidney-beans"),
@@ -360,6 +372,14 @@ REGLES: dict[str, Regle] = {
         r"bonbon|pate|puree|marine|sushi|kombucha|limonade|chocolat|biere|curry|epice|lamelle|"
         r"concentre|saumure|suchi|gimber",
         quantite_min=100,
+    ),
+    "epinards_surgeles": Regle(
+        categories=("en:frozen-spinachs", "en:frozen-chopped-spinachs"),
+        exclure=r"creme|lasagne|gratin|puree|galette|croq|sauce|plat|cuisine",
+    ),
+    "brocoli_surgele": Regle(
+        categories=("en:frozen-broccolis",),
+        exclure=r"puree|creme|gratin|poelee|plat|cuisine",
     ),
     "coriandre": Regle(
         vrac=("en:coriander-leaves",),

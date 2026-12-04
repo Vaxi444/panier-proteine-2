@@ -5291,6 +5291,476 @@
           "unite": "kg"
         }
       ]
+    },
+    "colin_alaska": {
+      "nom": "Filet de colin d'Alaska surgelé",
+      "unite_attendue": "kg",
+      "liaison": {
+        "categories_vrac": [],
+        "categories_produits": [
+          "en:fishes"
+        ],
+        "motif_nom": "colin d.alaska|lieu d.alaska",
+        "exclusions": "pane|meuniere|croust|fish|chips|batonnet|cereale|graine|herbe|delice|tomate|penne|fume|beignet|\bail\b|sauce|\briz\b|plat|cuisine",
+        "produits_relies": 16,
+        "exemples": [
+          "Dos de Colin d'Alaska MSC",
+          "Filets de Colin d'Alaska MSC",
+          "6 Filets de Colin d'Alaska"
+        ]
+      },
+      "prix": {
+        "total": 42,
+        "vrac": 0,
+        "produits": 42,
+        "leclerc": 29,
+        "lidl": 0,
+        "en_promotion": 4,
+        "produits_bio": 0,
+        "sans_prix_unitaire": 3
+      },
+      "prix_unitaire": {
+        "kg": {
+          "n": 39,
+          "mediane": 11.95,
+          "p10": 6.43,
+          "p90": 15.38,
+          "p90_sur_p10": 2.39
+        }
+      },
+      "prix_unitaire_leclerc": {
+        "kg": {
+          "n": 29,
+          "mediane": 12.03,
+          "p10": 6.25,
+          "p90": 13.75,
+          "p90_sur_p10": 2.2
+        }
+      },
+      "note": "filets et dos nature, surgelés pour la plupart",
+      "produits_principaux": [
+        {
+          "produit": "Dos de Colin d'Alaska MSC",
+          "format": "660 g",
+          "nb_prix": 6,
+          "mediane": 13.45,
+          "unite": "kg"
+        },
+        {
+          "produit": "10 portions de filets de colin d'Alaska",
+          "format": "1000 g",
+          "nb_prix": 4,
+          "mediane": 6.87,
+          "unite": "kg"
+        },
+        {
+          "produit": "4 Portions de Filet de Colin d'Alaska, Surgelé",
+          "format": "400 g",
+          "nb_prix": 4,
+          "mediane": 7.39,
+          "unite": "kg"
+        },
+        {
+          "produit": "Tranches de Colin d'Alaska",
+          "format": "1000 g",
+          "nb_prix": 4,
+          "mediane": 8.69,
+          "unite": "kg"
+        },
+        {
+          "produit": "Dos de colin d'Alaska",
+          "format": "400 g",
+          "nb_prix": 4,
+          "mediane": 13.75,
+          "unite": "kg"
+        },
+        {
+          "produit": "Filets de Colin d'Alaska MSC",
+          "format": "400 g",
+          "nb_prix": 4,
+          "mediane": 12.64,
+          "unite": "kg"
+        },
+        {
+          "produit": "6 Filets de Colin d'Alaska",
+          "format": "600 g",
+          "nb_prix": 3,
+          "mediane": 13.45,
+          "unite": "kg"
+        },
+        {
+          "produit": "Tranches de colin d'Alaska MSC 4x100g",
+          "format": "400 g",
+          "nb_prix": 1,
+          "mediane": 6.47,
+          "unite": "kg"
+        },
+        {
+          "produit": "Colin d'Alaska à la Bordelaise",
+          "format": "400 g",
+          "nb_prix": 1,
+          "mediane": 8.88,
+          "unite": "kg"
+        },
+        {
+          "produit": "10 tranches colin d'alaska",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 8.85,
+          "unite": "kg"
+        }
+      ]
+    },
+    "pois_chiches_secs": {
+      "nom": "Pois chiches secs",
+      "unite_attendue": "kg",
+      "liaison": {
+        "categories_vrac": [],
+        "categories_produits": [
+          "en:dried-chickpeas"
+        ],
+        "motif_nom": null,
+        "exclusions": "farine|grille|apero|snack",
+        "produits_relies": 10,
+        "exemples": [
+          "Pois chiches étui 500g",
+          "Chickpeas",
+          "Légumes secs pois chiche"
+        ]
+      },
+      "prix": {
+        "total": 19,
+        "vrac": 0,
+        "produits": 19,
+        "leclerc": 2,
+        "lidl": 0,
+        "en_promotion": 2,
+        "produits_bio": 1,
+        "sans_prix_unitaire": 0
+      },
+      "prix_unitaire": {
+        "kg": {
+          "n": 19,
+          "mediane": 3.2,
+          "p10": 2.72,
+          "p90": 4.06,
+          "p90_sur_p10": 1.49
+        }
+      },
+      "prix_unitaire_leclerc": {
+        "kg": {
+          "n": 2,
+          "mediane": 3.1,
+          "p10": 3.04,
+          "p90": 3.16,
+          "p90_sur_p10": 1.04
+        }
+      },
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Pois chiches étui 500g",
+          "format": "500 g",
+          "nb_prix": 5,
+          "mediane": 3.24,
+          "unite": "kg"
+        },
+        {
+          "produit": "Chickpeas",
+          "format": "1000 g",
+          "nb_prix": 2,
+          "mediane": 3.73,
+          "unite": "kg"
+        },
+        {
+          "produit": "Légumes secs pois chiche",
+          "format": "1000 g",
+          "nb_prix": 2,
+          "mediane": 3.2,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pois chiches 9 mm",
+          "format": "1000 g",
+          "nb_prix": 2,
+          "mediane": 2.46,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pois chiches",
+          "format": "500 g",
+          "nb_prix": 1,
+          "mediane": 3.54,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pois chiches",
+          "format": "500 g",
+          "nb_prix": 1,
+          "mediane": 3.96,
+          "unite": "kg"
+        },
+        {
+          "produit": "Légumes secs - pois chiche",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 3.06,
+          "unite": "kg"
+        },
+        {
+          "produit": "Kichererbsen getrocknet",
+          "format": "500 g",
+          "nb_prix": 1,
+          "mediane": 5.9,
+          "unite": "kg"
+        },
+        {
+          "produit": "Pois chiches",
+          "format": "500 g",
+          "nb_prix": 1,
+          "mediane": 3.18,
+          "unite": "kg"
+        },
+        {
+          "produit": "chickpeas",
+          "format": "1000 g",
+          "nb_prix": 1,
+          "mediane": 2.99,
+          "unite": "kg"
+        }
+      ]
+    },
+    "epinards_surgeles": {
+      "nom": "Épinards surgelés (branches ou hachés)",
+      "unite_attendue": "kg",
+      "liaison": {
+        "categories_vrac": [],
+        "categories_produits": [
+          "en:frozen-spinachs",
+          "en:frozen-chopped-spinachs"
+        ],
+        "motif_nom": null,
+        "exclusions": "creme|lasagne|gratin|puree|galette|croq|sauce|plat|cuisine",
+        "produits_relies": 20,
+        "exemples": [
+          "Epinards hâchés",
+          "Épinards en branches bio",
+          "Epinards SRP 750G"
+        ]
+      },
+      "prix": {
+        "total": 33,
+        "vrac": 0,
+        "produits": 33,
+        "leclerc": 16,
+        "lidl": 0,
+        "en_promotion": 1,
+        "produits_bio": 13,
+        "sans_prix_unitaire": 0
+      },
+      "prix_unitaire": {
+        "kg": {
+          "n": 33,
+          "mediane": 2.76,
+          "p10": 1.34,
+          "p90": 4.75,
+          "p90_sur_p10": 3.54
+        }
+      },
+      "prix_unitaire_leclerc": {
+        "kg": {
+          "n": 16,
+          "mediane": 2.16,
+          "p10": 1.32,
+          "p90": 3.01,
+          "p90_sur_p10": 2.28
+        }
+      },
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Epinards hâchés",
+          "format": "1000 g",
+          "nb_prix": 4,
+          "mediane": 1.34,
+          "unite": "kg"
+        },
+        {
+          "produit": "Épinards en branches bio",
+          "format": "600 g",
+          "nb_prix": 3,
+          "mediane": 3.42,
+          "unite": "kg"
+        },
+        {
+          "produit": "Epinards SRP 750G",
+          "format": "750 g",
+          "nb_prix": 2,
+          "mediane": 3.01,
+          "unite": "kg"
+        },
+        {
+          "produit": "Épinards Hachés",
+          "format": "600 g",
+          "nb_prix": 2,
+          "mediane": 3.65,
+          "unite": "kg"
+        },
+        {
+          "produit": "Épinards Hachés",
+          "format": "800 g",
+          "nb_prix": 2,
+          "mediane": 2.06,
+          "unite": "kg"
+        },
+        {
+          "produit": "Épinards hachés",
+          "format": "395 g",
+          "nb_prix": 2,
+          "mediane": 2.76,
+          "unite": "kg"
+        },
+        {
+          "produit": "Épinards en branches",
+          "format": "1000 g",
+          "nb_prix": 2,
+          "mediane": 1.29,
+          "unite": "kg"
+        },
+        {
+          "produit": "Feuilles D'épinards Surgelées, Portionnables, Notre Jardin",
+          "format": "600 g",
+          "nb_prix": 2,
+          "mediane": 2.25,
+          "unite": "kg"
+        },
+        {
+          "produit": "Epinards haches bio",
+          "format": "450 g",
+          "nb_prix": 2,
+          "mediane": 9.56,
+          "unite": "kg"
+        },
+        {
+          "produit": "Épinards branches",
+          "format": "600 g",
+          "nb_prix": 2,
+          "mediane": 4.75,
+          "unite": "kg"
+        }
+      ]
+    },
+    "brocoli_surgele": {
+      "nom": "Brocoli surgelé en fleurettes",
+      "unite_attendue": "kg",
+      "liaison": {
+        "categories_vrac": [],
+        "categories_produits": [
+          "en:frozen-broccolis"
+        ],
+        "motif_nom": null,
+        "exclusions": "puree|creme|gratin|poelee|plat|cuisine",
+        "produits_relies": 9,
+        "exemples": [
+          "Brocolis en fleurettes",
+          "Brocoli en Fleurettes",
+          "Brocolis En fleurettes"
+        ]
+      },
+      "prix": {
+        "total": 17,
+        "vrac": 0,
+        "produits": 17,
+        "leclerc": 9,
+        "lidl": 1,
+        "en_promotion": 0,
+        "produits_bio": 4,
+        "sans_prix_unitaire": 0
+      },
+      "prix_unitaire": {
+        "kg": {
+          "n": 17,
+          "mediane": 4.54,
+          "p10": 2.21,
+          "p90": 5.27,
+          "p90_sur_p10": 2.38
+        }
+      },
+      "prix_unitaire_leclerc": {
+        "kg": {
+          "n": 9,
+          "mediane": 2.39,
+          "p10": 2.21,
+          "p90": 4.88,
+          "p90_sur_p10": 2.21
+        }
+      },
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Brocoli en Fleurettes",
+          "format": "750 g",
+          "nb_prix": 3,
+          "mediane": 4.87,
+          "unite": "kg"
+        },
+        {
+          "produit": "Brocolis en fleurettes",
+          "format": "900 g",
+          "nb_prix": 3,
+          "mediane": 2.21,
+          "unite": "kg"
+        },
+        {
+          "produit": "Brocolis en fleurettes",
+          "format": "1000 g",
+          "nb_prix": 2,
+          "mediane": 4.72,
+          "unite": "kg"
+        },
+        {
+          "produit": "Fleurettes de brocoli",
+          "format": "1000 g",
+          "nb_prix": 2,
+          "mediane": 5.8,
+          "unite": "kg"
+        },
+        {
+          "produit": "Brocolis En fleurettes",
+          "format": "540 g",
+          "nb_prix": 2,
+          "mediane": 4.63,
+          "unite": "kg"
+        },
+        {
+          "produit": "Brocolis cuits",
+          "format": "750 g",
+          "nb_prix": 2,
+          "mediane": 2.39,
+          "unite": "kg"
+        },
+        {
+          "produit": "n",
+          "format": "600 g",
+          "nb_prix": 1,
+          "mediane": 4.33,
+          "unite": "kg"
+        },
+        {
+          "produit": "Brocolis surgelé bio",
+          "format": "600 g",
+          "nb_prix": 1,
+          "mediane": 3.83,
+          "unite": "kg"
+        },
+        {
+          "produit": "Brocolis précuits vapeur",
+          "format": "750 g",
+          "nb_prix": 1,
+          "mediane": 2.39,
+          "unite": "kg"
+        }
+      ]
     }
   }
 }
