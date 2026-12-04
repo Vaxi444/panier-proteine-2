@@ -4,6 +4,7 @@
 import { lire, ecrire } from "./stockage.js";
 import { marquerVues, proposer, purgerHistorique } from "./recommandation.js";
 import { afficherFiltres } from "./ecrans/filtres.js";
+import { afficherPile } from "./ecrans/pile.js";
 
 const EQUIPEMENT_COMPLET = ["plaques", "four", "micro_ondes", "airfryer", "mixeur"];
 const BUDGETS = [2.5, 3, 4, null];
@@ -49,6 +50,7 @@ const etat = {
 
 const ecrans = {
   filtres: afficherFiltres,
+  pile: afficherPile,
 };
 
 let minuteurToast = null;
