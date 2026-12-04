@@ -77,9 +77,10 @@ def main(arguments: Sequence[str] | None = None) -> int:
             for validee in validees
         },
     )
-    ecrire_json(
-        donnees / "generees" / "recettes.json", construire_recettes(validees, referentiel, couts)
-    )
+    recettes_appli = construire_recettes(validees, referentiel, couts)
+    ecrire_json(donnees / "generees" / "recettes.json", recettes_appli)
+    # Copie lue par la PWA (app/ est servi seul) : jamais modifiée à la main.
+    ecrire_json(options.racine / "app" / "data" / "recettes.json", recettes_appli)
     ecrire_json(
         donnees / "generees" / "rapport.json",
         construire_rapport(validees, rejets, manquants, a_relier, synthese_prix, budget),

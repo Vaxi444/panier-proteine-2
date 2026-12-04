@@ -58,6 +58,7 @@ CLES_INGREDIENT = frozenset(
         "quantite_min_g",
         "quantite_max_g",
         "poids_piece_g",
+        "nom_piece",
         "code_ciqual_cuit",
         "approximation",
         "absences_a_zero",
@@ -295,6 +296,22 @@ def _analyser_fourchette(valeur: object, erreurs: list[str]) -> tuple[float, flo
     return float(minimum), float(maximum)
 
 
+def _analyser_nom_piece(
+    valeur: object, poids_piece: object, erreurs: list[str]
+) -> tuple[str, str] | None:
+    """{"singulier", "pluriel"} si l'ingrédient a un poids par pièce, null sinon."""
+    if poids_piece is None:
+        if valeur is not None:
+            erreurs.append("nom_piece : réservé aux ingrédients avec poids_piece_g")
+        return None
+    if not isinstance(valeur, Mapping) or set(valeur) != {"singulier", "pluriel"}:
+        erreurs.append('nom_piece : objet {"singulier", "pluriel"} attendu avec poids_piece_g')
+        return None
+    singulier = _texte(valeur["singulier"], "nom_piece.singulier", erreurs)
+    pluriel = _texte(valeur["pluriel"], "nom_piece.pluriel", erreurs)
+    return (singulier, pluriel) if singulier and pluriel else None
+
+
 def analyser_ingredient(donnees: object) -> Ingredient:
     """Convertit une entrée du référentiel en `Ingredient`, ou lève `ErreurAnalyse`."""
     if not isinstance(donnees, Mapping):
@@ -329,6 +346,7 @@ def analyser_ingredient(donnees: object) -> Ingredient:
     poids_piece = donnees["poids_piece_g"]
     if poids_piece is not None:
         poids_piece = _nombre_strictement_positif(poids_piece, "poids_piece_g", erreurs)
+    nom_piece = _analyser_nom_piece(donnees["nom_piece"], donnees["poids_piece_g"], erreurs)
     code_cuit = donnees["code_ciqual_cuit"]
     if code_cuit is not None:
         if not _est_entier(code_cuit) or code_cuit <= 0:
@@ -359,4 +377,5 @@ def analyser_ingredient(donnees: object) -> Ingredient:
         approximation=approximation,
         absences_a_zero=absences,
         prix_kg_plausible=fourchette,
+        nom_piece=nom_piece,
     )

@@ -85,6 +85,9 @@ class Ingredient:
     prix_kg_plausible: tuple[float, float] | None = None
     """Fourchette (min, max) en euros par kg tel que compté dans les recettes, saisie à
     la main : un prix qui en sort est signalé dans le rapport."""
+    nom_piece: tuple[str, str] | None = None
+    """(singulier, pluriel) d'une pièce, unité naturelle comprise ("gousse d'ail") :
+    affichage des quantités en pièces dans l'appli. Obligatoire avec `poids_piece_g`."""
 
 
 @dataclass(frozen=True)

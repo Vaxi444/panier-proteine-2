@@ -37,6 +37,11 @@ def _exporter_recette(
                 "quantite": ligne.quantite,
                 "unite": ligne.unite.value,
                 "masse_g": masse_ligne_g(ligne, ingredient),
+                "nom_piece": (
+                    None
+                    if ingredient.nom_piece is None
+                    else {"singulier": ingredient.nom_piece[0], "pluriel": ingredient.nom_piece[1]}
+                ),
                 "rayon": ingredient.rayon.value,
                 "preparation": ligne.preparation,
                 "cout_eur": _euros(cout.par_ingredient[ligne.ingredient]),

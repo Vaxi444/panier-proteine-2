@@ -46,6 +46,7 @@ def ingredient_valide() -> dict[str, Any]:
         "quantite_min_g": 50,
         "quantite_max_g": 250,
         "poids_piece_g": None,
+        "nom_piece": None,
         "code_ciqual_cuit": None,
         "approximation": None,
         "absences_a_zero": {},
@@ -320,6 +321,7 @@ def test_ingredient_nouveaux_champs_analyses() -> None:
     donnees.update(
         {
             "poids_piece_g": 50,
+            "nom_piece": {"singulier": "oeuf", "pluriel": "oeufs"},
             "code_ciqual_cuit": 20507,
             "approximation": "aliment Ciqual le plus proche",
             "absences_a_zero": {"sucres_g": "viande crue, pas de glucides"},
@@ -327,6 +329,7 @@ def test_ingredient_nouveaux_champs_analyses() -> None:
     )
     ingredient = analyser_ingredient(donnees)
     assert ingredient.poids_piece_g == 50.0
+    assert ingredient.nom_piece == ("oeuf", "oeufs")
     assert ingredient.code_ciqual_cuit == 20507
     assert ingredient.approximation == "aliment Ciqual le plus proche"
     assert ingredient.absences_a_zero == {"sucres_g": "viande crue, pas de glucides"}
@@ -335,6 +338,7 @@ def test_ingredient_nouveaux_champs_analyses() -> None:
 def test_valeurs_par_defaut_du_referentiel() -> None:
     ingredient = analyser_ingredient(ingredient_valide())
     assert ingredient.poids_piece_g is None
+    assert ingredient.nom_piece is None
     assert ingredient.code_ciqual_cuit is None
     assert ingredient.approximation is None
     assert ingredient.absences_a_zero == {}
@@ -345,6 +349,35 @@ def test_poids_piece_invalide(poids: object) -> None:
     donnees = ingredient_valide()
     donnees["poids_piece_g"] = poids
     assert any("poids_piece_g" in e for e in erreurs_ingredient(donnees))
+
+
+def test_poids_piece_sans_nom_piece() -> None:
+    donnees = ingredient_valide()
+    donnees["poids_piece_g"] = 5
+    assert any("nom_piece" in e for e in erreurs_ingredient(donnees))
+
+
+def test_nom_piece_sans_poids_piece() -> None:
+    donnees = ingredient_valide()
+    donnees["nom_piece"] = {"singulier": "gousse d'ail", "pluriel": "gousses d'ail"}
+    assert any("nom_piece" in e for e in erreurs_ingredient(donnees))
+
+
+@pytest.mark.parametrize(
+    "nom_piece",
+    [
+        "oeuf",
+        ["oeuf", "oeufs"],
+        {"singulier": "oeuf"},
+        {"singulier": "", "pluriel": "oeufs"},
+        {"singulier": "oeuf", "pluriel": "oeufs", "autre": "x"},
+    ],
+)
+def test_nom_piece_invalide(nom_piece: object) -> None:
+    donnees = ingredient_valide()
+    donnees["poids_piece_g"] = 50
+    donnees["nom_piece"] = nom_piece
+    assert any("nom_piece" in e for e in erreurs_ingredient(donnees))
 
 
 @pytest.mark.parametrize("code", [0, -3, "20507", 1.5])

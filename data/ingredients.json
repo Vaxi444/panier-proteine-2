@@ -12,6 +12,7 @@
     "quantite_min_g": 80,
     "quantite_max_g": 250,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -32,6 +33,7 @@
     "quantite_min_g": 80,
     "quantite_max_g": 250,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -52,6 +54,10 @@
     "quantite_min_g": 50,
     "quantite_max_g": 200,
     "poids_piece_g": 50,
+    "nom_piece": {
+      "singulier": "oeuf",
+      "pluriel": "oeufs"
+    },
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -72,6 +78,7 @@
     "quantite_min_g": 80,
     "quantite_max_g": 200,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -92,6 +99,7 @@
     "quantite_min_g": 100,
     "quantite_max_g": 250,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -112,6 +120,7 @@
     "quantite_min_g": 80,
     "quantite_max_g": 250,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -132,6 +141,7 @@
     "quantite_min_g": 50,
     "quantite_max_g": 200,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -152,6 +162,7 @@
     "quantite_min_g": 40,
     "quantite_max_g": 120,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -172,6 +183,7 @@
     "quantite_min_g": 40,
     "quantite_max_g": 120,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -192,6 +204,7 @@
     "quantite_min_g": 50,
     "quantite_max_g": 250,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -212,6 +225,7 @@
     "quantite_min_g": 50,
     "quantite_max_g": 250,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -232,6 +246,7 @@
     "quantite_min_g": 100,
     "quantite_max_g": 250,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -252,6 +267,7 @@
     "quantite_min_g": 30,
     "quantite_max_g": 200,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -272,6 +288,7 @@
     "quantite_min_g": 15,
     "quantite_max_g": 60,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -292,6 +309,7 @@
     "quantite_min_g": 5,
     "quantite_max_g": 30,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -312,6 +330,7 @@
     "quantite_min_g": 50,
     "quantite_max_g": 120,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -332,6 +351,7 @@
     "quantite_min_g": 40,
     "quantite_max_g": 100,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -352,6 +372,7 @@
     "quantite_min_g": 40,
     "quantite_max_g": 100,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -372,6 +393,7 @@
     "quantite_min_g": 40,
     "quantite_max_g": 100,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -392,6 +414,7 @@
     "quantite_min_g": 100,
     "quantite_max_g": 350,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -412,6 +435,7 @@
     "quantite_min_g": 100,
     "quantite_max_g": 350,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -432,6 +456,10 @@
     "quantite_min_g": 50,
     "quantite_max_g": 300,
     "poids_piece_g": 120,
+    "nom_piece": {
+      "singulier": "tomate",
+      "pluriel": "tomates"
+    },
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -452,6 +480,7 @@
     "quantite_min_g": 50,
     "quantite_max_g": 300,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -472,6 +501,10 @@
     "quantite_min_g": 50,
     "quantite_max_g": 300,
     "poids_piece_g": 200,
+    "nom_piece": {
+      "singulier": "courgette",
+      "pluriel": "courgettes"
+    },
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -492,6 +525,10 @@
     "quantite_min_g": 30,
     "quantite_max_g": 250,
     "poids_piece_g": 150,
+    "nom_piece": {
+      "singulier": "poivron rouge",
+      "pluriel": "poivrons rouges"
+    },
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -512,6 +549,10 @@
     "quantite_min_g": 20,
     "quantite_max_g": 150,
     "poids_piece_g": 100,
+    "nom_piece": {
+      "singulier": "oignon",
+      "pluriel": "oignons"
+    },
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -532,6 +573,10 @@
     "quantite_min_g": 2,
     "quantite_max_g": 20,
     "poids_piece_g": 5,
+    "nom_piece": {
+      "singulier": "gousse d'ail",
+      "pluriel": "gousses d'ail"
+    },
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -552,6 +597,10 @@
     "quantite_min_g": 30,
     "quantite_max_g": 250,
     "poids_piece_g": 100,
+    "nom_piece": {
+      "singulier": "carotte",
+      "pluriel": "carottes"
+    },
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -572,6 +621,7 @@
     "quantite_min_g": 50,
     "quantite_max_g": 300,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -592,6 +642,7 @@
     "quantite_min_g": 50,
     "quantite_max_g": 300,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -612,6 +663,7 @@
     "quantite_min_g": 50,
     "quantite_max_g": 250,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -632,6 +684,7 @@
     "quantite_min_g": 50,
     "quantite_max_g": 250,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -652,6 +705,7 @@
     "quantite_min_g": 30,
     "quantite_max_g": 200,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -672,6 +726,7 @@
     "quantite_min_g": 30,
     "quantite_max_g": 150,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -692,6 +747,7 @@
     "quantite_min_g": 30,
     "quantite_max_g": 150,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -712,6 +768,7 @@
     "quantite_min_g": 40,
     "quantite_max_g": 200,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -732,6 +789,7 @@
     "quantite_min_g": 2,
     "quantite_max_g": 20,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -752,6 +810,7 @@
     "quantite_min_g": 1,
     "quantite_max_g": 15,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -772,6 +831,7 @@
     "quantite_min_g": 5,
     "quantite_max_g": 30,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -792,6 +852,7 @@
     "quantite_min_g": 3,
     "quantite_max_g": 20,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -812,6 +873,7 @@
     "quantite_min_g": 3,
     "quantite_max_g": 20,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -832,6 +894,7 @@
     "quantite_min_g": 1,
     "quantite_max_g": 10,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -852,6 +915,7 @@
     "quantite_min_g": 1,
     "quantite_max_g": 10,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": "Ciqual ne donne que le cumin en graines ; le cumin moulu est la même graine broyée",
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -872,6 +936,7 @@
     "quantite_min_g": 1,
     "quantite_max_g": 10,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -892,6 +957,7 @@
     "quantite_min_g": 0.2,
     "quantite_max_g": 3,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -912,6 +978,7 @@
     "quantite_min_g": 20,
     "quantite_max_g": 600,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": null
@@ -929,6 +996,7 @@
     "quantite_min_g": 50,
     "quantite_max_g": 500,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": "Ciqual : bouillon de légumes déshydraté reconstitué, sans précision de produit ; quantité exprimée en bouillon reconstitué",
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -949,6 +1017,7 @@
     "quantite_min_g": 100,
     "quantite_max_g": 250,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": "Aliment cuit : lieu noir cuit (Ciqual 26015), Ciqual n'a pas de colin d'Alaska cuit ; sert seulement au rendement de cuisson",
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -969,6 +1038,7 @@
     "quantite_min_g": 30,
     "quantite_max_g": 120,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -989,6 +1059,7 @@
     "quantite_min_g": 50,
     "quantite_max_g": 300,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": "Épinards crus (Ciqual 20059) : Ciqual n'a pas d'épinards surgelés ; blanchis avant surgélation, teneur en eau proche du cru",
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -1009,6 +1080,7 @@
     "quantite_min_g": 50,
     "quantite_max_g": 300,
     "poids_piece_g": null,
+    "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {

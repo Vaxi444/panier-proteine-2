@@ -26,7 +26,11 @@ from pipeline.prix import CoutRecette
 
 
 def ingredient(
-    identifiant: str, nom: str, poids_piece_g: float | None = None, code: int | None = 1
+    identifiant: str,
+    nom: str,
+    poids_piece_g: float | None = None,
+    code: int | None = 1,
+    nom_piece: tuple[str, str] | None = None,
 ) -> Ingredient:
     return Ingredient(
         id=identifiant,
@@ -43,11 +47,12 @@ def ingredient(
         code_ciqual_cuit=None,
         approximation=None,
         absences_a_zero={},
+        nom_piece=nom_piece,
     )
 
 
 REFERENTIEL = {
-    "oeuf": ingredient("oeuf", "Oeuf", poids_piece_g=50),
+    "oeuf": ingredient("oeuf", "Oeuf", poids_piece_g=50, nom_piece=("oeuf", "oeufs")),
     "epinards": ingredient("epinards", "Épinards"),
 }
 
@@ -130,6 +135,7 @@ def test_ingredients_exportes_avec_unite_et_masse() -> None:
             "quantite": 3,
             "unite": "piece",
             "masse_g": 150,
+            "nom_piece": {"singulier": "oeuf", "pluriel": "oeufs"},
             "rayon": "cremerie",
             "preparation": None,
             "cout_eur": 0.9,
@@ -140,6 +146,7 @@ def test_ingredients_exportes_avec_unite_et_masse() -> None:
             "quantite": 100,
             "unite": "g",
             "masse_g": 100,
+            "nom_piece": None,
             "rayon": "cremerie",
             "preparation": None,
             "cout_eur": None,
