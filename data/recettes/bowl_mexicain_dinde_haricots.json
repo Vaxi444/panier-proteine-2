@@ -19,7 +19,7 @@
     },
     {
       "ingredient": "escalope_dinde",
-      "quantite": 100,
+      "quantite": 80,
       "unite": "g",
       "preparation": "en lanières"
     },
@@ -37,13 +37,13 @@
     },
     {
       "ingredient": "avocat",
-      "quantite": 50,
+      "quantite": 30,
       "unite": "g",
       "preparation": "en dés"
     },
     {
       "ingredient": "tomate",
-      "quantite": 1,
+      "quantite": 0.5,
       "unite": "piece",
       "preparation": "en dés"
     },

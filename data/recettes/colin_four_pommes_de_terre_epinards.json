@@ -1,7 +1,7 @@
 {
   "version_schema": 1,
-  "id": "cabillaud_four_pommes_de_terre_epinards",
-  "nom": "Cabillaud au four, pommes de terre et épinards",
+  "id": "colin_four_pommes_de_terre_epinards",
+  "nom": "Colin au four, pommes de terre et épinards",
   "resume": "Poisson blanc au citron, pommes de terre rôties.",
   "cuisine": "francaise",
   "type_plat": "plat_au_four",
@@ -13,10 +13,10 @@
   ],
   "ingredients": [
     {
-      "ingredient": "cabillaud",
-      "quantite": 160,
+      "ingredient": "colin_alaska",
+      "quantite": 110,
       "unite": "g",
-      "preparation": null
+      "preparation": "décongelé"
     },
     {
       "ingredient": "pomme_de_terre",
@@ -25,10 +25,10 @@
       "preparation": "en quartiers"
     },
     {
-      "ingredient": "epinards",
-      "quantite": 100,
+      "ingredient": "epinards_surgeles",
+      "quantite": 150,
       "unite": "g",
-      "preparation": "lavés"
+      "preparation": null
     },
     {
       "ingredient": "ail",
@@ -58,7 +58,7 @@
   "etapes": [
     "Préchauffer le four à 200 °C.",
     "Rôtir les pommes de terre avec la moitié de l'huile et le sel 20 min.",
-    "Ajouter le cabillaud arrosé de citron et cuire 12 à 15 min.",
-    "Faire tomber les épinards 2 min à la poêle avec l'ail et le reste d'huile, puis servir."
+    "Ajouter le colin arrosé de citron et cuire 12 à 15 min.",
+    "Réchauffer les épinards 5 min à la poêle avec l'ail et le reste d'huile, puis servir."
   ]
 }

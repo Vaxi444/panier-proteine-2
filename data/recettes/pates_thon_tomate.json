@@ -19,7 +19,7 @@
     },
     {
       "ingredient": "thon_naturel",
-      "quantite": 80,
+      "quantite": 50,
       "unite": "g",
       "preparation": "égoutté"
     },
@@ -43,7 +43,7 @@
     },
     {
       "ingredient": "parmesan",
-      "quantite": 10,
+      "quantite": 5,
       "unite": "g",
       "preparation": "râpé"
     },

@@ -25,12 +25,12 @@
       {
         "id": "escalope_dinde",
         "nom": "Escalope de dinde",
-        "quantite": 100.0,
+        "quantite": 80.0,
         "unite": "g",
-        "masse_g": 100.0,
+        "masse_g": 80.0,
         "rayon": "boucherie",
         "preparation": "en lanières",
-        "cout_eur": 1.38
+        "cout_eur": 1.1
       },
       {
         "id": "haricots_rouges",
@@ -55,22 +55,22 @@
       {
         "id": "avocat",
         "nom": "Avocat",
-        "quantite": 50.0,
+        "quantite": 30.0,
         "unite": "g",
-        "masse_g": 50.0,
+        "masse_g": 30.0,
         "rayon": "fruits_legumes",
         "preparation": "en dés",
-        "cout_eur": 0.8
+        "cout_eur": 0.48
       },
       {
         "id": "tomate",
         "nom": "Tomate",
-        "quantite": 1.0,
+        "quantite": 0.5,
         "unite": "piece",
-        "masse_g": 120.0,
+        "masse_g": 60.0,
         "rayon": "fruits_legumes",
         "preparation": "en dés",
-        "cout_eur": 0.6
+        "cout_eur": 0.3
       },
       {
         "id": "citron",
@@ -130,23 +130,23 @@
       "Disposer tous les éléments dans un bol et arroser de jus de citron."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2603.1,
-      "energie_kcal": 619.1,
-      "proteines_g": 38.9,
-      "glucides_g": 66.9,
-      "sucres_g": 6.6,
-      "lipides_g": 19.1,
-      "ag_satures_g": 3.9,
-      "fibres_g": 12.7,
-      "sel_g": 1.8
+      "energie_kj": 2295.3,
+      "energie_kcal": 545.4,
+      "proteines_g": 33.5,
+      "glucides_g": 64.7,
+      "sucres_g": 4.6,
+      "lipides_g": 14.4,
+      "ag_satures_g": 2.9,
+      "fibres_g": 11.4,
+      "sel_g": 1.7
     },
-    "masse_plat_g": 531,
+    "masse_plat_g": 436,
     "nutriscore": {
       "lettre": "A",
       "score": -2
     },
     "cout_portion": {
-      "eur": 4.18,
+      "eur": 3.29,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -274,122 +274,9 @@
     }
   },
   {
-    "id": "cabillaud_four_pommes_de_terre_epinards",
-    "nom": "Cabillaud au four, pommes de terre et épinards",
-    "resume": "Poisson blanc au citron, pommes de terre rôties.",
-    "cuisine": "francaise",
-    "type_plat": "plat_au_four",
-    "temps_preparation_min": 10,
-    "temps_cuisson_min": 35,
-    "temps_total_min": 45,
-    "equipement": [
-      "four",
-      "plaques"
-    ],
-    "ingredients": [
-      {
-        "id": "cabillaud",
-        "nom": "Dos de cabillaud",
-        "quantite": 160.0,
-        "unite": "g",
-        "masse_g": 160.0,
-        "rayon": "poissonnerie",
-        "preparation": null,
-        "cout_eur": 3.71
-      },
-      {
-        "id": "pomme_de_terre",
-        "nom": "Pomme de terre",
-        "quantite": 250.0,
-        "unite": "g",
-        "masse_g": 250.0,
-        "rayon": "fruits_legumes",
-        "preparation": "en quartiers",
-        "cout_eur": 0.49
-      },
-      {
-        "id": "epinards",
-        "nom": "Épinards frais",
-        "quantite": 100.0,
-        "unite": "g",
-        "masse_g": 100.0,
-        "rayon": "fruits_legumes",
-        "preparation": "lavés",
-        "cout_eur": 0.74
-      },
-      {
-        "id": "ail",
-        "nom": "Ail (gousse)",
-        "quantite": 1.0,
-        "unite": "piece",
-        "masse_g": 5.0,
-        "rayon": "fruits_legumes",
-        "preparation": "haché",
-        "cout_eur": 0.07
-      },
-      {
-        "id": "huile_olive",
-        "nom": "Huile d'olive",
-        "quantite": 6.0,
-        "unite": "g",
-        "masse_g": 6.0,
-        "rayon": "epicerie",
-        "preparation": null,
-        "cout_eur": 0.07
-      },
-      {
-        "id": "citron",
-        "nom": "Jus de citron pressé",
-        "quantite": 10.0,
-        "unite": "g",
-        "masse_g": 10.0,
-        "rayon": "fruits_legumes",
-        "preparation": null,
-        "cout_eur": 0.13
-      },
-      {
-        "id": "sel",
-        "nom": "Sel",
-        "quantite": 0.6,
-        "unite": "g",
-        "masse_g": 0.6,
-        "rayon": "epicerie",
-        "preparation": null,
-        "cout_eur": 0.0
-      }
-    ],
-    "etapes": [
-      "Préchauffer le four à 200 °C.",
-      "Rôtir les pommes de terre avec la moitié de l'huile et le sel 20 min.",
-      "Ajouter le cabillaud arrosé de citron et cuire 12 à 15 min.",
-      "Faire tomber les épinards 2 min à la poêle avec l'ail et le reste d'huile, puis servir."
-    ],
-    "nutrition_par_portion": {
-      "energie_kj": 1769.6,
-      "energie_kcal": 419.4,
-      "proteines_g": 37.0,
-      "glucides_g": 44.7,
-      "sucres_g": 2.7,
-      "lipides_g": 7.6,
-      "ag_satures_g": 1.2,
-      "fibres_g": 8.7,
-      "sel_g": 1.2
-    },
-    "masse_plat_g": 467,
-    "nutriscore": {
-      "lettre": "A",
-      "score": -1
-    },
-    "cout_portion": {
-      "eur": 5.22,
-      "complet": true,
-      "ingredients_sans_cout": []
-    }
-  },
-  {
-    "id": "chili_dinde_haricots_rouges",
-    "nom": "Chili de dinde aux haricots rouges",
-    "resume": "Chili généreux à la dinde, doux ou relevé selon le paprika.",
+    "id": "chili_lentilles_haricots_rouges",
+    "nom": "Chili aux lentilles et haricots rouges",
+    "resume": "Chili végétarien généreux, doux ou relevé selon le paprika.",
     "cuisine": "mexicaine",
     "type_plat": "mijote",
     "temps_preparation_min": 10,
@@ -400,34 +287,34 @@
     ],
     "ingredients": [
       {
-        "id": "escalope_dinde",
-        "nom": "Escalope de dinde",
-        "quantite": 120.0,
+        "id": "lentilles_vertes",
+        "nom": "Lentilles vertes sèches",
+        "quantite": 70.0,
         "unite": "g",
-        "masse_g": 120.0,
-        "rayon": "boucherie",
-        "preparation": "hachée au couteau",
-        "cout_eur": 1.66
+        "masse_g": 70.0,
+        "rayon": "epicerie",
+        "preparation": "rincées",
+        "cout_eur": 0.23
       },
       {
         "id": "haricots_rouges",
         "nom": "Haricots rouges (conserve, égouttés)",
-        "quantite": 120.0,
+        "quantite": 60.0,
         "unite": "g",
-        "masse_g": 120.0,
+        "masse_g": 60.0,
         "rayon": "conserves",
         "preparation": "rincés",
-        "cout_eur": 0.81
+        "cout_eur": 0.4
       },
       {
         "id": "tomates_concassees",
         "nom": "Pulpe de tomates (conserve)",
-        "quantite": 150.0,
+        "quantite": 130.0,
         "unite": "g",
-        "masse_g": 150.0,
+        "masse_g": 130.0,
         "rayon": "conserves",
         "preparation": null,
-        "cout_eur": 0.51
+        "cout_eur": 0.44
       },
       {
         "id": "poivron_rouge",
@@ -501,37 +388,151 @@
       }
     ],
     "etapes": [
-      "Faire revenir l'oignon et le poivron dans l'huile 4 min.",
-      "Ajouter la dinde, l'ail et les épices, cuire 5 min.",
-      "Ajouter les tomates et les haricots, saler.",
+      "Cuire les lentilles 20 min dans l'eau bouillante, puis les égoutter.",
+      "Pendant ce temps, faire revenir l'oignon et le poivron dans l'huile 4 min.",
+      "Ajouter l'ail et les épices, cuire 1 min.",
+      "Ajouter les tomates, les haricots et les lentilles, saler.",
       "Laisser mijoter 15 min à couvert."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1693.7,
-      "energie_kcal": 403.1,
-      "proteines_g": 42.5,
-      "glucides_g": 30.6,
-      "sucres_g": 12.3,
-      "lipides_g": 10.1,
-      "ag_satures_g": 1.8,
-      "fibres_g": 15.5,
-      "sel_g": 2.1
+      "energie_kj": 1819.9,
+      "energie_kcal": 433.1,
+      "proteines_g": 26.4,
+      "glucides_g": 53.3,
+      "sucres_g": 11.8,
+      "lipides_g": 8.9,
+      "ag_satures_g": 1.4,
+      "fibres_g": 22.5,
+      "sel_g": 1.4
     },
-    "masse_plat_g": 499,
+    "masse_plat_g": 510,
     "nutriscore": {
       "lettre": "A",
-      "score": -3
+      "score": -7
     },
     "cout_portion": {
-      "eur": 3.89,
+      "eur": 1.99,
       "complet": true,
       "ingredients_sans_cout": []
     }
   },
   {
-    "id": "couscous_poulet_legumes",
-    "nom": "Couscous express au poulet et légumes",
-    "resume": "Couscous parfumé au cumin, prêt en 40 minutes.",
+    "id": "colin_four_pommes_de_terre_epinards",
+    "nom": "Colin au four, pommes de terre et épinards",
+    "resume": "Poisson blanc au citron, pommes de terre rôties.",
+    "cuisine": "francaise",
+    "type_plat": "plat_au_four",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 35,
+    "temps_total_min": 45,
+    "equipement": [
+      "four",
+      "plaques"
+    ],
+    "ingredients": [
+      {
+        "id": "colin_alaska",
+        "nom": "Filet de colin d'Alaska surgelé",
+        "quantite": 110.0,
+        "unite": "g",
+        "masse_g": 110.0,
+        "rayon": "surgeles",
+        "preparation": "décongelé",
+        "cout_eur": 1.32
+      },
+      {
+        "id": "pomme_de_terre",
+        "nom": "Pomme de terre",
+        "quantite": 250.0,
+        "unite": "g",
+        "masse_g": 250.0,
+        "rayon": "fruits_legumes",
+        "preparation": "en quartiers",
+        "cout_eur": 0.49
+      },
+      {
+        "id": "epinards_surgeles",
+        "nom": "Épinards surgelés (branches ou hachés)",
+        "quantite": 150.0,
+        "unite": "g",
+        "masse_g": 150.0,
+        "rayon": "surgeles",
+        "preparation": null,
+        "cout_eur": 0.32
+      },
+      {
+        "id": "ail",
+        "nom": "Ail (gousse)",
+        "quantite": 1.0,
+        "unite": "piece",
+        "masse_g": 5.0,
+        "rayon": "fruits_legumes",
+        "preparation": "haché",
+        "cout_eur": 0.07
+      },
+      {
+        "id": "huile_olive",
+        "nom": "Huile d'olive",
+        "quantite": 6.0,
+        "unite": "g",
+        "masse_g": 6.0,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.07
+      },
+      {
+        "id": "citron",
+        "nom": "Jus de citron pressé",
+        "quantite": 10.0,
+        "unite": "g",
+        "masse_g": 10.0,
+        "rayon": "fruits_legumes",
+        "preparation": null,
+        "cout_eur": 0.13
+      },
+      {
+        "id": "sel",
+        "nom": "Sel",
+        "quantite": 0.6,
+        "unite": "g",
+        "masse_g": 0.6,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.0
+      }
+    ],
+    "etapes": [
+      "Préchauffer le four à 200 °C.",
+      "Rôtir les pommes de terre avec la moitié de l'huile et le sel 20 min.",
+      "Ajouter le colin arrosé de citron et cuire 12 à 15 min.",
+      "Réchauffer les épinards 5 min à la poêle avec l'ail et le reste d'huile, puis servir."
+    ],
+    "nutrition_par_portion": {
+      "energie_kj": 1653.6,
+      "energie_kcal": 392.1,
+      "proteines_g": 27.3,
+      "glucides_g": 46.8,
+      "sucres_g": 3.0,
+      "lipides_g": 7.5,
+      "ag_satures_g": 1.1,
+      "fibres_g": 9.9,
+      "sel_g": 1.4
+    },
+    "masse_plat_g": 466,
+    "nutriscore": {
+      "lettre": "A",
+      "score": 0
+    },
+    "cout_portion": {
+      "eur": 2.42,
+      "complet": true,
+      "ingredients_sans_cout": []
+    }
+  },
+  {
+    "id": "couscous_legumes_pois_chiches",
+    "nom": "Couscous express aux légumes et pois chiches",
+    "resume": "Couscous végétarien parfumé au cumin, prêt en 40 minutes.",
     "cuisine": "africaine",
     "type_plat": "mijote",
     "temps_preparation_min": 15,
@@ -541,16 +542,6 @@
       "plaques"
     ],
     "ingredients": [
-      {
-        "id": "blanc_poulet",
-        "nom": "Blanc de poulet",
-        "quantite": 120.0,
-        "unite": "g",
-        "masse_g": 120.0,
-        "rayon": "boucherie",
-        "preparation": "en morceaux",
-        "cout_eur": 1.48
-      },
       {
         "id": "semoule",
         "nom": "Couscous (semoule de blé dur précuite)",
@@ -584,12 +575,12 @@
       {
         "id": "pois_chiches",
         "nom": "Pois chiches (conserve, égouttés)",
-        "quantite": 60.0,
+        "quantite": 140.0,
         "unite": "g",
-        "masse_g": 60.0,
+        "masse_g": 140.0,
         "rayon": "conserves",
         "preparation": "rincés",
-        "cout_eur": 0.37
+        "cout_eur": 0.87
       },
       {
         "id": "tomates_concassees",
@@ -663,30 +654,30 @@
       }
     ],
     "etapes": [
-      "Dorer le poulet et l'oignon dans l'huile 5 min avec les épices.",
+      "Faire revenir l'oignon 3 min dans l'huile avec les épices.",
       "Ajouter la carotte, les tomates, 120 ml de bouillon et 80 ml d'eau, cuire 10 min.",
       "Ajouter la courgette et les pois chiches et cuire encore 10 min.",
       "Verser 70 ml d'eau bouillante sur la semoule, couvrir 5 min puis égrainer.",
-      "Servir la semoule avec le poulet et les légumes."
+      "Servir la semoule avec les légumes et les pois chiches."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2439.3,
-      "energie_kcal": 579.4,
-      "proteines_g": 44.3,
-      "glucides_g": 67.9,
-      "sucres_g": 15.1,
-      "lipides_g": 11.7,
-      "ag_satures_g": 2.2,
-      "fibres_g": 13.4,
-      "sel_g": 1.5
+      "energie_kj": 2292.1,
+      "energie_kcal": 545.0,
+      "proteines_g": 21.6,
+      "glucides_g": 79.9,
+      "sucres_g": 15.5,
+      "lipides_g": 12.1,
+      "ag_satures_g": 1.9,
+      "fibres_g": 17.8,
+      "sel_g": 1.8
     },
-    "masse_plat_g": 869,
+    "masse_plat_g": 829,
     "nutriscore": {
       "lettre": "A",
-      "score": -3
+      "score": -1
     },
     "cout_portion": {
-      "eur": 3.42,
+      "eur": 2.44,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -717,12 +708,12 @@
       {
         "id": "tomates_concassees",
         "nom": "Pulpe de tomates (conserve)",
-        "quantite": 150.0,
+        "quantite": 100.0,
         "unite": "g",
-        "masse_g": 150.0,
+        "masse_g": 100.0,
         "rayon": "conserves",
         "preparation": null,
-        "cout_eur": 0.51
+        "cout_eur": 0.34
       },
       {
         "id": "oignon",
@@ -832,23 +823,23 @@
       "Saler et servir avec le fromage blanc et la coriandre."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1937.3,
-      "energie_kcal": 459.8,
-      "proteines_g": 32.3,
-      "glucides_g": 52.8,
-      "sucres_g": 10.6,
-      "lipides_g": 9.5,
+      "energie_kj": 1889.7,
+      "energie_kcal": 448.5,
+      "proteines_g": 31.7,
+      "glucides_g": 51.0,
+      "sucres_g": 9.0,
+      "lipides_g": 9.2,
       "ag_satures_g": 2.1,
-      "fibres_g": 20.3,
+      "fibres_g": 19.4,
       "sel_g": 1.1
     },
-    "masse_plat_g": 615,
+    "masse_plat_g": 565,
     "nutriscore": {
       "lettre": "A",
       "score": -4
     },
     "cout_portion": {
-      "eur": 2.06,
+      "eur": 1.89,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -860,8 +851,8 @@
     "cuisine": "francaise",
     "type_plat": "omelette",
     "temps_preparation_min": 5,
-    "temps_cuisson_min": 8,
-    "temps_total_min": 13,
+    "temps_cuisson_min": 10,
+    "temps_total_min": 15,
     "equipement": [
       "plaques"
     ],
@@ -877,14 +868,14 @@
         "cout_eur": 0.87
       },
       {
-        "id": "epinards",
-        "nom": "Épinards frais",
+        "id": "epinards_surgeles",
+        "nom": "Épinards surgelés (branches ou hachés)",
         "quantite": 100.0,
         "unite": "g",
         "masse_g": 100.0,
-        "rayon": "fruits_legumes",
-        "preparation": "lavés",
-        "cout_eur": 0.74
+        "rayon": "surgeles",
+        "preparation": null,
+        "cout_eur": 0.22
       },
       {
         "id": "feta",
@@ -918,7 +909,7 @@
       }
     ],
     "etapes": [
-      "Faire tomber les épinards 2 min dans l'huile chaude.",
+      "Faire revenir les épinards surgelés 4 min dans l'huile chaude, jusqu'à évaporation de l'eau.",
       "Battre les oeufs avec le sel.",
       "Verser les oeufs sur les épinards, ajouter la feta et cuire 4 à 5 min à feu doux.",
       "Plier l'omelette en deux et servir."
@@ -940,7 +931,7 @@
       "score": 3
     },
     "cout_portion": {
-      "eur": 2.02,
+      "eur": 1.5,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -971,22 +962,22 @@
       {
         "id": "blanc_poulet",
         "nom": "Blanc de poulet",
-        "quantite": 110.0,
+        "quantite": 80.0,
         "unite": "g",
-        "masse_g": 110.0,
+        "masse_g": 80.0,
         "rayon": "boucherie",
         "preparation": "en lanières",
-        "cout_eur": 1.35
+        "cout_eur": 0.98
       },
       {
         "id": "champignons",
         "nom": "Champignons de Paris",
-        "quantite": 150.0,
+        "quantite": 90.0,
         "unite": "g",
-        "masse_g": 150.0,
+        "masse_g": 90.0,
         "rayon": "fruits_legumes",
         "preparation": "émincés",
-        "cout_eur": 0.71
+        "cout_eur": 0.43
       },
       {
         "id": "ail",
@@ -1001,22 +992,22 @@
       {
         "id": "fromage_blanc",
         "nom": "Fromage blanc nature",
-        "quantite": 60.0,
+        "quantite": 40.0,
         "unite": "g",
-        "masse_g": 60.0,
+        "masse_g": 40.0,
         "rayon": "cremerie",
         "preparation": null,
-        "cout_eur": 0.19
+        "cout_eur": 0.12
       },
       {
         "id": "parmesan",
         "nom": "Parmesan",
-        "quantite": 10.0,
+        "quantite": 5.0,
         "unite": "g",
-        "masse_g": 10.0,
+        "masse_g": 5.0,
         "rayon": "cremerie",
         "preparation": "râpé",
-        "cout_eur": 0.32
+        "cout_eur": 0.16
       },
       {
         "id": "huile_olive",
@@ -1046,23 +1037,23 @@
       "Mélanger avec les pâtes égouttées."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2330.1,
-      "energie_kcal": 554.2,
-      "proteines_g": 45.5,
-      "glucides_g": 56.8,
-      "sucres_g": 6.1,
-      "lipides_g": 13.9,
-      "ag_satures_g": 4.9,
-      "fibres_g": 6.4,
-      "sel_g": 1.0
+      "energie_kj": 1988.9,
+      "energie_kcal": 472.9,
+      "proteines_g": 34.2,
+      "glucides_g": 54.9,
+      "sucres_g": 4.3,
+      "lipides_g": 11.0,
+      "ag_satures_g": 3.3,
+      "fibres_g": 5.8,
+      "sel_g": 0.8
     },
-    "masse_plat_g": 461,
+    "masse_plat_g": 353,
     "nutriscore": {
       "lettre": "A",
-      "score": -1
+      "score": -2
     },
     "cout_portion": {
-      "eur": 2.85,
+      "eur": 1.98,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -1093,12 +1084,12 @@
       {
         "id": "thon_naturel",
         "nom": "Thon au naturel (conserve)",
-        "quantite": 80.0,
+        "quantite": 50.0,
         "unite": "g",
-        "masse_g": 80.0,
+        "masse_g": 50.0,
         "rayon": "conserves",
         "preparation": "égoutté",
-        "cout_eur": 1.56
+        "cout_eur": 0.98
       },
       {
         "id": "tomates_concassees",
@@ -1133,12 +1124,12 @@
       {
         "id": "parmesan",
         "nom": "Parmesan",
-        "quantite": 10.0,
+        "quantite": 5.0,
         "unite": "g",
-        "masse_g": 10.0,
+        "masse_g": 5.0,
         "rayon": "cremerie",
         "preparation": "râpé",
-        "cout_eur": 0.32
+        "cout_eur": 0.16
       },
       {
         "id": "sel",
@@ -1158,23 +1149,23 @@
       "Mélanger avec les pâtes égouttées et servir avec le parmesan."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2195.3,
-      "energie_kcal": 522.2,
-      "proteines_g": 36.1,
-      "glucides_g": 60.6,
+      "energie_kj": 1929.2,
+      "energie_kcal": 458.7,
+      "proteines_g": 26.5,
+      "glucides_g": 60.5,
       "sucres_g": 6.3,
-      "lipides_g": 13.8,
-      "ag_satures_g": 3.9,
+      "lipides_g": 11.1,
+      "ag_satures_g": 2.6,
       "fibres_g": 7.9,
-      "sel_g": 1.4
+      "sel_g": 1.1
     },
-    "masse_plat_g": 406,
+    "masse_plat_g": 371,
     "nutriscore": {
       "lettre": "A",
-      "score": -2
+      "score": -1
     },
     "cout_portion": {
-      "eur": 2.68,
+      "eur": 1.94,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -1195,12 +1186,12 @@
       {
         "id": "escalope_dinde",
         "nom": "Escalope de dinde",
-        "quantite": 140.0,
+        "quantite": 80.0,
         "unite": "g",
-        "masse_g": 140.0,
+        "masse_g": 80.0,
         "rayon": "boucherie",
         "preparation": "en dés",
-        "cout_eur": 1.93
+        "cout_eur": 1.1
       },
       {
         "id": "riz_basmati",
@@ -1223,14 +1214,14 @@
         "cout_eur": 0.58
       },
       {
-        "id": "tomate",
-        "nom": "Tomate",
-        "quantite": 1.0,
-        "unite": "piece",
-        "masse_g": 120.0,
-        "rayon": "fruits_legumes",
-        "preparation": "en dés",
-        "cout_eur": 0.6
+        "id": "tomates_concassees",
+        "nom": "Pulpe de tomates (conserve)",
+        "quantite": 100.0,
+        "unite": "g",
+        "masse_g": 100.0,
+        "rayon": "conserves",
+        "preparation": null,
+        "cout_eur": 0.34
       },
       {
         "id": "ail",
@@ -1286,27 +1277,27 @@
     "etapes": [
       "Cuire le riz 11 min dans l'eau bouillante, puis l'égoutter.",
       "Dorer la dinde 5 min dans l'huile avec le paprika.",
-      "Ajouter la courgette, la tomate et l'ail, cuire 6 min et saler.",
+      "Ajouter la courgette, les tomates concassées et l'ail, cuire 6 min et saler.",
       "Mélanger avec le riz et arroser de jus de citron."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1893.1,
-      "energie_kcal": 448.6,
-      "proteines_g": 40.3,
-      "glucides_g": 48.5,
-      "sucres_g": 7.8,
-      "lipides_g": 9.8,
-      "ag_satures_g": 1.6,
-      "fibres_g": 4.4,
-      "sel_g": 1.1
+      "energie_kj": 1616.4,
+      "energie_kcal": 383.3,
+      "proteines_g": 26.6,
+      "glucides_g": 47.7,
+      "sucres_g": 7.1,
+      "lipides_g": 8.8,
+      "ag_satures_g": 1.4,
+      "fibres_g": 5.0,
+      "sel_g": 0.9
     },
-    "masse_plat_g": 566,
+    "masse_plat_g": 501,
     "nutriscore": {
       "lettre": "A",
       "score": -4
     },
     "cout_portion": {
-      "eur": 3.57,
+      "eur": 2.48,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -1337,12 +1328,12 @@
       {
         "id": "blanc_poulet",
         "nom": "Blanc de poulet",
-        "quantite": 150.0,
+        "quantite": 90.0,
         "unite": "g",
-        "masse_g": 150.0,
+        "masse_g": 90.0,
         "rayon": "boucherie",
         "preparation": "en morceaux",
-        "cout_eur": 1.84
+        "cout_eur": 1.11
       },
       {
         "id": "oignon",
@@ -1443,31 +1434,31 @@
       "Hors du feu, incorporer le fromage blanc, parsemer de coriandre et servir avec le riz."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2240.7,
-      "energie_kcal": 531.6,
-      "proteines_g": 46.3,
+      "energie_kj": 1962.3,
+      "energie_kcal": 465.6,
+      "proteines_g": 32.3,
       "glucides_g": 58.8,
       "sucres_g": 9.4,
-      "lipides_g": 11.0,
-      "ag_satures_g": 2.7,
+      "lipides_g": 10.1,
+      "ag_satures_g": 2.5,
       "fibres_g": 6.8,
-      "sel_g": 1.2
+      "sel_g": 1.1
     },
-    "masse_plat_g": 531,
+    "masse_plat_g": 485,
     "nutriscore": {
       "lettre": "A",
-      "score": -2
+      "score": -1
     },
     "cout_portion": {
-      "eur": 3.45,
+      "eur": 2.71,
       "complet": true,
       "ingredients_sans_cout": []
     }
   },
   {
-    "id": "riz_saute_poulet_petits_pois",
-    "nom": "Riz sauté au poulet et petits pois",
-    "resume": "Riz sauté façon cantonais, avec oeuf et sauce soja.",
+    "id": "riz_saute_oeufs_petits_pois",
+    "nom": "Riz sauté aux oeufs et petits pois",
+    "resume": "Riz sauté façon cantonais, aux oeufs et à la sauce soja.",
     "cuisine": "asiatique",
     "type_plat": "riz",
     "temps_preparation_min": 10,
@@ -1488,34 +1479,24 @@
         "cout_eur": 0.18
       },
       {
-        "id": "blanc_poulet",
-        "nom": "Blanc de poulet",
-        "quantite": 100.0,
-        "unite": "g",
-        "masse_g": 100.0,
-        "rayon": "boucherie",
-        "preparation": "en dés",
-        "cout_eur": 1.23
-      },
-      {
         "id": "oeuf",
         "nom": "Oeuf",
-        "quantite": 1.0,
+        "quantite": 2.0,
         "unite": "piece",
-        "masse_g": 50.0,
+        "masse_g": 100.0,
         "rayon": "cremerie",
         "preparation": null,
-        "cout_eur": 0.29
+        "cout_eur": 0.58
       },
       {
         "id": "petits_pois",
         "nom": "Petits pois surgelés",
-        "quantite": 80.0,
+        "quantite": 100.0,
         "unite": "g",
-        "masse_g": 80.0,
+        "masse_g": 100.0,
         "rayon": "surgeles",
         "preparation": null,
-        "cout_eur": 0.38
+        "cout_eur": 0.47
       },
       {
         "id": "oignon",
@@ -1550,28 +1531,28 @@
     ],
     "etapes": [
       "Cuire le riz selon le paquet, puis l'égoutter.",
-      "Dorer le poulet et l'oignon 5 min dans l'huile.",
+      "Faire revenir l'oignon 3 min dans l'huile.",
       "Ajouter les petits pois et le riz, faire sauter 3 min.",
-      "Pousser le riz sur le côté, brouiller l'oeuf 1 min, mélanger et ajouter la sauce soja."
+      "Pousser le riz sur le côté, brouiller les oeufs 1 min, mélanger et ajouter la sauce soja."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2341.0,
-      "energie_kcal": 555.7,
-      "proteines_g": 40.6,
-      "glucides_g": 65.8,
-      "sucres_g": 5.4,
-      "lipides_g": 12.5,
-      "ag_satures_g": 2.8,
-      "fibres_g": 6.8,
-      "sel_g": 1.5
+      "energie_kj": 2233.6,
+      "energie_kcal": 531.2,
+      "proteines_g": 24.8,
+      "glucides_g": 67.7,
+      "sucres_g": 6.2,
+      "lipides_g": 16.0,
+      "ag_satures_g": 3.7,
+      "fibres_g": 8.1,
+      "sel_g": 1.6
     },
-    "masse_plat_g": 437,
+    "masse_plat_g": 430,
     "nutriscore": {
       "lettre": "A",
       "score": -1
     },
     "cout_portion": {
-      "eur": 2.4,
+      "eur": 1.55,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -1702,22 +1683,22 @@
       {
         "id": "pois_chiches",
         "nom": "Pois chiches (conserve, égouttés)",
-        "quantite": 150.0,
+        "quantite": 120.0,
         "unite": "g",
-        "masse_g": 150.0,
+        "masse_g": 120.0,
         "rayon": "conserves",
         "preparation": "rincés",
-        "cout_eur": 0.94
+        "cout_eur": 0.75
       },
       {
         "id": "thon_naturel",
         "nom": "Thon au naturel (conserve)",
-        "quantite": 60.0,
+        "quantite": 50.0,
         "unite": "g",
-        "masse_g": 60.0,
+        "masse_g": 50.0,
         "rayon": "conserves",
         "preparation": "égoutté",
-        "cout_eur": 1.17
+        "cout_eur": 0.98
       },
       {
         "id": "tomate",
@@ -1796,23 +1777,23 @@
       "Assembler tous les ingrédients, arroser de sauce et parsemer de coriandre."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1649.7,
-      "energie_kcal": 393.8,
-      "proteines_g": 28.0,
-      "glucides_g": 31.6,
-      "sucres_g": 7.8,
-      "lipides_g": 15.3,
-      "ag_satures_g": 2.4,
-      "fibres_g": 10.4,
-      "sel_g": 1.6
+      "energie_kj": 1435.9,
+      "energie_kcal": 342.9,
+      "proteines_g": 23.3,
+      "glucides_g": 27.1,
+      "sucres_g": 7.6,
+      "lipides_g": 14.1,
+      "ag_satures_g": 2.2,
+      "fibres_g": 8.8,
+      "sel_g": 1.4
     },
-    "masse_plat_g": 476,
+    "masse_plat_g": 436,
     "nutriscore": {
       "lettre": "A",
-      "score": -5
+      "score": -6
     },
     "cout_portion": {
-      "eur": 3.85,
+      "eur": 3.46,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -1833,12 +1814,12 @@
       {
         "id": "blanc_poulet",
         "nom": "Blanc de poulet",
-        "quantite": 140.0,
+        "quantite": 100.0,
         "unite": "g",
-        "masse_g": 140.0,
+        "masse_g": 100.0,
         "rayon": "boucherie",
         "preparation": null,
-        "cout_eur": 1.72
+        "cout_eur": 1.23
       },
       {
         "id": "laitue",
@@ -1863,12 +1844,12 @@
       {
         "id": "parmesan",
         "nom": "Parmesan",
-        "quantite": 12.0,
+        "quantite": 8.0,
         "unite": "g",
-        "masse_g": 12.0,
+        "masse_g": 8.0,
         "rayon": "cremerie",
         "preparation": "en copeaux",
-        "cout_eur": 0.38
+        "cout_eur": 0.25
       },
       {
         "id": "fromage_blanc",
@@ -1928,23 +1909,23 @@
       "Napper de sauce et ajouter les copeaux de parmesan."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1381.6,
-      "energie_kcal": 329.4,
-      "proteines_g": 42.4,
+      "energie_kj": 1127.6,
+      "energie_kcal": 269.0,
+      "proteines_g": 31.8,
       "glucides_g": 8.4,
       "sucres_g": 6.8,
-      "lipides_g": 13.3,
-      "ag_satures_g": 4.9,
+      "lipides_g": 11.4,
+      "ag_satures_g": 3.9,
       "fibres_g": 2.5,
-      "sel_g": 0.8
+      "sel_g": 0.7
     },
-    "masse_plat_g": 407,
+    "masse_plat_g": 373,
     "nutriscore": {
       "lettre": "A",
       "score": -3
     },
     "cout_portion": {
-      "eur": 3.48,
+      "eur": 2.86,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -1965,12 +1946,12 @@
       {
         "id": "saumon",
         "nom": "Pavé de saumon",
-        "quantite": 130.0,
+        "quantite": 120.0,
         "unite": "g",
-        "masse_g": 130.0,
+        "masse_g": 120.0,
         "rayon": "poissonnerie",
         "preparation": null,
-        "cout_eur": 3.08
+        "cout_eur": 2.84
       },
       {
         "id": "patate_douce",
@@ -2040,23 +2021,23 @@
       "Arroser de jus de citron avant de servir."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2182.2,
-      "energie_kcal": 521.1,
-      "proteines_g": 34.3,
+      "energie_kj": 2101.6,
+      "energie_kcal": 501.8,
+      "proteines_g": 32.3,
       "glucides_g": 37.9,
       "sucres_g": 11.3,
-      "lipides_g": 22.9,
-      "ag_satures_g": 3.8,
+      "lipides_g": 21.7,
+      "ag_satures_g": 3.6,
       "fibres_g": 10.6,
       "sel_g": 1.2
     },
-    "masse_plat_g": 489,
+    "masse_plat_g": 480,
     "nutriscore": {
       "lettre": "A",
       "score": 0
     },
     "cout_portion": {
-      "eur": 4.66,
+      "eur": 4.42,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -2087,12 +2068,12 @@
       {
         "id": "tomates_concassees",
         "nom": "Pulpe de tomates (conserve)",
-        "quantite": 200.0,
+        "quantite": 150.0,
         "unite": "g",
-        "masse_g": 200.0,
+        "masse_g": 150.0,
         "rayon": "conserves",
         "preparation": null,
-        "cout_eur": 0.68
+        "cout_eur": 0.51
       },
       {
         "id": "poivron_rouge",
@@ -2182,23 +2163,23 @@
       "Parsemer de coriandre et servir dans la poêle."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1523.8,
-      "energie_kcal": 365.9,
-      "proteines_g": 23.9,
-      "glucides_g": 17.0,
-      "sucres_g": 12.8,
-      "lipides_g": 22.2,
+      "energie_kj": 1476.3,
+      "energie_kcal": 354.6,
+      "proteines_g": 23.3,
+      "glucides_g": 15.2,
+      "sucres_g": 11.2,
+      "lipides_g": 21.9,
       "ag_satures_g": 4.9,
-      "fibres_g": 8.1,
-      "sel_g": 1.2
+      "fibres_g": 7.2,
+      "sel_g": 1.1
     },
-    "masse_plat_g": 492,
+    "masse_plat_g": 442,
     "nutriscore": {
       "lettre": "A",
-      "score": -3
+      "score": -2
     },
     "cout_portion": {
-      "eur": 2.76,
+      "eur": 2.59,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -2352,12 +2333,12 @@
       {
         "id": "tofu",
         "nom": "Tofu nature",
-        "quantite": 180.0,
+        "quantite": 130.0,
         "unite": "g",
-        "masse_g": 180.0,
+        "masse_g": 130.0,
         "rayon": "cremerie",
         "preparation": "en cubes",
-        "cout_eur": 1.86
+        "cout_eur": 1.35
       },
       {
         "id": "riz_basmati",
@@ -2437,23 +2418,23 @@
       "Remettre le tofu, ajouter la sauce soja et servir avec le riz."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 2323.8,
-      "energie_kcal": 553.3,
-      "proteines_g": 32.4,
-      "glucides_g": 52.3,
-      "sucres_g": 6.4,
-      "lipides_g": 21.5,
-      "ag_satures_g": 3.3,
-      "fibres_g": 6.9,
-      "sel_g": 1.5
+      "energie_kj": 2016.3,
+      "energie_kcal": 479.8,
+      "proteines_g": 25.7,
+      "glucides_g": 50.8,
+      "sucres_g": 6.2,
+      "lipides_g": 17.2,
+      "ag_satures_g": 2.7,
+      "fibres_g": 6.7,
+      "sel_g": 1.4
     },
-    "masse_plat_g": 499,
+    "masse_plat_g": 449,
     "nutriscore": {
       "lettre": "A",
       "score": -1
     },
     "cout_portion": {
-      "eur": 3.17,
+      "eur": 2.65,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -2484,12 +2465,12 @@
       {
         "id": "crevettes",
         "nom": "Crevettes crues décortiquées",
-        "quantite": 150.0,
+        "quantite": 100.0,
         "unite": "g",
-        "masse_g": 150.0,
+        "masse_g": 100.0,
         "rayon": "surgeles",
         "preparation": "décongelées",
-        "cout_eur": 4.05
+        "cout_eur": 2.7
       },
       {
         "id": "brocoli",
@@ -2549,23 +2530,23 @@
       "Déglacer à la sauce soja et servir avec le riz."
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1957.0,
-      "energie_kcal": 463.0,
-      "proteines_g": 39.2,
-      "glucides_g": 56.4,
+      "energie_kj": 1747.0,
+      "energie_kcal": 413.5,
+      "proteines_g": 29.4,
+      "glucides_g": 54.7,
       "sucres_g": 2.7,
-      "lipides_g": 7.3,
-      "ag_satures_g": 1.3,
+      "lipides_g": 6.9,
+      "ag_satures_g": 1.2,
       "fibres_g": 5.1,
-      "sel_g": 2.1
+      "sel_g": 1.9
     },
-    "masse_plat_g": 468,
+    "masse_plat_g": 418,
     "nutriscore": {
       "lettre": "A",
-      "score": -1
+      "score": 0
     },
     "cout_portion": {
-      "eur": 5.24,
+      "eur": 3.89,
       "complet": true,
       "ingredients_sans_cout": []
     }

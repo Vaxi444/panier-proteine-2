@@ -1,8 +1,8 @@
 {
   "version_schema": 1,
-  "id": "riz_saute_poulet_petits_pois",
-  "nom": "Riz sauté au poulet et petits pois",
-  "resume": "Riz sauté façon cantonais, avec oeuf et sauce soja.",
+  "id": "riz_saute_oeufs_petits_pois",
+  "nom": "Riz sauté aux oeufs et petits pois",
+  "resume": "Riz sauté façon cantonais, aux oeufs et à la sauce soja.",
   "cuisine": "asiatique",
   "type_plat": "riz",
   "temps_preparation_min": 10,
@@ -18,20 +18,14 @@
       "preparation": null
     },
     {
-      "ingredient": "blanc_poulet",
-      "quantite": 100,
-      "unite": "g",
-      "preparation": "en dés"
-    },
-    {
       "ingredient": "oeuf",
-      "quantite": 1,
+      "quantite": 2,
       "unite": "piece",
       "preparation": null
     },
     {
       "ingredient": "petits_pois",
-      "quantite": 80,
+      "quantite": 100,
       "unite": "g",
       "preparation": null
     },
@@ -56,8 +50,8 @@
   ],
   "etapes": [
     "Cuire le riz selon le paquet, puis l'égoutter.",
-    "Dorer le poulet et l'oignon 5 min dans l'huile.",
+    "Faire revenir l'oignon 3 min dans l'huile.",
     "Ajouter les petits pois et le riz, faire sauter 3 min.",
-    "Pousser le riz sur le côté, brouiller l'oeuf 1 min, mélanger et ajouter la sauce soja."
+    "Pousser le riz sur le côté, brouiller les oeufs 1 min, mélanger et ajouter la sauce soja."
   ]
 }

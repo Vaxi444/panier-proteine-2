@@ -13,7 +13,7 @@
   "ingredients": [
     {
       "ingredient": "blanc_poulet",
-      "quantite": 140,
+      "quantite": 100,
       "unite": "g",
       "preparation": null
     },
@@ -31,7 +31,7 @@
     },
     {
       "ingredient": "parmesan",
-      "quantite": 12,
+      "quantite": 8,
       "unite": "g",
       "preparation": "en copeaux"
     },

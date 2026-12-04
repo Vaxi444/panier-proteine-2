@@ -1,8 +1,8 @@
 {
   "version_schema": 1,
-  "id": "chili_dinde_haricots_rouges",
-  "nom": "Chili de dinde aux haricots rouges",
-  "resume": "Chili généreux à la dinde, doux ou relevé selon le paprika.",
+  "id": "chili_lentilles_haricots_rouges",
+  "nom": "Chili aux lentilles et haricots rouges",
+  "resume": "Chili végétarien généreux, doux ou relevé selon le paprika.",
   "cuisine": "mexicaine",
   "type_plat": "mijote",
   "temps_preparation_min": 10,
@@ -12,20 +12,20 @@
   ],
   "ingredients": [
     {
-      "ingredient": "escalope_dinde",
-      "quantite": 120,
+      "ingredient": "lentilles_vertes",
+      "quantite": 70,
       "unite": "g",
-      "preparation": "hachée au couteau"
+      "preparation": "rincées"
     },
     {
       "ingredient": "haricots_rouges",
-      "quantite": 120,
+      "quantite": 60,
       "unite": "g",
       "preparation": "rincés"
     },
     {
       "ingredient": "tomates_concassees",
-      "quantite": 150,
+      "quantite": 130,
       "unite": "g",
       "preparation": null
     },
@@ -73,9 +73,10 @@
     }
   ],
   "etapes": [
-    "Faire revenir l'oignon et le poivron dans l'huile 4 min.",
-    "Ajouter la dinde, l'ail et les épices, cuire 5 min.",
-    "Ajouter les tomates et les haricots, saler.",
+    "Cuire les lentilles 20 min dans l'eau bouillante, puis les égoutter.",
+    "Pendant ce temps, faire revenir l'oignon et le poivron dans l'huile 4 min.",
+    "Ajouter l'ail et les épices, cuire 1 min.",
+    "Ajouter les tomates, les haricots et les lentilles, saler.",
     "Laisser mijoter 15 min à couvert."
   ]
 }
