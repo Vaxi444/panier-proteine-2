@@ -5,6 +5,7 @@ import { lire, ecrire } from "./stockage.js";
 import { marquerVues, proposer, purgerHistorique } from "./recommandation.js";
 import { afficherFiltres } from "./ecrans/filtres.js";
 import { afficherPile } from "./ecrans/pile.js";
+import { afficherRecette } from "./ecrans/recette.js";
 
 const EQUIPEMENT_COMPLET = ["plaques", "four", "micro_ondes", "airfryer", "mixeur"];
 const BUDGETS = [2.5, 3, 4, null];
@@ -51,6 +52,7 @@ const etat = {
 const ecrans = {
   filtres: afficherFiltres,
   pile: afficherPile,
+  recette: afficherRecette,
 };
 
 let minuteurToast = null;
@@ -75,7 +77,11 @@ const app = {
   /** Redessine l'écran courant en gardant le focus sur le même élément (même id). */
   rafraichir() {
     const actif = document.activeElement?.id;
+    const defilement = document.querySelector("#ecran .contenu")?.scrollTop ?? 0;
     afficher();
+    document.getElementById("ecran").scrollTop = 0;
+    const contenu = document.querySelector("#ecran .contenu");
+    if (contenu) contenu.scrollTop = defilement;
     if (actif) document.getElementById(actif)?.focus({ preventScroll: true });
   },
 

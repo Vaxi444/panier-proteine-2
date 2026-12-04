@@ -43,6 +43,7 @@ html, body {
   color: var(--texte);
   font-family: var(--police);
   -webkit-text-size-adjust: 100%;
+  overflow: hidden; /* seule la zone de contenu défile, comme une appli */
 }
 
 button { font-family: inherit; color: inherit; }
@@ -70,6 +71,7 @@ a:hover { color: var(--accent-survol); }
   max-width: 480px;
   margin: 0 auto;
   padding-top: env(safe-area-inset-top);
+  overflow: hidden;
 }
 
 /* L'écran ne défile pas : seul .contenu défile, le pied (bouton principal) reste visible. */
@@ -99,6 +101,9 @@ a:hover { color: var(--accent-survol); }
   flex-direction: column;
   gap: 20px;
 }
+
+/* Dans une colonne qui défile, les blocs gardent leur hauteur au lieu de se tasser. */
+.contenu > * { flex-shrink: 0; }
 
 .pied {
   padding: 12px 20px 8px;
@@ -524,3 +529,44 @@ a:hover { color: var(--accent-survol); }
 @media (prefers-reduced-motion: reduce) {
   .carte, .toast { transition: none !important; }
 }
+
+/* --- Fiche recette --- */
+
+.contenu--fiche { gap: 14px; padding-top: 12px; }
+
+.retour {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  align-self: flex-start;
+  height: 44px;
+  margin-left: -6px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.surtitre--majuscules { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+
+.stats--encadre {
+  gap: 6px;
+  padding: 12px 8px;
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: 14px;
+}
+
+.stat--centre { align-items: center; text-align: center; }
+.stats--encadre .stat__valeur { font-size: 16px; }
+
+.ingredients { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 14px; }
+.ingredient { display: flex; justify-content: space-between; gap: 12px; }
+.ingredient__preparation { color: var(--texte-secondaire); }
+.ingredient__quantite { flex-shrink: 0; color: var(--texte-secondaire); }
+
+.etapes { margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.4; }
+
+.bouton__icone { display: inline-flex; align-items: center; gap: 8px; }
