@@ -80,7 +80,12 @@ const app = {
   rafraichir() {
     const actif = document.activeElement?.id;
     const defilement = document.querySelector("#ecran .contenu")?.scrollTop ?? 0;
+    // Les rangées de puces gardent leur position : une puce touchée en bout de rangée reste visible.
+    const rangees = [...document.querySelectorAll("#ecran .puces--rangee")].map((r) => r.scrollLeft);
     afficher();
+    document.querySelectorAll("#ecran .puces--rangee").forEach((r, i) => {
+      r.scrollLeft = rangees[i] ?? 0;
+    });
     document.getElementById("ecran").scrollTop = 0;
     const contenu = document.querySelector("#ecran .contenu");
     if (contenu) contenu.scrollTop = defilement;

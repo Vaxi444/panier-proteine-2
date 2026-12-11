@@ -38,6 +38,20 @@ function puceEnvie(id, libelle, active, surClic) {
   return el("button", { type: "button", id, class: "puce", "aria-pressed": String(active), onclick: surClic }, libelle);
 }
 
+/** Rangée de puces qui défile horizontalement : fondu sur le bord droit tant
+ * qu'il reste des puces cachées (classe `puces--au-bout` sinon). */
+function rangee(libelle, puces) {
+  const conteneur = el("div", { class: "puces puces--rangee", role: "group", "aria-label": libelle }, puces);
+  const majFondu = () => {
+    const reste = conteneur.scrollWidth - conteneur.clientWidth - conteneur.scrollLeft;
+    conteneur.classList.toggle("puces--au-bout", reste <= 1);
+  };
+  conteneur.addEventListener("scroll", majFondu, { passive: true });
+  // Mesure possible seulement une fois la rangée dans la page.
+  requestAnimationFrame(majFondu);
+  return conteneur;
+}
+
 function sectionEnvie(app) {
   const { etat } = app;
   const f = etat.filtres;
@@ -56,8 +70,8 @@ function sectionEnvie(app) {
     "section",
     { class: "section", "aria-labelledby": "titre-envie" },
     el("h2", { class: "section__titre", id: "titre-envie" }, "Envie"),
-    el("div", { class: "puces puces--rangee", role: "group", "aria-label": "Cuisines" }, cuisines),
-    el("div", { class: "puces puces--rangee", role: "group", "aria-label": "Types de plat" }, types),
+    rangee("Cuisines", cuisines),
+    rangee("Types de plat", types),
   );
 }
 

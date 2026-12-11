@@ -217,6 +217,14 @@ a:hover { color: var(--accent-survol); }
   scrollbar-width: none;
 }
 
+/* Fondu sur le bord droit : il reste des puces à faire défiler. */
+.puces--rangee {
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 48px), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 48px), transparent);
+}
+
+.puces--rangee.puces--au-bout { -webkit-mask-image: none; mask-image: none; }
+
 .puces--rangee::-webkit-scrollbar { display: none; }
 .puces--rangee .puce { flex-shrink: 0; }
 
