@@ -116,3 +116,12 @@ export function libelleBudget(eur) {
 export function classeBandeau(recette) {
   return recette.photo ? "carte__bandeau" : "carte__bandeau carte__bandeau--sans-photo";
 }
+
+/** Défilement horizontal d'une rangée pour qu'une puce soit entièrement visible
+ * entre les marges (gauche, et droite où se trouve le fondu) ; inchangé si elle
+ * l'est déjà. Positions en px depuis le début du contenu de la rangée. */
+export function defilementPourVoir({ debut, fin }, { defilement, largeur, margeGauche, margeDroite }) {
+  if (debut < defilement + margeGauche) return Math.max(0, debut - margeGauche);
+  if (fin > defilement + largeur - margeDroite) return Math.max(0, fin - (largeur - margeDroite));
+  return defilement;
+}

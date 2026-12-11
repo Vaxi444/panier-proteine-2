@@ -3,6 +3,7 @@
 import { el, icone, ICONES } from "../dom.js";
 import {
   LIBELLES_CUISINES,
+  defilementPourVoir,
   LIBELLES_EQUIPEMENT,
   LIBELLES_TYPES,
   formaterTemps,
@@ -48,7 +49,8 @@ function groupeEnvie(app, groupe, libelles, libelleGroupe) {
     f[groupe] = valeurs;
     app.enregistrerFiltres();
     app.rafraichir();
-    document.getElementById(idPuce)?.scrollIntoView({ inline: "nearest", block: "nearest" });
+    const puce = document.getElementById(idPuce);
+    if (puce) amenerEnVue(puce.parentElement, puce);
   };
   const { tout, puces } = pucesEnvie(etat.recettes, f, etat.masquees, groupe, Object.keys(libelles));
   const idTout = `envie-tout-${groupe}`;
@@ -63,6 +65,28 @@ function groupeEnvie(app, groupe, libelles, libelleGroupe) {
       }),
     ]),
   ];
+}
+
+// Marges de la rangée : padding gauche, et fondu à droite (voir style.css).
+const MARGE_GAUCHE_PX = 20;
+const MARGE_DROITE_PX = 48;
+
+/** Défile la rangée, sans animation, pour que la puce soit entièrement visible. */
+function amenerEnVue(rangee, puce) {
+  const origine = rangee.getBoundingClientRect().left - rangee.scrollLeft;
+  const cadre = puce.getBoundingClientRect();
+  rangee.scrollLeft = defilementPourVoir(
+    { debut: cadre.left - origine, fin: cadre.right - origine },
+    { defilement: rangee.scrollLeft, largeur: rangee.clientWidth, margeGauche: MARGE_GAUCHE_PX, margeDroite: MARGE_DROITE_PX },
+  );
+}
+
+/** Ouverture de l'écran Filtres : chaque rangée montre sa première puce sélectionnée. */
+export function montrerPucesChoisies() {
+  for (const rangee of document.querySelectorAll("#ecran .puces--rangee")) {
+    const puce = rangee.querySelector('.puce[aria-pressed="true"]');
+    if (puce) amenerEnVue(rangee, puce);
+  }
 }
 
 /** Rangée de puces qui défile horizontalement : fondu sur le bord droit tant

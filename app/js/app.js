@@ -4,7 +4,7 @@
 import { lire, ecrire } from "./stockage.js";
 import { marquerVues, proposer, purgerHistorique } from "./recommandation.js";
 import { lireEntree, prochaineEntree, retourParHistorique } from "./navigation.js";
-import { afficherFiltres } from "./ecrans/filtres.js";
+import { afficherFiltres, montrerPucesChoisies } from "./ecrans/filtres.js";
 import { afficherPile } from "./ecrans/pile.js";
 import { afficherRecette } from "./ecrans/recette.js";
 import { afficherCourses } from "./ecrans/courses.js";
@@ -76,6 +76,7 @@ function montrer(entree) {
   conteneur.scrollTop = 0;
   const zone = contenu();
   if (zone) zone.scrollTop = entree.defilement;
+  if (entree.ecran === "filtres") montrerPucesChoisies();
   conteneur.focus({ preventScroll: true });
   if (toastApresNavigation) {
     app.toast(toastApresNavigation);

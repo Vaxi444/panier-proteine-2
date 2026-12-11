@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 
 import {
   classeBandeau,
+  defilementPourVoir,
   formaterPrix,
   formaterProteines,
   jourDuSoir,
@@ -91,4 +92,25 @@ test("bandeau de la carte : réduit tant que la recette n'a pas de photo", () =>
   assert.equal(classeBandeau({ id: "dal" }), "carte__bandeau carte__bandeau--sans-photo");
   assert.equal(classeBandeau({ id: "dal", photo: null }), "carte__bandeau carte__bandeau--sans-photo");
   assert.equal(classeBandeau({ id: "dal", photo: { fichier: "photos/dal.webp" } }), "carte__bandeau");
+});
+
+// Rangée de 300 px, marges 20 px à gauche et 48 px à droite (fondu).
+const RANGEE = { largeur: 300, margeGauche: 20, margeDroite: 48 };
+
+test("défilement : puce déjà entièrement visible, rien ne bouge", () => {
+  assert.equal(defilementPourVoir({ debut: 40, fin: 120 }, { ...RANGEE, defilement: 0 }), 0);
+  assert.equal(defilementPourVoir({ debut: 140, fin: 220 }, { ...RANGEE, defilement: 30 }), 30);
+});
+
+test("défilement : puce cachée à droite, amenée juste avant le fondu", () => {
+  // fin 400 doit finir à 300 - 48 = 252 px du bord visible : défilement 148.
+  assert.equal(defilementPourVoir({ debut: 320, fin: 400 }, { ...RANGEE, defilement: 0 }), 148);
+});
+
+test("défilement : puce cachée à gauche, amenée après la marge gauche", () => {
+  assert.equal(defilementPourVoir({ debut: 60, fin: 140 }, { ...RANGEE, defilement: 200 }), 40);
+});
+
+test("défilement : jamais négatif", () => {
+  assert.equal(defilementPourVoir({ debut: 10, fin: 90 }, { ...RANGEE, defilement: 100 }), 0);
 });
