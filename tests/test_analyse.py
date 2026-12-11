@@ -54,6 +54,7 @@ def ingredient_valide() -> dict[str, Any]:
         "regimes": [],
         "allergenes": [],
         "justification_etiquettes": "pois chiches, eau, sel : aucune étiquette",
+        "placard": False,
     }
 
 
@@ -586,3 +587,26 @@ def test_poissonnerie_exige_poisson_ou_fruits_de_mer() -> None:
     donnees = ingredient_valide()
     donnees["rayon"] = "poissonnerie"
     assert any("poissonnerie" in e for e in erreurs_ingredient(donnees))
+
+
+# --- Placard : ingrédients de fond de placard (liste de courses) ---
+
+
+def test_placard_analyse() -> None:
+    donnees = ingredient_valide()
+    donnees["placard"] = True
+    assert analyser_ingredient(donnees).placard is True
+    assert analyser_ingredient(ingredient_valide()).placard is False
+
+
+@pytest.mark.parametrize("valeur", [None, "oui", 1])
+def test_placard_booleen_obligatoire(valeur: object) -> None:
+    donnees = ingredient_valide()
+    donnees["placard"] = valeur
+    assert any("placard" in e for e in erreurs_ingredient(donnees))
+
+
+def test_placard_cle_obligatoire() -> None:
+    donnees = ingredient_valide()
+    del donnees["placard"]
+    assert any("placard" in e for e in erreurs_ingredient(donnees))

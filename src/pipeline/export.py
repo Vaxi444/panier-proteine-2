@@ -49,6 +49,7 @@ def _exporter_recette(
                 "rayon": ingredient.rayon.value,
                 "preparation": ligne.preparation,
                 "cout_eur": _euros(cout.par_ingredient[ligne.ingredient]),
+                "placard": ingredient.placard,
             }
         )
     return {

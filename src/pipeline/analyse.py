@@ -68,6 +68,7 @@ CLES_INGREDIENT = frozenset(
         "regimes",
         "allergenes",
         "justification_etiquettes",
+        "placard",
     }
 )
 
@@ -410,6 +411,7 @@ def analyser_ingredient(donnees: object) -> Ingredient:
     absences = _analyser_absences(donnees["absences_a_zero"], erreurs)
     fourchette = _analyser_fourchette(donnees["prix_kg_plausible"], erreurs)
 
+    placard = _booleen(donnees["placard"], "placard", erreurs)
     regimes = _liste_enum(Regime, donnees["regimes"], "regimes", erreurs)
     allergenes = _liste_enum(Allergene, donnees["allergenes"], "allergenes", erreurs)
     justification = _texte_ou_null(
@@ -446,4 +448,5 @@ def analyser_ingredient(donnees: object) -> Ingredient:
         regimes=regimes,
         allergenes=allergenes,
         justification_etiquettes=justification,
+        placard=placard,
     )

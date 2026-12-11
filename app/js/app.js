@@ -4,6 +4,7 @@
 import { lire, ecrire } from "./stockage.js";
 import { exclusionsValides, marquerVues, proposer, purgerHistorique } from "./recommandation.js";
 import { lireEntree, prochaineEntree, retourParHistorique } from "./navigation.js";
+import { cochesValides, modeValide } from "./liste-courses.js";
 import { afficherFiltres, montrerPucesChoisies } from "./ecrans/filtres.js";
 import { afficherPile } from "./ecrans/pile.js";
 import { afficherRecette } from "./ecrans/recette.js";
@@ -29,6 +30,7 @@ function filtresEnregistres() {
     tempsMax: TEMPS.includes(filtres.tempsMax) ? filtres.tempsMax : null,
     equipement: chaines(lire("equipement", EQUIPEMENT_COMPLET), EQUIPEMENT_COMPLET),
     exclusions: exclusionsValides(lire("exclusions", null)),
+    mode: modeValide(filtres.mode),
   };
 }
 
@@ -46,6 +48,8 @@ const etat = {
   historique: historiqueEnregistre(),
   masquees: chaines(lire("masquees", []), []),
   courses: chaines(lire("courses", []), []),
+  /** Ingrédients cochés "déjà chez moi" dans la liste de courses. */
+  dejaChezMoi: chaines(lire("deja_chez_moi", []), []),
   /** Pile en cours : { cartes, total, index, gardees }. */
   pile: null,
   ecran: "filtres",
@@ -137,8 +141,8 @@ const app = {
   },
 
   enregistrerFiltres() {
-    const { cuisines, types, budgetMax, tempsMax, equipement } = etat.filtres;
-    ecrire("filtres", { cuisines, types, budgetMax, tempsMax });
+    const { cuisines, types, budgetMax, tempsMax, equipement, mode } = etat.filtres;
+    ecrire("filtres", { cuisines, types, budgetMax, tempsMax, mode });
     ecrire("equipement", equipement);
     ecrire("exclusions", etat.filtres.exclusions);
     ecrire("frigo", etat.frigo);
@@ -169,9 +173,17 @@ const app = {
     majNavigation();
   },
 
+  basculerDejaChezMoi(id) {
+    etat.dejaChezMoi = etat.dejaChezMoi.includes(id)
+      ? etat.dejaChezMoi.filter((autre) => autre !== id)
+      : [...etat.dejaChezMoi, id];
+    ecrire("deja_chez_moi", etat.dejaChezMoi);
+  },
+
   retirerDesCourses(id) {
     etat.courses = etat.courses.filter((autre) => autre !== id);
     ecrire("courses", etat.courses);
+    oublierCochesInutiles();
     majNavigation();
   },
 
@@ -188,6 +200,13 @@ const app = {
     minuteurToast = setTimeout(() => toast.classList.remove("toast--visible"), DUREE_TOAST_MS);
   },
 };
+
+/** Les coches "déjà chez moi" d'ingrédients sortis de la liste sont oubliées. */
+function oublierCochesInutiles() {
+  const recettes = etat.courses.map((id) => app.recette(id)).filter(Boolean);
+  etat.dejaChezMoi = cochesValides(etat.dejaChezMoi, recettes);
+  ecrire("deja_chez_moi", etat.dejaChezMoi);
+}
 
 function majNavigation() {
   const coursesActif = etat.ecran === "courses" || etat.parametres.origine === "courses";
@@ -230,6 +249,7 @@ async function demarrer() {
   // Une recette retirée des données ne reste ni dans les courses ni dans la pile.
   const connues = new Set(etat.recettes.map((recette) => recette.id));
   etat.courses = etat.courses.filter((id) => connues.has(id));
+  oublierCochesInutiles();
   // Rechargement : l'écran de l'entrée courante est réaffiché (pile recréée si besoin).
   const entree = lireEntree(history.state);
   history.replaceState(entree, "");

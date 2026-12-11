@@ -40,6 +40,7 @@ def ingredient(identifiant: str, code: int | None, **autres: Any) -> dict[str, A
         "regimes": [],
         "allergenes": [],
         "justification_etiquettes": None,
+        "placard": False,
         **autres,
     }
 
