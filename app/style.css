@@ -226,7 +226,12 @@ a:hover { color: var(--accent-survol); }
 
 .puces--rangee.puces--au-bout { -webkit-mask-image: none; mask-image: none; }
 
+/* La puce amenée par scrollIntoView ne finit pas sous le fondu. */
+.puces--rangee { scroll-padding-inline: 20px 48px; }
+
 .puces--rangee::-webkit-scrollbar { display: none; }
+
+.etiquette { margin: 4px 0 -4px; font-size: 14px; font-weight: 500; color: var(--texte-secondaire); }
 .puces--rangee .puce { flex-shrink: 0; }
 
 .puce {
@@ -395,10 +400,13 @@ a:hover { color: var(--accent-survol); }
 
 /* --- Pile de cartes --- */
 
-.contenu--pile { gap: 20px; }
+.contenu--pile { gap: 16px; }
 
-.pile { position: relative; height: clamp(400px, 56dvh, 470px); flex-shrink: 0; }
-.pile--compacte { height: clamp(290px, 40dvh, 330px); }
+/* La carte prend la hauteur restante ; boutons et consigne restent en bas, juste
+   au-dessus de la barre de navigation (zone du pouce). */
+.contenu--pile > .pile { flex: 1 1 auto; min-height: 260px; }
+
+.pile { position: relative; }
 
 .pile__derriere {
   position: absolute;
@@ -485,7 +493,7 @@ a:hover { color: var(--accent-survol); }
   color: var(--texte-secondaire);
   overflow: hidden;
   display: -webkit-box;
-  -webkit-line-clamp: 3;
+  -webkit-line-clamp: 5;
   -webkit-box-orient: vertical;
 }
 

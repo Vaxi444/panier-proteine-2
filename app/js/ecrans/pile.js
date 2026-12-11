@@ -167,8 +167,7 @@ function enCours(app) {
     avertissement,
     el(
       "div",
-      // Sans photo, la pile est moins haute : pas de vide sous le résumé.
-      { class: recette.photo ? "pile" : "pile pile--compacte" },
+      { class: "pile" },
       restantes > 2 ? el("div", { class: "pile__derriere pile__derriere--2", "aria-hidden": "true" }) : null,
       restantes > 1 ? el("div", { class: "pile__derriere pile__derriere--1", "aria-hidden": "true" }) : null,
       dessus,

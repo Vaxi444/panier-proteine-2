@@ -43,24 +43,32 @@ function puceEnvie(id, libelle, compte, active, surClic) {
 function groupeEnvie(app, groupe, libelles, libelleGroupe) {
   const { etat } = app;
   const f = etat.filtres;
-  const changer = (valeurs) => () => {
+  // Après le re-rendu, la rangée défile jusqu'à la puce touchée (rien si elle est déjà visible).
+  const changer = (valeurs, idPuce) => () => {
     f[groupe] = valeurs;
     app.enregistrerFiltres();
     app.rafraichir();
+    document.getElementById(idPuce)?.scrollIntoView({ inline: "nearest", block: "nearest" });
   };
   const { tout, puces } = pucesEnvie(etat.recettes, f, etat.masquees, groupe, Object.keys(libelles));
-  return rangee(libelleGroupe, [
-    puceEnvie(`envie-tout-${groupe}`, "Tout", tout.compte, tout.active, changer([])),
-    ...puces.map((puce) =>
-      puceEnvie(`envie-${puce.valeur}`, libelles[puce.valeur], puce.compte, puce.active, changer(basculer(f[groupe], puce.valeur))),
-    ),
-  ]);
+  const idTout = `envie-tout-${groupe}`;
+  const idTitre = `titre-envie-${groupe}`;
+  return [
+    el("h3", { class: "etiquette", id: idTitre }, libelleGroupe),
+    rangee(idTitre, [
+      puceEnvie(idTout, "Tout", tout.compte, tout.active, changer([], idTout)),
+      ...puces.map((puce) => {
+        const id = `envie-${puce.valeur}`;
+        return puceEnvie(id, libelles[puce.valeur], puce.compte, puce.active, changer(basculer(f[groupe], puce.valeur), id));
+      }),
+    ]),
+  ];
 }
 
 /** Rangée de puces qui défile horizontalement : fondu sur le bord droit tant
  * qu'il reste des puces cachées (classe `puces--au-bout` sinon). */
-function rangee(libelle, puces) {
-  const conteneur = el("div", { class: "puces puces--rangee", role: "group", "aria-label": libelle }, puces);
+function rangee(idTitre, puces) {
+  const conteneur = el("div", { class: "puces puces--rangee", role: "group", "aria-labelledby": idTitre }, puces);
   const majFondu = () => {
     const reste = conteneur.scrollWidth - conteneur.clientWidth - conteneur.scrollLeft;
     conteneur.classList.toggle("puces--au-bout", reste <= 1);
@@ -76,8 +84,8 @@ function sectionEnvie(app) {
     "section",
     { class: "section", "aria-labelledby": "titre-envie" },
     el("h2", { class: "section__titre", id: "titre-envie" }, "Envie"),
-    groupeEnvie(app, "cuisines", LIBELLES_CUISINES, "Cuisines"),
-    groupeEnvie(app, "types", LIBELLES_TYPES, "Types de plat"),
+    ...groupeEnvie(app, "cuisines", LIBELLES_CUISINES, "Cuisine"),
+    ...groupeEnvie(app, "types", LIBELLES_TYPES, "Type de plat"),
   );
 }
 
