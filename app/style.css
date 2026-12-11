@@ -226,9 +226,6 @@ a:hover { color: var(--accent-survol); }
 
 .puces--rangee.puces--au-bout { -webkit-mask-image: none; mask-image: none; }
 
-/* La puce amenée par scrollIntoView ne finit pas sous le fondu. */
-.puces--rangee { scroll-padding-inline: 20px 48px; }
-
 .puces--rangee::-webkit-scrollbar { display: none; }
 
 .etiquette { margin: 4px 0 -4px; font-size: 14px; font-weight: 500; color: var(--texte-secondaire); }
@@ -589,6 +586,8 @@ a:hover { color: var(--accent-survol); }
 
 .ingredients { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.45; }
 .ingredient { display: flex; justify-content: space-between; gap: 12px; }
+.allergenes { margin: 4px 0 0; font-size: 15px; font-weight: 500; }
+
 .ingredient__preparation { color: var(--texte-secondaire); }
 .ingredient__quantite { flex-shrink: 0; color: var(--texte-secondaire); }
 

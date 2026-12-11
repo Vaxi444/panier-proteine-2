@@ -2,7 +2,8 @@
 // ni au stockage. Règles (SPEC section 6, moment A) :
 // - filtres stricts : envie (ET entre cuisines et types de plat, OU dans un groupe,
 //   groupe vide = pas de filtre), budget par portion, temps total, équipement,
-//   recettes masquées exclues ;
+//   recettes masquées exclues, "Je ne mange pas" (régimes et allergènes, exclusion
+//   stricte : une seule étiquette exclue suffit ; traces non comptées) ;
 // - tri : ingrédients du frigo utilisés, puis recettes non vues depuis 7 jours,
 //   puis vues le plus anciennement, puis mélange du jour (graine = date locale :
 //   même pile toute la journée, autre ordre le lendemain) ;
@@ -14,6 +15,55 @@
 export const TAILLE_PILE = 5;
 export const JOUR_MS = 24 * 60 * 60 * 1000;
 export const DUREE_ANTI_REPETITION_MS = 7 * JOUR_MS;
+
+/** Régimes proposés -> étiquettes de régime exclues (fromages comptés végétariens). */
+export const REGIMES_EXCLUS = {
+  vegetarien: ["viande", "volaille", "porc", "poisson", "fruits_de_mer"],
+  sans_porc: ["porc"],
+  sans_poisson_fruits_de_mer: ["poisson", "fruits_de_mer"],
+};
+
+/** Les 14 allergènes de l'annexe II du règlement (UE) 1169/2011. */
+export const ALLERGENES = [
+  "gluten",
+  "crustaces",
+  "oeufs",
+  "poissons",
+  "arachides",
+  "soja",
+  "lait",
+  "fruits_a_coque",
+  "celeri",
+  "moutarde",
+  "sesame",
+  "sulfites",
+  "lupin",
+  "mollusques",
+];
+
+/** Réglage "Je ne mange pas" relu du stockage : valeurs connues seulement. */
+export function exclusionsValides(brut) {
+  const liste = (valeur, connues) => (Array.isArray(valeur) ? valeur.filter((v) => connues.includes(v)) : []);
+  if (!brut || typeof brut !== "object" || Array.isArray(brut)) return { regimes: [], allergenes: [] };
+  return {
+    regimes: liste(brut.regimes, Object.keys(REGIMES_EXCLUS)),
+    allergenes: liste(brut.allergenes, ALLERGENES),
+  };
+}
+
+/** Vrai si la recette respecte les exclusions. Étiquettes absentes : exclue dès
+ * qu'une exclusion est active (jamais "à peu près"). */
+function respecteExclusions(recette, exclusions) {
+  const regimes = exclusions?.regimes ?? [];
+  const allergenes = exclusions?.allergenes ?? [];
+  if (regimes.length === 0 && allergenes.length === 0) return true;
+  if (!Array.isArray(recette.regimes) || !Array.isArray(recette.allergenes)) return false;
+  const interdits = new Set(regimes.flatMap((regime) => REGIMES_EXCLUS[regime] ?? []));
+  return (
+    !recette.regimes.some((etiquette) => interdits.has(etiquette)) &&
+    !recette.allergenes.some((allergene) => allergenes.includes(allergene))
+  );
+}
 
 function dansGroupe(valeur, groupe) {
   return groupe.length === 0 || groupe.includes(valeur);
@@ -37,7 +87,8 @@ export function filtrer(recettes, filtres, masquees = []) {
       dansGroupe(recette.type_plat, filtres.types) &&
       dansBudget(recette, filtres.budgetMax) &&
       (filtres.tempsMax === null || recette.temps_total_min <= filtres.tempsMax) &&
-      recette.equipement.every((appareil) => equipement.has(appareil)),
+      recette.equipement.every((appareil) => equipement.has(appareil)) &&
+      respecteExclusions(recette, filtres.exclusions),
   );
 }
 

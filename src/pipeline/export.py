@@ -63,6 +63,21 @@ def _exporter_recette(
         "equipement": [equipement.value for equipement in recette.equipement],
         "ingredients": ingredients,
         "etapes": list(recette.etapes),
+        # Réunion des étiquettes des ingrédients : exclusions "Je ne mange pas" de l'appli.
+        "regimes": sorted(
+            {
+                regime.value
+                for ligne in recette.ingredients
+                for regime in referentiel[ligne.ingredient].regimes
+            }
+        ),
+        "allergenes": sorted(
+            {
+                allergene.value
+                for ligne in recette.ingredients
+                for allergene in referentiel[ligne.ingredient].allergenes
+            }
+        ),
         # Ingrédients sources de protéines (au moins 30 % des protéines du plat),
         # par part décroissante : l'appli varie les sources dans une pile.
         "sources_proteines": [

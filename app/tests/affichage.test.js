@@ -3,7 +3,11 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 
 import {
+  MENTION_ETIQUETTES,
   classeBandeau,
+  ligneAllergenes,
+  resumeExclusions,
+  defilementPourVoir,
   formaterPrix,
   formaterProteines,
   jourDuSoir,
@@ -91,4 +95,51 @@ test("bandeau de la carte : réduit tant que la recette n'a pas de photo", () =>
   assert.equal(classeBandeau({ id: "dal" }), "carte__bandeau carte__bandeau--sans-photo");
   assert.equal(classeBandeau({ id: "dal", photo: null }), "carte__bandeau carte__bandeau--sans-photo");
   assert.equal(classeBandeau({ id: "dal", photo: { fichier: "photos/dal.webp" } }), "carte__bandeau");
+});
+
+// Rangée de 300 px, marges 20 px à gauche et 48 px à droite (fondu).
+const RANGEE = { largeur: 300, margeGauche: 20, margeDroite: 48 };
+
+test("défilement : puce déjà entièrement visible, rien ne bouge", () => {
+  assert.equal(defilementPourVoir({ debut: 40, fin: 120 }, { ...RANGEE, defilement: 0 }), 0);
+  assert.equal(defilementPourVoir({ debut: 140, fin: 220 }, { ...RANGEE, defilement: 30 }), 30);
+});
+
+test("défilement : puce cachée à droite, amenée juste avant le fondu", () => {
+  // fin 400 doit finir à 300 - 48 = 252 px du bord visible : défilement 148.
+  assert.equal(defilementPourVoir({ debut: 320, fin: 400 }, { ...RANGEE, defilement: 0 }), 148);
+});
+
+test("défilement : puce cachée à gauche, amenée après la marge gauche", () => {
+  assert.equal(defilementPourVoir({ debut: 60, fin: 140 }, { ...RANGEE, defilement: 200 }), 40);
+});
+
+test("défilement : jamais négatif", () => {
+  assert.equal(defilementPourVoir({ debut: 10, fin: 90 }, { ...RANGEE, defilement: 100 }), 0);
+});
+
+// --- "Je ne mange pas" et allergènes ---
+
+test("mention sur les étiquettes, texte exact", () => {
+  assert.equal(
+    MENTION_ETIQUETTES,
+    'Les traces ("peut contenir") ne sont pas prises en compte. Vérifiez toujours les étiquettes des produits.',
+  );
+});
+
+test("ligne Allergènes de la fiche", () => {
+  assert.equal(ligneAllergenes(["gluten", "soja"]), "Allergènes : gluten, soja");
+  assert.equal(ligneAllergenes(["fruits_a_coque", "celeri"]), "Allergènes : fruits à coque, céleri");
+  assert.equal(ligneAllergenes([]), "Allergènes : aucun des 14 allergènes réglementaires");
+  assert.equal(ligneAllergenes(undefined), "Allergènes : non renseignés");
+});
+
+test("résumé du réglage Je ne mange pas", () => {
+  assert.equal(resumeExclusions({ regimes: [], allergenes: [] }), "Rien d'exclu");
+  assert.equal(resumeExclusions({ regimes: ["vegetarien"], allergenes: [] }), "Végétarien");
+  assert.equal(
+    resumeExclusions({ regimes: ["sans_porc", "vegetarien"], allergenes: ["lait", "gluten"] }),
+    "Végétarien, sans porc ; sans gluten, sans lait",
+  );
+  assert.equal(resumeExclusions({ regimes: [], allergenes: ["sesame"] }), "Sans sésame");
 });

@@ -18,7 +18,12 @@
     "prix_kg_plausible": {
       "min": 8,
       "max": 20
-    }
+    },
+    "regimes": [
+      "volaille"
+    ],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "escalope_dinde",
@@ -39,7 +44,12 @@
     "prix_kg_plausible": {
       "min": 9,
       "max": 20
-    }
+    },
+    "regimes": [
+      "volaille"
+    ],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "oeuf",
@@ -63,7 +73,14 @@
     "prix_kg_plausible": {
       "min": 3,
       "max": 12
-    }
+    },
+    "regimes": [
+      "oeuf"
+    ],
+    "allergenes": [
+      "oeufs"
+    ],
+    "justification_etiquettes": "oeuf de poule, seul ingrédient"
   },
   {
     "id": "saumon",
@@ -84,7 +101,14 @@
     "prix_kg_plausible": {
       "min": 15,
       "max": 40
-    }
+    },
+    "regimes": [
+      "poisson"
+    ],
+    "allergenes": [
+      "poissons"
+    ],
+    "justification_etiquettes": null
   },
   {
     "id": "cabillaud",
@@ -105,7 +129,14 @@
     "prix_kg_plausible": {
       "min": 12,
       "max": 35
-    }
+    },
+    "regimes": [
+      "poisson"
+    ],
+    "allergenes": [
+      "poissons"
+    ],
+    "justification_etiquettes": null
   },
   {
     "id": "crevettes",
@@ -126,7 +157,15 @@
     "prix_kg_plausible": {
       "min": 12,
       "max": 40
-    }
+    },
+    "regimes": [
+      "fruits_de_mer"
+    ],
+    "allergenes": [
+      "crustaces",
+      "sulfites"
+    ],
+    "justification_etiquettes": "crevettes crues surgelées : souvent traitées aux sulfites (E221 à E228) contre le noircissement"
   },
   {
     "id": "thon_naturel",
@@ -147,7 +186,14 @@
     "prix_kg_plausible": {
       "min": 10,
       "max": 30
-    }
+    },
+    "regimes": [
+      "poisson"
+    ],
+    "allergenes": [
+      "poissons"
+    ],
+    "justification_etiquettes": "thon au naturel : thon, eau, sel"
   },
   {
     "id": "lentilles_corail",
@@ -168,7 +214,10 @@
     "prix_kg_plausible": {
       "min": 2.5,
       "max": 8
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": "lentilles seules"
   },
   {
     "id": "lentilles_vertes",
@@ -189,7 +238,10 @@
     "prix_kg_plausible": {
       "min": 2,
       "max": 7
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": "lentilles seules"
   },
   {
     "id": "pois_chiches",
@@ -210,7 +262,10 @@
     "prix_kg_plausible": {
       "min": 2,
       "max": 9
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": "pois chiches, eau, sel"
   },
   {
     "id": "haricots_rouges",
@@ -231,7 +286,10 @@
     "prix_kg_plausible": {
       "min": 2,
       "max": 9
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": "haricots rouges, eau, sel"
   },
   {
     "id": "tofu",
@@ -252,7 +310,12 @@
     "prix_kg_plausible": {
       "min": 5,
       "max": 16
-    }
+    },
+    "regimes": [],
+    "allergenes": [
+      "soja"
+    ],
+    "justification_etiquettes": "graines de soja, eau, coagulant"
   },
   {
     "id": "fromage_blanc",
@@ -273,7 +336,14 @@
     "prix_kg_plausible": {
       "min": 1.5,
       "max": 6
-    }
+    },
+    "regimes": [
+      "produit_laitier"
+    ],
+    "allergenes": [
+      "lait"
+    ],
+    "justification_etiquettes": "lait et ferments"
   },
   {
     "id": "feta",
@@ -294,7 +364,14 @@
     "prix_kg_plausible": {
       "min": 8,
       "max": 25
-    }
+    },
+    "regimes": [
+      "produit_laitier"
+    ],
+    "allergenes": [
+      "lait"
+    ],
+    "justification_etiquettes": "lait de brebis (et de chèvre), sel, présure, ferments ; présure animale non étiquetée (fromages comptés végétariens)"
   },
   {
     "id": "parmesan",
@@ -315,7 +392,15 @@
     "prix_kg_plausible": {
       "min": 18,
       "max": 45
-    }
+    },
+    "regimes": [
+      "produit_laitier"
+    ],
+    "allergenes": [
+      "lait",
+      "oeufs"
+    ],
+    "justification_etiquettes": "lait, sel, présure ; allergène oeufs par prudence : le Grana Padano, souvent vendu pour du parmesan, contient du lysozyme d'oeuf (E1105)"
   },
   {
     "id": "pates_completes",
@@ -336,7 +421,12 @@
     "prix_kg_plausible": {
       "min": 1.2,
       "max": 5
-    }
+    },
+    "regimes": [],
+    "allergenes": [
+      "gluten"
+    ],
+    "justification_etiquettes": "semoule complète de blé dur, eau"
   },
   {
     "id": "riz_basmati",
@@ -357,7 +447,10 @@
     "prix_kg_plausible": {
       "min": 1.5,
       "max": 6
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": "riz seul"
   },
   {
     "id": "quinoa",
@@ -378,7 +471,10 @@
     "prix_kg_plausible": {
       "min": 4,
       "max": 14
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": "quinoa seul"
   },
   {
     "id": "semoule",
@@ -399,7 +495,12 @@
     "prix_kg_plausible": {
       "min": 1,
       "max": 5
-    }
+    },
+    "regimes": [],
+    "allergenes": [
+      "gluten"
+    ],
+    "justification_etiquettes": "semoule de blé dur précuite"
   },
   {
     "id": "pomme_de_terre",
@@ -420,7 +521,10 @@
     "prix_kg_plausible": {
       "min": 0.8,
       "max": 3
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "patate_douce",
@@ -441,7 +545,10 @@
     "prix_kg_plausible": {
       "min": 1.5,
       "max": 5
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "tomate",
@@ -465,7 +572,10 @@
     "prix_kg_plausible": {
       "min": 1.5,
       "max": 6
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "tomates_concassees",
@@ -486,7 +596,10 @@
     "prix_kg_plausible": {
       "min": 1,
       "max": 5
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": "tomates, jus de tomate"
   },
   {
     "id": "courgette",
@@ -510,7 +623,10 @@
     "prix_kg_plausible": {
       "min": 1.5,
       "max": 5
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "poivron_rouge",
@@ -534,7 +650,10 @@
     "prix_kg_plausible": {
       "min": 2,
       "max": 7
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "oignon",
@@ -558,7 +677,10 @@
     "prix_kg_plausible": {
       "min": 1,
       "max": 4
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "ail",
@@ -582,7 +704,10 @@
     "prix_kg_plausible": {
       "min": 5,
       "max": 20
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "carotte",
@@ -606,7 +731,10 @@
     "prix_kg_plausible": {
       "min": 0.8,
       "max": 3.5
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "brocoli",
@@ -627,7 +755,10 @@
     "prix_kg_plausible": {
       "min": 2,
       "max": 7
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "epinards",
@@ -648,7 +779,10 @@
     "prix_kg_plausible": {
       "min": 2,
       "max": 15
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "champignons",
@@ -669,7 +803,10 @@
     "prix_kg_plausible": {
       "min": 3,
       "max": 10
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "concombre",
@@ -690,7 +827,10 @@
     "prix_kg_plausible": {
       "min": 2,
       "max": 8
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "laitue",
@@ -711,7 +851,10 @@
     "prix_kg_plausible": {
       "min": 2,
       "max": 8
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "avocat",
@@ -732,7 +875,10 @@
     "prix_kg_plausible": {
       "min": 8,
       "max": 30
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "mais_doux",
@@ -753,7 +899,10 @@
     "prix_kg_plausible": {
       "min": 2.5,
       "max": 9
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": "maïs doux, eau, sel"
   },
   {
     "id": "petits_pois",
@@ -774,7 +923,10 @@
     "prix_kg_plausible": {
       "min": 1.5,
       "max": 7
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": "petits pois seuls"
   },
   {
     "id": "gingembre",
@@ -795,7 +947,10 @@
     "prix_kg_plausible": {
       "min": 4,
       "max": 15
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "coriandre",
@@ -816,7 +971,10 @@
     "prix_kg_plausible": {
       "min": 10,
       "max": 80
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "citron",
@@ -837,7 +995,10 @@
     "prix_kg_plausible": {
       "min": 5,
       "max": 25
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "huile_olive",
@@ -858,7 +1019,10 @@
     "prix_kg_plausible": {
       "min": 6,
       "max": 20
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": "huile d'olive seule"
   },
   {
     "id": "sauce_soja",
@@ -879,7 +1043,13 @@
     "prix_kg_plausible": {
       "min": 4,
       "max": 35
-    }
+    },
+    "regimes": [],
+    "allergenes": [
+      "gluten",
+      "soja"
+    ],
+    "justification_etiquettes": "sauce soja classique brassée avec du blé (le tamari sans gluten est un autre produit)"
   },
   {
     "id": "curry_poudre",
@@ -900,7 +1070,12 @@
     "prix_kg_plausible": {
       "min": 10,
       "max": 120
-    }
+    },
+    "regimes": [],
+    "allergenes": [
+      "moutarde"
+    ],
+    "justification_etiquettes": "mélanges courants avec graines de moutarde"
   },
   {
     "id": "cumin",
@@ -921,7 +1096,10 @@
     "prix_kg_plausible": {
       "min": 10,
       "max": 120
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": "épice pure (traces non comptées)"
   },
   {
     "id": "paprika",
@@ -942,7 +1120,10 @@
     "prix_kg_plausible": {
       "min": 10,
       "max": 120
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": "épice pure (traces non comptées)"
   },
   {
     "id": "sel",
@@ -963,7 +1144,10 @@
     "prix_kg_plausible": {
       "min": 0.2,
       "max": 6
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": "sel seul"
   },
   {
     "id": "eau",
@@ -981,7 +1165,10 @@
     "nom_piece": null,
     "approximation": null,
     "absences_a_zero": {},
-    "prix_kg_plausible": null
+    "prix_kg_plausible": null,
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": null
   },
   {
     "id": "bouillon_legumes",
@@ -1002,7 +1189,13 @@
     "prix_kg_plausible": {
       "min": 0.1,
       "max": 1
-    }
+    },
+    "regimes": [],
+    "allergenes": [
+      "celeri",
+      "gluten"
+    ],
+    "justification_etiquettes": "céleri dans la plupart des bouillons de légumes ; blé fréquent dans les cubes"
   },
   {
     "id": "colin_alaska",
@@ -1023,7 +1216,14 @@
     "prix_kg_plausible": {
       "min": 6,
       "max": 20
-    }
+    },
+    "regimes": [
+      "poisson"
+    ],
+    "allergenes": [
+      "poissons"
+    ],
+    "justification_etiquettes": "filet de colin surgelé, seul ingrédient"
   },
   {
     "id": "pois_chiches_secs",
@@ -1044,7 +1244,10 @@
     "prix_kg_plausible": {
       "min": 2,
       "max": 7
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": "pois chiches seuls"
   },
   {
     "id": "epinards_surgeles",
@@ -1065,7 +1268,10 @@
     "prix_kg_plausible": {
       "min": 1.5,
       "max": 6
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": "épinards seuls"
   },
   {
     "id": "brocoli_surgele",
@@ -1086,6 +1292,9 @@
     "prix_kg_plausible": {
       "min": 1.5,
       "max": 6
-    }
+    },
+    "regimes": [],
+    "allergenes": [],
+    "justification_etiquettes": "brocoli seul"
   }
 ]

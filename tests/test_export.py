@@ -1,5 +1,7 @@
 """Tests de la construction des sorties : recettes pour l'appli et rapport."""
 
+from dataclasses import replace
+
 from pipeline.budget import SourceProteines
 from pipeline.export import (
     construire_rapport,
@@ -8,6 +10,7 @@ from pipeline.export import (
     ingredients_a_relier,
 )
 from pipeline.modeles import (
+    Allergene,
     Cuisine,
     Equipement,
     Ingredient,
@@ -18,6 +21,7 @@ from pipeline.modeles import (
     Rayon,
     Recette,
     RecetteValidee,
+    Regime,
     Rejet,
     ResultatNutriscore,
     TypePlat,
@@ -254,3 +258,23 @@ def test_sources_de_proteines_exportees_par_part_decroissante() -> None:
     sources = {"omelette": (SourceProteines("oeuf", 0.6), SourceProteines("epinards", 0.35))}
     [sortie] = construire_recettes([validee("omelette")], REFERENTIEL, COUTS, sources)
     assert sortie["sources_proteines"] == ["oeuf", "epinards"]
+
+
+def test_etiquettes_de_la_recette_reunion_de_celles_des_ingredients() -> None:
+    referentiel = {
+        "oeuf": replace(REFERENTIEL["oeuf"], regimes=(Regime.OEUF,), allergenes=(Allergene.OEUFS,)),
+        "epinards": replace(
+            REFERENTIEL["epinards"],
+            regimes=(Regime.PRODUIT_LAITIER,),
+            allergenes=(Allergene.LAIT, Allergene.OEUFS),
+        ),
+    }
+    [sortie] = construire_recettes([validee("omelette")], referentiel, COUTS, SOURCES)
+    assert sortie["regimes"] == ["oeuf", "produit_laitier"]
+    assert sortie["allergenes"] == ["lait", "oeufs"]
+
+
+def test_recette_sans_etiquette() -> None:
+    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL, COUTS, SOURCES)
+    assert sortie["regimes"] == []
+    assert sortie["allergenes"] == []

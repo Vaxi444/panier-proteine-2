@@ -37,6 +37,9 @@ def ingredient(identifiant: str, code: int | None, **autres: Any) -> dict[str, A
         "approximation": None,
         "absences_a_zero": {},
         "prix_kg_plausible": None,
+        "regimes": [],
+        "allergenes": [],
+        "justification_etiquettes": None,
         **autres,
     }
 
@@ -105,7 +108,7 @@ def racine(tmp_path: Path) -> Path:
     ecrire(
         tmp_path / "data" / "ingredients.json",
         [
-            ingredient("poulet", 1),
+            ingredient("poulet", 1, regimes=["volaille"]),
             ingredient("courgette", 2, rayon="fruits_legumes", fruit_legume_legumineuse=True),
             ingredient(
                 "oeuf",
@@ -113,8 +116,11 @@ def racine(tmp_path: Path) -> Path:
                 rayon="cremerie",
                 poids_piece_g=50,
                 nom_piece={"singulier": "oeuf", "pluriel": "oeufs"},
+                regimes=["oeuf"],
+                allergenes=["oeufs"],
+                justification_etiquettes="oeuf seul",
             ),
-            ingredient("quinoa", None, rayon="epicerie"),
+            ingredient("quinoa", None, rayon="epicerie", justification_etiquettes="quinoa seul"),
         ],
     )
     ecrire(

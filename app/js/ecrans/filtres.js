@@ -2,12 +2,17 @@
 
 import { el, icone, ICONES } from "../dom.js";
 import {
+  LIBELLES_ALLERGENES,
   LIBELLES_CUISINES,
+  LIBELLES_REGIMES_EXCLUS,
+  MENTION_ETIQUETTES,
+  defilementPourVoir,
   LIBELLES_EQUIPEMENT,
   LIBELLES_TYPES,
   formaterTemps,
   jourDuSoir,
   libelleBudget,
+  resumeExclusions,
 } from "../affichage.js";
 import { ingredientsDisponibles, pucesEnvie } from "../recommandation.js";
 
@@ -17,6 +22,7 @@ const TEMPS = [15, 30, 45];
 // État d'interface seulement (non mémorisé) : le frigo est replié par défaut.
 let frigoOuvert = false;
 let equipementOuvert = false;
+let exclusionsOuvert = false;
 let messageFrigo = "";
 
 function basculer(liste, valeur) {
@@ -26,6 +32,11 @@ function basculer(liste, valeur) {
 /** Minuscules, sans accents : "Épinards" et "epinards" se valent. */
 function normaliser(texte) {
   return texte.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
+}
+
+/** Puce à bascule sans compte (équipement, "Je ne mange pas"). */
+function puceSimple(id, libelle, active, surClic) {
+  return el("button", { type: "button", id, class: "puce", "aria-pressed": String(active), onclick: surClic }, libelle);
 }
 
 function puceEnvie(id, libelle, compte, active, surClic) {
@@ -48,7 +59,8 @@ function groupeEnvie(app, groupe, libelles, libelleGroupe) {
     f[groupe] = valeurs;
     app.enregistrerFiltres();
     app.rafraichir();
-    document.getElementById(idPuce)?.scrollIntoView({ inline: "nearest", block: "nearest" });
+    const puce = document.getElementById(idPuce);
+    if (puce) amenerEnVue(puce.parentElement, puce);
   };
   const { tout, puces } = pucesEnvie(etat.recettes, f, etat.masquees, groupe, Object.keys(libelles));
   const idTout = `envie-tout-${groupe}`;
@@ -63,6 +75,28 @@ function groupeEnvie(app, groupe, libelles, libelleGroupe) {
       }),
     ]),
   ];
+}
+
+// Marges de la rangée : padding gauche, et fondu à droite (voir style.css).
+const MARGE_GAUCHE_PX = 20;
+const MARGE_DROITE_PX = 48;
+
+/** Défile la rangée, sans animation, pour que la puce soit entièrement visible. */
+function amenerEnVue(rangee, puce) {
+  const origine = rangee.getBoundingClientRect().left - rangee.scrollLeft;
+  const cadre = puce.getBoundingClientRect();
+  rangee.scrollLeft = defilementPourVoir(
+    { debut: cadre.left - origine, fin: cadre.right - origine },
+    { defilement: rangee.scrollLeft, largeur: rangee.clientWidth, margeGauche: MARGE_GAUCHE_PX, margeDroite: MARGE_DROITE_PX },
+  );
+}
+
+/** Ouverture de l'écran Filtres : chaque rangée montre sa première puce sélectionnée. */
+export function montrerPucesChoisies() {
+  for (const rangee of document.querySelectorAll("#ecran .puces--rangee")) {
+    const puce = rangee.querySelector('.puce[aria-pressed="true"]');
+    if (puce) amenerEnVue(rangee, puce);
+  }
 }
 
 /** Rangée de puces qui défile horizontalement : fondu sur le bord droit tant
@@ -220,6 +254,75 @@ function segments(app, { titre, idTitre, valeurs, courante, libelle, choisir, co
   );
 }
 
+/** "Je ne mange pas" : régimes et 14 allergènes, exclusion stricte, mémorisé. */
+function sectionExclusions(app) {
+  const f = app.etat.filtres;
+  const basculerExclusion = (groupe, valeur) => () => {
+    f.exclusions = { ...f.exclusions, [groupe]: basculer(f.exclusions[groupe], valeur) };
+    app.enregistrerFiltres();
+    app.rafraichir();
+  };
+  const contenuOuvert = exclusionsOuvert
+    ? el(
+        "div",
+        { class: "section", id: "exclusions-liste" },
+        el("h3", { class: "etiquette", id: "titre-exclusions-regimes" }, "Régime"),
+        el(
+          "div",
+          { class: "puces", role: "group", "aria-labelledby": "titre-exclusions-regimes" },
+          Object.entries(LIBELLES_REGIMES_EXCLUS).map(([valeur, nom]) =>
+            puceSimple(`exclusion-regime-${valeur}`, nom, f.exclusions.regimes.includes(valeur), basculerExclusion("regimes", valeur)),
+          ),
+        ),
+        el("h3", { class: "etiquette", id: "titre-exclusions-allergenes" }, "Allergènes"),
+        el(
+          "div",
+          { class: "puces", role: "group", "aria-labelledby": "titre-exclusions-allergenes" },
+          Object.entries(LIBELLES_ALLERGENES).map(([valeur, nom]) =>
+            puceSimple(
+              `exclusion-allergene-${valeur}`,
+              nom,
+              f.exclusions.allergenes.includes(valeur),
+              basculerExclusion("allergenes", valeur),
+            ),
+          ),
+        ),
+      )
+    : null;
+  return el(
+    "section",
+    { class: "section", "aria-labelledby": "titre-exclusions" },
+    el(
+      "div",
+      { class: "section__entete" },
+      el("h2", { class: "section__titre", id: "titre-exclusions" }, "Je ne mange pas"),
+      el("span", { class: "note" }, "mémorisé"),
+    ),
+    el(
+      "p",
+      { class: "resume-equipement" },
+      el("span", {}, resumeExclusions(f.exclusions)),
+      el(
+        "button",
+        {
+          type: "button",
+          id: "exclusions-modifier",
+          class: "lien-bouton",
+          "aria-expanded": String(exclusionsOuvert),
+          "aria-controls": "exclusions-liste",
+          onclick: () => {
+            exclusionsOuvert = !exclusionsOuvert;
+            app.rafraichir();
+          },
+        },
+        exclusionsOuvert ? "Fermer" : "Modifier",
+      ),
+    ),
+    contenuOuvert,
+    el("p", { class: "note" }, MENTION_ETIQUETTES),
+  );
+}
+
 function sectionEquipement(app) {
   const f = app.etat.filtres;
   const choisis = Object.keys(LIBELLES_EQUIPEMENT).filter((e) => f.equipement.includes(e));
@@ -231,7 +334,7 @@ function sectionEquipement(app) {
         "div",
         { class: "puces", id: "equipement-liste", role: "group", "aria-label": "Équipement disponible" },
         Object.entries(LIBELLES_EQUIPEMENT).map(([valeur, nom]) =>
-          puceEnvie(`equipement-${valeur}`, nom, f.equipement.includes(valeur), () => {
+          puceSimple(`equipement-${valeur}`, nom, f.equipement.includes(valeur), () => {
             f.equipement = basculer(f.equipement, valeur);
             app.enregistrerFiltres();
             app.rafraichir();
@@ -312,6 +415,7 @@ export function afficherFiltres(conteneur, app) {
         prefixe: "temps",
       }),
       sectionEquipement(app),
+      sectionExclusions(app),
     ),
     el(
       "div",

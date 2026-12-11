@@ -11,12 +11,14 @@ from typing import Any, TypeVar
 
 from pipeline.modeles import (
     NUTRIMENTS_NEGATIFS,
+    Allergene,
     Cuisine,
     Equipement,
     Ingredient,
     LigneIngredient,
     Rayon,
     Recette,
+    Regime,
     TypePlat,
     Unite,
 )
@@ -63,6 +65,9 @@ CLES_INGREDIENT = frozenset(
         "approximation",
         "absences_a_zero",
         "prix_kg_plausible",
+        "regimes",
+        "allergenes",
+        "justification_etiquettes",
     }
 )
 
@@ -312,6 +317,52 @@ def _analyser_nom_piece(
     return (singulier, pluriel) if singulier and pluriel else None
 
 
+RAYONS_FRAIS_BRUTS = frozenset(
+    {Rayon.FRUITS_LEGUMES, Rayon.BOUCHERIE, Rayon.POISSONNERIE, Rayon.AUCUN}
+)
+"""Produits frais bruts : étiquettes évidentes, justification facultative."""
+
+# Cohérence des étiquettes (SPEC section 12) : (condition, conséquence, message).
+_REGLES_ETIQUETTES: tuple[tuple[Regime | Allergene, Regime | Allergene, str], ...] = (
+    (Regime.POISSON, Allergene.POISSONS, "régime poisson sans allergène poissons"),
+    (Allergene.POISSONS, Regime.POISSON, "allergène poissons sans régime poisson"),
+    (Regime.OEUF, Allergene.OEUFS, "régime oeuf sans allergène oeufs"),
+    (Regime.PRODUIT_LAITIER, Allergene.LAIT, "produit laitier sans allergène lait"),
+    (Allergene.CRUSTACES, Regime.FRUITS_DE_MER, "crustacés sans régime fruits_de_mer"),
+    (Allergene.MOLLUSQUES, Regime.FRUITS_DE_MER, "mollusques sans régime fruits_de_mer"),
+    (Regime.PORC, Regime.VIANDE, "porc sans régime viande"),
+)
+
+
+def _incoherences_etiquettes(regimes: set[Regime], allergenes: set[Allergene]) -> list[str]:
+    presentes: set[Regime | Allergene] = {*regimes, *allergenes}
+    erreurs = [
+        f"étiquettes incohérentes : {message}"
+        for condition, consequence, message in _REGLES_ETIQUETTES
+        if condition in presentes and consequence not in presentes
+    ]
+    # Un oeuf est toujours allergène oeufs ; l'inverse non (lysozyme d'oeuf dans un fromage).
+    if (
+        Allergene.OEUFS in allergenes
+        and Regime.OEUF not in regimes
+        and Regime.PRODUIT_LAITIER not in regimes
+    ):
+        erreurs.append("étiquettes incohérentes : allergène oeufs sans régime oeuf")
+    return erreurs
+
+
+def _liste_enum(classe: type[E], valeur: object, champ: str, erreurs: list[str]) -> tuple[E, ...]:
+    """Liste de valeurs d'une énumération, sans doublon, rendue triée."""
+    if not isinstance(valeur, list):
+        erreurs.append(f"{champ} : liste attendue, reçu {valeur!r}")
+        return ()
+    valeurs = [_enum(classe, element, champ, erreurs) for element in valeur]
+    connues = [v for v in valeurs if v is not None]
+    if len(set(connues)) != len(connues):
+        erreurs.append(f"{champ} : valeur en double dans {valeur!r}")
+    return tuple(sorted(set(connues)))
+
+
 def analyser_ingredient(donnees: object) -> Ingredient:
     """Convertit une entrée du référentiel en `Ingredient`, ou lève `ErreurAnalyse`."""
     if not isinstance(donnees, Mapping):
@@ -359,6 +410,20 @@ def analyser_ingredient(donnees: object) -> Ingredient:
     absences = _analyser_absences(donnees["absences_a_zero"], erreurs)
     fourchette = _analyser_fourchette(donnees["prix_kg_plausible"], erreurs)
 
+    regimes = _liste_enum(Regime, donnees["regimes"], "regimes", erreurs)
+    allergenes = _liste_enum(Allergene, donnees["allergenes"], "allergenes", erreurs)
+    justification = _texte_ou_null(
+        donnees["justification_etiquettes"], "justification_etiquettes", erreurs
+    )
+    if rayon is not None and rayon not in RAYONS_FRAIS_BRUTS and justification is None:
+        erreurs.append(
+            f"justification_etiquettes : obligatoire pour un produit du rayon {rayon.value} "
+            "(étiquettes d'un produit transformé ou emballé)"
+        )
+    if rayon is Rayon.POISSONNERIE and not {Regime.POISSON, Regime.FRUITS_DE_MER} & set(regimes):
+        erreurs.append("regimes : un produit de poissonnerie porte poisson ou fruits_de_mer")
+    erreurs.extend(_incoherences_etiquettes(set(regimes), set(allergenes)))
+
     if erreurs or rayon is None:
         raise ErreurAnalyse(erreurs)
     return Ingredient(
@@ -378,4 +443,7 @@ def analyser_ingredient(donnees: object) -> Ingredient:
         absences_a_zero=absences,
         prix_kg_plausible=fourchette,
         nom_piece=nom_piece,
+        regimes=regimes,
+        allergenes=allergenes,
+        justification_etiquettes=justification,
     )

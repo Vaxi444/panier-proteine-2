@@ -2,9 +2,9 @@
 // Toute la logique de choix des recettes est dans recommandation.js (fonctions pures).
 
 import { lire, ecrire } from "./stockage.js";
-import { marquerVues, proposer, purgerHistorique } from "./recommandation.js";
+import { exclusionsValides, marquerVues, proposer, purgerHistorique } from "./recommandation.js";
 import { lireEntree, prochaineEntree, retourParHistorique } from "./navigation.js";
-import { afficherFiltres } from "./ecrans/filtres.js";
+import { afficherFiltres, montrerPucesChoisies } from "./ecrans/filtres.js";
 import { afficherPile } from "./ecrans/pile.js";
 import { afficherRecette } from "./ecrans/recette.js";
 import { afficherCourses } from "./ecrans/courses.js";
@@ -28,6 +28,7 @@ function filtresEnregistres() {
     budgetMax: BUDGETS.includes(filtres.budgetMax) ? filtres.budgetMax : null,
     tempsMax: TEMPS.includes(filtres.tempsMax) ? filtres.tempsMax : null,
     equipement: chaines(lire("equipement", EQUIPEMENT_COMPLET), EQUIPEMENT_COMPLET),
+    exclusions: exclusionsValides(lire("exclusions", null)),
   };
 }
 
@@ -76,6 +77,7 @@ function montrer(entree) {
   conteneur.scrollTop = 0;
   const zone = contenu();
   if (zone) zone.scrollTop = entree.defilement;
+  if (entree.ecran === "filtres") montrerPucesChoisies();
   conteneur.focus({ preventScroll: true });
   if (toastApresNavigation) {
     app.toast(toastApresNavigation);
@@ -138,6 +140,7 @@ const app = {
     const { cuisines, types, budgetMax, tempsMax, equipement } = etat.filtres;
     ecrire("filtres", { cuisines, types, budgetMax, tempsMax });
     ecrire("equipement", equipement);
+    ecrire("exclusions", etat.filtres.exclusions);
     ecrire("frigo", etat.frigo);
   },
 
