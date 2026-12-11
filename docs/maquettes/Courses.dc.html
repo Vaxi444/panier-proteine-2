@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Liste de courses</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1E6B45;text-decoration:none}a:hover{color:#164F33}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #F6F5F1; font-family: Inter, system-ui, sans-serif; color: #1C1C1A; display: flex; flex-direction: column">
+  <div style="flex-grow: 1; padding: 20px 20px 10px; display: flex; flex-direction: column; gap: 12px; overflow: hidden">
+    <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 700">Mes courses</h1>
+
+    <section style="display: flex; flex-direction: column; gap: 8px">
+      <h2 style="margin: 0; font-size: 14px; font-weight: 600">3 recettes</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 6px">
+        <span style="display: inline-flex; align-items: center; height: 30px; padding: 0 12px; border-radius: 15px; background: #FFFFFF; border: 1px solid #D6D4CC; font-size: 13px">Riz sauté oeufs épinards</span>
+        <span style="display: inline-flex; align-items: center; height: 30px; padding: 0 12px; border-radius: 15px; background: #FFFFFF; border: 1px solid #D6D4CC; font-size: 13px">Chili sin carne</span>
+        <span style="display: inline-flex; align-items: center; height: 30px; padding: 0 12px; border-radius: 15px; background: #FFFFFF; border: 1px solid #D6D4CC; font-size: 13px">Pâtes thon citron</span>
+      </div>
+    </section>
+
+    <sc-for list="{{rayons}}" as="rayon" hint-placeholder-count="3">
+      <section style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 14px; padding: 10px 14px; display: flex; flex-direction: column; gap: 2px">
+        <h2 style="margin: 0 0 4px; font-size: 13px; font-weight: 600; color: #5C5B57; text-transform: uppercase; letter-spacing: 0.04em">{{rayon.nom}}</h2>
+        <sc-for list="{{rayon.articles}}" as="a" hint-placeholder-count="3">
+          <label style="display: flex; align-items: center; gap: 10px; min-height: 30px; font-size: 14px; cursor: pointer">
+            <input type="checkbox" checked="{{a.coche}}" onChange="{{a.basculer}}" style="width: 18px; height: 18px; accent-color: #1E6B45; margin: 0">
+            <span style="{{a.styleNom}}">{{a.nom}}</span>
+            <span style="{{a.stylePrix}}">{{a.prix}}</span>
+          </label>
+        </sc-for>
+      </section>
+    </sc-for>
+  </div>
+
+  <div style="margin: 0 20px 12px; padding: 14px 16px; background: #1C1C1A; color: #FFFFFF; border-radius: 16px; display: flex; flex-direction: column; gap: 6px">
+    <div style="display: flex; justify-content: space-between; align-items: baseline">
+      <span style="font-size: 14px">Coût d'achat</span>
+      <span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700">{{totalAchat}}</span>
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: baseline; font-size: 13px; color: #D3D2CC">
+      <span>Coût des portions</span>
+      <span>{{totalPortions}}</span>
+    </div>
+    <p style="margin: 2px 0 0; font-size: 12px; color: #B8B7B0">Prix Open Prices, mis à jour le 28/11. Coche ce que tu as déjà.</p>
+  </div>
+
+  <nav style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid #E2E0D8; background: #FFFFFF; height: 64px">
+    <a href="Main.dc.html" style="display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 500; color: #5C5B57">Ce soir</a>
+    <a href="Courses.dc.html" style="display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 600; color: #1E6B45">Courses (3)</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { dejaLa: ['sauce-soja', 'huile'] };
+  }
+  renderVals() {
+    const donnees = [
+      { nom: 'Frais', articles: [
+        { id: 'oeufs', nom: 'Oeufs x6', prix: 1.95, portion: 0.98 },
+        { id: 'epinards', nom: 'Épinards frais 400 g', prix: 1.79, portion: 0.36 },
+        { id: 'citron', nom: 'Citron x1', prix: 0.45, portion: 0.45 }
+      ] },
+      { nom: 'Épicerie', articles: [
+        { id: 'riz', nom: 'Riz basmati 1 kg', prix: 2.29, portion: 0.14 },
+        { id: 'haricots', nom: 'Haricots rouges 400 g', prix: 0.89, portion: 0.89 },
+        { id: 'thon', nom: 'Thon au naturel 3 x 80 g', prix: 3.49, portion: 1.16 },
+        { id: 'pates', nom: 'Pâtes complètes 500 g', prix: 1.15, portion: 0.23 },
+        { id: 'sauce-soja', nom: 'Sauce soja', prix: 1.99, portion: 0.05 },
+        { id: 'huile', nom: "Huile d'olive", prix: 6.49, portion: 0.1 }
+      ] },
+      { nom: 'Surgelés', articles: [
+        { id: 'edamame', nom: 'Edamame 500 g', prix: 2.99, portion: 0.3 }
+      ] }
+    ];
+    const deja = this.state.dejaLa;
+    const euros = (x) => x.toFixed(2).replace('.', ',') + ' €';
+    let achat = 0;
+    let portions = 0;
+    const rayons = donnees.map((r) => ({
+      nom: r.nom,
+      articles: r.articles.map((a) => {
+        const coche = deja.includes(a.id);
+        if (!coche) { achat += a.prix; portions += a.portion; }
+        return {
+          nom: a.nom,
+          prix: euros(a.prix),
+          coche,
+          styleNom: 'flex-grow: 1; ' + (coche ? 'color: #6F6E69; text-decoration: line-through' : 'color: #1C1C1A'),
+          stylePrix: 'font-size: 13px; ' + (coche ? 'color: #6F6E69; text-decoration: line-through' : 'color: #5C5B57'),
+          basculer: () => this.setState({ dejaLa: coche ? deja.filter((i) => i !== a.id) : [...deja, a.id] })
+        };
+      })
+    }));
+    return { rayons, totalAchat: euros(achat), totalPortions: euros(portions) };
+  }
+}
+</script>
+</body>
+</html>

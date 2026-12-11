@@ -35,5 +35,44 @@ jobs:
       - run: python -m pip install -e .
       # Code retour 1 si une recette est rejetée, 2 si le référentiel ou la table Ciqual est inutilisable.
       - run: python -m pipeline
-      # Les fichiers générés commités doivent correspondre aux données.
-      - run: git diff --exit-code data/generees
+      # Les fichiers générés commités (dont la copie lue par l'appli) doivent correspondre aux données.
+      - run: git diff --exit-code data/generees app/data
+
+  tests-js:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # Node préinstallé sur le runner ; node:test, aucune dépendance.
+      - run: node --version
+      - run: node --test app/tests/*.test.js
+
+  deploiement:
+    # Publie app/ sur GitHub Pages après un push sur main, seulement si toutes les
+    # vérifications ci-dessus passent.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: [verifications, tests, pipeline, tests-js]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publication.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/configure-pages@v6
+      # Version du cache du service worker = commit publié : les appareils prennent
+      # la nouvelle version et l'ancien cache est supprimé.
+      - run: |
+          version="${GITHUB_SHA::12}"
+          sed -i "s/^const VERSION = \"dev\";$/const VERSION = \"${version}\";/" app/sw.js
+          grep -qx "const VERSION = \"${version}\";" app/sw.js
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: app
+      - id: publication
+        uses: actions/deploy-pages@v5

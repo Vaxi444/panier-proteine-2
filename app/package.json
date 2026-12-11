@@ -1,0 +1,9 @@
+{
+  "name": "panier-proteine-app",
+  "private": true,
+  "type": "module",
+  "description": "PWA statique, sans dépendance ni étape de build. Ce fichier ne sert qu'à node:test (modules ES).",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}

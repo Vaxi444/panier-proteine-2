@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F6F5F1">
+  <meta name="description" content="Qu'est-ce que je mange ce soir ? Des recettes saines, riches en protéines et pas chères.">
+  <title>Panier Protéiné</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icones/icone-192.png">
+  <link rel="apple-touch-icon" href="icones/icone-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Panier">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <div id="appli" class="appli">
+    <main id="ecran" class="ecran" tabindex="-1">
+      <p class="chargement">Chargement des recettes...</p>
+    </main>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <nav class="navigation" aria-label="Navigation principale">
+      <button type="button" id="nav-ce-soir" class="navigation__lien" data-ecran="filtres">Ce soir</button>
+      <button type="button" id="nav-courses" class="navigation__lien" data-ecran="courses">Courses (0)</button>
+    </nav>
+  </div>
+</body>
+</html>

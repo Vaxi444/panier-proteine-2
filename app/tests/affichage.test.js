@@ -1,0 +1,87 @@
+// Tests des fonctions d'affichage (pures).
+import { test } from "node:test";
+import assert from "node:assert/strict";
+
+import {
+  formaterPrix,
+  formaterProteines,
+  jourDuSoir,
+  libelleBilan,
+  ligneIngredient,
+  resumeFiltres,
+} from "../js/affichage.js";
+
+const OEUF = { singulier: "oeuf", pluriel: "oeufs" };
+const POIVRON = { singulier: "poivron rouge", pluriel: "poivrons rouges" };
+const AIL = { singulier: "gousse d'ail", pluriel: "gousses d'ail" };
+
+function piece(quantite, nomPiece) {
+  return { nom: "Nom du référentiel", quantite, unite: "piece", nom_piece: nomPiece };
+}
+
+test("pièces : pluriel à partir de 2", () => {
+  assert.deepEqual(ligneIngredient(piece(3, OEUF)), { libelle: "3 oeufs", quantite: "" });
+  assert.deepEqual(ligneIngredient(piece(2, OEUF)), { libelle: "2 oeufs", quantite: "" });
+  assert.deepEqual(ligneIngredient(piece(1, AIL)), { libelle: "1 gousse d'ail", quantite: "" });
+});
+
+test("pièces : demi et quart avec une barre oblique simple, au singulier", () => {
+  assert.equal(ligneIngredient(piece(0.5, POIVRON)).libelle, "1/2 poivron rouge");
+  assert.equal(ligneIngredient(piece(0.25, OEUF)).libelle, "1/4 oeuf");
+  assert.equal(ligneIngredient(piece(0.75, OEUF)).libelle, "3/4 oeuf");
+});
+
+test("pièces : une pièce et demie", () => {
+  assert.equal(ligneIngredient(piece(1.5, POIVRON)).libelle, "1 1/2 poivron rouge");
+  assert.equal(ligneIngredient(piece(2.5, OEUF)).libelle, "2 1/2 oeufs");
+});
+
+test("pièces sans nom de pièce : nom du référentiel en repli", () => {
+  assert.deepEqual(ligneIngredient(piece(2, null)), {
+    libelle: "Nom du référentiel",
+    quantite: "2",
+  });
+});
+
+test("grammes : nom et quantité arrondie", () => {
+  const riz = { nom: "Riz basmati sec", quantite: 50, unite: "g", nom_piece: null };
+  assert.deepEqual(ligneIngredient(riz), { libelle: "Riz basmati sec", quantite: "50 g" });
+  const sel = { nom: "Sel", quantite: 0.5, unite: "g", nom_piece: null };
+  assert.equal(ligneIngredient(sel).quantite, "0,5 g");
+});
+
+test("prix en euros, virgule décimale", () => {
+  assert.equal(formaterPrix(1.9), "1,90 €");
+  assert.equal(formaterPrix(2.456), "2,46 €");
+});
+
+test("protéines arrondies au gramme", () => {
+  assert.equal(formaterProteines(26.5), "27 g");
+  assert.equal(formaterProteines(21.4), "21 g");
+});
+
+test("résumé des filtres", () => {
+  const filtres = {
+    cuisines: ["asiatique"],
+    types: ["soupe"],
+    budgetMax: 3,
+    tempsMax: 30,
+  };
+  assert.equal(resumeFiltres(filtres), "Asiatique · Soupe · 3 € max · 30 min");
+  assert.equal(resumeFiltres({ cuisines: [], types: [], budgetMax: 2.5, tempsMax: null }), "2,50 € max");
+  assert.equal(
+    resumeFiltres({ cuisines: [], types: [], budgetMax: null, tempsMax: null }),
+    "Toutes les recettes",
+  );
+});
+
+test("jour du soir", () => {
+  assert.equal(jourDuSoir(new Date(2026, 11, 7)), "Lundi soir");
+  assert.equal(jourDuSoir(new Date(2026, 11, 6)), "Dimanche soir");
+});
+
+test("bilan des recettes gardées", () => {
+  assert.equal(libelleBilan(0), "Aucune recette gardée");
+  assert.equal(libelleBilan(1), "1 recette gardée");
+  assert.equal(libelleBilan(3), "3 recettes gardées");
+});

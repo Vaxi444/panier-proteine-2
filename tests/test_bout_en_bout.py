@@ -32,6 +32,7 @@ def ingredient(identifiant: str, code: int | None, **autres: Any) -> dict[str, A
         "quantite_min_g": 5,
         "quantite_max_g": 300,
         "poids_piece_g": None,
+        "nom_piece": None,
         "code_ciqual_cuit": None,
         "approximation": None,
         "absences_a_zero": {},
@@ -106,7 +107,13 @@ def racine(tmp_path: Path) -> Path:
         [
             ingredient("poulet", 1),
             ingredient("courgette", 2, rayon="fruits_legumes", fruit_legume_legumineuse=True),
-            ingredient("oeuf", 1, rayon="cremerie", poids_piece_g=50),
+            ingredient(
+                "oeuf",
+                1,
+                rayon="cremerie",
+                poids_piece_g=50,
+                nom_piece={"singulier": "oeuf", "pluriel": "oeufs"},
+            ),
             ingredient("quinoa", None, rayon="epicerie"),
         ],
     )
@@ -185,6 +192,12 @@ def test_pipeline_complet(racine: Path) -> None:
             "part_cout_sources": 0.86,
         }
     ]
+
+
+def test_recettes_copiees_pour_l_appli(racine: Path) -> None:
+    main(["--racine", str(racine)])
+    generees = racine / "data" / "generees" / "recettes.json"
+    assert (racine / "app" / "data" / "recettes.json").read_bytes() == generees.read_bytes()
 
 
 def test_sortie_deterministe_et_lisible(racine: Path) -> None:

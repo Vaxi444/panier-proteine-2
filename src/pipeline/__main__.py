@@ -70,16 +70,15 @@ def main(arguments: Sequence[str] | None = None) -> int:
     synthese_prix = problemes_prix(
         [validee.recette for validee in validees], referentiel, prix, aujourd_hui
     )
-    budget = synthese_budget(
-        couts,
-        {
-            validee.recette.id: sources_proteines(validee.recette, referentiel, table)
-            for validee in validees
-        },
-    )
-    ecrire_json(
-        donnees / "generees" / "recettes.json", construire_recettes(validees, referentiel, couts)
-    )
+    sources = {
+        validee.recette.id: sources_proteines(validee.recette, referentiel, table)
+        for validee in validees
+    }
+    budget = synthese_budget(couts, sources)
+    recettes_appli = construire_recettes(validees, referentiel, couts, sources)
+    ecrire_json(donnees / "generees" / "recettes.json", recettes_appli)
+    # Copie lue par la PWA (app/ est servi seul) : jamais modifiée à la main.
+    ecrire_json(options.racine / "app" / "data" / "recettes.json", recettes_appli)
     ecrire_json(
         donnees / "generees" / "rapport.json",
         construire_rapport(validees, rejets, manquants, a_relier, synthese_prix, budget),
