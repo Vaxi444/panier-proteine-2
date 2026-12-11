@@ -1,0 +1,82 @@
+{
+  "version_schema": 1,
+  "id": "wraps_laitue_dinde_champignons",
+  "nom": "Wraps de laitue à la dinde, champignons et gingembre",
+  "resume": "Dinde et champignons sautés au soja, roulés dans des feuilles de laitue croquantes.",
+  "cuisine": "asiatique",
+  "type_plat": "wrap",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 10,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "escalope_dinde",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": "hachée au couteau"
+    },
+    {
+      "ingredient": "champignons",
+      "quantite": 6,
+      "unite": "piece",
+      "preparation": "en petits dés"
+    },
+    {
+      "ingredient": "laitue",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "grandes feuilles détachées"
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "râpée"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "finement émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "gingembre",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "sauce_soja",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    }
+  ],
+  "etapes": [
+    "Hacher finement la dinde au couteau et râper la carotte.",
+    "Faire revenir l'oignon, l'ail et le gingembre 2 min dans l'huile.",
+    "Ajouter la dinde et les champignons et cuire 6 à 8 min en remuant, jusqu'à ce que la dinde ne soit plus rosée.",
+    "Hors du feu, ajouter la sauce soja et le jus de citron.",
+    "Garnir les feuilles de laitue de dinde et de carotte, rouler et manger à la main."
+  ]
+}

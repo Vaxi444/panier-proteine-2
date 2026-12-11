@@ -1,9 +1,12 @@
 """Tests de la synthèse budget du rapport : répartition des coûts, médiane,
 objectifs et sources de protéines (aliments et valeurs fictifs)."""
 
+import re
+from pathlib import Path
+
 import pytest
 
-from pipeline.budget import SourceProteines, sources_proteines, synthese_budget
+from pipeline.budget import BORNES_FILTRE_EUR, SourceProteines, sources_proteines, synthese_budget
 from pipeline.modeles import (
     AlimentCiqual,
     Cuisine,
@@ -171,6 +174,7 @@ def test_objectifs_atteints() -> None:
         "mediane_max_eur": {"cible": 2.5, "valeur": 2.5, "atteint": True},
         "part_min_jusqu_a_2_eur": {"cible": 0.25, "valeur": 0.3, "atteint": True},
         "part_max_plus_de_4_eur": {"cible": 0.15, "valeur": 0.1, "atteint": True},
+        "moyennes_sous_les_bornes": {"cible": 0.3, "valeur": [], "atteint": True},
     }
 
 
@@ -244,3 +248,48 @@ def test_part_du_cout_inconnue_si_une_source_sans_prix() -> None:
         {"ingredient": "poulet", "part_proteines": 0.9, "cout_eur": None}
     ]
     assert ligne["part_cout_sources"] is None
+
+
+def test_moyenne_par_tranche_du_filtre() -> None:
+    # Tranches du filtre : <= 3, ]3 ; 4], ]4 ; 5] ; au-delà de 5 EUR : hors tranche.
+    couts = {
+        "a": cout(2.0),
+        "b": cout(2.95),  # permise seule : c'est la moyenne qui compte
+        "c": cout(3.5),
+        "d": cout(3.95),
+        "e": cout(4.6),
+        "f": cout(5.2),
+    }
+    synthese = synthese_budget(couts, {})
+    assert synthese["tranches_filtre"] == [
+        {"borne_eur": 3.0, "nombre": 2, "moyenne_eur": 2.48, "cible_eur": 2.7, "atteint": True},
+        {"borne_eur": 4.0, "nombre": 2, "moyenne_eur": 3.73, "cible_eur": 3.7, "atteint": False},
+        {"borne_eur": 5.0, "nombre": 1, "moyenne_eur": 4.6, "cible_eur": 4.7, "atteint": True},
+    ]
+    assert synthese["objectifs"]["moyennes_sous_les_bornes"] == {
+        "cible": 0.3,
+        "valeur": ["de_3_a_4_eur"],
+        "atteint": False,
+    }
+
+
+def test_tranche_vide_sans_moyenne_et_sans_echec() -> None:
+    synthese = synthese_budget({"a": cout(2.5)}, {})
+    assert synthese["tranches_filtre"][1] == {
+        "borne_eur": 4.0,
+        "nombre": 0,
+        "moyenne_eur": None,
+        "cible_eur": 3.7,
+        "atteint": True,
+    }
+    assert synthese["objectifs"]["moyennes_sous_les_bornes"]["atteint"] is True
+
+
+def test_bornes_identiques_au_filtre_de_l_appli() -> None:
+    source = (
+        Path(__file__).resolve().parent.parent / "app" / "js" / "recommandation.js"
+    ).read_text(encoding="utf-8")
+    trouve = re.search(r"export const BUDGETS = \[([^\]]*)\]", source)
+    assert trouve is not None
+    valeurs = [float(v) for v in trouve.group(1).split(",") if v.strip() != "null"]
+    assert tuple(valeurs) == BORNES_FILTRE_EUR

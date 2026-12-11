@@ -93,6 +93,32 @@ test("pièces : rien à ajouter quand la somme est entière", () => {
   assert.equal(oeufs.achat, null);
 });
 
+const CITRON = { singulier: "citron", pluriel: "citrons" };
+
+test("pièces : 1/3 citron, 1 à acheter", () => {
+  const liste = listeCourses([recette("a", [piece("citron", 1 / 3, CITRON)])], []);
+  const [citron] = rayon(liste, "fruits_legumes").lignes;
+  assert.equal(citron.libelle, "1/3 citron");
+  assert.equal(citron.achat, "(1 à acheter)");
+});
+
+test("pièces : trois tiers font un citron, rien à ajouter", () => {
+  const liste = listeCourses(
+    ["a", "b", "c"].map((id) => recette(id, [piece("citron", 1 / 3, CITRON)])),
+    [],
+  );
+  const [citron] = rayon(liste, "fruits_legumes").lignes;
+  assert.equal(citron.libelle, "1 citron");
+  assert.equal(citron.achat, null);
+});
+
+test("pièces : somme à peine au-dessus d'un entier sans pièce de trop", () => {
+  const liste = listeCourses([recette("a", [piece("citron", 2.0000000001, CITRON)])], []);
+  const [citron] = rayon(liste, "fruits_legumes").lignes;
+  assert.equal(citron.libelle, "2 citrons");
+  assert.equal(citron.achat, null);
+});
+
 test("pièces : 1 1/2 à arrondir à 2 à acheter", () => {
   const liste = listeCourses([recette("a", [piece("poivron", 1.5, POIVRON)])], []);
   assert.equal(rayon(liste, "fruits_legumes").lignes[0].achat, "(2 à acheter)");

@@ -1,0 +1,87 @@
+{
+  "version_schema": 1,
+  "id": "chili_poulet_haricots_mais",
+  "nom": "Chili de poulet aux haricots rouges et maïs",
+  "resume": "Chili doux au cumin et paprika, servi avec du riz.",
+  "cuisine": "mexicaine",
+  "type_plat": "mijote",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "en petits dés"
+    },
+    {
+      "ingredient": "haricots_rouges",
+      "quantite": 90,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "mais_doux",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": "égoutté"
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "poivron_rouge",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
+    "Faire revenir l'oignon et le poivron 4 min dans l'huile, ajouter le poulet et les épices 3 min.",
+    "Ajouter les tomates, les haricots et le maïs, saler.",
+    "Mijoter 15 min à couvert et servir avec le riz."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "version_schema": 1,
+  "id": "wraps_thon_concombre_citron",
+  "nom": "Wraps au thon, concombre et fromage blanc citronné",
+  "resume": "Wraps frais sans cuisson, thon, concombre croquant et laitue.",
+  "cuisine": "mediterraneenne",
+  "type_plat": "wrap",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 0,
+  "equipement": [],
+  "ingredients": [
+    {
+      "ingredient": "tortilla_ble",
+      "quantite": 2,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "thon_naturel",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "égoutté"
+    },
+    {
+      "ingredient": "concombre",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en bâtonnets"
+    },
+    {
+      "ingredient": "laitue",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en lanières"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "finement émincé"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.2,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Mélanger le thon émietté, le fromage blanc, le jus de citron, l'oignon et le sel.",
+    "Étaler sur les tortillas, ajouter la laitue et le concombre.",
+    "Rouler serré et couper en deux."
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "version_schema": 1,
+  "id": "bouillon_tofu_gingembre_legumes",
+  "nom": "Bouillon au gingembre, tofu et légumes",
+  "resume": "Soupe claire au soja et gingembre, tofu, champignons et riz.",
+  "cuisine": "asiatique",
+  "type_plat": "soupe",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 15,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "tofu",
+      "quantite": 130,
+      "unite": "g",
+      "preparation": "en cubes"
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "champignons",
+      "quantite": 3,
+      "unite": "piece",
+      "preparation": "émincés"
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en fines rondelles"
+    },
+    {
+      "ingredient": "epinards_surgeles",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "gingembre",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": "en fines lamelles"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "sauce_soja",
+      "quantite": 8,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "bouillon_legumes",
+      "quantite": 250,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Porter à frémissement 250 ml de bouillon et 150 ml d'eau avec le gingembre et l'ail.",
+    "Ajouter le riz et la carotte, cuire 8 min.",
+    "Ajouter les champignons, les épinards et le tofu, cuire 5 min.",
+    "Ajouter la sauce soja et servir bien chaud."
+  ]
+}

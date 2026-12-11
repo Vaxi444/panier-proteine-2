@@ -1,0 +1,88 @@
+{
+  "version_schema": 1,
+  "id": "taboule_thon_concombre_citron",
+  "nom": "Taboulé au thon, concombre et citron",
+  "resume": "Salade fraîche et citronnée, à préparer à l'avance.",
+  "cuisine": "moyen_orientale",
+  "type_plat": "salade",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 5,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "semoule",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "thon_naturel",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "égoutté"
+    },
+    {
+      "ingredient": "concombre",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en petits dés"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en petits dés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "finement émincé"
+    },
+    {
+      "ingredient": "coriandre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "ciselée"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 8,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 70,
+      "unite": "g",
+      "preparation": "bouillante"
+    }
+  ],
+  "etapes": [
+    "Verser 70 ml d'eau bouillante sur la semoule, couvrir 5 min, égrainer et laisser refroidir.",
+    "Couper le concombre et la tomate en petits dés, émincer l'oignon, ciseler la coriandre.",
+    "Mélanger le jus de citron, l'huile, le cumin et le sel.",
+    "Ajouter la semoule, les légumes et le thon émietté, arroser de sauce et mélanger."
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "version_schema": 1,
+  "id": "pasta_e_ceci",
+  "nom": "Pasta e ceci, pâtes aux pois chiches",
+  "resume": "Plat italien mi-soupe mi-pâtes, tomate, ail et parmesan.",
+  "cuisine": "italienne",
+  "type_plat": "pates",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 20,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pates_completes",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "pois_chiches",
+      "quantite": 130,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "parmesan",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "bouillon_legumes",
+      "quantite": 250,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Faire revenir l'oignon et l'ail 2 min dans l'huile.",
+    "Ajouter les tomates, les pois chiches et 250 ml de bouillon, porter à ébullition.",
+    "Ajouter les pâtes et cuire 10 à 12 min en remuant, jusqu'à ce que le liquide soit presque absorbé.",
+    "Servir avec le parmesan."
+  ]
+}

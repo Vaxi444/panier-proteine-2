@@ -1,0 +1,76 @@
+{
+  "version_schema": 1,
+  "id": "gratin_courgette_pois_chiches_parmesan",
+  "nom": "Gratin de courgette aux pois chiches et parmesan",
+  "resume": "Gratin fondant et doré, oeuf et fromage blanc, sans viande.",
+  "cuisine": "francaise",
+  "type_plat": "gratin",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 30,
+  "equipement": [
+    "four"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "courgette",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en fines rondelles"
+    },
+    {
+      "ingredient": "pois_chiches",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": "rincés et égouttés"
+    },
+    {
+      "ingredient": "oeuf",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "parmesan",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Préchauffer le four à 200 °C et huiler un petit plat.",
+    "Mélanger dans le plat la courgette, les pois chiches, l'oignon et l'ail, saler.",
+    "Battre l'oeuf avec le fromage blanc et verser sur les légumes.",
+    "Parsemer de parmesan.",
+    "Cuire 30 min, jusqu'à ce que la courgette soit tendre et le dessus doré."
+  ]
+}

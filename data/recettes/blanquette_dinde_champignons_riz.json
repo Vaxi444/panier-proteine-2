@@ -1,0 +1,75 @@
+{
+  "version_schema": 1,
+  "id": "blanquette_dinde_champignons_riz",
+  "nom": "Blanquette légère de dinde aux champignons",
+  "resume": "Dinde et champignons au bouillon, sauce au fromage blanc, riz.",
+  "cuisine": "francaise",
+  "type_plat": "mijote",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "escalope_dinde",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": "en morceaux"
+    },
+    {
+      "ingredient": "champignons",
+      "quantite": 4,
+      "unite": "piece",
+      "preparation": "en quartiers"
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en rondelles"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "bouillon_legumes",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
+    "Faire revenir l'oignon 2 min dans l'huile, ajouter la dinde et la carotte.",
+    "Verser 150 ml de bouillon, couvrir et mijoter 12 min ; ajouter les champignons et cuire 6 min.",
+    "Hors du feu, lier avec le fromage blanc et le jus de citron, servir avec le riz."
+  ]
+}

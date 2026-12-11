@@ -47,6 +47,7 @@ def ingredient_valide() -> dict[str, Any]:
         "quantite_max_g": 250,
         "poids_piece_g": None,
         "nom_piece": None,
+        "source_poids_piece": None,
         "code_ciqual_cuit": None,
         "approximation": None,
         "absences_a_zero": {},
@@ -174,6 +175,43 @@ def test_demi_piece_acceptee() -> None:
     donnees = recette_valide()
     donnees["ingredients"][1]["quantite"] = 0.5
     assert analyser_recette(donnees).ingredients[1].quantite == 0.5
+
+
+@pytest.mark.parametrize(
+    ("ecrite", "lue"),
+    [
+        (0.25, 0.25),
+        (0.33, 1 / 3),
+        (0.67, 2 / 3),
+        (0.75, 0.75),
+        (1.33, 4 / 3),
+        (1.5, 1.5),
+        (2, 2.0),
+    ],
+)
+def test_pieces_en_quarts_ou_en_tiers(ecrite: float, lue: float) -> None:
+    donnees = recette_valide()
+    donnees["ingredients"][1]["quantite"] = ecrite
+    assert analyser_recette(donnees).ingredients[1].quantite == pytest.approx(lue, abs=1e-12)
+
+
+def test_tiers_lus_exacts() -> None:
+    donnees = recette_valide()
+    donnees["ingredients"][1]["quantite"] = 0.33
+    assert analyser_recette(donnees).ingredients[1].quantite * 3 == 1.0
+
+
+@pytest.mark.parametrize("quantite", [0.3, 0.2, 0.1, 0.6, 1.1, 0.125, 0.34])
+def test_pieces_hors_quarts_et_tiers_refusees(quantite: float) -> None:
+    donnees = recette_valide()
+    donnees["ingredients"][1]["quantite"] = quantite
+    assert any("quarts ou en tiers" in e for e in erreurs_recette(donnees))
+
+
+def test_grammes_sans_contrainte_de_fraction() -> None:
+    donnees = recette_valide()
+    donnees["ingredients"][0]["quantite"] = 0.3
+    assert analyser_recette(donnees).ingredients[0].quantite == 0.3
 
 
 def test_dans_le_liquide_faux_par_defaut() -> None:
@@ -326,6 +364,7 @@ def test_ingredient_nouveaux_champs_analyses() -> None:
         {
             "poids_piece_g": 50,
             "nom_piece": {"singulier": "oeuf", "pluriel": "oeufs"},
+            "source_poids_piece": "USDA FoodData Central 171287, 1 large",
             "code_ciqual_cuit": 20507,
             "approximation": "aliment Ciqual le plus proche",
             "absences_a_zero": {"sucres_g": "viande crue, pas de glucides"},
@@ -334,6 +373,7 @@ def test_ingredient_nouveaux_champs_analyses() -> None:
     ingredient = analyser_ingredient(donnees)
     assert ingredient.poids_piece_g == 50.0
     assert ingredient.nom_piece == ("oeuf", "oeufs")
+    assert ingredient.source_poids_piece == "USDA FoodData Central 171287, 1 large"
     assert ingredient.code_ciqual_cuit == 20507
     assert ingredient.approximation == "aliment Ciqual le plus proche"
     assert ingredient.absences_a_zero == {"sucres_g": "viande crue, pas de glucides"}
@@ -343,6 +383,7 @@ def test_valeurs_par_defaut_du_referentiel() -> None:
     ingredient = analyser_ingredient(ingredient_valide())
     assert ingredient.poids_piece_g is None
     assert ingredient.nom_piece is None
+    assert ingredient.source_poids_piece is None
     assert ingredient.code_ciqual_cuit is None
     assert ingredient.approximation is None
     assert ingredient.absences_a_zero == {}
@@ -359,6 +400,27 @@ def test_poids_piece_sans_nom_piece() -> None:
     donnees = ingredient_valide()
     donnees["poids_piece_g"] = 5
     assert any("nom_piece" in e for e in erreurs_ingredient(donnees))
+
+
+def test_poids_piece_sans_source() -> None:
+    donnees = ingredient_valide()
+    donnees["poids_piece_g"] = 5
+    donnees["nom_piece"] = {"singulier": "gousse d'ail", "pluriel": "gousses d'ail"}
+    assert any("source_poids_piece" in e for e in erreurs_ingredient(donnees))
+
+
+def test_source_poids_piece_vide_refusee() -> None:
+    donnees = ingredient_valide()
+    donnees["poids_piece_g"] = 5
+    donnees["nom_piece"] = {"singulier": "gousse d'ail", "pluriel": "gousses d'ail"}
+    donnees["source_poids_piece"] = " "
+    assert any("source_poids_piece" in e for e in erreurs_ingredient(donnees))
+
+
+def test_source_poids_piece_sans_poids_piece() -> None:
+    donnees = ingredient_valide()
+    donnees["source_poids_piece"] = "USDA"
+    assert any("source_poids_piece" in e for e in erreurs_ingredient(donnees))
 
 
 def test_nom_piece_sans_poids_piece() -> None:
@@ -380,6 +442,7 @@ def test_nom_piece_sans_poids_piece() -> None:
 def test_nom_piece_invalide(nom_piece: object) -> None:
     donnees = ingredient_valide()
     donnees["poids_piece_g"] = 50
+    donnees["source_poids_piece"] = "USDA"
     donnees["nom_piece"] = nom_piece
     assert any("nom_piece" in e for e in erreurs_ingredient(donnees))
 

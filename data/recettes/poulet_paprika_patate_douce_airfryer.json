@@ -1,0 +1,76 @@
+{
+  "version_schema": 1,
+  "id": "poulet_paprika_patate_douce_airfryer",
+  "nom": "Poulet paprika, frites de patate douce et brocoli à l'airfryer",
+  "resume": "Tout cuit dans le panier de l'airfryer, sauce fromage blanc citron.",
+  "cuisine": "americaine",
+  "type_plat": "plat_au_four",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "airfryer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": "en gros dés"
+    },
+    {
+      "ingredient": "patate_douce",
+      "quantite": 1.5,
+      "unite": "piece",
+      "preparation": "en frites épaisses"
+    },
+    {
+      "ingredient": "brocoli_surgele",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 8,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "écrasé"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Mélanger les frites de patate douce avec la moitié de l'huile et du paprika.",
+    "Les cuire 10 min à 200 °C dans l'airfryer.",
+    "Mélanger le poulet et le brocoli avec le reste de l'huile et du paprika, l'ail et le sel.",
+    "Les ajouter dans le panier et cuire encore 12 à 15 min en secouant à mi-cuisson, jusqu'à ce que le poulet soit cuit à coeur.",
+    "Mélanger le fromage blanc et le jus de citron et servir en sauce."
+  ]
+}

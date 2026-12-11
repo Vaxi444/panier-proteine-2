@@ -1,0 +1,81 @@
+{
+  "version_schema": 1,
+  "id": "bowl_burrito_vegetarien",
+  "nom": "Bowl burrito végétarien",
+  "resume": "Riz, haricots rouges, maïs, avocat et crème de fromage blanc au citron.",
+  "cuisine": "mexicaine",
+  "type_plat": "bowl",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 12,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "haricots_rouges",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "mais_doux",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": "égoutté"
+    },
+    {
+      "ingredient": "avocat",
+      "quantite": 0.33,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "finement émincé"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
+    "Chauffer les haricots 3 min avec le cumin et le sel.",
+    "Mélanger le fromage blanc et le jus de citron.",
+    "Disposer riz, haricots, maïs, avocat, tomate et oignon dans un bol, ajouter la sauce."
+  ]
+}

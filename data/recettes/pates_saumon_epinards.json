@@ -1,0 +1,63 @@
+{
+  "version_schema": 1,
+  "id": "pates_saumon_epinards",
+  "nom": "Pâtes complètes au saumon et épinards",
+  "resume": "Saumon émietté, épinards et sauce fromage blanc citronnée.",
+  "cuisine": "italienne",
+  "type_plat": "pates",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 15,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pates_completes",
+      "quantite": 70,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "saumon",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "en cubes"
+    },
+    {
+      "ingredient": "epinards_surgeles",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire les pâtes dans l'eau bouillante et les égoutter.",
+    "Chauffer les épinards 5 min avec l'ail dans une poêle, ajouter le saumon et cuire 4 min.",
+    "Hors du feu, ajouter le fromage blanc, le jus de citron et le sel.",
+    "Mélanger avec les pâtes."
+  ]
+}

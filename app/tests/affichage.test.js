@@ -37,6 +37,20 @@ test("pièces : demi et quart avec une barre oblique simple, au singulier", () =
   assert.equal(ligneIngredient(piece(0.75, OEUF)).libelle, "3/4 oeuf");
 });
 
+test("pièces : tiers (exportés exacts par le pipeline)", () => {
+  const CITRON = { singulier: "citron", pluriel: "citrons" };
+  assert.equal(ligneIngredient(piece(1 / 3, CITRON)).libelle, "1/3 citron");
+  assert.equal(ligneIngredient(piece(2 / 3, CITRON)).libelle, "2/3 citron");
+  assert.equal(ligneIngredient(piece(4 / 3, CITRON)).libelle, "1 1/3 citron");
+  assert.equal(ligneIngredient(piece(7 / 3, CITRON)).libelle, "2 1/3 citrons");
+});
+
+test("pièces : somme de tiers presque entière lue comme entière", () => {
+  const CITRON = { singulier: "citron", pluriel: "citrons" };
+  assert.equal(ligneIngredient(piece(0.1 + 0.2 + 0.7, CITRON)).libelle, "1 citron");
+  assert.equal(ligneIngredient(piece(1.9999999999, CITRON)).libelle, "2 citrons");
+});
+
 test("pièces : une pièce et demie", () => {
   assert.equal(ligneIngredient(piece(1.5, POIVRON)).libelle, "1 1/2 poivron rouge");
   assert.equal(ligneIngredient(piece(2.5, OEUF)).libelle, "2 1/2 oeufs");

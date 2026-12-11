@@ -1,0 +1,94 @@
+{
+  "version_schema": 1,
+  "id": "harira_lentilles_pois_chiches",
+  "nom": "Harira aux lentilles et pois chiches",
+  "resume": "Soupe marocaine épaisse, tomate, cumin et citron.",
+  "cuisine": "africaine",
+  "type_plat": "soupe",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 30,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lentilles_corail",
+      "quantite": 45,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "pois_chiches",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en petits dés"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "coriandre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "ciselée"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "bouillon_legumes",
+      "quantite": 200,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Faire revenir l'oignon, la carotte et les épices 3 min dans l'huile.",
+    "Ajouter les lentilles, les tomates, 200 ml de bouillon et 150 ml d'eau.",
+    "Cuire 20 min, ajouter les pois chiches et cuire encore 5 min.",
+    "Ajouter le jus de citron et la coriandre au moment de servir."
+  ]
+}

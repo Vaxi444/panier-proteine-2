@@ -20,8 +20,8 @@
     },
     {
       "ingredient": "pomme_de_terre",
-      "quantite": 250,
-      "unite": "g",
+      "quantite": 1,
+      "unite": "piece",
       "preparation": "en quartiers"
     },
     {
@@ -44,9 +44,9 @@
     },
     {
       "ingredient": "citron",
-      "quantite": 10,
-      "unite": "g",
-      "preparation": null
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
     },
     {
       "ingredient": "sel",

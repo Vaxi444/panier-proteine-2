@@ -105,7 +105,8 @@ class Ingredient:
     quantite_min_g: float
     quantite_max_g: float
     poids_piece_g: float | None
-    """Partie comestible d'une pièce (ex. un oeuf), pour les quantités en pièces."""
+    """Masse utile d'une pièce, dans l'état du code Ciqual (contenu d'un oeuf, jus d'un
+    citron, chair d'un avocat), pour les quantités en pièces."""
     code_ciqual_cuit: int | None
     """Aliment Ciqual cuit correspondant : le rendement de cuisson (masse cuite / masse
     à l'achat) en est calculé, à matière sèche constante. None : rendement 1."""
@@ -119,6 +120,8 @@ class Ingredient:
     nom_piece: tuple[str, str] | None = None
     """(singulier, pluriel) d'une pièce, unité naturelle comprise ("gousse d'ail") :
     affichage des quantités en pièces dans l'appli. Obligatoire avec `poids_piece_g`."""
+    source_poids_piece: str | None = None
+    """D'où vient `poids_piece_g` ; obligatoire avec lui, interdit sans."""
     regimes: tuple[Regime, ...] = ()
     """Étiquettes de régime, triées ; vide : aucune (produit végétal)."""
     allergenes: tuple[Allergene, ...] = ()

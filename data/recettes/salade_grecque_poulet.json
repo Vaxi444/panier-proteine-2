@@ -1,0 +1,69 @@
+{
+  "version_schema": 1,
+  "id": "salade_grecque_poulet",
+  "nom": "Salade grecque au poulet",
+  "resume": "Tomate, concombre, oignon, feta et poulet grillé, sauce citron.",
+  "cuisine": "mediterraneenne",
+  "type_plat": "salade",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 8,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 90,
+      "unite": "g",
+      "preparation": "en lamelles"
+    },
+    {
+      "ingredient": "feta",
+      "quantite": 25,
+      "unite": "g",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en quartiers"
+    },
+    {
+      "ingredient": "concombre",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en rondelles"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en fines lamelles"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Saisir le poulet 6 à 8 min dans un peu d'huile, saler.",
+    "Mélanger le reste de l'huile, le jus de citron et le sel.",
+    "Assembler tomate, concombre et oignon, ajouter le poulet et la feta.",
+    "Arroser de sauce."
+  ]
+}

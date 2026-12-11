@@ -1,0 +1,62 @@
+{
+  "version_schema": 1,
+  "id": "pates_poulet_brocoli_parmesan",
+  "nom": "Pâtes complètes au poulet, brocoli et parmesan",
+  "resume": "Pâtes, brocoli cuit dans la même eau et poulet doré à l'ail.",
+  "cuisine": "italienne",
+  "type_plat": "pates",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 15,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pates_completes",
+      "quantite": 70,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 90,
+      "unite": "g",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "brocoli",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en fleurettes"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "parmesan",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire les pâtes dans l'eau bouillante ; ajouter le brocoli 4 min avant la fin, puis égoutter.",
+    "Dorer le poulet 6 à 7 min dans l'huile avec l'ail, saler.",
+    "Mélanger pâtes, brocoli et poulet, parsemer de parmesan."
+  ]
+}

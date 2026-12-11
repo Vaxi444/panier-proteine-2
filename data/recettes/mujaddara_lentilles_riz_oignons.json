@@ -1,0 +1,69 @@
+{
+  "version_schema": 1,
+  "id": "mujaddara_lentilles_riz_oignons",
+  "nom": "Mujaddara, lentilles et riz aux oignons",
+  "resume": "Lentilles, riz et oignons dorés, fromage blanc au cumin.",
+  "cuisine": "moyen_orientale",
+  "type_plat": "riz",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 30,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lentilles_vertes",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en fines lamelles"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "concombre",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 8,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire les lentilles 20 min dans l'eau bouillante ; ajouter le riz les 12 dernières minutes, puis égoutter.",
+    "Pendant ce temps, dorer l'oignon 15 min à feu moyen dans l'huile avec le cumin.",
+    "Mélanger les lentilles et le riz avec la moitié des oignons, saler.",
+    "Servir avec le reste des oignons, le fromage blanc et le concombre."
+  ]
+}

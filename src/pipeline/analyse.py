@@ -61,6 +61,7 @@ CLES_INGREDIENT = frozenset(
         "quantite_max_g",
         "poids_piece_g",
         "nom_piece",
+        "source_poids_piece",
         "code_ciqual_cuit",
         "approximation",
         "absences_a_zero",
@@ -160,6 +161,21 @@ def _enum(classe: type[E], valeur: object, champ: str, erreurs: list[str]) -> E 
 
 # --- Recettes ---
 
+FRACTIONS_PIECE = 12
+"""Quantités en pièces : multiples de 1/4 ou de 1/3, comptées en douzièmes."""
+TOLERANCE_PIECE = 0.005
+"""0.33 et 0.67 (deux décimales) désignent 1/3 et 2/3 exacts."""
+
+
+def quantite_pieces(quantite: float) -> float | None:
+    """Quantité en pièces lue en quarts ou en tiers exacts (0.33 -> 1/3), None sinon."""
+    douziemes = round(quantite * FRACTIONS_PIECE)
+    if abs(quantite - douziemes / FRACTIONS_PIECE) > TOLERANCE_PIECE:
+        return None
+    if douziemes % 3 != 0 and douziemes % 4 != 0:
+        return None
+    return douziemes / FRACTIONS_PIECE
+
 
 def _analyser_ligne(donnees: object, rang: int, erreurs: list[str]) -> LigneIngredient | None:
     contexte = f"ingredients[{rang}] : "
@@ -178,6 +194,15 @@ def _analyser_ligne(donnees: object, rang: int, erreurs: list[str]) -> LigneIngr
     )
     if len(erreurs) > avant or unite is None:
         return None
+    if unite is Unite.PIECE:
+        exacte = quantite_pieces(quantite)
+        if exacte is None:
+            erreurs.append(
+                f"{contexte}quantite : {quantite:g} pièce(s), en quarts ou en tiers attendue "
+                "(0.25, 0.33, 0.5, 0.67, 0.75...)"
+            )
+            return None
+        quantite = exacte
     return LigneIngredient(
         ingredient=ingredient,
         quantite=quantite,
@@ -399,6 +424,13 @@ def analyser_ingredient(donnees: object) -> Ingredient:
     if poids_piece is not None:
         poids_piece = _nombre_strictement_positif(poids_piece, "poids_piece_g", erreurs)
     nom_piece = _analyser_nom_piece(donnees["nom_piece"], donnees["poids_piece_g"], erreurs)
+    source_poids_piece = _texte_ou_null(
+        donnees["source_poids_piece"], "source_poids_piece", erreurs
+    )
+    if donnees["poids_piece_g"] is None and source_poids_piece is not None:
+        erreurs.append("source_poids_piece : réservé aux ingrédients avec poids_piece_g")
+    if donnees["poids_piece_g"] is not None and source_poids_piece is None:
+        erreurs.append("source_poids_piece : obligatoire avec poids_piece_g (masse utile sourcée)")
     code_cuit = donnees["code_ciqual_cuit"]
     if code_cuit is not None:
         if not _est_entier(code_cuit) or code_cuit <= 0:
@@ -445,6 +477,7 @@ def analyser_ingredient(donnees: object) -> Ingredient:
         absences_a_zero=absences,
         prix_kg_plausible=fourchette,
         nom_piece=nom_piece,
+        source_poids_piece=source_poids_piece,
         regimes=regimes,
         allergenes=allergenes,
         justification_etiquettes=justification,

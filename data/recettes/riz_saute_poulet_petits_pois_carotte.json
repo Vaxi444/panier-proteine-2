@@ -1,0 +1,75 @@
+{
+  "version_schema": 1,
+  "id": "riz_saute_poulet_petits_pois_carotte",
+  "nom": "Riz sauté au poulet, petits pois et carotte",
+  "resume": "Riz sauté au soja et au gingembre, rapide et complet.",
+  "cuisine": "asiatique",
+  "type_plat": "riz",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 20,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "en petits dés"
+    },
+    {
+      "ingredient": "petits_pois",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en petits dés"
+    },
+    {
+      "ingredient": "oeuf",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "sauce_soja",
+      "quantite": 8,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "gingembre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire le riz 10 à 12 min dans l'eau bouillante, l'égoutter et l'étaler pour qu'il refroidisse.",
+    "Saisir le poulet 5 min dans l'huile, ajouter l'oignon, la carotte, les petits pois et le gingembre, cuire 4 min.",
+    "Ajouter le riz et faire sauter 3 min.",
+    "Pousser le riz sur le côté, brouiller l'oeuf, mélanger et ajouter la sauce soja."
+  ]
+}

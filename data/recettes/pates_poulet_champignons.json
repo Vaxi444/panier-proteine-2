@@ -25,8 +25,8 @@
     },
     {
       "ingredient": "champignons",
-      "quantite": 90,
-      "unite": "g",
+      "quantite": 5,
+      "unite": "piece",
       "preparation": "émincés"
     },
     {

@@ -1,0 +1,69 @@
+{
+  "version_schema": 1,
+  "id": "saumon_four_courgette_pois_chiches",
+  "nom": "Saumon au four, courgette et pois chiches rôtis",
+  "resume": "Un plat au four : saumon, courgette et pois chiches au paprika.",
+  "cuisine": "mediterraneenne",
+  "type_plat": "plat_au_four",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 20,
+  "equipement": [
+    "four"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "saumon",
+      "quantite": 90,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "courgette",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en demi-rondelles"
+    },
+    {
+      "ingredient": "pois_chiches",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "rincés et séchés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en lamelles"
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Préchauffer le four à 210 °C.",
+    "Mélanger courgette, pois chiches et oignon avec l'huile, le paprika et le sel dans un plat.",
+    "Rôtir 10 min, ajouter le saumon et cuire encore 10 à 12 min.",
+    "Arroser de jus de citron avant de servir."
+  ]
+}

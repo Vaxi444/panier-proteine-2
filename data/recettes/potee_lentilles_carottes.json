@@ -1,0 +1,76 @@
+{
+  "version_schema": 1,
+  "id": "potee_lentilles_carottes",
+  "nom": "Potée de lentilles vertes aux carottes",
+  "resume": "Lentilles mijotées au bouillon avec carottes et pommes de terre.",
+  "cuisine": "francaise",
+  "type_plat": "mijote",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 35,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lentilles_vertes",
+      "quantite": 70,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1.5,
+      "unite": "piece",
+      "preparation": "en rondelles"
+    },
+    {
+      "ingredient": "pomme_de_terre",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en cubes"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "bouillon_legumes",
+      "quantite": 250,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Faire revenir l'oignon 3 min dans l'huile.",
+    "Ajouter les lentilles, les carottes, l'ail, 250 ml de bouillon et 100 ml d'eau, cuire 15 min.",
+    "Ajouter la pomme de terre et cuire encore 15 à 20 min.",
+    "Servir avec le fromage blanc."
+  ]
+}

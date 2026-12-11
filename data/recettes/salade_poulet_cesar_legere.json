@@ -19,13 +19,13 @@
     },
     {
       "ingredient": "laitue",
-      "quantite": 100,
-      "unite": "g",
+      "quantite": 0.25,
+      "unite": "piece",
       "preparation": "lavée"
     },
     {
       "ingredient": "tomate",
-      "quantite": 1,
+      "quantite": 0.5,
       "unite": "piece",
       "preparation": "en quartiers"
     },
@@ -43,13 +43,13 @@
     },
     {
       "ingredient": "citron",
-      "quantite": 10,
-      "unite": "g",
-      "preparation": null
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
     },
     {
       "ingredient": "ail",
-      "quantite": 0.5,
+      "quantite": 1,
       "unite": "piece",
       "preparation": "râpé"
     },

@@ -1,0 +1,69 @@
+{
+  "version_schema": 1,
+  "id": "tofu_brouille_legumes_pomme_de_terre",
+  "nom": "Tofu brouillé aux légumes et pommes de terre sautées",
+  "resume": "Brouillade végétale au curry, poivron et épinards.",
+  "cuisine": "americaine",
+  "type_plat": "poelee",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 20,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "tofu",
+      "quantite": 130,
+      "unite": "g",
+      "preparation": "émietté"
+    },
+    {
+      "ingredient": "pomme_de_terre",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en petits cubes"
+    },
+    {
+      "ingredient": "poivron_rouge",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "epinards_surgeles",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "curry_poudre",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 8,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Faire sauter les pommes de terre 12 min dans la moitié de l'huile, à couvert, en remuant.",
+    "Dans une autre poêle, faire revenir l'oignon et le poivron 4 min dans le reste de l'huile.",
+    "Ajouter le tofu, les épinards, le curry et le sel, cuire 5 min.",
+    "Servir avec les pommes de terre."
+  ]
+}
