@@ -9,7 +9,7 @@ import {
   jourDuSoir,
   libelleBudget,
 } from "../affichage.js";
-import { ingredientsDisponibles } from "../recommandation.js";
+import { ingredientsDisponibles, pucesEnvie } from "../recommandation.js";
 
 const BUDGETS = [2.5, 3, 4, null];
 const TEMPS = [15, 30, 45];
@@ -28,14 +28,33 @@ function normaliser(texte) {
   return texte.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
 }
 
-/** Valeurs d'un libellé présentes dans les recettes, dans l'ordre des libellés. */
-function presentes(recettes, cle, libelles) {
-  const vues = new Set(recettes.map((recette) => recette[cle]));
-  return Object.keys(libelles).filter((valeur) => vues.has(valeur));
+function puceEnvie(id, libelle, compte, active, surClic) {
+  const recettes = compte === 1 ? "1 recette" : `${compte} recettes`;
+  return el(
+    "button",
+    { type: "button", id, class: "puce", "aria-pressed": String(active), "aria-label": `${libelle}, ${recettes}`, onclick: surClic },
+    libelle,
+    el("span", { class: "puce__compte", "aria-hidden": "true" }, String(compte)),
+  );
 }
 
-function puceEnvie(id, libelle, active, surClic) {
-  return el("button", { type: "button", id, class: "puce", "aria-pressed": String(active), onclick: surClic }, libelle);
+/** Puces d'un groupe : "Tout" en tête (vide le groupe), puis une puce par valeur
+ * avec son nombre de recettes ; puces à 0 masquées sauf si sélectionnées. */
+function groupeEnvie(app, groupe, libelles, libelleGroupe) {
+  const { etat } = app;
+  const f = etat.filtres;
+  const changer = (valeurs) => () => {
+    f[groupe] = valeurs;
+    app.enregistrerFiltres();
+    app.rafraichir();
+  };
+  const { tout, puces } = pucesEnvie(etat.recettes, f, etat.masquees, groupe, Object.keys(libelles));
+  return rangee(libelleGroupe, [
+    puceEnvie(`envie-tout-${groupe}`, "Tout", tout.compte, tout.active, changer([])),
+    ...puces.map((puce) =>
+      puceEnvie(`envie-${puce.valeur}`, libelles[puce.valeur], puce.compte, puce.active, changer(basculer(f[groupe], puce.valeur))),
+    ),
+  ]);
 }
 
 /** Rangée de puces qui défile horizontalement : fondu sur le bord droit tant
@@ -53,25 +72,12 @@ function rangee(libelle, puces) {
 }
 
 function sectionEnvie(app) {
-  const { etat } = app;
-  const f = etat.filtres;
-  const changer = (groupe, valeur) => () => {
-    f[groupe] = basculer(f[groupe], valeur);
-    app.enregistrerFiltres();
-    app.rafraichir();
-  };
-  const cuisines = presentes(etat.recettes, "cuisine", LIBELLES_CUISINES).map((c) =>
-    puceEnvie(`envie-${c}`, LIBELLES_CUISINES[c], f.cuisines.includes(c), changer("cuisines", c)),
-  );
-  const types = presentes(etat.recettes, "type_plat", LIBELLES_TYPES).map((t) =>
-    puceEnvie(`envie-${t}`, LIBELLES_TYPES[t], f.types.includes(t), changer("types", t)),
-  );
   return el(
     "section",
     { class: "section", "aria-labelledby": "titre-envie" },
     el("h2", { class: "section__titre", id: "titre-envie" }, "Envie"),
-    rangee("Cuisines", cuisines),
-    rangee("Types de plat", types),
+    groupeEnvie(app, "cuisines", LIBELLES_CUISINES, "Cuisines"),
+    groupeEnvie(app, "types", LIBELLES_TYPES, "Types de plat"),
   );
 }
 

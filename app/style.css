@@ -29,7 +29,7 @@
   --nutri-b: #9CCB5B;
   --nutri-c: #F4C430;
   --nutri-d: #E8862A;
-  --nutri-e: #D9531E;
+  --nutri-e: #C84B1C; /* assombri : blanc dessus à 4,7:1 (AA) */
   --police: "Inter", system-ui, -apple-system, sans-serif;
   --police-titre: "Space Grotesk", "Inter", system-ui, sans-serif;
 }
@@ -42,6 +42,7 @@ html, body {
   background: var(--fond);
   color: var(--texte);
   font-family: var(--police);
+  line-height: 1.5;
   -webkit-text-size-adjust: 100%;
   overflow: hidden; /* seule la zone de contenu défile, comme une appli */
 }
@@ -135,7 +136,7 @@ a:hover { color: var(--accent-survol); }
 
 /* --- Textes --- */
 
-.surtitre { margin: 0; font-size: 13px; color: var(--texte-secondaire); font-weight: 500; }
+.surtitre { margin: 0; font-size: 14px; color: var(--texte-secondaire); font-weight: 500; }
 
 .titre {
   margin: 0;
@@ -154,9 +155,9 @@ a:hover { color: var(--accent-survol); }
 
 .section__entete { display: flex; justify-content: space-between; align-items: baseline; }
 
-.note { font-size: 12px; color: var(--texte-secondaire); }
+.note { font-size: 14px; line-height: 1.45; color: var(--texte-secondaire); }
 
-.mentions { margin: 0; font-size: 11px; color: var(--texte-secondaire); text-align: center; }
+.mentions { margin: 0; font-size: 13px; line-height: 1.4; color: var(--texte-secondaire); text-align: center; }
 
 /* --- Boutons --- */
 
@@ -240,6 +241,9 @@ a:hover { color: var(--accent-survol); }
 }
 
 .puce[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+
+.puce__compte { margin-left: 6px; font-weight: 400; color: var(--texte-secondaire); }
+.puce[aria-pressed="true"] .puce__compte { color: #FFFFFF; }
 
 .puce-frigo {
   display: inline-flex;
@@ -355,7 +359,7 @@ a:hover { color: var(--accent-survol); }
 
 .compteur { font-size: 14px; font-weight: 600; color: var(--texte-secondaire); }
 
-.resume-filtres { margin: -14px 0 0; font-size: 13px; color: var(--texte-secondaire); }
+.resume-filtres { margin: -14px 0 0; font-size: 14px; color: var(--texte-secondaire); }
 
 .note--centre { margin: 0; text-align: center; }
 
@@ -387,13 +391,14 @@ a:hover { color: var(--accent-survol); }
 .stats--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .stat { display: flex; flex-direction: column; gap: 2px; }
 .stat__valeur { font-size: 17px; font-weight: 600; }
-.stat__libelle { font-size: 12px; color: var(--texte-secondaire); }
+.stat__libelle { font-size: 14px; color: var(--texte-secondaire); }
 
 /* --- Pile de cartes --- */
 
 .contenu--pile { gap: 20px; }
 
 .pile { position: relative; height: clamp(400px, 56dvh, 470px); flex-shrink: 0; }
+.pile--compacte { height: clamp(290px, 40dvh, 330px); }
 
 .pile__derriere {
   position: absolute;
@@ -436,8 +441,12 @@ a:hover { color: var(--accent-survol); }
   background: var(--accent-clair);
 }
 
+/* Sans photo (PR photos à venir) : simple bandeau, la place va au texte. */
+.carte__bandeau--sans-photo { height: auto; min-height: 44px; padding: 10px 14px; align-items: center; }
+.carte__bandeau--sans-photo .tampon { top: 50%; translate: 0 -50%; }
+
 .carte__cuisine {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--accent-survol);
   text-transform: uppercase;
@@ -471,8 +480,8 @@ a:hover { color: var(--accent-survol); }
 
 .carte__resume {
   margin: 0;
-  font-size: 14px;
-  line-height: 1.4;
+  font-size: 15px;
+  line-height: 1.45;
   color: var(--texte-secondaire);
   overflow: hidden;
   display: -webkit-box;
@@ -557,7 +566,7 @@ a:hover { color: var(--accent-survol); }
   cursor: pointer;
 }
 
-.surtitre--majuscules { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+.surtitre--majuscules { font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; }
 
 .stats--encadre {
   gap: 6px;
@@ -570,12 +579,12 @@ a:hover { color: var(--accent-survol); }
 .stat--centre { align-items: center; text-align: center; }
 .stats--encadre .stat__valeur { font-size: 16px; }
 
-.ingredients { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 14px; }
+.ingredients { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.45; }
 .ingredient { display: flex; justify-content: space-between; gap: 12px; }
 .ingredient__preparation { color: var(--texte-secondaire); }
 .ingredient__quantite { flex-shrink: 0; color: var(--texte-secondaire); }
 
-.etapes { margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.4; }
+.etapes { margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.5; }
 
 .bouton__icone { display: inline-flex; align-items: center; gap: 8px; }
 

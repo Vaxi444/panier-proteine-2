@@ -3,6 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 
 import {
+  classeBandeau,
   formaterPrix,
   formaterProteines,
   jourDuSoir,
@@ -84,4 +85,10 @@ test("bilan des recettes gardées", () => {
   assert.equal(libelleBilan(0), "Aucune recette gardée");
   assert.equal(libelleBilan(1), "1 recette gardée");
   assert.equal(libelleBilan(3), "3 recettes gardées");
+});
+
+test("bandeau de la carte : réduit tant que la recette n'a pas de photo", () => {
+  assert.equal(classeBandeau({ id: "dal" }), "carte__bandeau carte__bandeau--sans-photo");
+  assert.equal(classeBandeau({ id: "dal", photo: null }), "carte__bandeau carte__bandeau--sans-photo");
+  assert.equal(classeBandeau({ id: "dal", photo: { fichier: "photos/dal.webp" } }), "carte__bandeau");
 });

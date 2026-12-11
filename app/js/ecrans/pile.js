@@ -5,6 +5,7 @@
 import { el, icone, ICONES } from "../dom.js";
 import {
   LIBELLES_CUISINES,
+  classeBandeau,
   formaterPrix,
   formaterProteines,
   formaterTemps,
@@ -30,7 +31,7 @@ function entete(app) {
       { class: "entete" },
       el(
         "button",
-        { type: "button", class: "bouton-icone", "aria-label": "Retour aux filtres", onclick: () => app.aller("filtres") },
+        { type: "button", class: "bouton-icone", "aria-label": "Retour aux filtres", onclick: () => app.retour("filtres") },
         icone(ICONES.retour),
       ),
       el("h1", { class: "titre titre--entete" }, "Idées pour ce soir"),
@@ -54,7 +55,7 @@ function carte(app, recette) {
     { class: "carte carte--dessus", "aria-label": recette.nom },
     el(
       "div",
-      { class: "carte__bandeau" },
+      { class: classeBandeau(recette) },
       el("span", { class: "carte__cuisine" }, cuisine),
       el("span", { class: "tampon tampon--garder", "aria-hidden": "true" }, "GARDER"),
       el("span", { class: "tampon tampon--passer", "aria-hidden": "true" }, "PASSER"),
@@ -166,7 +167,8 @@ function enCours(app) {
     avertissement,
     el(
       "div",
-      { class: "pile" },
+      // Sans photo, la pile est moins haute : pas de vide sous le résumé.
+      { class: recette.photo ? "pile" : "pile pile--compacte" },
       restantes > 2 ? el("div", { class: "pile__derriere pile__derriere--2", "aria-hidden": "true" }) : null,
       restantes > 1 ? el("div", { class: "pile__derriere pile__derriere--1", "aria-hidden": "true" }) : null,
       dessus,
@@ -236,7 +238,7 @@ function aucune(app) {
     { class: "bilan" },
     el("h2", { class: "titre titre--moyen" }, "Aucune recette ne correspond"),
     el("p", { class: "note" }, "Élargis l'envie, le budget, le temps ou l'équipement."),
-    el("button", { type: "button", class: "bouton", onclick: () => app.aller("filtres") }, "Modifier les filtres"),
+    el("button", { type: "button", class: "bouton", onclick: () => app.retour("filtres") }, "Modifier les filtres"),
   );
 }
 

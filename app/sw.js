@@ -23,6 +23,7 @@ const FICHIERS = [
   "js/app.js",
   "js/affichage.js",
   "js/dom.js",
+  "js/navigation.js",
   "js/recommandation.js",
   "js/stockage.js",
   "js/ecrans/commun.js",

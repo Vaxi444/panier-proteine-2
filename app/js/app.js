@@ -3,6 +3,7 @@
 
 import { lire, ecrire } from "./stockage.js";
 import { marquerVues, proposer, purgerHistorique } from "./recommandation.js";
+import { lireEntree, prochaineEntree, retourParHistorique } from "./navigation.js";
 import { afficherFiltres } from "./ecrans/filtres.js";
 import { afficherPile } from "./ecrans/pile.js";
 import { afficherRecette } from "./ecrans/recette.js";
@@ -58,6 +59,34 @@ const ecrans = {
 };
 
 let minuteurToast = null;
+// Message à montrer une fois le prochain écran affiché (retour par l'historique, asynchrone).
+let toastApresNavigation = null;
+
+function contenu() {
+  return document.querySelector("#ecran .contenu");
+}
+
+/** Affiche l'écran d'une entrée d'historique : toast effacé, défilement restauré. */
+function montrer(entree) {
+  cacherToast();
+  etat.ecran = entree.ecran;
+  etat.parametres = entree.parametres;
+  afficher();
+  const conteneur = document.getElementById("ecran");
+  conteneur.scrollTop = 0;
+  const zone = contenu();
+  if (zone) zone.scrollTop = entree.defilement;
+  conteneur.focus({ preventScroll: true });
+  if (toastApresNavigation) {
+    app.toast(toastApresNavigation);
+    toastApresNavigation = null;
+  }
+}
+
+function cacherToast() {
+  clearTimeout(minuteurToast);
+  document.getElementById("toast").classList.remove("toast--visible");
+}
 
 const app = {
   etat,
@@ -66,14 +95,27 @@ const app = {
     return etat.recettes.find((recette) => recette.id === id);
   },
 
-  /** Change d'écran ; le focus passe au nouvel écran (lecteurs d'écran). */
+  /** Change d'écran (nouvelle entrée d'historique, ou remplacée si c'est le même
+   * écran) ; le focus passe au nouvel écran (lecteurs d'écran). */
   aller(ecran, parametres = {}) {
-    etat.ecran = ecrans[ecran] ? ecran : "filtres";
-    etat.parametres = parametres;
-    afficher();
-    const conteneur = document.getElementById("ecran");
-    conteneur.scrollTop = 0;
-    conteneur.focus({ preventScroll: true });
+    const courante = lireEntree(history.state);
+    const { mode, entree } = prochaineEntree(courante, ecran, parametres);
+    if (mode === "ajouter") {
+      // L'écran quitté garde sa position de défilement pour le retour.
+      history.replaceState({ ...courante, defilement: contenu()?.scrollTop ?? 0 }, "");
+      history.pushState(entree, "");
+    } else {
+      history.replaceState(entree, "");
+    }
+    montrer(entree);
+  },
+
+  /** Revient à `ecran` : recul dans l'historique s'il précède l'écran courant,
+   * sinon nouvel écran. `toast` : message montré une fois l'écran affiché. */
+  retour(ecran, { toast = null } = {}) {
+    toastApresNavigation = toast;
+    if (retourParHistorique(lireEntree(history.state), ecran)) history.back();
+    else app.aller(ecran);
   },
 
   /** Redessine l'écran courant en gardant le focus sur le même élément (même id). */
@@ -185,8 +227,16 @@ async function demarrer() {
   // Une recette retirée des données ne reste ni dans les courses ni dans la pile.
   const connues = new Set(etat.recettes.map((recette) => recette.id));
   etat.courses = etat.courses.filter((id) => connues.has(id));
-  afficher();
+  // Rechargement : l'écran de l'entrée courante est réaffiché (pile recréée si besoin).
+  const entree = lireEntree(history.state);
+  history.replaceState(entree, "");
+  montrer(entree);
 }
+
+// Retour ou avance du navigateur : l'écran de l'entrée atteinte, sans nouvelle entrée.
+window.addEventListener("popstate", (evenement) => {
+  if (etat.recettes.length) montrer(lireEntree(evenement.state));
+});
 
 demarrer();
 
