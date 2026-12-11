@@ -39,5 +39,10 @@ python -m http.server 8000
 Sur l'iPhone, même réseau Wi-Fi : lancer `python -m http.server 8000 --bind 0.0.0.0` dans `app/`,
 trouver l'adresse IPv4 du PC (`ipconfig`), puis ouvrir `http://<adresse>:8000` dans Safari
 (autoriser Python dans le pare-feu Windows, réseau privé). En HTTP sur le réseau local, iOS
-n'active pas le service worker : l'appli marche, mais pas hors ligne. L'installation complète
-(écran d'accueil + hors ligne) viendra avec GitHub Pages, en HTTPS.
+n'active pas le service worker : l'appli marche, mais pas hors ligne.
+
+Version publiée (HTTPS, installable, hors ligne) : https://vaxi444.github.io/panier-proteine-2/.
+Chaque push sur `main` la republie (job `deploiement` de `.github/workflows/qualite.yml`),
+seulement si toutes les vérifications passent. Le job remplace la version du cache du
+service worker (`VERSION` dans `app/sw.js`) par le commit publié : les appareils prennent
+la nouvelle version au prochain lancement en ligne.

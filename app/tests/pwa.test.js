@@ -37,3 +37,35 @@ test("les icônes du manifest existent", () => {
   assert.ok(manifest.icons.length > 0);
   for (const icone of manifest.icons) assert.ok(existsSync(join(APP, icone.src)), icone.src);
 });
+
+// --- Publication sous un sous-chemin (GitHub Pages : /panier-proteine-2/) ---
+
+test("aucun chemin absolu : l'appli marche sous un sous-chemin", () => {
+  const sources = ["index.html", "sw.js", ...fichiers("js", ".js")];
+  const absolu = /(?:href|src)=["']\/|(?:fetch|register|import)\s*\(\s*["']\/|from\s+["']\//;
+  for (const chemin of sources) {
+    const contenu = readFileSync(join(APP, chemin), "utf8");
+    assert.doesNotMatch(contenu, absolu, chemin);
+  }
+  for (const chemin of fichiersPrecharges()) assert.ok(!chemin.startsWith("/"), `sw.js : ${chemin}`);
+});
+
+test("manifest : start_url, scope et icônes relatifs", () => {
+  const manifest = JSON.parse(readFileSync(join(APP, "manifest.webmanifest"), "utf8"));
+  assert.equal(manifest.start_url, "./");
+  assert.equal(manifest.scope, "./");
+  for (const icone of manifest.icons) assert.match(icone.src, /^[^/:]+\//, icone.src);
+});
+
+test("service worker enregistré par un chemin relatif (scope = dossier de l'appli)", () => {
+  const app = readFileSync(join(APP, "js", "app.js"), "utf8");
+  assert.match(app, /serviceWorker\.register\("sw\.js"\)/);
+});
+
+test("version du cache : marqueur remplacé par le commit au déploiement", () => {
+  const source = readFileSync(join(APP, "sw.js"), "utf8");
+  assert.equal(source.match(/^const VERSION = "dev";\r?$/gm)?.length, 1);
+  assert.match(source, /^const CACHE = `panier-proteine-\$\{VERSION\}`;\r?$/m);
+  const workflow = readFileSync(join(APP, "..", ".github", "workflows", "qualite.yml"), "utf8");
+  assert.ok(workflow.includes('s/^const VERSION = \\"dev\\";$/'), "remplacement absent du workflow");
+});

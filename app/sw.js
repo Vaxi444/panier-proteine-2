@@ -3,7 +3,11 @@
 // dernière version reçue est servie. Tous les fichiers sont pré-chargés à
 // l'installation pour que l'appli marche hors ligne dès la première visite.
 
-const CACHE = "panier-proteine-v1";
+// Remplacé par le commit publié au déploiement (.github/workflows/qualite.yml) :
+// chaque version publiée change ce fichier, le navigateur installe le nouveau
+// service worker et l'activation supprime les caches des versions précédentes.
+const VERSION = "dev";
+const CACHE = `panier-proteine-${VERSION}`;
 
 const FICHIERS = [
   "./",
