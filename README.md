@@ -46,3 +46,9 @@ Chaque push sur `main` la republie (job `deploiement` de `.github/workflows/qual
 seulement si toutes les vérifications passent. Le job remplace la version du cache du
 service worker (`VERSION` dans `app/sw.js`) par le commit publié : les appareils prennent
 la nouvelle version au prochain lancement en ligne.
+
+## Licences
+
+Code sous licence MIT (`LICENSE`). Données : prix dérivés d'Open Prices sous ODbL 1.0,
+extrait de la table Ciqual de l'Anses sous Licence Ouverte 2.0 (Etalab), polices sous
+SIL Open Font License 1.1 ; détail fichier par fichier dans `data/LICENCE.md`.
