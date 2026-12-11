@@ -51,6 +51,7 @@ python -m pre_commit run --all-files
 5. Signaler franchement une approche bancale ou une valeur non défendable scientifiquement.
 6. Ne jamais assouplir un critère de validation (seuils, lettres Nutri-Score, rejets) sans mon accord explicite. Si des recettes échouent, corriger les données ou me signaler le problème.
 7. Toute décision de règle validée est ajoutée au journal des décisions de `SPEC.md` (section 12).
+8. Réponds-moi toujours en français.
 
 ## Fichiers générés
 
