@@ -29,6 +29,11 @@ function normaliser(texte) {
   return texte.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
 }
 
+/** Puce à bascule sans compte (équipement, "Je ne mange pas"). */
+function puceSimple(id, libelle, active, surClic) {
+  return el("button", { type: "button", id, class: "puce", "aria-pressed": String(active), onclick: surClic }, libelle);
+}
+
 function puceEnvie(id, libelle, compte, active, surClic) {
   const recettes = compte === 1 ? "1 recette" : `${compte} recettes`;
   return el(
@@ -255,7 +260,7 @@ function sectionEquipement(app) {
         "div",
         { class: "puces", id: "equipement-liste", role: "group", "aria-label": "Équipement disponible" },
         Object.entries(LIBELLES_EQUIPEMENT).map(([valeur, nom]) =>
-          puceEnvie(`equipement-${valeur}`, nom, f.equipement.includes(valeur), () => {
+          puceSimple(`equipement-${valeur}`, nom, f.equipement.includes(valeur), () => {
             f.equipement = basculer(f.equipement, valeur);
             app.enregistrerFiltres();
             app.rafraichir();
