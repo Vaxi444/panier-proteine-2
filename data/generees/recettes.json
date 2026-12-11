@@ -143,6 +143,9 @@
       "Réchauffer les haricots 2 min dans la même poêle.",
       "Disposer tous les éléments dans un bol et arroser de jus de citron."
     ],
+    "sources_proteines": [
+      "escalope_dinde"
+    ],
     "nutrition_par_portion": {
       "energie_kj": 2295.3,
       "energie_kcal": 545.4,
@@ -275,6 +278,9 @@
       "Saisir le saumon 2 min par face dans une poêle chaude sans matière grasse.",
       "Mélanger la sauce soja, le jus de citron et le gingembre.",
       "Disposer le riz, le saumon et les légumes dans un bol, arroser de sauce."
+    ],
+    "sources_proteines": [
+      "saumon"
     ],
     "nutrition_par_portion": {
       "energie_kj": 2281.5,
@@ -438,6 +444,9 @@
       "Ajouter les tomates, les haricots et les lentilles, saler.",
       "Laisser mijoter 15 min à couvert."
     ],
+    "sources_proteines": [
+      "lentilles_vertes"
+    ],
     "nutrition_par_portion": {
       "energie_kj": 1819.9,
       "energie_kcal": 433.1,
@@ -560,6 +569,9 @@
       "Rôtir les pommes de terre avec la moitié de l'huile et le sel 20 min.",
       "Ajouter le colin arrosé de citron et cuire 12 à 15 min.",
       "Réchauffer les épinards 5 min à la poêle avec l'ail et le reste d'huile, puis servir."
+    ],
+    "sources_proteines": [
+      "colin_alaska"
     ],
     "nutrition_par_portion": {
       "energie_kj": 1653.6,
@@ -733,6 +745,10 @@
       "Ajouter la courgette et les pois chiches et cuire encore 10 min.",
       "Verser 70 ml d'eau bouillante sur la semoule, couvrir 5 min puis égrainer.",
       "Servir la semoule avec les légumes et les pois chiches."
+    ],
+    "sources_proteines": [
+      "pois_chiches",
+      "semoule"
     ],
     "nutrition_par_portion": {
       "energie_kj": 2292.1,
@@ -914,6 +930,9 @@
       "Cuire 15 à 18 min en remuant, jusqu'à ce que les lentilles soient fondantes.",
       "Saler et servir avec le fromage blanc et la coriandre."
     ],
+    "sources_proteines": [
+      "lentilles_corail"
+    ],
     "nutrition_par_portion": {
       "energie_kj": 1889.7,
       "energie_kcal": 448.5,
@@ -1013,6 +1032,9 @@
       "Battre les oeufs avec le sel.",
       "Verser les oeufs sur les épinards, ajouter la feta et cuire 4 à 5 min à feu doux.",
       "Plier l'omelette en deux et servir."
+    ],
+    "sources_proteines": [
+      "oeuf"
     ],
     "nutrition_par_portion": {
       "energie_kj": 1515.0,
@@ -1147,6 +1169,9 @@
       "Hors du feu, ajouter le fromage blanc, le parmesan et le sel.",
       "Mélanger avec les pâtes égouttées."
     ],
+    "sources_proteines": [
+      "blanc_poulet"
+    ],
     "nutrition_par_portion": {
       "energie_kj": 1988.9,
       "energie_kcal": 472.9,
@@ -1268,6 +1293,10 @@
       "Faire revenir l'ail dans l'huile 1 min, ajouter les tomates et saler.",
       "Laisser réduire 8 min, puis ajouter le thon émietté.",
       "Mélanger avec les pâtes égouttées et servir avec le parmesan."
+    ],
+    "sources_proteines": [
+      "thon_naturel",
+      "pates_completes"
     ],
     "nutrition_par_portion": {
       "energie_kj": 1929.2,
@@ -1415,6 +1444,9 @@
       "Dorer la dinde 5 min dans l'huile avec le paprika.",
       "Ajouter la courgette, les tomates concassées et l'ail, cuire 6 min et saler.",
       "Mélanger avec le riz et arroser de jus de citron."
+    ],
+    "sources_proteines": [
+      "escalope_dinde"
     ],
     "nutrition_par_portion": {
       "energie_kj": 1616.4,
@@ -1586,6 +1618,9 @@
       "Verser les tomates, saler et laisser mijoter 10 min.",
       "Hors du feu, incorporer le fromage blanc, parsemer de coriandre et servir avec le riz."
     ],
+    "sources_proteines": [
+      "blanc_poulet"
+    ],
     "nutrition_par_portion": {
       "energie_kj": 1962.3,
       "energie_kcal": 465.6,
@@ -1699,6 +1734,9 @@
       "Faire revenir l'oignon 3 min dans l'huile.",
       "Ajouter les petits pois et le riz, faire sauter 3 min.",
       "Pousser le riz sur le côté, brouiller les oeufs 1 min, mélanger et ajouter la sauce soja."
+    ],
+    "sources_proteines": [
+      "oeuf"
     ],
     "nutrition_par_portion": {
       "energie_kj": 2233.6,
@@ -1827,6 +1865,9 @@
       "Cuire l'oeuf 9 min dans l'eau bouillante, le refroidir et l'écaler.",
       "Mélanger l'huile, le jus de citron et le sel.",
       "Assembler lentilles, carotte et oignon, ajouter la sauce et l'oeuf coupé en quartiers."
+    ],
+    "sources_proteines": [
+      "lentilles_vertes"
     ],
     "nutrition_par_portion": {
       "energie_kj": 1733.2,
@@ -1971,6 +2012,10 @@
       "Rincer et égoutter les pois chiches.",
       "Mélanger l'huile, le jus de citron et le sel.",
       "Assembler tous les ingrédients, arroser de sauce et parsemer de coriandre."
+    ],
+    "sources_proteines": [
+      "thon_naturel",
+      "pois_chiches"
     ],
     "nutrition_par_portion": {
       "energie_kj": 1435.9,
@@ -2119,6 +2164,9 @@
       "Assembler la laitue, la tomate et le poulet.",
       "Napper de sauce et ajouter les copeaux de parmesan."
     ],
+    "sources_proteines": [
+      "blanc_poulet"
+    ],
     "nutrition_par_portion": {
       "energie_kj": 1127.6,
       "energie_kcal": 269.0,
@@ -2237,6 +2285,9 @@
       "Mélanger la patate douce avec la moitié de l'huile, le paprika et le sel, enfourner 15 min.",
       "Ajouter le brocoli et le saumon, arroser du reste d'huile et cuire 15 min.",
       "Arroser de jus de citron avant de servir."
+    ],
+    "sources_proteines": [
+      "saumon"
     ],
     "nutrition_par_portion": {
       "energie_kj": 2101.6,
@@ -2402,6 +2453,9 @@
       "Creuser 3 puits, y casser les oeufs, couvrir et cuire 6 à 7 min.",
       "Parsemer de coriandre et servir dans la poêle."
     ],
+    "sources_proteines": [
+      "oeuf"
+    ],
     "nutrition_par_portion": {
       "energie_kj": 1476.3,
       "energie_kcal": 354.6,
@@ -2550,6 +2604,9 @@
       "Mixer et ajouter le jus de citron.",
       "Servir avec le fromage blanc."
     ],
+    "sources_proteines": [
+      "lentilles_corail"
+    ],
     "nutrition_par_portion": {
       "energie_kj": 1783.0,
       "energie_kcal": 423.3,
@@ -2686,6 +2743,9 @@
       "Faire sauter les légumes 5 min avec l'ail et le gingembre.",
       "Remettre le tofu, ajouter la sauce soja et servir avec le riz."
     ],
+    "sources_proteines": [
+      "tofu"
+    ],
     "nutrition_par_portion": {
       "energie_kj": 2016.3,
       "energie_kcal": 479.8,
@@ -2807,6 +2867,9 @@
       "Faire sauter le brocoli 4 min dans l'huile très chaude avec un fond d'eau.",
       "Ajouter les crevettes, l'ail et le gingembre, cuire 3 min.",
       "Déglacer à la sauce soja et servir avec le riz."
+    ],
+    "sources_proteines": [
+      "crevettes"
     ],
     "nutrition_par_portion": {
       "energie_kj": 1747.0,

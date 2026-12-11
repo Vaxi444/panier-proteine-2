@@ -1,5 +1,6 @@
 """Tests de la construction des sorties : recettes pour l'appli et rapport."""
 
+from pipeline.budget import SourceProteines
 from pipeline.export import (
     construire_rapport,
     construire_recettes,
@@ -113,10 +114,13 @@ def _cout_omelette() -> CoutRecette:
 
 
 COUTS = {identifiant: _cout_omelette() for identifiant in ("omelette", "a", "b", "c")}
+SOURCES = {
+    identifiant: (SourceProteines("oeuf", 0.82),) for identifiant in ("omelette", "a", "b", "c")
+}
 
 
 def test_recette_exportee_pour_l_appli() -> None:
-    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL, COUTS)
+    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL, COUTS, SOURCES)
     assert sortie["id"] == "omelette"
     assert sortie["cuisine"] == "francaise"
     assert sortie["type_plat"] == "omelette"
@@ -127,7 +131,7 @@ def test_recette_exportee_pour_l_appli() -> None:
 
 
 def test_ingredients_exportes_avec_unite_et_masse() -> None:
-    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL, COUTS)
+    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL, COUTS, SOURCES)
     assert sortie["ingredients"] == [
         {
             "id": "oeuf",
@@ -155,7 +159,7 @@ def test_ingredients_exportes_avec_unite_et_masse() -> None:
 
 
 def test_nutriments_arrondis_a_une_decimale_et_none_conserve() -> None:
-    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL, COUTS)
+    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL, COUTS, SOURCES)
     assert sortie["nutrition_par_portion"] == {
         "energie_kj": 1234.6,
         "energie_kcal": None,
@@ -171,7 +175,9 @@ def test_nutriments_arrondis_a_une_decimale_et_none_conserve() -> None:
 
 
 def test_recettes_triees_par_id() -> None:
-    sorties = construire_recettes([validee("b"), validee("a"), validee("c")], REFERENTIEL, COUTS)
+    sorties = construire_recettes(
+        [validee("b"), validee("a"), validee("c")], REFERENTIEL, COUTS, SOURCES
+    )
     assert [s["id"] for s in sorties] == ["a", "b", "c"]
 
 
@@ -236,9 +242,15 @@ def test_ingredients_a_relier() -> None:
 
 
 def test_cout_par_portion_exporte() -> None:
-    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL, COUTS)
+    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL, COUTS, SOURCES)
     assert sortie["cout_portion"] == {
         "eur": 0.9,
         "complet": False,
         "ingredients_sans_cout": ["epinards"],
     }
+
+
+def test_sources_de_proteines_exportees_par_part_decroissante() -> None:
+    sources = {"omelette": (SourceProteines("oeuf", 0.6), SourceProteines("epinards", 0.35))}
+    [sortie] = construire_recettes([validee("omelette")], REFERENTIEL, COUTS, sources)
+    assert sortie["sources_proteines"] == ["oeuf", "epinards"]

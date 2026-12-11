@@ -65,6 +65,7 @@ Pas de profil, pas de calories cibles, pas d'objectif prise de masse/sèche en v
 
 - Recettes déjà proposées récemment pénalisées (historique local de quelques jours).
 - Si le frigo est renseigné, priorité aux recettes qui utilisent le plus d'ingrédients cochés.
+- À priorité égale, ordre mélangé avec une graine du jour ; pile de 5 diverse (cuisine, source de protéines).
 
 ### Moment B : "Je fais les courses"
 
@@ -199,3 +200,4 @@ Une ligne par décision : date, décision, raison. Une règle ne change qu'avec 
 | 04/12/2026 | Une recette peut se passer de viande : c'est l'apport en protéines qui compte (seuil de 18 g inchangé) | Baisse du coût par des sources végétales ou des oeufs (chili, couscous, riz sauté) |
 | 04/12/2026 | Objectif "au moins 40 % des recettes <= 2,50 EUR" remplacé par "au moins 25 % des recettes <= 2 EUR" (médiane <= 2,50 EUR et au plus 15 % > 4 EUR inchangés ; tranches du rapport inchangées : <= 2,50, <= 3, <= 4, > 4 EUR) | Redondant avec la médiane <= 2,50 EUR, qui impose déjà la moitié des recettes <= 2,50 EUR ; un objectif à 2 EUR garde des recettes vraiment pas chères |
 | 04/12/2026 | Nom d'une pièce dans le référentiel : `nom_piece` {"singulier", "pluriel"}, unité naturelle comprise ("gousse d'ail"), obligatoire avec `poids_piece_g` et interdit sans ; affichage "3 oeufs", pluriel à partir de 2, demi et quart en "1/2 poivron", "1/4 oignon" (barre oblique simple) | Quantités lisibles dans l'appli sans règle de pluriel devinée par le code |
+| 11/12/2026 | Ordre des cartes : à priorité égale (frigo, vue ou non, date de vue), mélange déterministe avec la date locale du jour comme graine, au lieu de l'ordre des identifiants ; pile de 5 composée sans répéter une cuisine ni une source de protéines (ingrédient qui apporte au moins 30 % des protéines, exporté par le pipeline) s'il reste une autre candidate du même palier de priorité ; la diversité ne fait jamais passer une recette devant une recette d'un palier plus prioritaire ; choix glouton, pas toujours optimal | L'ordre alphabétique enchaînait les bowls et les recettes les plus chères ; même pile toute la journée, autre ordre le lendemain |

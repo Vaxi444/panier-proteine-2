@@ -7,6 +7,7 @@ pour que la sortie soit déterministe (diffs lisibles).
 from collections.abc import Callable, Iterable, Mapping, Sequence
 from typing import Any
 
+from pipeline.budget import SourceProteines
 from pipeline.modeles import Ingredient, Recette, RecetteValidee, Rejet
 from pipeline.nutrition import masse_ligne_g
 from pipeline.prix import CoutRecette
@@ -24,7 +25,10 @@ def _euros(valeur: float | None) -> float | None:
 
 
 def _exporter_recette(
-    validee: RecetteValidee, referentiel: Mapping[str, Ingredient], cout: CoutRecette
+    validee: RecetteValidee,
+    referentiel: Mapping[str, Ingredient],
+    cout: CoutRecette,
+    sources: Sequence[SourceProteines],
 ) -> dict[str, Any]:
     recette = validee.recette
     ingredients = []
@@ -59,6 +63,12 @@ def _exporter_recette(
         "equipement": [equipement.value for equipement in recette.equipement],
         "ingredients": ingredients,
         "etapes": list(recette.etapes),
+        # Ingrédients sources de protéines (au moins 30 % des protéines du plat),
+        # par part décroissante : l'appli varie les sources dans une pile.
+        "sources_proteines": [
+            source.ingredient
+            for source in sorted(sources, key=lambda source: -source.part_proteines)
+        ],
         "nutrition_par_portion": {
             champ: _arrondi(valeur)
             for champ, valeur in validee.profil.par_portion.en_dict().items()
@@ -82,11 +92,18 @@ def construire_recettes(
     validees: Iterable[RecetteValidee],
     referentiel: Mapping[str, Ingredient],
     couts: Mapping[str, CoutRecette],
+    sources: Mapping[str, Sequence[SourceProteines]],
 ) -> list[dict[str, Any]]:
     """Recettes validées au format lu par l'appli, triées par id. Le coût par
     portion est partiel (`complet` faux) quand un ingrédient n'a pas de coût."""
     sorties = [
-        _exporter_recette(validee, referentiel, couts[validee.recette.id]) for validee in validees
+        _exporter_recette(
+            validee,
+            referentiel,
+            couts[validee.recette.id],
+            sources[validee.recette.id],
+        )
+        for validee in validees
     ]
     return sorted(sorties, key=lambda sortie: str(sortie["id"]))
 

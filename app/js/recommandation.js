@@ -4,7 +4,11 @@
 //   groupe vide = pas de filtre), budget par portion, temps total, équipement,
 //   recettes masquées exclues ;
 // - tri : ingrédients du frigo utilisés, puis recettes non vues depuis 7 jours,
-//   puis vues le plus anciennement, puis identifiant (résultat déterministe) ;
+//   puis vues le plus anciennement, puis mélange du jour (graine = date locale :
+//   même pile toute la journée, autre ordre le lendemain) ;
+// - pile diverse : dans un même palier de priorité (frigo, vue ou non), on saute
+//   une recette qui répète une cuisine ou une source de protéines déjà dans la
+//   pile s'il en reste une autre ; un palier n'est jamais doublé par le suivant ;
 // - moins de 5 résultats : on rend ce qu'il y a, rien n'est inventé.
 
 export const TAILLE_PILE = 5;
@@ -47,23 +51,93 @@ function vueRecente(historique, id, maintenant) {
   return date !== undefined && maintenant - date < DUREE_ANTI_REPETITION_MS ? date : null;
 }
 
-/** Copie triée : frigo, puis non vues récemment, puis plus anciennement vues, puis id. */
-export function trier(recettes, frigo, historique, maintenant) {
+/** Date locale AAAA-MM-JJ de `maintenant` : graine du mélange du jour. */
+export function graineDuJour(maintenant) {
+  const date = new Date(maintenant);
+  const deux = (n) => String(n).padStart(2, "0");
+  return `${date.getFullYear()}-${deux(date.getMonth() + 1)}-${deux(date.getDate())}`;
+}
+
+/** Empreinte 32 bits d'un texte (FNV-1a). */
+function empreinte(texte) {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < texte.length; i += 1) {
+    h ^= texte.charCodeAt(i);
+    h = Math.imul(h, 0x01000193);
+  }
+  return h >>> 0;
+}
+
+/** Générateur pseudo-aléatoire déterministe (mulberry32), valeurs dans [0, 1). */
+function generateur(graine) {
+  let etat = empreinte(graine);
+  return () => {
+    etat = (etat + 0x6d2b79f5) >>> 0;
+    let t = etat;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/** Copie mélangée selon la graine, indépendante de l'ordre reçu (Fisher-Yates
+ * sur la liste triée par id). */
+export function melanger(recettes, graine) {
+  const aleatoire = generateur(graine);
+  const copie = [...recettes].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  for (let i = copie.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(aleatoire() * (i + 1));
+    [copie[i], copie[j]] = [copie[j], copie[i]];
+  }
+  return copie;
+}
+
+function cleDePriorite(recette, auFrigo, historique, maintenant) {
+  return { frigo: nombreDuFrigo(recette, auFrigo), vue: vueRecente(historique, recette.id, maintenant) };
+}
+
+/** Copie triée : frigo, puis non vues récemment, puis plus anciennement vues,
+ * puis ordre du mélange du jour. */
+export function trier(recettes, frigo, historique, maintenant, graine) {
   const auFrigo = new Set(frigo);
-  const cles = new Map(
-    recettes.map((recette) => [
-      recette.id,
-      { frigo: nombreDuFrigo(recette, auFrigo), vue: vueRecente(historique, recette.id, maintenant) },
-    ]),
-  );
+  const rang = new Map(melanger(recettes, graine).map((recette, i) => [recette.id, i]));
+  const cles = new Map(recettes.map((r) => [r.id, cleDePriorite(r, auFrigo, historique, maintenant)]));
   return [...recettes].sort((a, b) => {
     const ca = cles.get(a.id);
     const cb = cles.get(b.id);
     if (ca.frigo !== cb.frigo) return cb.frigo - ca.frigo;
     if ((ca.vue === null) !== (cb.vue === null)) return ca.vue === null ? -1 : 1;
     if (ca.vue !== null && ca.vue !== cb.vue) return ca.vue - cb.vue;
-    return a.id < b.id ? -1 : a.id > b.id ? 1 : 0;
+    return rang.get(a.id) - rang.get(b.id);
   });
+}
+
+function repete(recette, pile) {
+  const sources = new Set(pile.flatMap((r) => r.sources_proteines ?? []));
+  return (
+    pile.some((r) => r.cuisine === recette.cuisine) ||
+    (recette.sources_proteines ?? []).some((source) => sources.has(source))
+  );
+}
+
+/** Pile de 5 cartes au plus, prises dans l'ordre de `tries` : à chaque carte, la
+ * première recette du meilleur palier restant (frigo, vue ou non) qui ne répète
+ * ni une cuisine ni une source de protéines de la pile ; à défaut, la première
+ * du palier. Choix glouton : simple et prévisible, pas toujours optimal. */
+export function composerPile(tries, frigo, historique, maintenant) {
+  const auFrigo = new Set(frigo);
+  const palier = (recette) => {
+    const cle = cleDePriorite(recette, auFrigo, historique, maintenant);
+    return `${cle.frigo}|${cle.vue === null}`;
+  };
+  const restantes = [...tries];
+  const pile = [];
+  while (pile.length < TAILLE_PILE && restantes.length > 0) {
+    const meilleur = palier(restantes[0]);
+    const choix = restantes.findIndex((r) => palier(r) === meilleur && !repete(r, pile));
+    pile.push(...restantes.splice(Math.max(choix, 0), 1));
+  }
+  return pile;
 }
 
 /** Historique sans les vues de plus de 7 jours. */
@@ -81,8 +155,8 @@ export function marquerVues(historique, ids, maintenant) {
 /** Les cartes à présenter (5 au plus) et le nombre de recettes qui passent les filtres. */
 export function proposer(recettes, { filtres, frigo, historique, masquees, maintenant }) {
   const possibles = filtrer(recettes, filtres, masquees);
-  const tries = trier(possibles, frigo, historique, maintenant);
-  return { cartes: tries.slice(0, TAILLE_PILE), total: possibles.length };
+  const tries = trier(possibles, frigo, historique, maintenant, graineDuJour(maintenant));
+  return { cartes: composerPile(tries, frigo, historique, maintenant), total: possibles.length };
 }
 
 /** Ingrédients des recettes, sans doublon, triés par nom : choix du frigo. */
