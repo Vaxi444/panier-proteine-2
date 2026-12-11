@@ -3,7 +3,10 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 
 import {
+  ALLERGENES,
   JOUR_MS,
+  REGIMES_EXCLUS,
+  exclusionsValides,
   composerPile,
   filtrer,
   graineDuJour,
@@ -29,6 +32,8 @@ function recette(id, autres = {}) {
     ingredients: [{ id: "riz", nom: "Riz basmati sec" }],
     cout_portion: { eur: 2.0, complet: true },
     sources_proteines: [],
+    regimes: [],
+    allergenes: [],
     ...autres,
   };
 }
@@ -420,4 +425,107 @@ test("puces : groupe des types de plat, ordre donné, valeurs hors ordre ignoré
     puces.map((p) => p.valeur),
     ["curry", "poelee", "bowl"],
   );
+});
+
+// --- "Je ne mange pas" : exclusion stricte par régime et allergène ---
+
+const ETIQUETTES_REGIME = ["viande", "volaille", "porc", "poisson", "fruits_de_mer", "oeuf", "produit_laitier"];
+// Une recette par étiquette de régime, plus une recette sans étiquette.
+const PAR_REGIME = [
+  ...ETIQUETTES_REGIME.map((etiquette) => recette(etiquette, { regimes: [etiquette], allergenes: [] })),
+  recette("vegetale", { regimes: [], allergenes: [] }),
+];
+const avecExclusions = (regimes, allergenes = []) => ({ ...FILTRES_VIDES, exclusions: { regimes, allergenes } });
+
+test("régimes proposés : végétarien, sans porc, sans poisson ni fruits de mer", () => {
+  assert.deepEqual(Object.keys(REGIMES_EXCLUS).sort(), ["sans_poisson_fruits_de_mer", "sans_porc", "vegetarien"]);
+});
+
+for (const [regime, interdits] of [
+  ["vegetarien", ["viande", "volaille", "porc", "poisson", "fruits_de_mer"]],
+  ["sans_porc", ["porc"]],
+  ["sans_poisson_fruits_de_mer", ["poisson", "fruits_de_mer"]],
+]) {
+  test(`régime ${regime} : exclut exactement ${interdits.join(", ")}`, () => {
+    const restantes = ids(filtrer(PAR_REGIME, avecExclusions([regime])));
+    const attendues = ids(PAR_REGIME).filter((id) => !interdits.includes(id));
+    assert.deepEqual(restantes, attendues);
+  });
+}
+
+test("végétarien : oeufs et produits laitiers gardés (fromages comptés végétariens)", () => {
+  const restantes = ids(filtrer(PAR_REGIME, avecExclusions(["vegetarien"])));
+  assert.ok(restantes.includes("oeuf") && restantes.includes("produit_laitier"));
+});
+
+test("les 14 allergènes du règlement 1169/2011", () => {
+  assert.deepEqual([...ALLERGENES].sort(), [
+    "arachides",
+    "celeri",
+    "crustaces",
+    "fruits_a_coque",
+    "gluten",
+    "lait",
+    "lupin",
+    "mollusques",
+    "moutarde",
+    "oeufs",
+    "poissons",
+    "sesame",
+    "soja",
+    "sulfites",
+  ]);
+});
+
+const PAR_ALLERGENE = [
+  ...ALLERGENES.map((allergene) => recette(allergene, { regimes: [], allergenes: [allergene] })),
+  recette("deux", { regimes: [], allergenes: ["gluten", "soja"] }),
+  recette("aucun", { regimes: [], allergenes: [] }),
+];
+
+for (const allergene of ALLERGENES) {
+  test(`allergène ${allergene} : exclut exactement les recettes qui le contiennent`, () => {
+    const restantes = ids(filtrer(PAR_ALLERGENE, avecExclusions([], [allergene])));
+    const attendues = ids(PAR_ALLERGENE).filter((id) => id !== allergene && !(id === "deux" && ["gluten", "soja"].includes(allergene)));
+    assert.deepEqual(restantes, attendues);
+  });
+}
+
+test("exclusions cumulées : régime et plusieurs allergènes", () => {
+  const recettes = [...PAR_REGIME, ...PAR_ALLERGENE];
+  const restantes = ids(filtrer(recettes, avecExclusions(["vegetarien"], ["gluten", "lait"])));
+  for (const id of ["viande", "volaille", "porc", "poisson", "fruits_de_mer", "gluten", "lait", "deux"]) {
+    assert.ok(!restantes.includes(id), id);
+  }
+  assert.ok(restantes.includes("vegetale") && restantes.includes("aucun") && restantes.includes("soja"));
+});
+
+test("exclusion stricte : recette sans étiquettes connues exclue dès qu'une exclusion est active", () => {
+  const { regimes: _r, allergenes: _a, ...inconnue } = recette("inconnue");
+  assert.deepEqual(ids(filtrer([inconnue], avecExclusions([], ["lupin"]))), []);
+  assert.deepEqual(ids(filtrer([inconnue], FILTRES_VIDES)), ["inconnue"]);
+});
+
+test("exclusions : comptes des puces et pile en tiennent compte", () => {
+  const recettes = [
+    recette("poulet", { cuisine: "indienne", regimes: ["volaille"], allergenes: [] }),
+    recette("dal", { cuisine: "indienne", regimes: [], allergenes: ["moutarde"] }),
+    recette("tofu", { cuisine: "asiatique", regimes: [], allergenes: ["soja"] }),
+  ];
+  const filtres = avecExclusions(["vegetarien"], ["soja"]);
+  const { tout, puces } = pucesEnvie(recettes, filtres, [], "cuisines", ["asiatique", "indienne"]);
+  assert.equal(tout.compte, 1);
+  assert.deepEqual(puces, [{ valeur: "indienne", compte: 1, active: false }]);
+  const { cartes } = proposer(recettes, { filtres, frigo: [], historique: {}, masquees: [], maintenant: MAINTENANT });
+  assert.deepEqual(ids(cartes), ["dal"]);
+});
+
+test("réglage stocké : valeurs inconnues ignorées, forme invalide = aucune exclusion", () => {
+  assert.deepEqual(exclusionsValides({ regimes: ["vegetarien", "vegetalien"], allergenes: ["gluten", "miel", 3] }), {
+    regimes: ["vegetarien"],
+    allergenes: ["gluten"],
+  });
+  for (const brut of [null, "gluten", [], { regimes: "vegetarien" }, 42]) {
+    assert.deepEqual(exclusionsValides(brut), { regimes: [], allergenes: [] }, JSON.stringify(brut));
+  }
 });

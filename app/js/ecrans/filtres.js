@@ -2,13 +2,17 @@
 
 import { el, icone, ICONES } from "../dom.js";
 import {
+  LIBELLES_ALLERGENES,
   LIBELLES_CUISINES,
+  LIBELLES_REGIMES_EXCLUS,
+  MENTION_ETIQUETTES,
   defilementPourVoir,
   LIBELLES_EQUIPEMENT,
   LIBELLES_TYPES,
   formaterTemps,
   jourDuSoir,
   libelleBudget,
+  resumeExclusions,
 } from "../affichage.js";
 import { ingredientsDisponibles, pucesEnvie } from "../recommandation.js";
 
@@ -18,6 +22,7 @@ const TEMPS = [15, 30, 45];
 // État d'interface seulement (non mémorisé) : le frigo est replié par défaut.
 let frigoOuvert = false;
 let equipementOuvert = false;
+let exclusionsOuvert = false;
 let messageFrigo = "";
 
 function basculer(liste, valeur) {
@@ -249,6 +254,75 @@ function segments(app, { titre, idTitre, valeurs, courante, libelle, choisir, co
   );
 }
 
+/** "Je ne mange pas" : régimes et 14 allergènes, exclusion stricte, mémorisé. */
+function sectionExclusions(app) {
+  const f = app.etat.filtres;
+  const basculerExclusion = (groupe, valeur) => () => {
+    f.exclusions = { ...f.exclusions, [groupe]: basculer(f.exclusions[groupe], valeur) };
+    app.enregistrerFiltres();
+    app.rafraichir();
+  };
+  const contenuOuvert = exclusionsOuvert
+    ? el(
+        "div",
+        { class: "section", id: "exclusions-liste" },
+        el("h3", { class: "etiquette", id: "titre-exclusions-regimes" }, "Régime"),
+        el(
+          "div",
+          { class: "puces", role: "group", "aria-labelledby": "titre-exclusions-regimes" },
+          Object.entries(LIBELLES_REGIMES_EXCLUS).map(([valeur, nom]) =>
+            puceSimple(`exclusion-regime-${valeur}`, nom, f.exclusions.regimes.includes(valeur), basculerExclusion("regimes", valeur)),
+          ),
+        ),
+        el("h3", { class: "etiquette", id: "titre-exclusions-allergenes" }, "Allergènes"),
+        el(
+          "div",
+          { class: "puces", role: "group", "aria-labelledby": "titre-exclusions-allergenes" },
+          Object.entries(LIBELLES_ALLERGENES).map(([valeur, nom]) =>
+            puceSimple(
+              `exclusion-allergene-${valeur}`,
+              nom,
+              f.exclusions.allergenes.includes(valeur),
+              basculerExclusion("allergenes", valeur),
+            ),
+          ),
+        ),
+      )
+    : null;
+  return el(
+    "section",
+    { class: "section", "aria-labelledby": "titre-exclusions" },
+    el(
+      "div",
+      { class: "section__entete" },
+      el("h2", { class: "section__titre", id: "titre-exclusions" }, "Je ne mange pas"),
+      el("span", { class: "note" }, "mémorisé"),
+    ),
+    el(
+      "p",
+      { class: "resume-equipement" },
+      el("span", {}, resumeExclusions(f.exclusions)),
+      el(
+        "button",
+        {
+          type: "button",
+          id: "exclusions-modifier",
+          class: "lien-bouton",
+          "aria-expanded": String(exclusionsOuvert),
+          "aria-controls": "exclusions-liste",
+          onclick: () => {
+            exclusionsOuvert = !exclusionsOuvert;
+            app.rafraichir();
+          },
+        },
+        exclusionsOuvert ? "Fermer" : "Modifier",
+      ),
+    ),
+    contenuOuvert,
+    el("p", { class: "note" }, MENTION_ETIQUETTES),
+  );
+}
+
 function sectionEquipement(app) {
   const f = app.etat.filtres;
   const choisis = Object.keys(LIBELLES_EQUIPEMENT).filter((e) => f.equipement.includes(e));
@@ -341,6 +415,7 @@ export function afficherFiltres(conteneur, app) {
         prefixe: "temps",
       }),
       sectionEquipement(app),
+      sectionExclusions(app),
     ),
     el(
       "div",

@@ -5,7 +5,9 @@ import {
   LIBELLES_CUISINES,
   formaterPrix,
   formaterProteines,
+  MENTION_ETIQUETTES,
   formaterTemps,
+  ligneAllergenes,
   ligneIngredient,
 } from "../affichage.js";
 import { badgeNutriScore } from "./commun.js";
@@ -114,6 +116,8 @@ export function afficherRecette(conteneur, app) {
         { class: "section", "aria-labelledby": "titre-ingredients" },
         el("h2", { class: "section__titre", id: "titre-ingredients" }, "Ingrédients"),
         el("ul", { class: "ingredients" }, recette.ingredients.map(ingredient)),
+        el("p", { class: "allergenes" }, ligneAllergenes(recette.allergenes)),
+        el("p", { class: "note" }, MENTION_ETIQUETTES),
       ),
       el(
         "section",

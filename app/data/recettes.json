@@ -143,6 +143,10 @@
       "Réchauffer les haricots 2 min dans la même poêle.",
       "Disposer tous les éléments dans un bol et arroser de jus de citron."
     ],
+    "regimes": [
+      "volaille"
+    ],
+    "allergenes": [],
     "sources_proteines": [
       "escalope_dinde"
     ],
@@ -278,6 +282,14 @@
       "Saisir le saumon 2 min par face dans une poêle chaude sans matière grasse.",
       "Mélanger la sauce soja, le jus de citron et le gingembre.",
       "Disposer le riz, le saumon et les légumes dans un bol, arroser de sauce."
+    ],
+    "regimes": [
+      "poisson"
+    ],
+    "allergenes": [
+      "gluten",
+      "poissons",
+      "soja"
     ],
     "sources_proteines": [
       "saumon"
@@ -444,6 +456,8 @@
       "Ajouter les tomates, les haricots et les lentilles, saler.",
       "Laisser mijoter 15 min à couvert."
     ],
+    "regimes": [],
+    "allergenes": [],
     "sources_proteines": [
       "lentilles_vertes"
     ],
@@ -569,6 +583,12 @@
       "Rôtir les pommes de terre avec la moitié de l'huile et le sel 20 min.",
       "Ajouter le colin arrosé de citron et cuire 12 à 15 min.",
       "Réchauffer les épinards 5 min à la poêle avec l'ail et le reste d'huile, puis servir."
+    ],
+    "regimes": [
+      "poisson"
+    ],
+    "allergenes": [
+      "poissons"
     ],
     "sources_proteines": [
       "colin_alaska"
@@ -745,6 +765,11 @@
       "Ajouter la courgette et les pois chiches et cuire encore 10 min.",
       "Verser 70 ml d'eau bouillante sur la semoule, couvrir 5 min puis égrainer.",
       "Servir la semoule avec les légumes et les pois chiches."
+    ],
+    "regimes": [],
+    "allergenes": [
+      "celeri",
+      "gluten"
     ],
     "sources_proteines": [
       "pois_chiches",
@@ -930,6 +955,13 @@
       "Cuire 15 à 18 min en remuant, jusqu'à ce que les lentilles soient fondantes.",
       "Saler et servir avec le fromage blanc et la coriandre."
     ],
+    "regimes": [
+      "produit_laitier"
+    ],
+    "allergenes": [
+      "lait",
+      "moutarde"
+    ],
     "sources_proteines": [
       "lentilles_corail"
     ],
@@ -1032,6 +1064,14 @@
       "Battre les oeufs avec le sel.",
       "Verser les oeufs sur les épinards, ajouter la feta et cuire 4 à 5 min à feu doux.",
       "Plier l'omelette en deux et servir."
+    ],
+    "regimes": [
+      "oeuf",
+      "produit_laitier"
+    ],
+    "allergenes": [
+      "lait",
+      "oeufs"
     ],
     "sources_proteines": [
       "oeuf"
@@ -1169,6 +1209,15 @@
       "Hors du feu, ajouter le fromage blanc, le parmesan et le sel.",
       "Mélanger avec les pâtes égouttées."
     ],
+    "regimes": [
+      "produit_laitier",
+      "volaille"
+    ],
+    "allergenes": [
+      "gluten",
+      "lait",
+      "oeufs"
+    ],
     "sources_proteines": [
       "blanc_poulet"
     ],
@@ -1293,6 +1342,16 @@
       "Faire revenir l'ail dans l'huile 1 min, ajouter les tomates et saler.",
       "Laisser réduire 8 min, puis ajouter le thon émietté.",
       "Mélanger avec les pâtes égouttées et servir avec le parmesan."
+    ],
+    "regimes": [
+      "poisson",
+      "produit_laitier"
+    ],
+    "allergenes": [
+      "gluten",
+      "lait",
+      "oeufs",
+      "poissons"
     ],
     "sources_proteines": [
       "thon_naturel",
@@ -1445,6 +1504,10 @@
       "Ajouter la courgette, les tomates concassées et l'ail, cuire 6 min et saler.",
       "Mélanger avec le riz et arroser de jus de citron."
     ],
+    "regimes": [
+      "volaille"
+    ],
+    "allergenes": [],
     "sources_proteines": [
       "escalope_dinde"
     ],
@@ -1618,6 +1681,14 @@
       "Verser les tomates, saler et laisser mijoter 10 min.",
       "Hors du feu, incorporer le fromage blanc, parsemer de coriandre et servir avec le riz."
     ],
+    "regimes": [
+      "produit_laitier",
+      "volaille"
+    ],
+    "allergenes": [
+      "lait",
+      "moutarde"
+    ],
     "sources_proteines": [
       "blanc_poulet"
     ],
@@ -1734,6 +1805,14 @@
       "Faire revenir l'oignon 3 min dans l'huile.",
       "Ajouter les petits pois et le riz, faire sauter 3 min.",
       "Pousser le riz sur le côté, brouiller les oeufs 1 min, mélanger et ajouter la sauce soja."
+    ],
+    "regimes": [
+      "oeuf"
+    ],
+    "allergenes": [
+      "gluten",
+      "oeufs",
+      "soja"
     ],
     "sources_proteines": [
       "oeuf"
@@ -1865,6 +1944,12 @@
       "Cuire l'oeuf 9 min dans l'eau bouillante, le refroidir et l'écaler.",
       "Mélanger l'huile, le jus de citron et le sel.",
       "Assembler lentilles, carotte et oignon, ajouter la sauce et l'oeuf coupé en quartiers."
+    ],
+    "regimes": [
+      "oeuf"
+    ],
+    "allergenes": [
+      "oeufs"
     ],
     "sources_proteines": [
       "lentilles_vertes"
@@ -2012,6 +2097,12 @@
       "Rincer et égoutter les pois chiches.",
       "Mélanger l'huile, le jus de citron et le sel.",
       "Assembler tous les ingrédients, arroser de sauce et parsemer de coriandre."
+    ],
+    "regimes": [
+      "poisson"
+    ],
+    "allergenes": [
+      "poissons"
     ],
     "sources_proteines": [
       "thon_naturel",
@@ -2164,6 +2255,14 @@
       "Assembler la laitue, la tomate et le poulet.",
       "Napper de sauce et ajouter les copeaux de parmesan."
     ],
+    "regimes": [
+      "produit_laitier",
+      "volaille"
+    ],
+    "allergenes": [
+      "lait",
+      "oeufs"
+    ],
     "sources_proteines": [
       "blanc_poulet"
     ],
@@ -2285,6 +2384,12 @@
       "Mélanger la patate douce avec la moitié de l'huile, le paprika et le sel, enfourner 15 min.",
       "Ajouter le brocoli et le saumon, arroser du reste d'huile et cuire 15 min.",
       "Arroser de jus de citron avant de servir."
+    ],
+    "regimes": [
+      "poisson"
+    ],
+    "allergenes": [
+      "poissons"
     ],
     "sources_proteines": [
       "saumon"
@@ -2453,6 +2558,12 @@
       "Creuser 3 puits, y casser les oeufs, couvrir et cuire 6 à 7 min.",
       "Parsemer de coriandre et servir dans la poêle."
     ],
+    "regimes": [
+      "oeuf"
+    ],
+    "allergenes": [
+      "oeufs"
+    ],
     "sources_proteines": [
       "oeuf"
     ],
@@ -2604,6 +2715,14 @@
       "Mixer et ajouter le jus de citron.",
       "Servir avec le fromage blanc."
     ],
+    "regimes": [
+      "produit_laitier"
+    ],
+    "allergenes": [
+      "celeri",
+      "gluten",
+      "lait"
+    ],
     "sources_proteines": [
       "lentilles_corail"
     ],
@@ -2743,6 +2862,11 @@
       "Faire sauter les légumes 5 min avec l'ail et le gingembre.",
       "Remettre le tofu, ajouter la sauce soja et servir avec le riz."
     ],
+    "regimes": [],
+    "allergenes": [
+      "gluten",
+      "soja"
+    ],
     "sources_proteines": [
       "tofu"
     ],
@@ -2867,6 +2991,15 @@
       "Faire sauter le brocoli 4 min dans l'huile très chaude avec un fond d'eau.",
       "Ajouter les crevettes, l'ail et le gingembre, cuire 3 min.",
       "Déglacer à la sauce soja et servir avec le riz."
+    ],
+    "regimes": [
+      "fruits_de_mer"
+    ],
+    "allergenes": [
+      "crustaces",
+      "gluten",
+      "soja",
+      "sulfites"
     ],
     "sources_proteines": [
       "crevettes"

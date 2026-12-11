@@ -125,3 +125,53 @@ export function defilementPourVoir({ debut, fin }, { defilement, largeur, margeG
   if (fin > defilement + largeur - margeDroite) return Math.max(0, fin - (largeur - margeDroite));
   return defilement;
 }
+
+// --- "Je ne mange pas" et allergènes ---
+
+export const MENTION_ETIQUETTES =
+  'Les traces ("peut contenir") ne sont pas prises en compte. Vérifiez toujours les étiquettes des produits.';
+
+export const LIBELLES_REGIMES_EXCLUS = {
+  vegetarien: "Végétarien",
+  sans_porc: "Sans porc",
+  sans_poisson_fruits_de_mer: "Sans poisson ni fruits de mer",
+};
+
+/** Les 14 allergènes du règlement 1169/2011, dans l'ordre de son annexe II. */
+export const LIBELLES_ALLERGENES = {
+  gluten: "Gluten",
+  crustaces: "Crustacés",
+  oeufs: "Oeufs",
+  poissons: "Poissons",
+  arachides: "Arachides",
+  soja: "Soja",
+  lait: "Lait",
+  fruits_a_coque: "Fruits à coque",
+  celeri: "Céleri",
+  moutarde: "Moutarde",
+  sesame: "Sésame",
+  sulfites: "Sulfites",
+  lupin: "Lupin",
+  mollusques: "Mollusques",
+};
+
+const minuscule = (texte) => texte.charAt(0).toLowerCase() + texte.slice(1);
+
+/** "Allergènes : gluten, soja" pour la fiche recette. */
+export function ligneAllergenes(allergenes) {
+  if (!Array.isArray(allergenes)) return "Allergènes : non renseignés";
+  if (allergenes.length === 0) return "Allergènes : aucun des 14 allergènes réglementaires";
+  return `Allergènes : ${allergenes.map((a) => minuscule(LIBELLES_ALLERGENES[a] ?? a)).join(", ")}`;
+}
+
+/** Résumé du réglage replié : "Végétarien, sans porc ; sans gluten, sans lait". */
+export function resumeExclusions({ regimes, allergenes }) {
+  const parRegime = Object.keys(LIBELLES_REGIMES_EXCLUS)
+    .filter((r) => regimes.includes(r))
+    .map((r) => minuscule(LIBELLES_REGIMES_EXCLUS[r]));
+  const parAllergene = Object.keys(LIBELLES_ALLERGENES)
+    .filter((a) => allergenes.includes(a))
+    .map((a) => `sans ${minuscule(LIBELLES_ALLERGENES[a])}`);
+  const morceaux = [parRegime.join(", "), parAllergene.join(", ")].filter(Boolean).join(" ; ");
+  return morceaux ? morceaux.charAt(0).toUpperCase() + morceaux.slice(1) : "Rien d'exclu";
+}

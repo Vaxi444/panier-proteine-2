@@ -2,7 +2,7 @@
 // Toute la logique de choix des recettes est dans recommandation.js (fonctions pures).
 
 import { lire, ecrire } from "./stockage.js";
-import { marquerVues, proposer, purgerHistorique } from "./recommandation.js";
+import { exclusionsValides, marquerVues, proposer, purgerHistorique } from "./recommandation.js";
 import { lireEntree, prochaineEntree, retourParHistorique } from "./navigation.js";
 import { afficherFiltres, montrerPucesChoisies } from "./ecrans/filtres.js";
 import { afficherPile } from "./ecrans/pile.js";
@@ -28,6 +28,7 @@ function filtresEnregistres() {
     budgetMax: BUDGETS.includes(filtres.budgetMax) ? filtres.budgetMax : null,
     tempsMax: TEMPS.includes(filtres.tempsMax) ? filtres.tempsMax : null,
     equipement: chaines(lire("equipement", EQUIPEMENT_COMPLET), EQUIPEMENT_COMPLET),
+    exclusions: exclusionsValides(lire("exclusions", null)),
   };
 }
 
@@ -139,6 +140,7 @@ const app = {
     const { cuisines, types, budgetMax, tempsMax, equipement } = etat.filtres;
     ecrire("filtres", { cuisines, types, budgetMax, tempsMax });
     ecrire("equipement", equipement);
+    ecrire("exclusions", etat.filtres.exclusions);
     ecrire("frigo", etat.frigo);
   },
 

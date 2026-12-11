@@ -3,7 +3,10 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 
 import {
+  MENTION_ETIQUETTES,
   classeBandeau,
+  ligneAllergenes,
+  resumeExclusions,
   defilementPourVoir,
   formaterPrix,
   formaterProteines,
@@ -113,4 +116,30 @@ test("défilement : puce cachée à gauche, amenée après la marge gauche", () 
 
 test("défilement : jamais négatif", () => {
   assert.equal(defilementPourVoir({ debut: 10, fin: 90 }, { ...RANGEE, defilement: 100 }), 0);
+});
+
+// --- "Je ne mange pas" et allergènes ---
+
+test("mention sur les étiquettes, texte exact", () => {
+  assert.equal(
+    MENTION_ETIQUETTES,
+    'Les traces ("peut contenir") ne sont pas prises en compte. Vérifiez toujours les étiquettes des produits.',
+  );
+});
+
+test("ligne Allergènes de la fiche", () => {
+  assert.equal(ligneAllergenes(["gluten", "soja"]), "Allergènes : gluten, soja");
+  assert.equal(ligneAllergenes(["fruits_a_coque", "celeri"]), "Allergènes : fruits à coque, céleri");
+  assert.equal(ligneAllergenes([]), "Allergènes : aucun des 14 allergènes réglementaires");
+  assert.equal(ligneAllergenes(undefined), "Allergènes : non renseignés");
+});
+
+test("résumé du réglage Je ne mange pas", () => {
+  assert.equal(resumeExclusions({ regimes: [], allergenes: [] }), "Rien d'exclu");
+  assert.equal(resumeExclusions({ regimes: ["vegetarien"], allergenes: [] }), "Végétarien");
+  assert.equal(
+    resumeExclusions({ regimes: ["sans_porc", "vegetarien"], allergenes: ["lait", "gluten"] }),
+    "Végétarien, sans porc ; sans gluten, sans lait",
+  );
+  assert.equal(resumeExclusions({ regimes: [], allergenes: ["sesame"] }), "Sans sésame");
 });

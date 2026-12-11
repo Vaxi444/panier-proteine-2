@@ -53,6 +53,37 @@ class Rayon(StrEnum):
     """Ne s'achète pas (eau du robinet) : absent de la liste de courses."""
 
 
+class Regime(StrEnum):
+    """Étiquettes de régime d'un ingrédient (exclusions "Je ne mange pas" de l'appli)."""
+
+    VIANDE = "viande"
+    VOLAILLE = "volaille"
+    PORC = "porc"
+    POISSON = "poisson"
+    FRUITS_DE_MER = "fruits_de_mer"
+    OEUF = "oeuf"
+    PRODUIT_LAITIER = "produit_laitier"
+
+
+class Allergene(StrEnum):
+    """Les 14 allergènes de l'annexe II du règlement (UE) 1169/2011."""
+
+    GLUTEN = "gluten"
+    CRUSTACES = "crustaces"
+    OEUFS = "oeufs"
+    POISSONS = "poissons"
+    ARACHIDES = "arachides"
+    SOJA = "soja"
+    LAIT = "lait"
+    FRUITS_A_COQUE = "fruits_a_coque"
+    CELERI = "celeri"
+    MOUTARDE = "moutarde"
+    SESAME = "sesame"
+    SULFITES = "sulfites"
+    LUPIN = "lupin"
+    MOLLUSQUES = "mollusques"
+
+
 class Unite(StrEnum):
     GRAMME = "g"
     PIECE = "piece"
@@ -88,6 +119,12 @@ class Ingredient:
     nom_piece: tuple[str, str] | None = None
     """(singulier, pluriel) d'une pièce, unité naturelle comprise ("gousse d'ail") :
     affichage des quantités en pièces dans l'appli. Obligatoire avec `poids_piece_g`."""
+    regimes: tuple[Regime, ...] = ()
+    """Étiquettes de régime, triées ; vide : aucune (produit végétal)."""
+    allergenes: tuple[Allergene, ...] = ()
+    """Allergènes du règlement 1169/2011 présents comme ingrédient (traces non comptées)."""
+    justification_etiquettes: str | None = None
+    """D'où viennent les étiquettes ; obligatoire hors produit frais brut."""
 
 
 @dataclass(frozen=True)

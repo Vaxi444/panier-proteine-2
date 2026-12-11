@@ -6,7 +6,7 @@ from typing import Any
 import pytest
 
 from pipeline.analyse import ErreurAnalyse, analyser_ingredient, analyser_recette
-from pipeline.modeles import Cuisine, Equipement, Rayon, TypePlat, Unite
+from pipeline.modeles import Allergene, Cuisine, Equipement, Rayon, Regime, TypePlat, Unite
 
 
 def recette_valide() -> dict[str, Any]:
@@ -51,6 +51,9 @@ def ingredient_valide() -> dict[str, Any]:
         "approximation": None,
         "absences_a_zero": {},
         "prix_kg_plausible": None,
+        "regimes": [],
+        "allergenes": [],
+        "justification_etiquettes": "pois chiches, eau, sel : aucune étiquette",
     }
 
 
@@ -445,3 +448,141 @@ def test_fourchette_de_prix_invalide(valeur: object) -> None:
     donnees = ingredient_valide()
     donnees["prix_kg_plausible"] = valeur
     assert any("prix_kg_plausible" in e for e in erreurs_ingredient(donnees))
+
+
+# --- Étiquettes de régime et allergènes (SPEC section 12) ---
+
+
+def test_etiquettes_analysees() -> None:
+    donnees = ingredient_valide()
+    donnees.update(
+        {
+            "rayon": "epicerie",
+            "regimes": [],
+            "allergenes": ["soja", "gluten"],
+            "justification_etiquettes": "sauce soja brassée avec du blé",
+        }
+    )
+    ingredient = analyser_ingredient(donnees)
+    assert ingredient.regimes == ()
+    assert ingredient.allergenes == (Allergene.GLUTEN, Allergene.SOJA)
+    assert ingredient.justification_etiquettes == "sauce soja brassée avec du blé"
+
+
+@pytest.mark.parametrize("cle", ["regimes", "allergenes", "justification_etiquettes"])
+def test_etiquettes_obligatoires(cle: str) -> None:
+    donnees = ingredient_valide()
+    del donnees[cle]
+    assert any(cle in e for e in erreurs_ingredient(donnees))
+
+
+@pytest.mark.parametrize(
+    ("cle", "valeur"),
+    [
+        ("regimes", ["vegan"]),
+        ("regimes", "volaille"),
+        ("allergenes", ["arachide"]),
+        ("allergenes", ["lait", "lait"]),
+        ("allergenes", None),
+    ],
+)
+def test_etiquettes_invalides(cle: str, valeur: object) -> None:
+    donnees = ingredient_valide()
+    donnees[cle] = valeur
+    assert any(cle in e for e in erreurs_ingredient(donnees))
+
+
+def test_quatorze_allergenes_du_reglement() -> None:
+    assert {a.value for a in Allergene} == {
+        "gluten",
+        "crustaces",
+        "oeufs",
+        "poissons",
+        "arachides",
+        "soja",
+        "lait",
+        "fruits_a_coque",
+        "celeri",
+        "moutarde",
+        "sesame",
+        "sulfites",
+        "lupin",
+        "mollusques",
+    }
+    assert {r.value for r in Regime} == {
+        "viande",
+        "volaille",
+        "porc",
+        "poisson",
+        "fruits_de_mer",
+        "oeuf",
+        "produit_laitier",
+    }
+
+
+@pytest.mark.parametrize("rayon", ["epicerie", "conserves", "cremerie", "surgeles", "boulangerie"])
+def test_justification_obligatoire_hors_produit_frais_brut(rayon: str) -> None:
+    donnees = ingredient_valide()
+    donnees["rayon"] = rayon
+    donnees["justification_etiquettes"] = None
+    assert any("justification_etiquettes" in e for e in erreurs_ingredient(donnees))
+
+
+@pytest.mark.parametrize("rayon", ["fruits_legumes", "boucherie", "poissonnerie", "aucun"])
+def test_justification_facultative_pour_un_produit_frais_brut(rayon: str) -> None:
+    donnees = ingredient_valide()
+    donnees["rayon"] = rayon
+    donnees["justification_etiquettes"] = None
+    if rayon == "poissonnerie":
+        donnees["regimes"] = ["poisson"]
+        donnees["allergenes"] = ["poissons"]
+    assert analyser_ingredient(donnees).justification_etiquettes is None
+
+
+@pytest.mark.parametrize(
+    ("regimes", "allergenes", "attendu"),
+    [
+        (["poisson"], [], "poisson"),
+        ([], ["poissons"], "poisson"),
+        (["oeuf"], [], "oeuf"),
+        ([], ["oeufs"], "oeuf"),
+        (["produit_laitier"], [], "lait"),
+        ([], ["crustaces"], "fruits_de_mer"),
+        ([], ["mollusques"], "fruits_de_mer"),
+        (["porc"], [], "viande"),
+    ],
+)
+def test_coherence_regimes_allergenes(
+    regimes: list[str], allergenes: list[str], attendu: str
+) -> None:
+    donnees = ingredient_valide()
+    donnees["regimes"] = regimes
+    donnees["allergenes"] = allergenes
+    assert any(attendu in e for e in erreurs_ingredient(donnees))
+
+
+@pytest.mark.parametrize(
+    ("regimes", "allergenes"),
+    [
+        (["poisson"], ["poissons"]),
+        (["oeuf"], ["oeufs"]),
+        (["produit_laitier"], ["lait"]),
+        # Lysozyme d'oeuf dans certains fromages : allergène oeufs sans régime oeuf.
+        (["produit_laitier"], ["lait", "oeufs"]),
+        (["fruits_de_mer"], ["crustaces", "sulfites"]),
+        (["viande", "porc"], []),
+        (["volaille"], []),
+    ],
+)
+def test_coherence_respectee(regimes: list[str], allergenes: list[str]) -> None:
+    donnees = ingredient_valide()
+    donnees["regimes"] = regimes
+    donnees["allergenes"] = allergenes
+    ingredient = analyser_ingredient(donnees)
+    assert [r.value for r in ingredient.regimes] == sorted(regimes)
+
+
+def test_poissonnerie_exige_poisson_ou_fruits_de_mer() -> None:
+    donnees = ingredient_valide()
+    donnees["rayon"] = "poissonnerie"
+    assert any("poissonnerie" in e for e in erreurs_ingredient(donnees))
