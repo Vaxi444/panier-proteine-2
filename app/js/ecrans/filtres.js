@@ -9,7 +9,7 @@ import {
   jourDuSoir,
   libelleBudget,
 } from "../affichage.js";
-import { ingredientsDisponibles } from "../recommandation.js";
+import { ingredientsDisponibles, pucesEnvie } from "../recommandation.js";
 
 const BUDGETS = [2.5, 3, 4, null];
 const TEMPS = [15, 30, 45];
@@ -28,20 +28,47 @@ function normaliser(texte) {
   return texte.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
 }
 
-/** Valeurs d'un libellé présentes dans les recettes, dans l'ordre des libellés. */
-function presentes(recettes, cle, libelles) {
-  const vues = new Set(recettes.map((recette) => recette[cle]));
-  return Object.keys(libelles).filter((valeur) => vues.has(valeur));
+function puceEnvie(id, libelle, compte, active, surClic) {
+  const recettes = compte === 1 ? "1 recette" : `${compte} recettes`;
+  return el(
+    "button",
+    { type: "button", id, class: "puce", "aria-pressed": String(active), "aria-label": `${libelle}, ${recettes}`, onclick: surClic },
+    libelle,
+    el("span", { class: "puce__compte", "aria-hidden": "true" }, String(compte)),
+  );
 }
 
-function puceEnvie(id, libelle, active, surClic) {
-  return el("button", { type: "button", id, class: "puce", "aria-pressed": String(active), onclick: surClic }, libelle);
+/** Puces d'un groupe : "Tout" en tête (vide le groupe), puis une puce par valeur
+ * avec son nombre de recettes ; puces à 0 masquées sauf si sélectionnées. */
+function groupeEnvie(app, groupe, libelles, libelleGroupe) {
+  const { etat } = app;
+  const f = etat.filtres;
+  // Après le re-rendu, la rangée défile jusqu'à la puce touchée (rien si elle est déjà visible).
+  const changer = (valeurs, idPuce) => () => {
+    f[groupe] = valeurs;
+    app.enregistrerFiltres();
+    app.rafraichir();
+    document.getElementById(idPuce)?.scrollIntoView({ inline: "nearest", block: "nearest" });
+  };
+  const { tout, puces } = pucesEnvie(etat.recettes, f, etat.masquees, groupe, Object.keys(libelles));
+  const idTout = `envie-tout-${groupe}`;
+  const idTitre = `titre-envie-${groupe}`;
+  return [
+    el("h3", { class: "etiquette", id: idTitre }, libelleGroupe),
+    rangee(idTitre, [
+      puceEnvie(idTout, "Tout", tout.compte, tout.active, changer([], idTout)),
+      ...puces.map((puce) => {
+        const id = `envie-${puce.valeur}`;
+        return puceEnvie(id, libelles[puce.valeur], puce.compte, puce.active, changer(basculer(f[groupe], puce.valeur), id));
+      }),
+    ]),
+  ];
 }
 
 /** Rangée de puces qui défile horizontalement : fondu sur le bord droit tant
  * qu'il reste des puces cachées (classe `puces--au-bout` sinon). */
-function rangee(libelle, puces) {
-  const conteneur = el("div", { class: "puces puces--rangee", role: "group", "aria-label": libelle }, puces);
+function rangee(idTitre, puces) {
+  const conteneur = el("div", { class: "puces puces--rangee", role: "group", "aria-labelledby": idTitre }, puces);
   const majFondu = () => {
     const reste = conteneur.scrollWidth - conteneur.clientWidth - conteneur.scrollLeft;
     conteneur.classList.toggle("puces--au-bout", reste <= 1);
@@ -53,25 +80,12 @@ function rangee(libelle, puces) {
 }
 
 function sectionEnvie(app) {
-  const { etat } = app;
-  const f = etat.filtres;
-  const changer = (groupe, valeur) => () => {
-    f[groupe] = basculer(f[groupe], valeur);
-    app.enregistrerFiltres();
-    app.rafraichir();
-  };
-  const cuisines = presentes(etat.recettes, "cuisine", LIBELLES_CUISINES).map((c) =>
-    puceEnvie(`envie-${c}`, LIBELLES_CUISINES[c], f.cuisines.includes(c), changer("cuisines", c)),
-  );
-  const types = presentes(etat.recettes, "type_plat", LIBELLES_TYPES).map((t) =>
-    puceEnvie(`envie-${t}`, LIBELLES_TYPES[t], f.types.includes(t), changer("types", t)),
-  );
   return el(
     "section",
     { class: "section", "aria-labelledby": "titre-envie" },
     el("h2", { class: "section__titre", id: "titre-envie" }, "Envie"),
-    rangee("Cuisines", cuisines),
-    rangee("Types de plat", types),
+    ...groupeEnvie(app, "cuisines", LIBELLES_CUISINES, "Cuisine"),
+    ...groupeEnvie(app, "types", LIBELLES_TYPES, "Type de plat"),
   );
 }
 

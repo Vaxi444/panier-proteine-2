@@ -73,15 +73,14 @@ function masquer(app, recette, retour) {
     if (rang >= pile.index) pile.cartes = pile.cartes.filter((carte) => carte.id !== recette.id);
     pile.gardees = pile.gardees.filter((id) => id !== recette.id);
   }
-  app.toast("Recette masquée");
-  app.aller(retour.ecran);
+  app.retour(retour.ecran, { toast: "Recette masquée" });
 }
 
 export function afficherRecette(conteneur, app) {
   const recette = app.recette(app.etat.parametres.id);
   const retour = RETOURS[app.etat.parametres.origine] ?? RETOURS.pile;
   if (!recette) {
-    app.aller(retour.ecran);
+    app.retour(retour.ecran);
     return;
   }
   const cuisine = LIBELLES_CUISINES[recette.cuisine] ?? recette.cuisine;
@@ -92,7 +91,7 @@ export function afficherRecette(conteneur, app) {
       { class: "contenu contenu--fiche" },
       el(
         "button",
-        { type: "button", class: "retour", onclick: () => app.aller(retour.ecran) },
+        { type: "button", class: "retour", onclick: () => app.retour(retour.ecran) },
         icone(ICONES.retour, { taille: 20 }),
         retour.libelle,
       ),

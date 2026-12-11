@@ -9,6 +9,7 @@ import {
   graineDuJour,
   ingredientsDisponibles,
   melanger,
+  pucesEnvie,
   marquerVues,
   proposer,
   purgerHistorique,
@@ -355,4 +356,68 @@ test("ingrédients disponibles : uniques, triés par nom", () => {
     { id: "oeuf", nom: "Oeuf" },
     { id: "riz", nom: "Riz basmati sec" },
   ]);
+});
+
+// --- Puces d'envie : "Tout", nombre de recettes, puces à 0 masquées ---
+
+const ORDRE_CUISINES = ["asiatique", "italienne", "indienne", "francaise"];
+const RECETTES_ENVIE = [
+  recette("wok", { cuisine: "asiatique", type_plat: "poelee" }),
+  recette("bowl", { cuisine: "asiatique", type_plat: "bowl", cout_portion: { eur: 4.5, complet: true } }),
+  recette("pates", { cuisine: "italienne", type_plat: "pates" }),
+  recette("dal", { cuisine: "indienne", type_plat: "curry" }),
+];
+
+test("puces : nombre de recettes par puce, Tout sélectionnée si le groupe est vide", () => {
+  const { tout, puces } = pucesEnvie(RECETTES_ENVIE, FILTRES_VIDES, [], "cuisines", ORDRE_CUISINES);
+  assert.deepEqual(tout, { compte: 4, active: true });
+  assert.deepEqual(puces, [
+    { valeur: "asiatique", compte: 2, active: false },
+    { valeur: "italienne", compte: 1, active: false },
+    { valeur: "indienne", compte: 1, active: false },
+  ]);
+});
+
+test("puces : une puce choisie désélectionne Tout ; les comptes ne dépendent pas du groupe lui-même", () => {
+  const filtres = { ...FILTRES_VIDES, cuisines: ["italienne"] };
+  const { tout, puces } = pucesEnvie(RECETTES_ENVIE, filtres, [], "cuisines", ORDRE_CUISINES);
+  assert.deepEqual(tout, { compte: 4, active: false });
+  assert.deepEqual(
+    puces.map((p) => [p.valeur, p.compte, p.active]),
+    [
+      ["asiatique", 2, false],
+      ["italienne", 1, true],
+      ["indienne", 1, false],
+    ],
+  );
+});
+
+test("puces : comptes selon les autres filtres (autre groupe, budget, masquées)", () => {
+  const filtres = { ...FILTRES_VIDES, types: ["poelee", "bowl", "curry"], budgetMax: 3 };
+  const { tout, puces } = pucesEnvie(RECETTES_ENVIE, filtres, ["dal"], "cuisines", ORDRE_CUISINES);
+  assert.equal(tout.compte, 1);
+  // italienne : type pâtes exclu ; indienne : dal masqué ; asiatique : bowl trop cher.
+  assert.deepEqual(puces, [{ valeur: "asiatique", compte: 1, active: false }]);
+});
+
+test("puces : une puce à 0 reste visible si elle est sélectionnée", () => {
+  const filtres = { ...FILTRES_VIDES, cuisines: ["indienne"] };
+  const { puces } = pucesEnvie(RECETTES_ENVIE, filtres, ["dal"], "cuisines", ORDRE_CUISINES);
+  assert.deepEqual(
+    puces.map((p) => [p.valeur, p.compte, p.active]),
+    [
+      ["asiatique", 2, false],
+      ["italienne", 1, false],
+      ["indienne", 0, true],
+    ],
+  );
+});
+
+test("puces : groupe des types de plat, ordre donné, valeurs hors ordre ignorées", () => {
+  const { tout, puces } = pucesEnvie(RECETTES_ENVIE, FILTRES_VIDES, [], "types", ["curry", "poelee", "bowl"]);
+  assert.equal(tout.compte, 4);
+  assert.deepEqual(
+    puces.map((p) => p.valeur),
+    ["curry", "poelee", "bowl"],
+  );
 });

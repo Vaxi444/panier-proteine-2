@@ -111,3 +111,8 @@ export function libelleBilan(nombreGardees) {
 export function libelleBudget(eur) {
   return eur === null ? "Libre" : formaterPlafond(eur);
 }
+
+/** Classe du bandeau de la carte : réduit tant que la recette n'a pas de photo. */
+export function classeBandeau(recette) {
+  return recette.photo ? "carte__bandeau" : "carte__bandeau carte__bandeau--sans-photo";
+}

@@ -159,6 +159,27 @@ export function proposer(recettes, { filtres, frigo, historique, masquees, maint
   return { cartes: composerPile(tries, frigo, historique, maintenant), total: possibles.length };
 }
 
+const CLE_GROUPE = { cuisines: "cuisine", types: "type_plat" };
+
+/** Puces d'un groupe d'envie ("cuisines" ou "types"), dans l'ordre `ordre` :
+ * - `tout` : recettes possibles sans filtre sur ce groupe, active si le groupe est vide ;
+ * - `puces` : nombre de recettes si la puce était seule choisie dans son groupe, compte
+ *   tenu des autres filtres ; puce à 0 masquée, sauf si elle est sélectionnée. */
+export function pucesEnvie(recettes, filtres, masquees, groupe, ordre) {
+  const choisies = filtres[groupe];
+  const possibles = filtrer(recettes, { ...filtres, [groupe]: [] }, masquees);
+  const presentes = new Set(recettes.map((recette) => recette[CLE_GROUPE[groupe]]));
+  const puces = ordre
+    .filter((valeur) => presentes.has(valeur))
+    .map((valeur) => ({
+      valeur,
+      compte: possibles.filter((recette) => recette[CLE_GROUPE[groupe]] === valeur).length,
+      active: choisies.includes(valeur),
+    }))
+    .filter((puce) => puce.compte > 0 || puce.active);
+  return { tout: { compte: possibles.length, active: choisies.length === 0 }, puces };
+}
+
 /** Ingrédients des recettes, sans doublon, triés par nom : choix du frigo. */
 export function ingredientsDisponibles(recettes) {
   const parId = new Map();
