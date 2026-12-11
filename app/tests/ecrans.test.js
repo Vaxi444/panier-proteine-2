@@ -10,6 +10,7 @@ import { installerDomFactice } from "./dom-factice.js";
 const conteneur = installerDomFactice();
 const { afficherFiltres } = await import("../js/ecrans/filtres.js");
 const { afficherRecette } = await import("../js/ecrans/recette.js");
+const { afficherCourses } = await import("../js/ecrans/courses.js");
 const MENTION = 'Les traces ("peut contenir") ne sont pas prises en compte. Vérifiez toujours les étiquettes des produits.';
 
 const RECETTES = JSON.parse(
@@ -27,6 +28,7 @@ function appFactice() {
         tempsMax: null,
         equipement: ["plaques"],
         exclusions: { regimes: [], allergenes: [] },
+        mode: "ce_soir",
       },
       frigo: [],
       masquees: [],
@@ -116,4 +118,63 @@ test("fiche : ligne Allergènes et mention sur les étiquettes", () => {
   afficherRecette(conteneur, app);
   assert.ok(conteneur.textContent.includes("Allergènes : gluten, soja"));
   assert.ok(conteneur.textContent.includes(MENTION));
+});
+
+// --- Modes et liste de courses ---
+
+test("mode : sélecteur Ce soir / Mes courses en haut des filtres, mémorisé", () => {
+  const app = appFactice();
+  app.rafraichir();
+  const ceSoir = conteneur.parId("mode-ce_soir");
+  const courses = conteneur.parId("mode-courses");
+  assert.equal(ceSoir.textContent, "Ce soir");
+  assert.equal(courses.textContent, "Mes courses");
+  assert.equal(ceSoir.getAttribute("aria-pressed"), "true");
+  courses.declencher("click");
+  assert.equal(app.etat.filtres.mode, "courses");
+  assert.equal(app.enregistrements, 1);
+  assert.equal(conteneur.parId("mode-courses").getAttribute("aria-pressed"), "true");
+});
+
+function appCourses(ids, dejaChezMoi = []) {
+  const app = {
+    etat: { courses: ids, dejaChezMoi },
+    recette: (id) => RECETTES.find((r) => r.id === id),
+    basculerDejaChezMoi(id) {
+      app.etat.dejaChezMoi = app.etat.dejaChezMoi.includes(id)
+        ? app.etat.dejaChezMoi.filter((autre) => autre !== id)
+        : [...app.etat.dejaChezMoi, id];
+    },
+    rafraichir() {
+      conteneur.replaceChildren();
+      afficherCourses(conteneur, app);
+    },
+    aller() {},
+    retirerDesCourses() {},
+  };
+  return app;
+}
+
+test("courses : ingrédients par rayon, placard à vérifier, coût des portions", () => {
+  const app = appCourses(["shakshuka", "omelette_epinards_feta"]);
+  app.rafraichir();
+  const texte = conteneur.textContent;
+  for (const attendu of ["Fruits et légumes", "Crèmerie", "À vérifier dans le placard", "Coût des portions", "6 oeufs", "1/2 poivron rouge (1 à acheter)"]) {
+    assert.ok(texte.includes(attendu), attendu);
+  }
+  assert.ok(!texte.includes("Total estimé"));
+  assert.ok(!texte.includes("Eau"));
+});
+
+test("courses : cocher déjà chez moi enregistre et retire la ligne du coût", () => {
+  const app = appCourses(["shakshuka"]);
+  app.rafraichir();
+  const total = () => conteneur.parId("cout-portions").textContent;
+  const avant = total();
+  const case_ = conteneur.parId("deja-oeuf");
+  assert.equal(case_.getAttribute("type"), "checkbox");
+  case_.declencher("change");
+  assert.deepEqual(app.etat.dejaChezMoi, ["oeuf"]);
+  assert.notEqual(total(), avant);
+  assert.ok(conteneur.parId("deja-oeuf").getAttribute("checked") !== null);
 });

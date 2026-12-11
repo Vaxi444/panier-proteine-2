@@ -8,6 +8,7 @@ import {
   MENTION_ETIQUETTES,
   defilementPourVoir,
   LIBELLES_EQUIPEMENT,
+  LIBELLES_MODES,
   LIBELLES_TYPES,
   formaterTemps,
   jourDuSoir,
@@ -225,11 +226,11 @@ function sectionFrigo(app) {
   );
 }
 
-function segments(app, { titre, idTitre, valeurs, courante, libelle, choisir, colonnes, prefixe }) {
+function segments(app, { titre, idTitre, valeurs, courante, libelle, choisir, colonnes, prefixe, titreCache = false }) {
   return el(
     "section",
     { class: "section", "aria-labelledby": idTitre },
-    el("h2", { class: "section__titre", id: idTitre }, titre),
+    el("h2", { class: titreCache ? "visuellement-cache" : "section__titre", id: idTitre }, titre),
     el(
       "div",
       { class: `segments segments--${colonnes}`, role: "group", "aria-labelledby": idTitre },
@@ -387,6 +388,19 @@ export function afficherFiltres(conteneur, app) {
         el("p", { class: "surtitre" }, jourDuSoir(new Date())),
         el("h1", { class: "titre" }, "Qu'est-ce que je mange ?"),
       ),
+      segments(app, {
+        titre: "Mode",
+        titreCache: true,
+        idTitre: "titre-mode",
+        valeurs: Object.keys(LIBELLES_MODES),
+        courante: f.mode,
+        libelle: (mode) => LIBELLES_MODES[mode],
+        choisir: (mode) => {
+          f.mode = mode;
+        },
+        colonnes: 2,
+        prefixe: "mode",
+      }),
       sectionEnvie(app),
       sectionFrigo(app),
       segments(app, {

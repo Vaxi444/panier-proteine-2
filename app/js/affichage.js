@@ -96,7 +96,8 @@ export function resumeFiltres(filtres) {
   ];
   if (filtres.budgetMax !== null) morceaux.push(`${formaterPlafond(filtres.budgetMax)} max`);
   if (filtres.tempsMax !== null) morceaux.push(formaterTemps(filtres.tempsMax));
-  return morceaux.length ? morceaux.join(" · ") : "Toutes les recettes";
+  const resume = morceaux.length ? morceaux.join(" · ") : "Toutes les recettes";
+  return filtres.mode ? `${LIBELLES_MODES[filtres.mode]} · ${resume}` : resume;
 }
 
 export function jourDuSoir(date) {
@@ -107,6 +108,13 @@ export function libelleBilan(nombreGardees) {
   if (nombreGardees === 0) return "Aucune recette gardée";
   return nombreGardees === 1 ? "1 recette gardée" : `${nombreGardees} recettes gardées`;
 }
+
+export function libelleBilanCeSoir(nombreChoisies) {
+  if (nombreChoisies === 0) return "Aucune recette choisie";
+  return nombreChoisies === 1 ? "1 recette choisie" : `${nombreChoisies} recettes choisies`;
+}
+
+export const LIBELLES_MODES = { ce_soir: "Ce soir", courses: "Mes courses" };
 
 export function libelleBudget(eur) {
   return eur === null ? "Libre" : formaterPlafond(eur);
@@ -174,4 +182,12 @@ export function resumeExclusions({ regimes, allergenes }) {
     .map((a) => `sans ${minuscule(LIBELLES_ALLERGENES[a])}`);
   const morceaux = [parRegime.join(", "), parAllergene.join(", ")].filter(Boolean).join(" ; ");
   return morceaux ? morceaux.charAt(0).toUpperCase() + morceaux.slice(1) : "Rien d'exclu";
+}
+
+/** Masse dans la liste de courses (affichage seulement) : arrondie à 5 g sous 100 g
+ * (jamais 0), à 10 g au-dessus, en kg avec une décimale à partir de 1 000 g. */
+export function formaterMasseCourses(grammes) {
+  const arrondi = grammes < 100 ? Math.max(5, Math.round(grammes / 5) * 5) : Math.round(grammes / 10) * 10;
+  if (arrondi >= 1000) return `${nombre(grammes / 1000, 1)} kg`;
+  return `${arrondi} g`;
 }

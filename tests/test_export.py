@@ -147,6 +147,7 @@ def test_ingredients_exportes_avec_unite_et_masse() -> None:
             "rayon": "cremerie",
             "preparation": None,
             "cout_eur": 0.9,
+            "placard": False,
         },
         {
             "id": "epinards",
@@ -158,6 +159,7 @@ def test_ingredients_exportes_avec_unite_et_masse() -> None:
             "rayon": "cremerie",
             "preparation": None,
             "cout_eur": None,
+            "placard": False,
         },
     ]
 
@@ -278,3 +280,9 @@ def test_recette_sans_etiquette() -> None:
     [sortie] = construire_recettes([validee("omelette")], REFERENTIEL, COUTS, SOURCES)
     assert sortie["regimes"] == []
     assert sortie["allergenes"] == []
+
+
+def test_ingredient_de_placard_exporte() -> None:
+    referentiel = {**REFERENTIEL, "epinards": replace(REFERENTIEL["epinards"], placard=True)}
+    [sortie] = construire_recettes([validee("omelette")], referentiel, COUTS, SOURCES)
+    assert [ligne["placard"] for ligne in sortie["ingredients"]] == [False, True]

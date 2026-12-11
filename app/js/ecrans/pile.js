@@ -1,5 +1,7 @@
 // Écran "Idées pour ce soir" : pile de 5 cartes au plus (maquette Resultats.dc.html).
-// Glisser à droite = garder (ajout aux courses), à gauche = passer ; boutons équivalents.
+// Glisser à droite : mode Ce soir = "Je cuisine ça" (ouvre la fiche, rien n'est ajouté
+// aux courses) ; mode Mes courses = garder (ajout aux courses). À gauche = passer.
+// Boutons équivalents sous la pile.
 // Pendant le glissement, seule la carte est déplacée (style.transform), sans re-rendu.
 
 import { el, icone, ICONES } from "../dom.js";
@@ -10,9 +12,13 @@ import {
   formaterProteines,
   formaterTemps,
   libelleBilan,
+  libelleBilanCeSoir,
   resumeFiltres,
 } from "../affichage.js";
+import { consequenceGarder } from "../liste-courses.js";
 import { badgeNutriScore } from "./commun.js";
+
+const ceSoir = (app) => app.etat.filtres.mode !== "courses";
 
 const SEUIL_PX = 100;
 const ENVOL_PX = 460;
@@ -57,7 +63,7 @@ function carte(app, recette) {
       "div",
       { class: classeBandeau(recette) },
       el("span", { class: "carte__cuisine" }, cuisine),
-      el("span", { class: "tampon tampon--garder", "aria-hidden": "true" }, "GARDER"),
+      el("span", { class: "tampon tampon--garder", "aria-hidden": "true" }, ceSoir(app) ? "JE CUISINE" : "GARDER"),
       el("span", { class: "tampon tampon--passer", "aria-hidden": "true" }, "PASSER"),
     ),
     el("div", { class: "carte__titre" }, el("h2", { class: "carte__nom" }, recette.nom), badgeNutriScore(recette.nutriscore.lettre)),
@@ -99,14 +105,17 @@ function decider(app, element, sens) {
   setTimeout(() => {
     const pile = app.etat.pile;
     const recette = pile.cartes[pile.index];
-    if (sens > 0) {
-      pile.gardees = [...pile.gardees, recette.id];
+    const effet = sens > 0 ? consequenceGarder(app.etat.filtres.mode) : null;
+    if (effet) pile.gardees = [...pile.gardees, recette.id];
+    if (effet?.ajouterAuxCourses) {
       app.ajouterAuxCourses(recette.id);
       app.toast("Recette ajoutée à la liste de courses");
     }
+    // La carte est décidée : au retour de la fiche, la pile reprend à la suivante.
     pile.index += 1;
     entreeAJouer = true;
-    app.rafraichir();
+    if (effet?.ouvrirFiche) app.aller("recette", { id: recette.id, origine: "pile" });
+    else app.rafraichir();
   }, DUREE_ENVOL_MS);
 }
 
@@ -185,13 +194,17 @@ function enCours(app) {
         {
           type: "button",
           class: "decision decision--garder",
-          "aria-label": "Garder et ajouter aux courses",
+          "aria-label": ceSoir(app) ? "Je cuisine ça" : "Garder et ajouter aux courses",
           onclick: () => decider(app, dessus, 1),
         },
         icone(ICONES.coche, { taille: 26, couleur: "#FFFFFF", epaisseur: 2.4 }),
       ),
     ),
-    el("p", { class: "note note--centre" }, "Glisse à droite pour garder, à gauche pour passer"),
+    el(
+      "p",
+      { class: "note note--centre" },
+      ceSoir(app) ? "Glisse à droite pour cuisiner, à gauche pour passer" : "Glisse à droite pour garder, à gauche pour passer",
+    ),
   ];
 }
 
@@ -201,9 +214,54 @@ function avertissementPeu(total) {
     : `Seulement ${total} recettes correspondent à tes filtres.`;
 }
 
+function boutonAutresIdees(app, classe) {
+  return el(
+    "button",
+    {
+      type: "button",
+      class: classe,
+      onclick: () => {
+        app.nouvellePile();
+        app.aller("pile");
+      },
+    },
+    "5 autres idées",
+  );
+}
+
 function bilan(app) {
   const pile = app.etat.pile;
   const gardees = pile.gardees.map((id) => app.recette(id)).filter(Boolean);
+  if (ceSoir(app)) {
+    // Mode Ce soir : les recettes choisies, chacune rouvre sa fiche.
+    return el(
+      "div",
+      { class: "bilan" },
+      el("h2", { class: "titre titre--moyen" }, libelleBilanCeSoir(gardees.length)),
+      gardees.length
+        ? el(
+            "ul",
+            { class: "liste-simple" },
+            gardees.map((recette) =>
+              el(
+                "li",
+                {},
+                el(
+                  "button",
+                  {
+                    type: "button",
+                    class: "liste-simple__ligne liste-simple__bouton",
+                    onclick: () => app.aller("recette", { id: recette.id, origine: "pile" }),
+                  },
+                  recette.nom,
+                ),
+              ),
+            ),
+          )
+        : null,
+      boutonAutresIdees(app, "bouton"),
+    );
+  }
   return el(
     "div",
     { class: "bilan" },
@@ -216,18 +274,7 @@ function bilan(app) {
         )
       : null,
     el("button", { type: "button", class: "bouton", onclick: () => app.aller("courses") }, "Voir mes courses"),
-    el(
-      "button",
-      {
-        type: "button",
-        class: "bouton bouton--secondaire",
-        onclick: () => {
-          app.nouvellePile();
-          app.aller("pile");
-        },
-      },
-      "5 autres idées",
-    ),
+    boutonAutresIdees(app, "bouton bouton--secondaire"),
   );
 }
 

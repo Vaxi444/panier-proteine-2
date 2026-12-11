@@ -21,7 +21,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.13
+        "cout_eur": 0.13,
+        "placard": false
       },
       {
         "id": "escalope_dinde",
@@ -32,7 +33,8 @@
         "nom_piece": null,
         "rayon": "boucherie",
         "preparation": "en lanières",
-        "cout_eur": 1.1
+        "cout_eur": 1.1,
+        "placard": false
       },
       {
         "id": "haricots_rouges",
@@ -43,7 +45,8 @@
         "nom_piece": null,
         "rayon": "conserves",
         "preparation": "rincés",
-        "cout_eur": 0.67
+        "cout_eur": 0.67,
+        "placard": false
       },
       {
         "id": "mais_doux",
@@ -54,7 +57,8 @@
         "nom_piece": null,
         "rayon": "conserves",
         "preparation": "égoutté",
-        "cout_eur": 0.23
+        "cout_eur": 0.23,
+        "placard": false
       },
       {
         "id": "avocat",
@@ -65,7 +69,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "en dés",
-        "cout_eur": 0.48
+        "cout_eur": 0.48,
+        "placard": false
       },
       {
         "id": "tomate",
@@ -79,7 +84,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "en dés",
-        "cout_eur": 0.3
+        "cout_eur": 0.3,
+        "placard": false
       },
       {
         "id": "citron",
@@ -90,7 +96,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": null,
-        "cout_eur": 0.13
+        "cout_eur": 0.13,
+        "placard": false
       },
       {
         "id": "cumin",
@@ -101,7 +108,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.14
+        "cout_eur": 0.14,
+        "placard": true
       },
       {
         "id": "paprika",
@@ -112,7 +120,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.06
+        "cout_eur": 0.06,
+        "placard": true
       },
       {
         "id": "huile_olive",
@@ -123,7 +132,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.05
+        "cout_eur": 0.05,
+        "placard": true
       },
       {
         "id": "sel",
@@ -134,7 +144,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.0
+        "cout_eur": 0.0,
+        "placard": true
       }
     ],
     "etapes": [
@@ -194,7 +205,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.13
+        "cout_eur": 0.13,
+        "placard": false
       },
       {
         "id": "saumon",
@@ -205,7 +217,8 @@
         "nom_piece": null,
         "rayon": "poissonnerie",
         "preparation": "en cubes",
-        "cout_eur": 2.84
+        "cout_eur": 2.84,
+        "placard": false
       },
       {
         "id": "avocat",
@@ -216,7 +229,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "en tranches",
-        "cout_eur": 0.8
+        "cout_eur": 0.8,
+        "placard": false
       },
       {
         "id": "concombre",
@@ -227,7 +241,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "en dés",
-        "cout_eur": 0.43
+        "cout_eur": 0.43,
+        "placard": false
       },
       {
         "id": "carotte",
@@ -241,7 +256,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "râpée",
-        "cout_eur": 0.16
+        "cout_eur": 0.16,
+        "placard": false
       },
       {
         "id": "sauce_soja",
@@ -252,7 +268,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.12
+        "cout_eur": 0.12,
+        "placard": true
       },
       {
         "id": "gingembre",
@@ -263,7 +280,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "râpé",
-        "cout_eur": 0.02
+        "cout_eur": 0.02,
+        "placard": false
       },
       {
         "id": "citron",
@@ -274,7 +292,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": null,
-        "cout_eur": 0.13
+        "cout_eur": 0.13,
+        "placard": false
       }
     ],
     "etapes": [
@@ -338,7 +357,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": "rincées",
-        "cout_eur": 0.23
+        "cout_eur": 0.23,
+        "placard": false
       },
       {
         "id": "haricots_rouges",
@@ -349,7 +369,8 @@
         "nom_piece": null,
         "rayon": "conserves",
         "preparation": "rincés",
-        "cout_eur": 0.4
+        "cout_eur": 0.4,
+        "placard": false
       },
       {
         "id": "tomates_concassees",
@@ -360,7 +381,8 @@
         "nom_piece": null,
         "rayon": "conserves",
         "preparation": null,
-        "cout_eur": 0.44
+        "cout_eur": 0.44,
+        "placard": false
       },
       {
         "id": "poivron_rouge",
@@ -374,7 +396,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "en dés",
-        "cout_eur": 0.38
+        "cout_eur": 0.38,
+        "placard": false
       },
       {
         "id": "oignon",
@@ -388,7 +411,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "émincé",
-        "cout_eur": 0.15
+        "cout_eur": 0.15,
+        "placard": false
       },
       {
         "id": "ail",
@@ -402,7 +426,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "haché",
-        "cout_eur": 0.07
+        "cout_eur": 0.07,
+        "placard": false
       },
       {
         "id": "cumin",
@@ -413,7 +438,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.14
+        "cout_eur": 0.14,
+        "placard": true
       },
       {
         "id": "paprika",
@@ -424,7 +450,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.11
+        "cout_eur": 0.11,
+        "placard": true
       },
       {
         "id": "huile_olive",
@@ -435,7 +462,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.06
+        "cout_eur": 0.06,
+        "placard": true
       },
       {
         "id": "sel",
@@ -446,7 +474,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.0
+        "cout_eur": 0.0,
+        "placard": true
       }
     ],
     "etapes": [
@@ -506,7 +535,8 @@
         "nom_piece": null,
         "rayon": "surgeles",
         "preparation": "décongelé",
-        "cout_eur": 1.32
+        "cout_eur": 1.32,
+        "placard": false
       },
       {
         "id": "pomme_de_terre",
@@ -517,7 +547,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "en quartiers",
-        "cout_eur": 0.49
+        "cout_eur": 0.49,
+        "placard": false
       },
       {
         "id": "epinards_surgeles",
@@ -528,7 +559,8 @@
         "nom_piece": null,
         "rayon": "surgeles",
         "preparation": null,
-        "cout_eur": 0.32
+        "cout_eur": 0.32,
+        "placard": false
       },
       {
         "id": "ail",
@@ -542,7 +574,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "haché",
-        "cout_eur": 0.07
+        "cout_eur": 0.07,
+        "placard": false
       },
       {
         "id": "huile_olive",
@@ -553,7 +586,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.07
+        "cout_eur": 0.07,
+        "placard": true
       },
       {
         "id": "citron",
@@ -564,7 +598,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": null,
-        "cout_eur": 0.13
+        "cout_eur": 0.13,
+        "placard": false
       },
       {
         "id": "sel",
@@ -575,7 +610,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.0
+        "cout_eur": 0.0,
+        "placard": true
       }
     ],
     "etapes": [
@@ -637,7 +673,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.12
+        "cout_eur": 0.12,
+        "placard": false
       },
       {
         "id": "courgette",
@@ -651,7 +688,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "en cubes",
-        "cout_eur": 0.29
+        "cout_eur": 0.29,
+        "placard": false
       },
       {
         "id": "carotte",
@@ -665,7 +703,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "en rondelles",
-        "cout_eur": 0.32
+        "cout_eur": 0.32,
+        "placard": false
       },
       {
         "id": "pois_chiches",
@@ -676,7 +715,8 @@
         "nom_piece": null,
         "rayon": "conserves",
         "preparation": "rincés",
-        "cout_eur": 0.87
+        "cout_eur": 0.87,
+        "placard": false
       },
       {
         "id": "tomates_concassees",
@@ -687,7 +727,8 @@
         "nom_piece": null,
         "rayon": "conserves",
         "preparation": null,
-        "cout_eur": 0.34
+        "cout_eur": 0.34,
+        "placard": false
       },
       {
         "id": "oignon",
@@ -701,7 +742,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "émincé",
-        "cout_eur": 0.15
+        "cout_eur": 0.15,
+        "placard": false
       },
       {
         "id": "cumin",
@@ -712,7 +754,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.14
+        "cout_eur": 0.14,
+        "placard": true
       },
       {
         "id": "paprika",
@@ -723,7 +766,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.11
+        "cout_eur": 0.11,
+        "placard": true
       },
       {
         "id": "huile_olive",
@@ -734,7 +778,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.06
+        "cout_eur": 0.06,
+        "placard": true
       },
       {
         "id": "bouillon_legumes",
@@ -745,7 +790,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.05
+        "cout_eur": 0.05,
+        "placard": true
       },
       {
         "id": "eau",
@@ -756,7 +802,8 @@
         "nom_piece": null,
         "rayon": "aucun",
         "preparation": null,
-        "cout_eur": 0.0
+        "cout_eur": 0.0,
+        "placard": false
       }
     ],
     "etapes": [
@@ -819,7 +866,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": "rincées",
-        "cout_eur": 0.47
+        "cout_eur": 0.47,
+        "placard": false
       },
       {
         "id": "tomates_concassees",
@@ -830,7 +878,8 @@
         "nom_piece": null,
         "rayon": "conserves",
         "preparation": null,
-        "cout_eur": 0.34
+        "cout_eur": 0.34,
+        "placard": false
       },
       {
         "id": "oignon",
@@ -844,7 +893,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "émincé",
-        "cout_eur": 0.15
+        "cout_eur": 0.15,
+        "placard": false
       },
       {
         "id": "ail",
@@ -858,7 +908,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "haché",
-        "cout_eur": 0.07
+        "cout_eur": 0.07,
+        "placard": false
       },
       {
         "id": "gingembre",
@@ -869,7 +920,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "râpé",
-        "cout_eur": 0.04
+        "cout_eur": 0.04,
+        "placard": false
       },
       {
         "id": "curry_poudre",
@@ -880,7 +932,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.17
+        "cout_eur": 0.17,
+        "placard": true
       },
       {
         "id": "cumin",
@@ -891,7 +944,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.14
+        "cout_eur": 0.14,
+        "placard": true
       },
       {
         "id": "huile_olive",
@@ -902,7 +956,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.06
+        "cout_eur": 0.06,
+        "placard": true
       },
       {
         "id": "sel",
@@ -913,7 +968,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.0
+        "cout_eur": 0.0,
+        "placard": true
       },
       {
         "id": "fromage_blanc",
@@ -924,7 +980,8 @@
         "nom_piece": null,
         "rayon": "cremerie",
         "preparation": null,
-        "cout_eur": 0.16
+        "cout_eur": 0.16,
+        "placard": false
       },
       {
         "id": "coriandre",
@@ -935,7 +992,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "ciselée",
-        "cout_eur": 0.3
+        "cout_eur": 0.3,
+        "placard": false
       },
       {
         "id": "eau",
@@ -946,7 +1004,8 @@
         "nom_piece": null,
         "rayon": "aucun",
         "preparation": null,
-        "cout_eur": 0.0
+        "cout_eur": 0.0,
+        "placard": false
       }
     ],
     "etapes": [
@@ -1012,7 +1071,8 @@
         },
         "rayon": "cremerie",
         "preparation": null,
-        "cout_eur": 0.87
+        "cout_eur": 0.87,
+        "placard": false
       },
       {
         "id": "epinards_surgeles",
@@ -1023,7 +1083,8 @@
         "nom_piece": null,
         "rayon": "surgeles",
         "preparation": null,
-        "cout_eur": 0.22
+        "cout_eur": 0.22,
+        "placard": false
       },
       {
         "id": "feta",
@@ -1034,7 +1095,8 @@
         "nom_piece": null,
         "rayon": "cremerie",
         "preparation": "émiettée",
-        "cout_eur": 0.37
+        "cout_eur": 0.37,
+        "placard": false
       },
       {
         "id": "huile_olive",
@@ -1045,7 +1107,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.05
+        "cout_eur": 0.05,
+        "placard": true
       },
       {
         "id": "sel",
@@ -1056,7 +1119,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.0
+        "cout_eur": 0.0,
+        "placard": true
       }
     ],
     "etapes": [
@@ -1120,7 +1184,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.15
+        "cout_eur": 0.15,
+        "placard": false
       },
       {
         "id": "blanc_poulet",
@@ -1131,7 +1196,8 @@
         "nom_piece": null,
         "rayon": "boucherie",
         "preparation": "en lanières",
-        "cout_eur": 0.98
+        "cout_eur": 0.98,
+        "placard": false
       },
       {
         "id": "champignons",
@@ -1142,7 +1208,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "émincés",
-        "cout_eur": 0.43
+        "cout_eur": 0.43,
+        "placard": false
       },
       {
         "id": "ail",
@@ -1156,7 +1223,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "haché",
-        "cout_eur": 0.07
+        "cout_eur": 0.07,
+        "placard": false
       },
       {
         "id": "fromage_blanc",
@@ -1167,7 +1235,8 @@
         "nom_piece": null,
         "rayon": "cremerie",
         "preparation": null,
-        "cout_eur": 0.12
+        "cout_eur": 0.12,
+        "placard": false
       },
       {
         "id": "parmesan",
@@ -1178,7 +1247,8 @@
         "nom_piece": null,
         "rayon": "cremerie",
         "preparation": "râpé",
-        "cout_eur": 0.16
+        "cout_eur": 0.16,
+        "placard": false
       },
       {
         "id": "huile_olive",
@@ -1189,7 +1259,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.06
+        "cout_eur": 0.06,
+        "placard": true
       },
       {
         "id": "sel",
@@ -1200,7 +1271,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.0
+        "cout_eur": 0.0,
+        "placard": true
       }
     ],
     "etapes": [
@@ -1265,7 +1337,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.16
+        "cout_eur": 0.16,
+        "placard": false
       },
       {
         "id": "thon_naturel",
@@ -1276,7 +1349,8 @@
         "nom_piece": null,
         "rayon": "conserves",
         "preparation": "égoutté",
-        "cout_eur": 0.98
+        "cout_eur": 0.98,
+        "placard": false
       },
       {
         "id": "tomates_concassees",
@@ -1287,7 +1361,8 @@
         "nom_piece": null,
         "rayon": "conserves",
         "preparation": null,
-        "cout_eur": 0.51
+        "cout_eur": 0.51,
+        "placard": false
       },
       {
         "id": "ail",
@@ -1301,7 +1376,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "haché",
-        "cout_eur": 0.07
+        "cout_eur": 0.07,
+        "placard": false
       },
       {
         "id": "huile_olive",
@@ -1312,7 +1388,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.06
+        "cout_eur": 0.06,
+        "placard": true
       },
       {
         "id": "parmesan",
@@ -1323,7 +1400,8 @@
         "nom_piece": null,
         "rayon": "cremerie",
         "preparation": "râpé",
-        "cout_eur": 0.16
+        "cout_eur": 0.16,
+        "placard": false
       },
       {
         "id": "sel",
@@ -1334,7 +1412,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.0
+        "cout_eur": 0.0,
+        "placard": true
       }
     ],
     "etapes": [
@@ -1401,7 +1480,8 @@
         "nom_piece": null,
         "rayon": "boucherie",
         "preparation": "en dés",
-        "cout_eur": 1.1
+        "cout_eur": 1.1,
+        "placard": false
       },
       {
         "id": "riz_basmati",
@@ -1412,7 +1492,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.13
+        "cout_eur": 0.13,
+        "placard": false
       },
       {
         "id": "courgette",
@@ -1426,7 +1507,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "en dés",
-        "cout_eur": 0.58
+        "cout_eur": 0.58,
+        "placard": false
       },
       {
         "id": "tomates_concassees",
@@ -1437,7 +1519,8 @@
         "nom_piece": null,
         "rayon": "conserves",
         "preparation": null,
-        "cout_eur": 0.34
+        "cout_eur": 0.34,
+        "placard": false
       },
       {
         "id": "ail",
@@ -1451,7 +1534,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "haché",
-        "cout_eur": 0.07
+        "cout_eur": 0.07,
+        "placard": false
       },
       {
         "id": "citron",
@@ -1462,7 +1546,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": null,
-        "cout_eur": 0.13
+        "cout_eur": 0.13,
+        "placard": false
       },
       {
         "id": "paprika",
@@ -1473,7 +1558,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.06
+        "cout_eur": 0.06,
+        "placard": true
       },
       {
         "id": "huile_olive",
@@ -1484,7 +1570,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.07
+        "cout_eur": 0.07,
+        "placard": true
       },
       {
         "id": "sel",
@@ -1495,7 +1582,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.0
+        "cout_eur": 0.0,
+        "placard": true
       }
     ],
     "etapes": [
@@ -1555,7 +1643,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.15
+        "cout_eur": 0.15,
+        "placard": false
       },
       {
         "id": "blanc_poulet",
@@ -1566,7 +1655,8 @@
         "nom_piece": null,
         "rayon": "boucherie",
         "preparation": "en morceaux",
-        "cout_eur": 1.11
+        "cout_eur": 1.11,
+        "placard": false
       },
       {
         "id": "oignon",
@@ -1580,7 +1670,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "émincé",
-        "cout_eur": 0.15
+        "cout_eur": 0.15,
+        "placard": false
       },
       {
         "id": "ail",
@@ -1594,7 +1685,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "haché",
-        "cout_eur": 0.07
+        "cout_eur": 0.07,
+        "placard": false
       },
       {
         "id": "gingembre",
@@ -1605,7 +1697,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "râpé",
-        "cout_eur": 0.04
+        "cout_eur": 0.04,
+        "placard": false
       },
       {
         "id": "curry_poudre",
@@ -1616,7 +1709,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.17
+        "cout_eur": 0.17,
+        "placard": true
       },
       {
         "id": "tomates_concassees",
@@ -1627,7 +1721,8 @@
         "nom_piece": null,
         "rayon": "conserves",
         "preparation": null,
-        "cout_eur": 0.51
+        "cout_eur": 0.51,
+        "placard": false
       },
       {
         "id": "fromage_blanc",
@@ -1638,7 +1733,8 @@
         "nom_piece": null,
         "rayon": "cremerie",
         "preparation": null,
-        "cout_eur": 0.16
+        "cout_eur": 0.16,
+        "placard": false
       },
       {
         "id": "huile_olive",
@@ -1649,7 +1745,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.06
+        "cout_eur": 0.06,
+        "placard": true
       },
       {
         "id": "sel",
@@ -1660,7 +1757,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.0
+        "cout_eur": 0.0,
+        "placard": true
       },
       {
         "id": "coriandre",
@@ -1671,7 +1769,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "ciselée",
-        "cout_eur": 0.3
+        "cout_eur": 0.3,
+        "placard": false
       }
     ],
     "etapes": [
@@ -1736,7 +1835,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.18
+        "cout_eur": 0.18,
+        "placard": false
       },
       {
         "id": "oeuf",
@@ -1750,7 +1850,8 @@
         },
         "rayon": "cremerie",
         "preparation": null,
-        "cout_eur": 0.58
+        "cout_eur": 0.58,
+        "placard": false
       },
       {
         "id": "petits_pois",
@@ -1761,7 +1862,8 @@
         "nom_piece": null,
         "rayon": "surgeles",
         "preparation": null,
-        "cout_eur": 0.47
+        "cout_eur": 0.47,
+        "placard": false
       },
       {
         "id": "oignon",
@@ -1775,7 +1877,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "émincé",
-        "cout_eur": 0.15
+        "cout_eur": 0.15,
+        "placard": false
       },
       {
         "id": "sauce_soja",
@@ -1786,7 +1889,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.12
+        "cout_eur": 0.12,
+        "placard": true
       },
       {
         "id": "huile_olive",
@@ -1797,7 +1901,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.06
+        "cout_eur": 0.06,
+        "placard": true
       }
     ],
     "etapes": [
@@ -1861,7 +1966,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.23
+        "cout_eur": 0.23,
+        "placard": false
       },
       {
         "id": "oeuf",
@@ -1875,7 +1981,8 @@
         },
         "rayon": "cremerie",
         "preparation": null,
-        "cout_eur": 0.29
+        "cout_eur": 0.29,
+        "placard": false
       },
       {
         "id": "carotte",
@@ -1889,7 +1996,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "en petits dés",
-        "cout_eur": 0.32
+        "cout_eur": 0.32,
+        "placard": false
       },
       {
         "id": "oignon",
@@ -1903,7 +2011,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "finement émincé",
-        "cout_eur": 0.07
+        "cout_eur": 0.07,
+        "placard": false
       },
       {
         "id": "huile_olive",
@@ -1914,7 +2023,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.09
+        "cout_eur": 0.09,
+        "placard": true
       },
       {
         "id": "citron",
@@ -1925,7 +2035,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": null,
-        "cout_eur": 0.13
+        "cout_eur": 0.13,
+        "placard": false
       },
       {
         "id": "sel",
@@ -1936,7 +2047,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.0
+        "cout_eur": 0.0,
+        "placard": true
       }
     ],
     "etapes": [
@@ -1996,7 +2108,8 @@
         "nom_piece": null,
         "rayon": "conserves",
         "preparation": "rincés",
-        "cout_eur": 0.75
+        "cout_eur": 0.75,
+        "placard": false
       },
       {
         "id": "thon_naturel",
@@ -2007,7 +2120,8 @@
         "nom_piece": null,
         "rayon": "conserves",
         "preparation": "égoutté",
-        "cout_eur": 0.98
+        "cout_eur": 0.98,
+        "placard": false
       },
       {
         "id": "tomate",
@@ -2021,7 +2135,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "en dés",
-        "cout_eur": 0.6
+        "cout_eur": 0.6,
+        "placard": false
       },
       {
         "id": "concombre",
@@ -2032,7 +2147,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "en dés",
-        "cout_eur": 0.54
+        "cout_eur": 0.54,
+        "placard": false
       },
       {
         "id": "oignon",
@@ -2046,7 +2162,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "finement émincé",
-        "cout_eur": 0.07
+        "cout_eur": 0.07,
+        "placard": false
       },
       {
         "id": "huile_olive",
@@ -2057,7 +2174,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.09
+        "cout_eur": 0.09,
+        "placard": true
       },
       {
         "id": "citron",
@@ -2068,7 +2186,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": null,
-        "cout_eur": 0.13
+        "cout_eur": 0.13,
+        "placard": false
       },
       {
         "id": "sel",
@@ -2079,7 +2198,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.0
+        "cout_eur": 0.0,
+        "placard": true
       },
       {
         "id": "coriandre",
@@ -2090,7 +2210,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "ciselée",
-        "cout_eur": 0.3
+        "cout_eur": 0.3,
+        "placard": false
       }
     ],
     "etapes": [
@@ -2152,7 +2273,8 @@
         "nom_piece": null,
         "rayon": "boucherie",
         "preparation": null,
-        "cout_eur": 1.23
+        "cout_eur": 1.23,
+        "placard": false
       },
       {
         "id": "laitue",
@@ -2163,7 +2285,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "lavée",
-        "cout_eur": 0.4
+        "cout_eur": 0.4,
+        "placard": false
       },
       {
         "id": "tomate",
@@ -2177,7 +2300,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "en quartiers",
-        "cout_eur": 0.6
+        "cout_eur": 0.6,
+        "placard": false
       },
       {
         "id": "parmesan",
@@ -2188,7 +2312,8 @@
         "nom_piece": null,
         "rayon": "cremerie",
         "preparation": "en copeaux",
-        "cout_eur": 0.25
+        "cout_eur": 0.25,
+        "placard": false
       },
       {
         "id": "fromage_blanc",
@@ -2199,7 +2324,8 @@
         "nom_piece": null,
         "rayon": "cremerie",
         "preparation": null,
-        "cout_eur": 0.16
+        "cout_eur": 0.16,
+        "placard": false
       },
       {
         "id": "citron",
@@ -2210,7 +2336,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": null,
-        "cout_eur": 0.13
+        "cout_eur": 0.13,
+        "placard": false
       },
       {
         "id": "ail",
@@ -2224,7 +2351,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "râpé",
-        "cout_eur": 0.04
+        "cout_eur": 0.04,
+        "placard": false
       },
       {
         "id": "huile_olive",
@@ -2235,7 +2363,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.06
+        "cout_eur": 0.06,
+        "placard": true
       },
       {
         "id": "sel",
@@ -2246,7 +2375,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.0
+        "cout_eur": 0.0,
+        "placard": true
       }
     ],
     "etapes": [
@@ -2310,7 +2440,8 @@
         "nom_piece": null,
         "rayon": "poissonnerie",
         "preparation": null,
-        "cout_eur": 2.84
+        "cout_eur": 2.84,
+        "placard": false
       },
       {
         "id": "patate_douce",
@@ -2321,7 +2452,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "en cubes",
-        "cout_eur": 0.6
+        "cout_eur": 0.6,
+        "placard": false
       },
       {
         "id": "brocoli",
@@ -2332,7 +2464,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "en fleurettes",
-        "cout_eur": 0.72
+        "cout_eur": 0.72,
+        "placard": false
       },
       {
         "id": "huile_olive",
@@ -2343,7 +2476,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.07
+        "cout_eur": 0.07,
+        "placard": true
       },
       {
         "id": "paprika",
@@ -2354,7 +2488,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.06
+        "cout_eur": 0.06,
+        "placard": true
       },
       {
         "id": "sel",
@@ -2365,7 +2500,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.0
+        "cout_eur": 0.0,
+        "placard": true
       },
       {
         "id": "citron",
@@ -2376,7 +2512,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": null,
-        "cout_eur": 0.13
+        "cout_eur": 0.13,
+        "placard": false
       }
     ],
     "etapes": [
@@ -2441,7 +2578,8 @@
         },
         "rayon": "cremerie",
         "preparation": null,
-        "cout_eur": 0.87
+        "cout_eur": 0.87,
+        "placard": false
       },
       {
         "id": "tomates_concassees",
@@ -2452,7 +2590,8 @@
         "nom_piece": null,
         "rayon": "conserves",
         "preparation": null,
-        "cout_eur": 0.51
+        "cout_eur": 0.51,
+        "placard": false
       },
       {
         "id": "poivron_rouge",
@@ -2466,7 +2605,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "en lanières",
-        "cout_eur": 0.38
+        "cout_eur": 0.38,
+        "placard": false
       },
       {
         "id": "oignon",
@@ -2480,7 +2620,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "émincé",
-        "cout_eur": 0.15
+        "cout_eur": 0.15,
+        "placard": false
       },
       {
         "id": "ail",
@@ -2494,7 +2635,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "haché",
-        "cout_eur": 0.07
+        "cout_eur": 0.07,
+        "placard": false
       },
       {
         "id": "cumin",
@@ -2505,7 +2647,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.14
+        "cout_eur": 0.14,
+        "placard": true
       },
       {
         "id": "paprika",
@@ -2516,7 +2659,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.11
+        "cout_eur": 0.11,
+        "placard": true
       },
       {
         "id": "huile_olive",
@@ -2527,7 +2671,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.06
+        "cout_eur": 0.06,
+        "placard": true
       },
       {
         "id": "sel",
@@ -2538,7 +2683,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.0
+        "cout_eur": 0.0,
+        "placard": true
       },
       {
         "id": "coriandre",
@@ -2549,7 +2695,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "ciselée",
-        "cout_eur": 0.3
+        "cout_eur": 0.3,
+        "placard": false
       }
     ],
     "etapes": [
@@ -2612,7 +2759,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": "rincées",
-        "cout_eur": 0.36
+        "cout_eur": 0.36,
+        "placard": false
       },
       {
         "id": "carotte",
@@ -2626,7 +2774,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "en rondelles",
-        "cout_eur": 0.32
+        "cout_eur": 0.32,
+        "placard": false
       },
       {
         "id": "oignon",
@@ -2640,7 +2789,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "émincé",
-        "cout_eur": 0.15
+        "cout_eur": 0.15,
+        "placard": false
       },
       {
         "id": "cumin",
@@ -2651,7 +2801,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.14
+        "cout_eur": 0.14,
+        "placard": true
       },
       {
         "id": "huile_olive",
@@ -2662,7 +2813,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.06
+        "cout_eur": 0.06,
+        "placard": true
       },
       {
         "id": "citron",
@@ -2673,7 +2825,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": null,
-        "cout_eur": 0.13
+        "cout_eur": 0.13,
+        "placard": false
       },
       {
         "id": "fromage_blanc",
@@ -2684,7 +2837,8 @@
         "nom_piece": null,
         "rayon": "cremerie",
         "preparation": null,
-        "cout_eur": 0.31
+        "cout_eur": 0.31,
+        "placard": false
       },
       {
         "id": "bouillon_legumes",
@@ -2695,7 +2849,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.1
+        "cout_eur": 0.1,
+        "placard": true
       },
       {
         "id": "eau",
@@ -2706,7 +2861,8 @@
         "nom_piece": null,
         "rayon": "aucun",
         "preparation": null,
-        "cout_eur": 0.0
+        "cout_eur": 0.0,
+        "placard": false
       }
     ],
     "etapes": [
@@ -2770,7 +2926,8 @@
         "nom_piece": null,
         "rayon": "cremerie",
         "preparation": "en cubes",
-        "cout_eur": 1.35
+        "cout_eur": 1.35,
+        "placard": false
       },
       {
         "id": "riz_basmati",
@@ -2781,7 +2938,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.13
+        "cout_eur": 0.13,
+        "placard": false
       },
       {
         "id": "poivron_rouge",
@@ -2795,7 +2953,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "en lanières",
-        "cout_eur": 0.38
+        "cout_eur": 0.38,
+        "placard": false
       },
       {
         "id": "brocoli",
@@ -2806,7 +2965,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "en fleurettes",
-        "cout_eur": 0.48
+        "cout_eur": 0.48,
+        "placard": false
       },
       {
         "id": "ail",
@@ -2820,7 +2980,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "haché",
-        "cout_eur": 0.07
+        "cout_eur": 0.07,
+        "placard": false
       },
       {
         "id": "gingembre",
@@ -2831,7 +2992,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "râpé",
-        "cout_eur": 0.04
+        "cout_eur": 0.04,
+        "placard": false
       },
       {
         "id": "sauce_soja",
@@ -2842,7 +3004,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.15
+        "cout_eur": 0.15,
+        "placard": true
       },
       {
         "id": "huile_olive",
@@ -2853,7 +3016,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.06
+        "cout_eur": 0.06,
+        "placard": true
       }
     ],
     "etapes": [
@@ -2914,7 +3078,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.15
+        "cout_eur": 0.15,
+        "placard": false
       },
       {
         "id": "crevettes",
@@ -2925,7 +3090,8 @@
         "nom_piece": null,
         "rayon": "surgeles",
         "preparation": "décongelées",
-        "cout_eur": 2.7
+        "cout_eur": 2.7,
+        "placard": false
       },
       {
         "id": "brocoli",
@@ -2936,7 +3102,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "en fleurettes",
-        "cout_eur": 0.72
+        "cout_eur": 0.72,
+        "placard": false
       },
       {
         "id": "ail",
@@ -2950,7 +3117,8 @@
         },
         "rayon": "fruits_legumes",
         "preparation": "haché",
-        "cout_eur": 0.07
+        "cout_eur": 0.07,
+        "placard": false
       },
       {
         "id": "gingembre",
@@ -2961,7 +3129,8 @@
         "nom_piece": null,
         "rayon": "fruits_legumes",
         "preparation": "râpé",
-        "cout_eur": 0.04
+        "cout_eur": 0.04,
+        "placard": false
       },
       {
         "id": "sauce_soja",
@@ -2972,7 +3141,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.15
+        "cout_eur": 0.15,
+        "placard": true
       },
       {
         "id": "huile_olive",
@@ -2983,7 +3153,8 @@
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.06
+        "cout_eur": 0.06,
+        "placard": true
       }
     ],
     "etapes": [

@@ -313,6 +313,7 @@ a:hover { color: var(--accent-survol); }
 
 .segments--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .segments--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.segments--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
 .segment {
   height: 40px;
@@ -647,3 +648,48 @@ a:hover { color: var(--accent-survol); }
   font-size: 15px;
   font-weight: 600;
 }
+
+/* --- Liste de courses agrégée --- */
+
+.liste-simple__bouton {
+  display: block;
+  width: 100%;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--texte);
+  text-align: left;
+  cursor: pointer;
+}
+
+.achats {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: 12px;
+}
+
+.achat { display: flex; align-items: center; gap: 12px; padding: 0 14px; }
+.achat + .achat { border-top: 1px solid var(--bordure); }
+
+.achat__case { flex-shrink: 0; width: 22px; height: 22px; margin: 0; accent-color: var(--accent); cursor: pointer; }
+
+.achat__libelle {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  min-height: 48px;
+  padding: 12px 0;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.achat__acheter, .achat__quantite { color: var(--texte-secondaire); }
+.achat__quantite { flex-shrink: 0; }
+
+/* Déjà chez moi : barré sur place, hors du coût des portions. */
+.achat--coche .achat__libelle { color: var(--texte-secondaire); text-decoration: line-through; }

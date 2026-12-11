@@ -12,6 +12,7 @@ import {
   formaterProteines,
   jourDuSoir,
   libelleBilan,
+  libelleBilanCeSoir,
   ligneIngredient,
   resumeFiltres,
 } from "../js/affichage.js";
@@ -142,4 +143,17 @@ test("résumé du réglage Je ne mange pas", () => {
     "Végétarien, sans porc ; sans gluten, sans lait",
   );
   assert.equal(resumeExclusions({ regimes: [], allergenes: ["sesame"] }), "Sans sésame");
+});
+
+test("bilan du mode Ce soir", () => {
+  assert.equal(libelleBilanCeSoir(0), "Aucune recette choisie");
+  assert.equal(libelleBilanCeSoir(1), "1 recette choisie");
+  assert.equal(libelleBilanCeSoir(3), "3 recettes choisies");
+});
+
+test("résumé des filtres : mode en tête quand il est connu", () => {
+  const base = { cuisines: ["asiatique"], types: [], budgetMax: null, tempsMax: null };
+  assert.equal(resumeFiltres({ ...base, mode: "ce_soir" }), "Ce soir · Asiatique");
+  assert.equal(resumeFiltres({ ...base, mode: "courses" }), "Mes courses · Asiatique");
+  assert.equal(resumeFiltres({ cuisines: [], types: [], budgetMax: null, tempsMax: null, mode: "ce_soir" }), "Ce soir · Toutes les recettes");
 });

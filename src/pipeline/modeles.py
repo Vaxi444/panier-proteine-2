@@ -125,6 +125,9 @@ class Ingredient:
     """Allergènes du règlement 1169/2011 présents comme ingrédient (traces non comptées)."""
     justification_etiquettes: str | None = None
     """D'où viennent les étiquettes ; obligatoire hors produit frais brut."""
+    placard: bool = False
+    """Fond de placard (sel, huile, épices, sauce soja, bouillon) : listé à part dans
+    les courses, "à vérifier", sans quantité ; son coût reste compté."""
 
 
 @dataclass(frozen=True)

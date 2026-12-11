@@ -23,7 +23,8 @@
       "volaille"
     ],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "escalope_dinde",
@@ -49,7 +50,8 @@
       "volaille"
     ],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "oeuf",
@@ -80,7 +82,8 @@
     "allergenes": [
       "oeufs"
     ],
-    "justification_etiquettes": "oeuf de poule, seul ingrédient"
+    "justification_etiquettes": "oeuf de poule, seul ingrédient",
+    "placard": false
   },
   {
     "id": "saumon",
@@ -108,7 +111,8 @@
     "allergenes": [
       "poissons"
     ],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "cabillaud",
@@ -136,7 +140,8 @@
     "allergenes": [
       "poissons"
     ],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "crevettes",
@@ -165,7 +170,8 @@
       "crustaces",
       "sulfites"
     ],
-    "justification_etiquettes": "crevettes crues surgelées : souvent traitées aux sulfites (E221 à E228) contre le noircissement"
+    "justification_etiquettes": "crevettes crues surgelées : souvent traitées aux sulfites (E221 à E228) contre le noircissement",
+    "placard": false
   },
   {
     "id": "thon_naturel",
@@ -193,7 +199,8 @@
     "allergenes": [
       "poissons"
     ],
-    "justification_etiquettes": "thon au naturel : thon, eau, sel"
+    "justification_etiquettes": "thon au naturel : thon, eau, sel",
+    "placard": false
   },
   {
     "id": "lentilles_corail",
@@ -217,7 +224,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": "lentilles seules"
+    "justification_etiquettes": "lentilles seules",
+    "placard": false
   },
   {
     "id": "lentilles_vertes",
@@ -241,7 +249,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": "lentilles seules"
+    "justification_etiquettes": "lentilles seules",
+    "placard": false
   },
   {
     "id": "pois_chiches",
@@ -265,7 +274,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": "pois chiches, eau, sel"
+    "justification_etiquettes": "pois chiches, eau, sel",
+    "placard": false
   },
   {
     "id": "haricots_rouges",
@@ -289,7 +299,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": "haricots rouges, eau, sel"
+    "justification_etiquettes": "haricots rouges, eau, sel",
+    "placard": false
   },
   {
     "id": "tofu",
@@ -315,7 +326,8 @@
     "allergenes": [
       "soja"
     ],
-    "justification_etiquettes": "graines de soja, eau, coagulant"
+    "justification_etiquettes": "graines de soja, eau, coagulant",
+    "placard": false
   },
   {
     "id": "fromage_blanc",
@@ -343,7 +355,8 @@
     "allergenes": [
       "lait"
     ],
-    "justification_etiquettes": "lait et ferments"
+    "justification_etiquettes": "lait et ferments",
+    "placard": false
   },
   {
     "id": "feta",
@@ -371,7 +384,8 @@
     "allergenes": [
       "lait"
     ],
-    "justification_etiquettes": "lait de brebis (et de chèvre), sel, présure, ferments ; présure animale non étiquetée (fromages comptés végétariens)"
+    "justification_etiquettes": "lait de brebis (et de chèvre), sel, présure, ferments ; présure animale non étiquetée (fromages comptés végétariens)",
+    "placard": false
   },
   {
     "id": "parmesan",
@@ -400,7 +414,8 @@
       "lait",
       "oeufs"
     ],
-    "justification_etiquettes": "lait, sel, présure ; allergène oeufs par prudence : le Grana Padano, souvent vendu pour du parmesan, contient du lysozyme d'oeuf (E1105)"
+    "justification_etiquettes": "lait, sel, présure ; allergène oeufs par prudence : le Grana Padano, souvent vendu pour du parmesan, contient du lysozyme d'oeuf (E1105)",
+    "placard": false
   },
   {
     "id": "pates_completes",
@@ -426,7 +441,8 @@
     "allergenes": [
       "gluten"
     ],
-    "justification_etiquettes": "semoule complète de blé dur, eau"
+    "justification_etiquettes": "semoule complète de blé dur, eau",
+    "placard": false
   },
   {
     "id": "riz_basmati",
@@ -450,7 +466,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": "riz seul"
+    "justification_etiquettes": "riz seul",
+    "placard": false
   },
   {
     "id": "quinoa",
@@ -474,7 +491,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": "quinoa seul"
+    "justification_etiquettes": "quinoa seul",
+    "placard": false
   },
   {
     "id": "semoule",
@@ -500,7 +518,8 @@
     "allergenes": [
       "gluten"
     ],
-    "justification_etiquettes": "semoule de blé dur précuite"
+    "justification_etiquettes": "semoule de blé dur précuite",
+    "placard": false
   },
   {
     "id": "pomme_de_terre",
@@ -524,7 +543,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "patate_douce",
@@ -548,7 +568,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "tomate",
@@ -575,7 +596,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "tomates_concassees",
@@ -599,7 +621,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": "tomates, jus de tomate"
+    "justification_etiquettes": "tomates, jus de tomate",
+    "placard": false
   },
   {
     "id": "courgette",
@@ -626,7 +649,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "poivron_rouge",
@@ -653,7 +677,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "oignon",
@@ -680,7 +705,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "ail",
@@ -707,7 +733,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "carotte",
@@ -734,7 +761,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "brocoli",
@@ -758,7 +786,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "epinards",
@@ -782,7 +811,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "champignons",
@@ -806,7 +836,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "concombre",
@@ -830,7 +861,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "laitue",
@@ -854,7 +886,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "avocat",
@@ -878,7 +911,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "mais_doux",
@@ -902,7 +936,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": "maïs doux, eau, sel"
+    "justification_etiquettes": "maïs doux, eau, sel",
+    "placard": false
   },
   {
     "id": "petits_pois",
@@ -926,7 +961,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": "petits pois seuls"
+    "justification_etiquettes": "petits pois seuls",
+    "placard": false
   },
   {
     "id": "gingembre",
@@ -950,7 +986,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "coriandre",
@@ -974,7 +1011,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "citron",
@@ -998,7 +1036,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "huile_olive",
@@ -1022,7 +1061,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": "huile d'olive seule"
+    "justification_etiquettes": "huile d'olive seule",
+    "placard": true
   },
   {
     "id": "sauce_soja",
@@ -1049,7 +1089,8 @@
       "gluten",
       "soja"
     ],
-    "justification_etiquettes": "sauce soja classique brassée avec du blé (le tamari sans gluten est un autre produit)"
+    "justification_etiquettes": "sauce soja classique brassée avec du blé (le tamari sans gluten est un autre produit)",
+    "placard": true
   },
   {
     "id": "curry_poudre",
@@ -1075,7 +1116,8 @@
     "allergenes": [
       "moutarde"
     ],
-    "justification_etiquettes": "mélanges courants avec graines de moutarde"
+    "justification_etiquettes": "mélanges courants avec graines de moutarde",
+    "placard": true
   },
   {
     "id": "cumin",
@@ -1099,7 +1141,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": "épice pure (traces non comptées)"
+    "justification_etiquettes": "épice pure (traces non comptées)",
+    "placard": true
   },
   {
     "id": "paprika",
@@ -1123,7 +1166,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": "épice pure (traces non comptées)"
+    "justification_etiquettes": "épice pure (traces non comptées)",
+    "placard": true
   },
   {
     "id": "sel",
@@ -1147,7 +1191,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": "sel seul"
+    "justification_etiquettes": "sel seul",
+    "placard": true
   },
   {
     "id": "eau",
@@ -1168,7 +1213,8 @@
     "prix_kg_plausible": null,
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": null
+    "justification_etiquettes": null,
+    "placard": false
   },
   {
     "id": "bouillon_legumes",
@@ -1195,7 +1241,8 @@
       "celeri",
       "gluten"
     ],
-    "justification_etiquettes": "céleri dans la plupart des bouillons de légumes ; blé fréquent dans les cubes"
+    "justification_etiquettes": "céleri dans la plupart des bouillons de légumes ; blé fréquent dans les cubes",
+    "placard": true
   },
   {
     "id": "colin_alaska",
@@ -1223,7 +1270,8 @@
     "allergenes": [
       "poissons"
     ],
-    "justification_etiquettes": "filet de colin surgelé, seul ingrédient"
+    "justification_etiquettes": "filet de colin surgelé, seul ingrédient",
+    "placard": false
   },
   {
     "id": "pois_chiches_secs",
@@ -1247,7 +1295,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": "pois chiches seuls"
+    "justification_etiquettes": "pois chiches seuls",
+    "placard": false
   },
   {
     "id": "epinards_surgeles",
@@ -1271,7 +1320,8 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": "épinards seuls"
+    "justification_etiquettes": "épinards seuls",
+    "placard": false
   },
   {
     "id": "brocoli_surgele",
@@ -1295,6 +1345,7 @@
     },
     "regimes": [],
     "allergenes": [],
-    "justification_etiquettes": "brocoli seul"
+    "justification_etiquettes": "brocoli seul",
+    "placard": false
   }
 ]
