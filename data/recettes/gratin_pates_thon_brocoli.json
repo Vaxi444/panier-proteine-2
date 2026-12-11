@@ -1,0 +1,65 @@
+{
+  "version_schema": 1,
+  "id": "gratin_pates_thon_brocoli",
+  "nom": "Gratin de pâtes au thon et brocoli",
+  "resume": "Gratin crémeux au fromage blanc, doré au parmesan.",
+  "cuisine": "francaise",
+  "type_plat": "gratin",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "plaques",
+    "four"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pates_completes",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "thon_naturel",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "égoutté"
+    },
+    {
+      "ingredient": "brocoli",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en fleurettes"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oeuf",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "parmesan",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Préchauffer le four à 200 °C.",
+    "Cuire les pâtes dans l'eau bouillante, avec le brocoli les 4 dernières minutes, et égoutter.",
+    "Battre l'oeuf avec le fromage blanc et le sel.",
+    "Mélanger pâtes, brocoli, thon émietté et sauce dans un plat, parsemer de parmesan.",
+    "Gratiner 15 min."
+  ]
+}

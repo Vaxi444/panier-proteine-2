@@ -1,0 +1,63 @@
+{
+  "version_schema": 1,
+  "id": "oeufs_brouilles_tomate_chinoise_riz",
+  "nom": "Oeufs brouillés à la tomate, façon chinoise, riz",
+  "resume": "Classique chinois : oeufs moelleux et tomates fondantes au soja.",
+  "cuisine": "asiatique",
+  "type_plat": "omelette",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 15,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "oeuf",
+      "quantite": 3,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 1.5,
+      "unite": "piece",
+      "preparation": "en quartiers"
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "sauce_soja",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "gingembre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
+    "Brouiller les oeufs battus 1 à 2 min dans la moitié de l'huile, les réserver encore baveux.",
+    "Faire revenir l'oignon et le gingembre 1 min dans le reste de l'huile, ajouter les tomates et cuire 4 min.",
+    "Remettre les oeufs, ajouter la sauce soja, mélanger et servir sur le riz."
+  ]
+}

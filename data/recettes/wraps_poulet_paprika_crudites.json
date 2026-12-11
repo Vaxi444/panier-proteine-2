@@ -1,0 +1,81 @@
+{
+  "version_schema": 1,
+  "id": "wraps_poulet_paprika_crudites",
+  "nom": "Wraps de poulet au paprika et crudités",
+  "resume": "Poulet grillé au paprika, carotte, laitue et sauce fromage blanc citron.",
+  "cuisine": "americaine",
+  "type_plat": "wrap",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 8,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "tortilla_ble",
+      "quantite": 2,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": "en lanières"
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "râpée"
+    },
+    {
+      "ingredient": "laitue",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en lanières"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 4,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Saisir le poulet 6 à 8 min dans l'huile avec le paprika et le sel.",
+    "Mélanger le fromage blanc et le jus de citron.",
+    "Chauffer les tortillas 30 s à la poêle sèche.",
+    "Garnir de sauce, de laitue, de carotte, de tomate et de poulet, puis rouler."
+  ]
+}

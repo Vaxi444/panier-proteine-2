@@ -1,0 +1,95 @@
+{
+  "version_schema": 1,
+  "id": "tajine_poulet_carotte_pois_chiches",
+  "nom": "Tajine de poulet aux carottes et pois chiches",
+  "resume": "Poulet mijoté au cumin et au citron, avec un peu de semoule.",
+  "cuisine": "africaine",
+  "type_plat": "mijote",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 30,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "en morceaux"
+    },
+    {
+      "ingredient": "pois_chiches",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en rondelles"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "semoule",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Dorer le poulet 4 min dans l'huile avec l'oignon et les épices.",
+    "Ajouter la carotte, les tomates et 100 ml d'eau, couvrir et mijoter 20 min.",
+    "Ajouter les pois chiches et le jus de citron, saler et cuire 5 min.",
+    "Verser 50 ml d'eau bouillante sur la semoule, couvrir 5 min et égrainer.",
+    "Servir le tajine avec la semoule."
+  ]
+}

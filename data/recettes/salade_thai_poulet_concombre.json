@@ -1,0 +1,74 @@
+{
+  "version_schema": 1,
+  "id": "salade_thai_poulet_concombre",
+  "nom": "Salade thaï au poulet, concombre et carotte",
+  "resume": "Salade croquante, sauce citron, soja et gingembre.",
+  "cuisine": "asiatique",
+  "type_plat": "salade",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 8,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": "en lamelles"
+    },
+    {
+      "ingredient": "concombre",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en bâtonnets"
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "râpée"
+    },
+    {
+      "ingredient": "laitue",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en lanières"
+    },
+    {
+      "ingredient": "coriandre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "ciselée"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "sauce_soja",
+      "quantite": 8,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "gingembre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Saisir le poulet 6 à 8 min dans un peu d'huile.",
+    "Mélanger le jus de citron, la sauce soja, le gingembre et le reste de l'huile.",
+    "Assembler laitue, concombre, carotte et coriandre, ajouter le poulet tiède et la sauce."
+  ]
+}

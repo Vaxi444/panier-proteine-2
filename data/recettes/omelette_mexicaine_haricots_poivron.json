@@ -1,0 +1,74 @@
+{
+  "version_schema": 1,
+  "id": "omelette_mexicaine_haricots_poivron",
+  "nom": "Omelette mexicaine aux haricots rouges et poivron",
+  "resume": "Omelette garnie de poivron et de haricots au cumin.",
+  "cuisine": "mexicaine",
+  "type_plat": "omelette",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 12,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "oeuf",
+      "quantite": 3,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "haricots_rouges",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "poivron_rouge",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en lanières"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.4,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Faire revenir l'oignon et le poivron 5 min dans l'huile.",
+    "Ajouter les haricots, la tomate et les épices, chauffer 2 min.",
+    "Verser les oeufs battus avec le sel et cuire 4 à 5 min à feu doux à couvert."
+  ]
+}

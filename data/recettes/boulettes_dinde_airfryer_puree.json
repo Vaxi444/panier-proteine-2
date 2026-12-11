@@ -1,0 +1,83 @@
+{
+  "version_schema": 1,
+  "id": "boulettes_dinde_airfryer_puree",
+  "nom": "Boulettes de dinde à l'airfryer, purée maison",
+  "resume": "Boulettes dorées sans friture et purée au fromage blanc.",
+  "cuisine": "francaise",
+  "type_plat": "plat_au_four",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 20,
+  "equipement": [
+    "airfryer",
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "escalope_dinde",
+      "quantite": 110,
+      "unite": "g",
+      "preparation": "hachée au couteau"
+    },
+    {
+      "ingredient": "oeuf",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "battu"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "très finement haché"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "pomme_de_terre",
+      "quantite": 1.5,
+      "unite": "piece",
+      "preparation": "épluchée, en cubes"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "brocoli_surgele",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Mélanger la dinde, l'oeuf, l'oignon, l'ail, le paprika et une pincée de sel, former 6 boulettes.",
+    "Les badigeonner d'huile et cuire 10 à 12 min à 190 °C dans l'airfryer, en les retournant à mi-cuisson.",
+    "Cuire les pommes de terre et le brocoli 15 min dans l'eau bouillante salée.",
+    "Écraser les pommes de terre avec le fromage blanc.",
+    "Servir les boulettes avec la purée et le brocoli."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "version_schema": 1,
+  "id": "frittata_courgette_feta",
+  "nom": "Frittata courgette et feta",
+  "resume": "Omelette épaisse aux légumes, cuite doucement à la poêle.",
+  "cuisine": "italienne",
+  "type_plat": "omelette",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 15,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "oeuf",
+      "quantite": 3,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "courgette",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en fines rondelles"
+    },
+    {
+      "ingredient": "pomme_de_terre",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en fines rondelles"
+    },
+    {
+      "ingredient": "feta",
+      "quantite": 20,
+      "unite": "g",
+      "preparation": "émiettée"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire la pomme de terre et l'oignon 8 min dans l'huile à feu moyen, à couvert.",
+    "Ajouter la courgette et cuire 3 min.",
+    "Battre les oeufs avec le sel, les verser sur les légumes et parsemer de feta.",
+    "Cuire 6 à 8 min à feu doux à couvert, jusqu'à ce que le dessus soit pris."
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "version_schema": 1,
+  "id": "thieboudienne_colin_riz",
+  "nom": "Riz au poisson façon thiéboudienne",
+  "resume": "Colin et légumes mijotés à la tomate, riz cuit dans la sauce.",
+  "cuisine": "africaine",
+  "type_plat": "riz",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 30,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "colin_alaska",
+      "quantite": 110,
+      "unite": "g",
+      "preparation": "décongelé, en morceaux"
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en tronçons"
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "poivron_rouge",
+      "quantite": 0.33,
+      "unite": "piece",
+      "preparation": "en lanières"
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Faire revenir l'oignon, l'ail et le poivron 4 min dans l'huile.",
+    "Ajouter les tomates, la carotte, le paprika et 150 ml d'eau, cuire 10 min.",
+    "Ajouter le riz, saler, couvrir et cuire 10 min à feu doux.",
+    "Déposer le colin sur le riz, couvrir et cuire encore 8 min."
+  ]
+}

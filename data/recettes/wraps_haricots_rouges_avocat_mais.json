@@ -1,0 +1,81 @@
+{
+  "version_schema": 1,
+  "id": "wraps_haricots_rouges_avocat_mais",
+  "nom": "Wraps végétariens aux haricots rouges, avocat et maïs",
+  "resume": "Haricots au cumin, avocat, maïs et crème citronnée, sans cuisson longue.",
+  "cuisine": "mexicaine",
+  "type_plat": "wrap",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 5,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "tortilla_ble",
+      "quantite": 2,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "haricots_rouges",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "mais_doux",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": "égoutté"
+    },
+    {
+      "ingredient": "avocat",
+      "quantite": 0.33,
+      "unite": "piece",
+      "preparation": "en lamelles"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "finement émincé"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Chauffer les haricots 3 min avec le cumin et le sel, les écraser grossièrement à la fourchette.",
+    "Mélanger le fromage blanc et le jus de citron.",
+    "Chauffer les tortillas 30 s à la poêle sèche.",
+    "Étaler les haricots, ajouter maïs, avocat, tomate, oignon et sauce, puis rouler."
+  ]
+}

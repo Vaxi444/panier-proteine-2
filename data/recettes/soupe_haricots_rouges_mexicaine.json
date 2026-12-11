@@ -1,0 +1,95 @@
+{
+  "version_schema": 1,
+  "id": "soupe_haricots_rouges_mexicaine",
+  "nom": "Soupe de haricots rouges à la mexicaine",
+  "resume": "Soupe épaisse et mixée au cumin, maïs et fromage blanc.",
+  "cuisine": "mexicaine",
+  "type_plat": "soupe",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "plaques",
+    "mixeur"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "haricots_rouges",
+      "quantite": 130,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "lentilles_corail",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "mais_doux",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": "égoutté"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "bouillon_legumes",
+      "quantite": 200,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Faire revenir l'oignon, l'ail et les épices 3 min dans l'huile.",
+    "Ajouter les haricots, les lentilles, les tomates, 200 ml de bouillon et 100 ml d'eau, cuire 20 min.",
+    "Mixer, puis ajouter le maïs et chauffer 2 min.",
+    "Servir avec le fromage blanc."
+  ]
+}

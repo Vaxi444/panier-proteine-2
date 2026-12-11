@@ -1,0 +1,57 @@
+{
+  "version_schema": 1,
+  "id": "omelette_champignons_pomme_de_terre_micro_ondes",
+  "nom": "Omelette aux champignons et pomme de terre au micro-ondes",
+  "resume": "Tout au micro-ondes, dans un bol, en 10 minutes.",
+  "cuisine": "francaise",
+  "type_plat": "omelette",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 9,
+  "equipement": [
+    "micro_ondes"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "oeuf",
+      "quantite": 3,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "pomme_de_terre",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en petits dés"
+    },
+    {
+      "ingredient": "champignons",
+      "quantite": 3,
+      "unite": "piece",
+      "preparation": "émincés"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 30,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "finement émincé"
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.4,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire la pomme de terre 4 min au micro-ondes dans un bol couvert avec 1 cuillère d'eau.",
+    "Ajouter les champignons et l'oignon, cuire 1 min.",
+    "Battre les oeufs avec le fromage blanc et le sel, les verser dans le bol.",
+    "Cuire 3 à 4 min par séquences de 1 min en remuant entre chaque, jusqu'à ce que l'omelette soit prise."
+  ]
+}

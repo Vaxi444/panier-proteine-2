@@ -98,6 +98,11 @@ def main(arguments: Sequence[str] | None = None) -> int:
         f"  budget : médiane {mediane} EUR par portion ; objectifs non atteints : "
         + (", ".join(manques) if manques else "aucun")
     )
+    for tranche in budget["tranches_filtre"]:
+        print(
+            f"  tranche <= {tranche['borne_eur']:g} EUR : {tranche['nombre']} recette(s), "
+            f"moyenne {tranche['moyenne_eur']} EUR (cible <= {tranche['cible_eur']} EUR)"
+        )
     for categorie, ingredients in synthese_prix.items():
         if ingredients:
             noms = ", ".join(i["ingredient"] for i in ingredients)

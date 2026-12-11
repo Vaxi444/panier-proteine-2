@@ -1,0 +1,77 @@
+{
+  "version_schema": 1,
+  "id": "kefta_dinde_semoule_tomate",
+  "nom": "Kefta de dinde, semoule et tomates au cumin",
+  "resume": "Boulettes de dinde épicées, sauce tomate et semoule.",
+  "cuisine": "moyen_orientale",
+  "type_plat": "poelee",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 20,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "escalope_dinde",
+      "quantite": 110,
+      "unite": "g",
+      "preparation": "hachée au couteau"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "finement haché"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "semoule",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Mélanger la dinde, la moitié de l'oignon, les épices et le sel, former 6 boulettes.",
+    "Les dorer 5 min dans l'huile, ajouter le reste de l'oignon 2 min.",
+    "Ajouter les tomates et mijoter 10 min à couvert.",
+    "Verser 60 ml d'eau bouillante sur la semoule, couvrir 5 min et égrainer.",
+    "Servir les kefta et la sauce sur la semoule."
+  ]
+}

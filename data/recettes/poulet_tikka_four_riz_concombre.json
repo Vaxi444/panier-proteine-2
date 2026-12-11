@@ -1,0 +1,82 @@
+{
+  "version_schema": 1,
+  "id": "poulet_tikka_four_riz_concombre",
+  "nom": "Poulet façon tikka au four, riz et concombre",
+  "resume": "Poulet mariné au fromage blanc et aux épices, rôti au four.",
+  "cuisine": "indienne",
+  "type_plat": "plat_au_four",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 20,
+  "equipement": [
+    "four",
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": "en gros dés"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "curry_poudre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "écrasé"
+    },
+    {
+      "ingredient": "gingembre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "concombre",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Mélanger le poulet avec la moitié du fromage blanc, les épices, l'ail, le gingembre, le citron et le sel.",
+    "Étaler dans un plat et rôtir 15 à 18 min à 220 °C.",
+    "Pendant ce temps, cuire le riz dans l'eau bouillante et l'égoutter.",
+    "Mélanger le concombre au reste du fromage blanc et servir avec le poulet et le riz."
+  ]
+}

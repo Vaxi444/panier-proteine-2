@@ -19,14 +19,14 @@
     },
     {
       "ingredient": "patate_douce",
-      "quantite": 200,
-      "unite": "g",
+      "quantite": 1.5,
+      "unite": "piece",
       "preparation": "en cubes"
     },
     {
       "ingredient": "brocoli",
-      "quantite": 150,
-      "unite": "g",
+      "quantite": 0.33,
+      "unite": "piece",
       "preparation": "en fleurettes"
     },
     {
@@ -49,9 +49,9 @@
     },
     {
       "ingredient": "citron",
-      "quantite": 10,
-      "unite": "g",
-      "preparation": null
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
     }
   ],
   "etapes": [

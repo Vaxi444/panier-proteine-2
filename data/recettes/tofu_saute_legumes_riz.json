@@ -31,8 +31,8 @@
     },
     {
       "ingredient": "brocoli",
-      "quantite": 100,
-      "unite": "g",
+      "quantite": 0.25,
+      "unite": "piece",
       "preparation": "en fleurettes"
     },
     {

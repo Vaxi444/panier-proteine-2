@@ -1,0 +1,89 @@
+{
+  "version_schema": 1,
+  "id": "falafels_four_tomate_sauce_blanche",
+  "nom": "Falafels au four, tomate et sauce blanche",
+  "resume": "Falafels de pois chiches cuits au four, sans friture.",
+  "cuisine": "moyen_orientale",
+  "type_plat": "plat_au_four",
+  "temps_preparation_min": 20,
+  "temps_cuisson_min": 20,
+  "equipement": [
+    "four",
+    "mixeur"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pois_chiches",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": "rincés et séchés"
+    },
+    {
+      "ingredient": "semoule",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "coriandre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Préchauffer le four à 200 °C.",
+    "Mixer les pois chiches, l'oignon, l'ail, le cumin, la coriandre et le sel, ajouter la semoule.",
+    "Former 8 petites galettes, les badigeonner d'huile et cuire 20 min en les retournant à mi-cuisson.",
+    "Mélanger le fromage blanc et le jus de citron.",
+    "Servir les falafels avec la tomate et la sauce."
+  ]
+}

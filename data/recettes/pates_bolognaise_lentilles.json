@@ -1,0 +1,82 @@
+{
+  "version_schema": 1,
+  "id": "pates_bolognaise_lentilles",
+  "nom": "Pâtes complètes à la bolognaise de lentilles",
+  "resume": "Sauce tomate mijotée aux lentilles corail et carotte, sans viande.",
+  "cuisine": "italienne",
+  "type_plat": "pates",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pates_completes",
+      "quantite": 70,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "lentilles_corail",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en petits dés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "parmesan",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Faire revenir l'oignon et la carotte 4 min dans l'huile, ajouter l'ail 1 min.",
+    "Ajouter les lentilles, les tomates et 120 ml d'eau, saler et mijoter 15 à 18 min.",
+    "Pendant ce temps, cuire les pâtes dans l'eau bouillante et les égoutter.",
+    "Servir les pâtes nappées de sauce et parsemées de parmesan."
+  ]
+}

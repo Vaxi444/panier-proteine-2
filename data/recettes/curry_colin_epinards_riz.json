@@ -1,0 +1,82 @@
+{
+  "version_schema": 1,
+  "id": "curry_colin_epinards_riz",
+  "nom": "Curry de colin aux épinards et tomate, riz",
+  "resume": "Poisson blanc mijoté dans une sauce tomate au curry et aux épinards.",
+  "cuisine": "indienne",
+  "type_plat": "curry",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "colin_alaska",
+      "quantite": 110,
+      "unite": "g",
+      "preparation": "décongelé, en gros morceaux"
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "epinards_surgeles",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "gingembre",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "curry_poudre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire le riz 10 à 12 min dans l'eau bouillante, puis l'égoutter.",
+    "Faire revenir l'oignon dans l'huile 3 min, ajouter l'ail, le gingembre et le curry 1 min.",
+    "Ajouter les tomates et les épinards, saler et laisser mijoter 8 min.",
+    "Déposer le colin dans la sauce, couvrir et cuire 6 à 8 min à feu doux, jusqu'à ce qu'il s'effeuille.",
+    "Servir avec le riz."
+  ]
+}

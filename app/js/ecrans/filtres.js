@@ -15,9 +15,8 @@ import {
   libelleBudget,
   resumeExclusions,
 } from "../affichage.js";
-import { ingredientsDisponibles, pucesEnvie } from "../recommandation.js";
+import { BUDGETS, ingredientsDisponibles, pucesEnvie } from "../recommandation.js";
 
-const BUDGETS = [2.5, 3, 4, null];
 const TEMPS = [15, 30, 45];
 
 // État d'interface seulement (non mémorisé) : le frigo est replié par défaut.

@@ -1,0 +1,81 @@
+{
+  "version_schema": 1,
+  "id": "bowl_fajitas_poulet",
+  "nom": "Bowl fajitas au poulet",
+  "resume": "Poulet, poivron et oignon sautés aux épices, riz et crème citron.",
+  "cuisine": "mexicaine",
+  "type_plat": "bowl",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 15,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": "en lanières"
+    },
+    {
+      "ingredient": "poivron_rouge",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en lanières"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en lamelles"
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
+    "Saisir le poulet, le poivron et l'oignon 8 min dans l'huile avec les épices et le sel.",
+    "Mélanger le fromage blanc et le jus de citron.",
+    "Servir le poulet et les légumes sur le riz avec la sauce."
+  ]
+}

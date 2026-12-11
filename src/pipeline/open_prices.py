@@ -256,6 +256,15 @@ REGLES: dict[str, Regle] = {
         exclure=r"cuisine|pret|epice|taboule|legume|poulet|salade|parfum|marocaine|"
         r"volaille|merguez|perle|ebly",
     ),
+    "tortilla_ble": Regle(
+        categories=("en:tortillas", "en:wheat-tortillas", "en:wraps"),
+        nom=r"tortilla|wrap",
+        exclure=r"chips|mais|pomme de terre|pomme-de-terre|espagnol|oignon|poulet|jambon|thon|"
+        r"saumon|fromage|crudite|vegetarien|garni|sans gluten|pocket|kit|sauce|epice|chevre|"
+        r"falafel|tomate|marine|be wrappy|^le wrap|fraiche",
+        exclure_categories=("en:chicken-wraps", "en:vegetarian-wraps", "en:ham-wraps"),
+        quantite_min=200,
+    ),
     "pomme_de_terre": Regle(
         vrac=("en:potatoes",),
         categories=("en:potatoes",),

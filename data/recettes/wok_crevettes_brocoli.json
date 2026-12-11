@@ -19,14 +19,14 @@
     },
     {
       "ingredient": "crevettes",
-      "quantite": 100,
+      "quantite": 90,
       "unite": "g",
       "preparation": "décongelées"
     },
     {
       "ingredient": "brocoli",
-      "quantite": 150,
-      "unite": "g",
+      "quantite": 0.33,
+      "unite": "piece",
       "preparation": "en fleurettes"
     },
     {

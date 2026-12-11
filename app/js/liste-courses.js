@@ -8,7 +8,7 @@
 // - "déjà chez moi" : ligne cochée, hors du coût des portions ; coût des portions =
 //   somme des coûts des lignes non cochées, incomplet si l'un d'eux manque.
 
-import { formaterMasseCourses, ligneIngredient } from "./affichage.js";
+import { formaterMasseCourses, ligneIngredient, quantiteNette } from "./affichage.js";
 
 export const MODES = ["ce_soir", "courses"];
 
@@ -57,10 +57,10 @@ function agreger(recettes) {
 function ligneAchat(cumul, coche) {
   const cout = cumul.cout_eur === null ? null : centimes(cumul.cout_eur);
   if (cumul.unites.size === 1 && cumul.unite === "piece") {
-    const { libelle, quantite } = ligneIngredient(cumul);
-    const entiere = Math.abs(cumul.quantite - Math.round(cumul.quantite)) < 1e-9;
-    const achat = entiere ? null : `(${Math.ceil(cumul.quantite)} à acheter)`;
-    return { id: cumul.id, libelle, quantite: quantite || null, achat, cout, coche };
+    const { libelle, quantite: texte } = ligneIngredient(cumul);
+    const quantite = quantiteNette(cumul.quantite);
+    const achat = Number.isInteger(quantite) ? null : `(${Math.ceil(quantite)} à acheter)`;
+    return { id: cumul.id, libelle, quantite: texte || null, achat, cout, coche };
   }
   const masse = cumul.unites.size === 1 ? cumul.quantite : cumul.masse_g;
   return { id: cumul.id, libelle: cumul.nom, quantite: formaterMasseCourses(masse), achat: null, cout, coche };
