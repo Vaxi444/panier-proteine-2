@@ -1,0 +1,63 @@
+{
+  "version_schema": 1,
+  "id": "pates_crevettes_courgette_citron",
+  "nom": "Pâtes aux crevettes, courgette et citron",
+  "resume": "Pâtes complètes, crevettes sautées à l'ail et zeste de citron.",
+  "cuisine": "italienne",
+  "type_plat": "pates",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 12,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pates_completes",
+      "quantite": 70,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "crevettes",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "décongelées"
+    },
+    {
+      "ingredient": "courgette",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en demi-rondelles"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire les pâtes 10 à 12 min dans l'eau bouillante et les égoutter.",
+    "Pendant ce temps, faire revenir la courgette 5 min dans l'huile.",
+    "Ajouter l'ail et les crevettes, cuire 3 min.",
+    "Mélanger avec les pâtes, le jus de citron et le sel."
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "version_schema": 1,
+  "id": "colin_micro_ondes_citron_semoule_courgette",
+  "nom": "Colin au citron, courgette et semoule au micro-ondes",
+  "resume": "Colin et courgette cuits ensemble au micro-ondes, semoule minute.",
+  "cuisine": "mediterraneenne",
+  "type_plat": "poelee",
+  "temps_preparation_min": 5,
+  "temps_cuisson_min": 10,
+  "equipement": [
+    "micro_ondes"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "colin_alaska",
+      "quantite": 110,
+      "unite": "g",
+      "preparation": "surgelé"
+    },
+    {
+      "ingredient": "courgette",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en fines rondelles"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "semoule",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 65,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Disposer la courgette dans un plat, poser le colin dessus, arroser d'huile et de citron, saler et saupoudrer de paprika.",
+    "Couvrir et cuire 7 à 8 min au micro-ondes à 800 W, jusqu'à ce que le colin s'effeuille.",
+    "Pendant ce temps, chauffer l'eau 1 min au micro-ondes, la verser sur la semoule et couvrir 5 min.",
+    "Égrainer la semoule et servir avec le colin, la courgette et le jus de cuisson."
+  ]
+}

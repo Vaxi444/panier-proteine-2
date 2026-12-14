@@ -1,8 +1,8 @@
 {
   "version_schema": 1,
-  "id": "salade_thai_poulet_concombre",
-  "nom": "Salade thaï au poulet, concombre et carotte",
-  "resume": "Salade croquante, sauce citron, soja et gingembre.",
+  "id": "salade_thai_tofu_concombre",
+  "nom": "Salade thaï au tofu, concombre et carotte",
+  "resume": "Salade croquante au tofu doré, sauce citron, soja et gingembre.",
   "cuisine": "asiatique",
   "type_plat": "salade",
   "temps_preparation_min": 15,
@@ -12,10 +12,10 @@
   ],
   "ingredients": [
     {
-      "ingredient": "blanc_poulet",
-      "quantite": 100,
+      "ingredient": "tofu",
+      "quantite": 150,
       "unite": "g",
-      "preparation": "en lamelles"
+      "preparation": "en dés"
     },
     {
       "ingredient": "concombre",
@@ -61,14 +61,14 @@
     },
     {
       "ingredient": "huile_olive",
-      "quantite": 5,
+      "quantite": 6,
       "unite": "g",
       "preparation": null
     }
   ],
   "etapes": [
-    "Saisir le poulet 6 à 8 min dans un peu d'huile.",
+    "Dorer le tofu 6 à 8 min dans un peu d'huile.",
     "Mélanger le jus de citron, la sauce soja, le gingembre et le reste de l'huile.",
-    "Assembler laitue, concombre, carotte et coriandre, ajouter le poulet tiède et la sauce."
+    "Assembler laitue, concombre, carotte et coriandre, ajouter le tofu tiède et la sauce."
   ]
 }

@@ -1,0 +1,62 @@
+{
+  "version_schema": 1,
+  "id": "omelette_crevettes_petits_pois",
+  "nom": "Omelette aux crevettes et petits pois",
+  "resume": "Omelette moelleuse façon foo yong, crevettes et sauce soja.",
+  "cuisine": "asiatique",
+  "type_plat": "omelette",
+  "temps_preparation_min": 5,
+  "temps_cuisson_min": 10,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "crevettes",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "décongelées, coupées en deux"
+    },
+    {
+      "ingredient": "oeuf",
+      "quantite": 2,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "petits_pois",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "gingembre",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "sauce_soja",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Faire revenir l'oignon, le gingembre et les petits pois 3 min dans l'huile.",
+    "Ajouter les crevettes et cuire 2 min.",
+    "Verser les oeufs battus avec la sauce soja et cuire 4 min à feu doux, couvert."
+  ]
+}

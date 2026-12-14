@@ -29,6 +29,7 @@ from pipeline.fichiers import (
 from pipeline.modeles import RecetteValidee, Rejet
 from pipeline.prix import cout_recette, problemes_prix
 from pipeline.validation import valider_recette
+from pipeline.variete import FicheVariete, est_vegetarienne, synthese_variete
 
 
 def main(arguments: Sequence[str] | None = None) -> int:
@@ -75,13 +76,33 @@ def main(arguments: Sequence[str] | None = None) -> int:
         for validee in validees
     }
     budget = synthese_budget(couts, sources)
+    variete = synthese_variete(
+        [
+            FicheVariete(
+                id=validee.recette.id,
+                source_principale=(
+                    sources[validee.recette.id][0].ingredient
+                    if sources[validee.recette.id]
+                    else None
+                ),
+                vegetarienne=est_vegetarienne(
+                    regime
+                    for ligne in validee.recette.ingredients
+                    for regime in referentiel[ligne.ingredient].regimes
+                ),
+                temps_total_min=validee.recette.temps_total_min,
+            )
+            for validee in validees
+        ],
+        budget_tenu=all(objectif["atteint"] for objectif in budget["objectifs"].values()),
+    )
     recettes_appli = construire_recettes(validees, referentiel, couts, sources)
     ecrire_json(donnees / "generees" / "recettes.json", recettes_appli)
     # Copie lue par la PWA (app/ est servi seul) : jamais modifiée à la main.
     ecrire_json(options.racine / "app" / "data" / "recettes.json", recettes_appli)
     ecrire_json(
         donnees / "generees" / "rapport.json",
-        construire_rapport(validees, rejets, manquants, a_relier, synthese_prix, budget),
+        construire_rapport(validees, rejets, manquants, a_relier, synthese_prix, budget, variete),
     )
 
     print(f"{len(validees)} recette(s) validée(s), {len(rejets)} rejetée(s).")
@@ -103,6 +124,18 @@ def main(arguments: Sequence[str] | None = None) -> int:
             f"  tranche <= {tranche['borne_eur']:g} EUR : {tranche['nombre']} recette(s), "
             f"moyenne {tranche['moyenne_eur']} EUR (cible <= {tranche['cible_eur']} EUR)"
         )
+    manques_variete = [
+        nom for nom, objectif in variete["objectifs"].items() if not objectif["atteint"]
+    ]
+    print(
+        f"  variété : {variete['vegetariennes']['nombre']} végétarienne(s), "
+        f"{len(variete['recettes_15_min'])} en 15 min ou moins ; objectifs non atteints : "
+        + (", ".join(manques_variete) if manques_variete else "aucun")
+    )
+    print(
+        "  sources principales : "
+        + ", ".join(f"{source} {nombre}" for source, nombre in variete["par_source"].items())
+    )
     for categorie, ingredients in synthese_prix.items():
         if ingredients:
             noms = ", ".join(i["ingredient"] for i in ingredients)

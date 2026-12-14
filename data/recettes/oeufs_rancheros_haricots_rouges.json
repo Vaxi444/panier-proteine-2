@@ -1,33 +1,33 @@
 {
   "version_schema": 1,
-  "id": "omelette_mexicaine_haricots_poivron",
-  "nom": "Omelette mexicaine aux haricots rouges et poivron",
-  "resume": "Omelette garnie de poivron et de haricots au cumin.",
+  "id": "oeufs_rancheros_haricots_rouges",
+  "nom": "Oeufs rancheros aux haricots rouges",
+  "resume": "Haricots rouges mijotés à la tomate et au cumin, oeufs cuits dessus.",
   "cuisine": "mexicaine",
-  "type_plat": "omelette",
+  "type_plat": "poelee",
   "temps_preparation_min": 10,
-  "temps_cuisson_min": 12,
+  "temps_cuisson_min": 15,
   "equipement": [
     "plaques"
   ],
   "ingredients": [
     {
-      "ingredient": "oeuf",
-      "quantite": 3,
-      "unite": "piece",
-      "preparation": null
-    },
-    {
       "ingredient": "haricots_rouges",
-      "quantite": 60,
+      "quantite": 170,
       "unite": "g",
       "preparation": "rincés"
     },
     {
-      "ingredient": "poivron_rouge",
-      "quantite": 0.5,
+      "ingredient": "oeuf",
+      "quantite": 2,
       "unite": "piece",
-      "preparation": "en lanières"
+      "preparation": null
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
     },
     {
       "ingredient": "oignon",
@@ -36,10 +36,10 @@
       "preparation": "émincé"
     },
     {
-      "ingredient": "tomate",
-      "quantite": 0.5,
+      "ingredient": "ail",
+      "quantite": 1,
       "unite": "piece",
-      "preparation": "en dés"
+      "preparation": "haché"
     },
     {
       "ingredient": "cumin",
@@ -61,14 +61,15 @@
     },
     {
       "ingredient": "sel",
-      "quantite": 0.4,
+      "quantite": 0.3,
       "unite": "g",
       "preparation": null
     }
   ],
   "etapes": [
-    "Faire revenir l'oignon et le poivron 5 min dans l'huile.",
-    "Ajouter les haricots, la tomate et les épices, chauffer 2 min.",
-    "Verser les oeufs battus avec le sel et cuire 4 à 5 min à feu doux à couvert."
+    "Faire revenir l'oignon 4 min dans l'huile.",
+    "Ajouter l'ail et les épices, cuire 1 min.",
+    "Ajouter les tomates et les haricots, saler et laisser mijoter 5 min.",
+    "Creuser 2 puits, y casser les oeufs, couvrir et cuire 5 à 6 min à feu doux."
   ]
 }

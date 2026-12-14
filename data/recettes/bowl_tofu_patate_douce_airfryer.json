@@ -1,0 +1,58 @@
+{
+  "version_schema": 1,
+  "id": "bowl_tofu_patate_douce_airfryer",
+  "nom": "Bowl de tofu et patate douce à l'airfryer, brocoli",
+  "resume": "Tofu au soja et patate douce rôtis à l'airfryer, brocoli vapeur.",
+  "cuisine": "americaine",
+  "type_plat": "bowl",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 20,
+  "equipement": [
+    "airfryer",
+    "micro_ondes"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "tofu",
+      "quantite": 130,
+      "unite": "g",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "patate_douce",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en cubes"
+    },
+    {
+      "ingredient": "brocoli_surgele",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sauce_soja",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Mélanger la patate douce avec la moitié de l'huile et le paprika, cuire 10 min à 200 °C à l'airfryer.",
+    "Mélanger le tofu avec la sauce soja et le reste de l'huile, l'ajouter et cuire encore 10 min en secouant à mi-cuisson.",
+    "Pendant ce temps, cuire le brocoli 4 min au micro-ondes, couvert, avec un peu d'eau.",
+    "Servir le tofu, la patate douce et le brocoli ensemble."
+  ]
+}

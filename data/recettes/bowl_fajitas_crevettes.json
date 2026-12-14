@@ -1,8 +1,8 @@
 {
   "version_schema": 1,
-  "id": "bowl_fajitas_poulet",
-  "nom": "Bowl fajitas au poulet",
-  "resume": "Poulet, poivron et oignon sautés aux épices, riz et crème citron.",
+  "id": "bowl_fajitas_crevettes",
+  "nom": "Bowl fajitas aux crevettes",
+  "resume": "Crevettes, poivron et oignon sautés aux épices, riz et crème citron.",
   "cuisine": "mexicaine",
   "type_plat": "bowl",
   "temps_preparation_min": 10,
@@ -12,10 +12,10 @@
   ],
   "ingredients": [
     {
-      "ingredient": "blanc_poulet",
-      "quantite": 100,
+      "ingredient": "crevettes",
+      "quantite": 80,
       "unite": "g",
-      "preparation": "en lanières"
+      "preparation": "décongelées"
     },
     {
       "ingredient": "poivron_rouge",
@@ -67,15 +67,16 @@
     },
     {
       "ingredient": "sel",
-      "quantite": 0.5,
+      "quantite": 0.3,
       "unite": "g",
       "preparation": null
     }
   ],
   "etapes": [
     "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
-    "Saisir le poulet, le poivron et l'oignon 8 min dans l'huile avec les épices et le sel.",
+    "Faire revenir le poivron et l'oignon 6 min dans l'huile avec les épices.",
+    "Ajouter les crevettes et le sel, cuire 3 min.",
     "Mélanger le fromage blanc et le jus de citron.",
-    "Servir le poulet et les légumes sur le riz avec la sauce."
+    "Servir les crevettes et les légumes sur le riz avec la sauce."
   ]
 }

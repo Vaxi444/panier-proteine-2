@@ -1,22 +1,22 @@
 {
   "version_schema": 1,
-  "id": "poulet_tikka_four_riz_concombre",
-  "nom": "Poulet façon tikka au four, riz et concombre",
-  "resume": "Poulet mariné au fromage blanc et aux épices, rôti au four.",
+  "id": "colin_tikka_four_riz_concombre",
+  "nom": "Colin façon tikka au four, riz et concombre",
+  "resume": "Colin mariné au fromage blanc et aux épices, rôti au four.",
   "cuisine": "indienne",
   "type_plat": "plat_au_four",
   "temps_preparation_min": 15,
-  "temps_cuisson_min": 20,
+  "temps_cuisson_min": 15,
   "equipement": [
     "four",
     "plaques"
   ],
   "ingredients": [
     {
-      "ingredient": "blanc_poulet",
-      "quantite": 100,
+      "ingredient": "colin_alaska",
+      "quantite": 130,
       "unite": "g",
-      "preparation": "en gros dés"
+      "preparation": "décongelé, en gros dés"
     },
     {
       "ingredient": "fromage_blanc",
@@ -68,15 +68,15 @@
     },
     {
       "ingredient": "sel",
-      "quantite": 0.5,
+      "quantite": 0.4,
       "unite": "g",
       "preparation": null
     }
   ],
   "etapes": [
-    "Mélanger le poulet avec la moitié du fromage blanc, les épices, l'ail, le gingembre, le citron et le sel.",
-    "Étaler dans un plat et rôtir 15 à 18 min à 220 °C.",
+    "Mélanger le colin avec la moitié du fromage blanc, les épices, l'ail, le gingembre, le citron et le sel.",
+    "Étaler dans un plat et rôtir 12 à 15 min à 220 °C.",
     "Pendant ce temps, cuire le riz dans l'eau bouillante et l'égoutter.",
-    "Mélanger le concombre au reste du fromage blanc et servir avec le poulet et le riz."
+    "Mélanger le concombre au reste du fromage blanc et servir avec le colin et le riz."
   ]
 }

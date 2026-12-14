@@ -1,0 +1,66 @@
+{
+  "version_schema": 1,
+  "id": "salade_thon_haricots_rouges_mais",
+  "nom": "Salade de thon, haricots rouges et maïs",
+  "resume": "Salade express de placard, sauce citron et paprika.",
+  "cuisine": "americaine",
+  "type_plat": "salade",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 0,
+  "equipement": [],
+  "ingredients": [
+    {
+      "ingredient": "thon_naturel",
+      "quantite": 70,
+      "unite": "g",
+      "preparation": "égoutté"
+    },
+    {
+      "ingredient": "haricots_rouges",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "mais_doux",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "finement émincé"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Mélanger l'huile, le jus de citron et le paprika.",
+    "Assembler haricots, maïs, tomate et oignon.",
+    "Ajouter le thon émietté et arroser de sauce."
+  ]
+}

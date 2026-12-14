@@ -1,6 +1,6 @@
 {
   "resume": {
-    "validees": 63,
+    "validees": 76,
     "rejetees": 0
   },
   "ingredients_a_ajouter": [],
@@ -28,13 +28,17 @@
         "recettes": [
           "boulettes_dinde_airfryer_puree",
           "bowl_burrito_vegetarien",
-          "bowl_fajitas_poulet",
+          "bowl_fajitas_crevettes",
           "bowl_mexicain_dinde_haricots",
           "chili_lentilles_haricots_rouges",
           "chili_poulet_haricots_mais",
           "colin_four_pommes_de_terre_epinards",
+          "colin_micro_ondes_citron_semoule_courgette",
+          "colin_tikka_four_riz_concombre",
+          "crevettes_tomate_paprika_semoule",
           "curry_colin_epinards_riz",
           "curry_pois_chiches_epinards",
+          "curry_tofu_epinards_semoule",
           "dal_lentilles_corail",
           "dal_lentilles_vertes_epinards",
           "falafels_four_tomate_sauce_blanche",
@@ -44,11 +48,13 @@
           "hachis_lentilles_patate_douce",
           "kefta_dinde_semoule_tomate",
           "mujaddara_lentilles_riz_oignons",
+          "oeufs_rancheros_haricots_rouges",
           "omelette_champignons_pomme_de_terre_micro_ondes",
           "omelette_epinards_feta",
-          "omelette_mexicaine_haricots_poivron",
+          "papillote_saumon_courgette_pommes_de_terre",
           "patate_douce_farcie_haricots_micro_ondes",
           "pates_bolognaise_lentilles",
+          "pates_crevettes_courgette_citron",
           "pates_poulet_brocoli_parmesan",
           "pates_poulet_champignons",
           "pates_saumon_epinards",
@@ -56,12 +62,12 @@
           "poelee_dinde_courgette_riz",
           "poulet_curry_tomate_riz",
           "poulet_paprika_patate_douce_airfryer",
-          "poulet_tikka_four_riz_concombre",
-          "salade_grecque_poulet",
+          "riz_haricots_rouges_creole",
           "salade_lentilles_marocaine_oeuf",
           "salade_lentilles_oeuf",
           "salade_pois_chiches_thon",
           "salade_poulet_cesar_legere",
+          "salade_riz_saumon_concombre",
           "saumon_four_courgette_pois_chiches",
           "saumon_patate_douce_brocoli",
           "shakshuka",
@@ -81,14 +87,19 @@
           "boulettes_dinde_airfryer_puree",
           "chili_lentilles_haricots_rouges",
           "colin_four_pommes_de_terre_epinards",
+          "colin_tikka_four_riz_concombre",
+          "crevettes_tomate_paprika_semoule",
           "curry_colin_epinards_riz",
           "curry_pois_chiches_epinards",
+          "curry_tofu_epinards_semoule",
           "dal_lentilles_corail",
           "dal_lentilles_vertes_epinards",
           "falafels_four_tomate_sauce_blanche",
           "gratin_courgette_pois_chiches_parmesan",
+          "oeufs_rancheros_haricots_rouges",
           "pasta_e_ceci",
           "pates_bolognaise_lentilles",
+          "pates_crevettes_courgette_citron",
           "pates_poulet_brocoli_parmesan",
           "pates_poulet_champignons",
           "pates_saumon_epinards",
@@ -97,7 +108,7 @@
           "potee_lentilles_carottes",
           "poulet_curry_tomate_riz",
           "poulet_paprika_patate_douce_airfryer",
-          "poulet_tikka_four_riz_concombre",
+          "riz_haricots_rouges_creole",
           "salade_poulet_cesar_legere",
           "shakshuka",
           "soupe_haricots_rouges_mexicaine",
@@ -112,24 +123,31 @@
         "ingredient": "paprika",
         "recettes": [
           "boulettes_dinde_airfryer_puree",
-          "bowl_fajitas_poulet",
+          "bowl_fajitas_crevettes",
           "bowl_mexicain_dinde_haricots",
+          "bowl_tofu_patate_douce_airfryer",
           "chili_lentilles_haricots_rouges",
           "chili_poulet_haricots_mais",
+          "colin_micro_ondes_citron_semoule_courgette",
+          "colin_tikka_four_riz_concombre",
           "couscous_legumes_pois_chiches",
+          "crevettes_tomate_paprika_semoule",
           "hachis_lentilles_patate_douce",
           "harira_lentilles_pois_chiches",
           "kefta_dinde_semoule_tomate",
-          "omelette_mexicaine_haricots_poivron",
+          "oeufs_rancheros_haricots_rouges",
           "patate_douce_farcie_haricots_micro_ondes",
           "poelee_dinde_courgette_riz",
           "poulet_paprika_patate_douce_airfryer",
-          "poulet_tikka_four_riz_concombre",
+          "quesadilla_haricots_rouges_mais",
+          "riz_haricots_rouges_creole",
           "salade_lentilles_marocaine_oeuf",
+          "salade_thon_haricots_rouges_mais",
           "saumon_four_courgette_pois_chiches",
           "saumon_patate_douce_brocoli",
           "shakshuka",
           "soupe_haricots_rouges_mexicaine",
+          "tacos_colin_crudites",
           "tajine_poulet_carotte_pois_chiches",
           "thieboudienne_colin_riz",
           "wraps_poulet_paprika_crudites"
@@ -139,44 +157,30 @@
         "ingredient": "cumin",
         "recettes": [
           "bowl_burrito_vegetarien",
-          "bowl_fajitas_poulet",
+          "bowl_fajitas_crevettes",
           "bowl_mexicain_dinde_haricots",
           "chili_lentilles_haricots_rouges",
           "chili_poulet_haricots_mais",
           "couscous_legumes_pois_chiches",
+          "crevettes_tomate_paprika_semoule",
           "dal_lentilles_corail",
           "dal_lentilles_vertes_epinards",
           "falafels_four_tomate_sauce_blanche",
           "harira_lentilles_pois_chiches",
           "kefta_dinde_semoule_tomate",
           "mujaddara_lentilles_riz_oignons",
-          "omelette_mexicaine_haricots_poivron",
+          "oeufs_rancheros_haricots_rouges",
+          "quesadilla_haricots_rouges_mais",
+          "riz_haricots_rouges_creole",
           "salade_lentilles_marocaine_oeuf",
+          "salade_tiede_lentilles_corail_feta",
           "shakshuka",
           "soupe_haricots_rouges_mexicaine",
           "soupe_lentilles_carotte_cumin",
           "taboule_thon_concombre_citron",
+          "tacos_colin_crudites",
           "tajine_poulet_carotte_pois_chiches",
           "wraps_haricots_rouges_avocat_mais"
-        ]
-      },
-      {
-        "ingredient": "blanc_poulet",
-        "recettes": [
-          "bowl_fajitas_poulet",
-          "chili_poulet_haricots_mais",
-          "pates_poulet_brocoli_parmesan",
-          "pates_poulet_champignons",
-          "poulet_curry_tomate_riz",
-          "poulet_paprika_patate_douce_airfryer",
-          "poulet_tikka_four_riz_concombre",
-          "riz_saute_poulet_petits_pois_carotte",
-          "salade_grecque_poulet",
-          "salade_poulet_cesar_legere",
-          "salade_thai_poulet_concombre",
-          "soupe_poulet_riz_legumes",
-          "tajine_poulet_carotte_pois_chiches",
-          "wraps_poulet_paprika_crudites"
         ]
       },
       {
@@ -184,31 +188,34 @@
         "recettes": [
           "bouillon_tofu_gingembre_legumes",
           "bowl_saumon_riz_avocat",
+          "colin_tikka_four_riz_concombre",
           "curry_colin_epinards_riz",
           "curry_pois_chiches_epinards",
           "dal_lentilles_corail",
           "oeufs_brouilles_tomate_chinoise_riz",
+          "omelette_crevettes_petits_pois",
           "poulet_curry_tomate_riz",
-          "poulet_tikka_four_riz_concombre",
-          "riz_saute_poulet_petits_pois_carotte",
-          "salade_thai_poulet_concombre",
+          "riz_saute_crevettes_petits_pois_carotte",
+          "salade_thai_tofu_concombre",
           "tofu_saute_legumes_riz",
           "wok_crevettes_brocoli",
           "wraps_laitue_dinde_champignons"
         ]
       },
       {
-        "ingredient": "coriandre",
+        "ingredient": "haricots_rouges",
         "recettes": [
-          "dal_lentilles_corail",
-          "falafels_four_tomate_sauce_blanche",
-          "harira_lentilles_pois_chiches",
-          "poulet_curry_tomate_riz",
-          "salade_lentilles_marocaine_oeuf",
-          "salade_pois_chiches_thon",
-          "salade_thai_poulet_concombre",
-          "shakshuka",
-          "taboule_thon_concombre_citron"
+          "bowl_burrito_vegetarien",
+          "bowl_mexicain_dinde_haricots",
+          "chili_lentilles_haricots_rouges",
+          "chili_poulet_haricots_mais",
+          "oeufs_rancheros_haricots_rouges",
+          "patate_douce_farcie_haricots_micro_ondes",
+          "quesadilla_haricots_rouges_mais",
+          "riz_haricots_rouges_creole",
+          "salade_thon_haricots_rouges_mais",
+          "soupe_haricots_rouges_mexicaine",
+          "wraps_haricots_rouges_avocat_mais"
         ]
       },
       {
@@ -220,59 +227,64 @@
           "gratin_courgette_pois_chiches_parmesan",
           "harira_lentilles_pois_chiches",
           "pasta_e_ceci",
+          "salade_grecque_pois_chiches_feta",
           "salade_pois_chiches_thon",
           "saumon_four_courgette_pois_chiches",
           "tajine_poulet_carotte_pois_chiches"
         ]
       },
       {
+        "ingredient": "blanc_poulet",
+        "recettes": [
+          "chili_poulet_haricots_mais",
+          "pates_poulet_brocoli_parmesan",
+          "pates_poulet_champignons",
+          "poulet_curry_tomate_riz",
+          "poulet_paprika_patate_douce_airfryer",
+          "salade_poulet_cesar_legere",
+          "soupe_poulet_riz_legumes",
+          "tajine_poulet_carotte_pois_chiches",
+          "wraps_poulet_paprika_crudites"
+        ]
+      },
+      {
         "ingredient": "concombre",
         "recettes": [
           "bowl_saumon_riz_avocat",
+          "colin_tikka_four_riz_concombre",
           "mujaddara_lentilles_riz_oignons",
-          "poulet_tikka_four_riz_concombre",
-          "salade_grecque_poulet",
+          "salade_grecque_pois_chiches_feta",
           "salade_pois_chiches_thon",
-          "salade_thai_poulet_concombre",
+          "salade_riz_saumon_concombre",
+          "salade_thai_tofu_concombre",
           "taboule_thon_concombre_citron",
           "wraps_thon_concombre_citron"
         ]
       },
       {
-        "ingredient": "haricots_rouges",
+        "ingredient": "coriandre",
         "recettes": [
-          "bowl_burrito_vegetarien",
-          "bowl_mexicain_dinde_haricots",
-          "chili_lentilles_haricots_rouges",
-          "chili_poulet_haricots_mais",
-          "omelette_mexicaine_haricots_poivron",
-          "patate_douce_farcie_haricots_micro_ondes",
-          "soupe_haricots_rouges_mexicaine",
-          "wraps_haricots_rouges_avocat_mais"
-        ]
-      },
-      {
-        "ingredient": "poivron_rouge",
-        "recettes": [
-          "bowl_fajitas_poulet",
-          "chili_lentilles_haricots_rouges",
-          "chili_poulet_haricots_mais",
-          "omelette_mexicaine_haricots_poivron",
+          "dal_lentilles_corail",
+          "falafels_four_tomate_sauce_blanche",
+          "harira_lentilles_pois_chiches",
+          "poulet_curry_tomate_riz",
+          "salade_lentilles_marocaine_oeuf",
+          "salade_pois_chiches_thon",
+          "salade_thai_tofu_concombre",
           "shakshuka",
-          "thieboudienne_colin_riz",
-          "tofu_brouille_legumes_pomme_de_terre",
-          "tofu_saute_legumes_riz"
+          "taboule_thon_concombre_citron"
         ]
       },
       {
         "ingredient": "curry_poudre",
         "recettes": [
+          "colin_tikka_four_riz_concombre",
           "curry_colin_epinards_riz",
           "curry_pois_chiches_epinards",
+          "curry_tofu_epinards_semoule",
           "dal_lentilles_corail",
           "dal_lentilles_vertes_epinards",
           "poulet_curry_tomate_riz",
-          "poulet_tikka_four_riz_concombre",
           "tofu_brouille_legumes_pomme_de_terre"
         ]
       },
@@ -283,8 +295,44 @@
           "bowl_mexicain_dinde_haricots",
           "chili_poulet_haricots_mais",
           "patate_douce_farcie_haricots_micro_ondes",
+          "quesadilla_haricots_rouges_mais",
+          "salade_thon_haricots_rouges_mais",
           "soupe_haricots_rouges_mexicaine",
           "wraps_haricots_rouges_avocat_mais"
+        ]
+      },
+      {
+        "ingredient": "poivron_rouge",
+        "recettes": [
+          "bowl_fajitas_crevettes",
+          "chili_lentilles_haricots_rouges",
+          "chili_poulet_haricots_mais",
+          "shakshuka",
+          "thieboudienne_colin_riz",
+          "tofu_brouille_legumes_pomme_de_terre",
+          "tofu_saute_legumes_riz"
+        ]
+      },
+      {
+        "ingredient": "lentilles_corail",
+        "recettes": [
+          "dal_lentilles_corail",
+          "harira_lentilles_pois_chiches",
+          "pates_bolognaise_lentilles",
+          "salade_tiede_lentilles_corail_feta",
+          "soupe_haricots_rouges_mexicaine",
+          "soupe_lentilles_carotte_cumin"
+        ]
+      },
+      {
+        "ingredient": "thon_naturel",
+        "recettes": [
+          "gratin_pates_thon_brocoli",
+          "pates_thon_tomate",
+          "salade_pois_chiches_thon",
+          "salade_thon_haricots_rouges_mais",
+          "taboule_thon_concombre_citron",
+          "wraps_thon_concombre_citron"
         ]
       },
       {
@@ -298,22 +346,12 @@
         ]
       },
       {
-        "ingredient": "lentilles_corail",
+        "ingredient": "tortilla_ble",
         "recettes": [
-          "dal_lentilles_corail",
-          "harira_lentilles_pois_chiches",
-          "pates_bolognaise_lentilles",
-          "soupe_haricots_rouges_mexicaine",
-          "soupe_lentilles_carotte_cumin"
-        ]
-      },
-      {
-        "ingredient": "thon_naturel",
-        "recettes": [
-          "gratin_pates_thon_brocoli",
-          "pates_thon_tomate",
-          "salade_pois_chiches_thon",
-          "taboule_thon_concombre_citron",
+          "quesadilla_haricots_rouges_mais",
+          "tacos_colin_crudites",
+          "wraps_haricots_rouges_avocat_mais",
+          "wraps_poulet_paprika_crudites",
           "wraps_thon_concombre_citron"
         ]
       },
@@ -327,25 +365,19 @@
         ]
       },
       {
-        "ingredient": "tortilla_ble",
-        "recettes": [
-          "wraps_haricots_rouges_avocat_mais",
-          "wraps_poulet_paprika_crudites",
-          "wraps_thon_concombre_citron"
-        ]
-      },
-      {
         "ingredient": "brocoli_surgele",
         "recettes": [
           "boulettes_dinde_airfryer_puree",
+          "bowl_tofu_patate_douce_airfryer",
           "poulet_paprika_patate_douce_airfryer"
         ]
       },
       {
         "ingredient": "petits_pois",
         "recettes": [
-          "riz_saute_oeufs_petits_pois",
-          "riz_saute_poulet_petits_pois_carotte"
+          "omelette_crevettes_petits_pois",
+          "riz_saute_crevettes_petits_pois_carotte",
+          "riz_saute_oeufs_petits_pois"
         ]
       }
     ],
@@ -378,7 +410,7 @@
           "poulet_curry_tomate_riz",
           "salade_lentilles_marocaine_oeuf",
           "salade_pois_chiches_thon",
-          "salade_thai_poulet_concombre",
+          "salade_thai_tofu_concombre",
           "shakshuka",
           "taboule_thon_concombre_citron"
         ]
@@ -386,27 +418,27 @@
     ]
   },
   "budget": {
-    "recettes_comptees": 63,
+    "recettes_comptees": 76,
     "couts_incomplets": [],
     "repartition": {
-      "jusqu_a_2_50_eur": 38,
-      "de_2_50_a_3_eur": 10,
-      "de_3_a_4_eur": 13,
+      "jusqu_a_2_50_eur": 40,
+      "de_2_50_a_3_eur": 14,
+      "de_3_a_4_eur": 20,
       "plus_de_4_eur": 2
     },
-    "mediane_eur": 2.41,
+    "mediane_eur": 2.49,
     "tranches_filtre": [
       {
         "borne_eur": 3.0,
-        "nombre": 48,
-        "moyenne_eur": 2.15,
+        "nombre": 54,
+        "moyenne_eur": 2.18,
         "cible_eur": 2.7,
         "atteint": true
       },
       {
         "borne_eur": 4.0,
-        "nombre": 13,
-        "moyenne_eur": 3.27,
+        "nombre": 20,
+        "moyenne_eur": 3.29,
         "cible_eur": 3.7,
         "atteint": true
       },
@@ -421,12 +453,12 @@
     "objectifs": {
       "mediane_max_eur": {
         "cible": 2.5,
-        "valeur": 2.41,
+        "valeur": 2.49,
         "atteint": true
       },
       "part_min_jusqu_a_2_eur": {
         "cible": 0.25,
-        "valeur": 0.27,
+        "valeur": 0.26,
         "atteint": true
       },
       "part_max_plus_de_4_eur": {
@@ -531,6 +563,30 @@
         "part_cout_sources": 0.33
       },
       {
+        "id": "riz_saute_crevettes_petits_pois_carotte",
+        "cout_eur": 3.37,
+        "sources_proteines": [
+          {
+            "ingredient": "crevettes",
+            "part_proteines": 0.5,
+            "cout_eur": 2.16
+          }
+        ],
+        "part_cout_sources": 0.64
+      },
+      {
+        "id": "salade_thai_tofu_concombre",
+        "cout_eur": 3.35,
+        "sources_proteines": [
+          {
+            "ingredient": "tofu",
+            "part_proteines": 0.87,
+            "cout_eur": 1.55
+          }
+        ],
+        "part_cout_sources": 0.46
+      },
+      {
         "id": "taboule_thon_concombre_citron",
         "cout_eur": 3.32,
         "sources_proteines": [
@@ -543,6 +599,54 @@
         "part_cout_sources": 0.47
       },
       {
+        "id": "papillote_saumon_courgette_pommes_de_terre",
+        "cout_eur": 3.28,
+        "sources_proteines": [
+          {
+            "ingredient": "saumon",
+            "part_proteines": 0.79,
+            "cout_eur": 2.37
+          }
+        ],
+        "part_cout_sources": 0.72
+      },
+      {
+        "id": "bowl_fajitas_crevettes",
+        "cout_eur": 3.28,
+        "sources_proteines": [
+          {
+            "ingredient": "crevettes",
+            "part_proteines": 0.66,
+            "cout_eur": 2.16
+          }
+        ],
+        "part_cout_sources": 0.66
+      },
+      {
+        "id": "salade_riz_saumon_concombre",
+        "cout_eur": 3.26,
+        "sources_proteines": [
+          {
+            "ingredient": "saumon",
+            "part_proteines": 0.8,
+            "cout_eur": 2.13
+          }
+        ],
+        "part_cout_sources": 0.65
+      },
+      {
+        "id": "crevettes_tomate_paprika_semoule",
+        "cout_eur": 3.25,
+        "sources_proteines": [
+          {
+            "ingredient": "crevettes",
+            "part_proteines": 0.65,
+            "cout_eur": 2.43
+          }
+        ],
+        "part_cout_sources": 0.75
+      },
+      {
         "id": "boulettes_dinde_airfryer_puree",
         "cout_eur": 3.24,
         "sources_proteines": [
@@ -553,6 +657,35 @@
           }
         ],
         "part_cout_sources": 0.47
+      },
+      {
+        "id": "tacos_colin_crudites",
+        "cout_eur": 3.23,
+        "sources_proteines": [
+          {
+            "ingredient": "colin_alaska",
+            "part_proteines": 0.63,
+            "cout_eur": 1.44
+          }
+        ],
+        "part_cout_sources": 0.45
+      },
+      {
+        "id": "omelette_crevettes_petits_pois",
+        "cout_eur": 3.2,
+        "sources_proteines": [
+          {
+            "ingredient": "crevettes",
+            "part_proteines": 0.49,
+            "cout_eur": 2.16
+          },
+          {
+            "ingredient": "oeuf",
+            "part_proteines": 0.4,
+            "cout_eur": 0.58
+          }
+        ],
+        "part_cout_sources": 0.86
       },
       {
         "id": "wraps_poulet_paprika_crudites",
@@ -615,18 +748,6 @@
         "part_cout_sources": 0.52
       },
       {
-        "id": "salade_thai_poulet_concombre",
-        "cout_eur": 3.01,
-        "sources_proteines": [
-          {
-            "ingredient": "blanc_poulet",
-            "part_proteines": 0.88,
-            "cout_eur": 1.23
-          }
-        ],
-        "part_cout_sources": 0.41
-      },
-      {
         "id": "wraps_haricots_rouges_avocat_mais",
         "cout_eur": 2.99,
         "sources_proteines": [
@@ -637,6 +758,59 @@
           }
         ],
         "part_cout_sources": 0.27
+      },
+      {
+        "id": "pates_crevettes_courgette_citron",
+        "cout_eur": 2.86,
+        "sources_proteines": [
+          {
+            "ingredient": "crevettes",
+            "part_proteines": 0.62,
+            "cout_eur": 2.16
+          },
+          {
+            "ingredient": "pates_completes",
+            "part_proteines": 0.32,
+            "cout_eur": 0.14
+          }
+        ],
+        "part_cout_sources": 0.8
+      },
+      {
+        "id": "salade_grecque_pois_chiches_feta",
+        "cout_eur": 2.83,
+        "sources_proteines": [
+          {
+            "ingredient": "pois_chiches",
+            "part_proteines": 0.65,
+            "cout_eur": 1.25
+          }
+        ],
+        "part_cout_sources": 0.44
+      },
+      {
+        "id": "salade_thon_haricots_rouges_mais",
+        "cout_eur": 2.79,
+        "sources_proteines": [
+          {
+            "ingredient": "thon_naturel",
+            "part_proteines": 0.68,
+            "cout_eur": 1.37
+          }
+        ],
+        "part_cout_sources": 0.49
+      },
+      {
+        "id": "colin_tikka_four_riz_concombre",
+        "cout_eur": 2.79,
+        "sources_proteines": [
+          {
+            "ingredient": "colin_alaska",
+            "part_proteines": 0.68,
+            "cout_eur": 1.56
+          }
+        ],
+        "part_cout_sources": 0.56
       },
       {
         "id": "poulet_curry_tomate_riz",
@@ -747,18 +921,6 @@
         "part_cout_sources": 0.49
       },
       {
-        "id": "salade_grecque_poulet",
-        "cout_eur": 2.5,
-        "sources_proteines": [
-          {
-            "ingredient": "blanc_poulet",
-            "part_proteines": 0.81,
-            "cout_eur": 1.11
-          }
-        ],
-        "part_cout_sources": 0.44
-      },
-      {
         "id": "tofu_brouille_legumes_pomme_de_terre",
         "cout_eur": 2.5,
         "sources_proteines": [
@@ -795,16 +957,16 @@
         "part_cout_sources": 0.45
       },
       {
-        "id": "poulet_tikka_four_riz_concombre",
+        "id": "curry_tofu_epinards_semoule",
         "cout_eur": 2.45,
         "sources_proteines": [
           {
-            "ingredient": "blanc_poulet",
-            "part_proteines": 0.7,
-            "cout_eur": 1.23
+            "ingredient": "tofu",
+            "part_proteines": 0.65,
+            "cout_eur": 1.55
           }
         ],
-        "part_cout_sources": 0.5
+        "part_cout_sources": 0.63
       },
       {
         "id": "kefta_dinde_semoule_tomate",
@@ -831,6 +993,35 @@
         "part_cout_sources": 0.1
       },
       {
+        "id": "bowl_tofu_patate_douce_airfryer",
+        "cout_eur": 2.4,
+        "sources_proteines": [
+          {
+            "ingredient": "tofu",
+            "part_proteines": 0.76,
+            "cout_eur": 1.35
+          }
+        ],
+        "part_cout_sources": 0.56
+      },
+      {
+        "id": "quesadilla_haricots_rouges_mais",
+        "cout_eur": 2.4,
+        "sources_proteines": [
+          {
+            "ingredient": "haricots_rouges",
+            "part_proteines": 0.47,
+            "cout_eur": 0.81
+          },
+          {
+            "ingredient": "tortilla_ble",
+            "part_proteines": 0.3,
+            "cout_eur": 0.73
+          }
+        ],
+        "part_cout_sources": 0.64
+      },
+      {
         "id": "bouillon_tofu_gingembre_legumes",
         "cout_eur": 2.38,
         "sources_proteines": [
@@ -843,16 +1034,21 @@
         "part_cout_sources": 0.57
       },
       {
-        "id": "bowl_fajitas_poulet",
-        "cout_eur": 2.35,
+        "id": "oeufs_rancheros_haricots_rouges",
+        "cout_eur": 2.37,
         "sources_proteines": [
           {
-            "ingredient": "blanc_poulet",
-            "part_proteines": 0.74,
-            "cout_eur": 1.23
+            "ingredient": "haricots_rouges",
+            "part_proteines": 0.49,
+            "cout_eur": 1.14
+          },
+          {
+            "ingredient": "oeuf",
+            "part_proteines": 0.44,
+            "cout_eur": 0.58
           }
         ],
-        "part_cout_sources": 0.52
+        "part_cout_sources": 0.73
       },
       {
         "id": "colin_four_pommes_de_terre_epinards",
@@ -961,30 +1157,6 @@
         "part_cout_sources": 0.39
       },
       {
-        "id": "riz_saute_poulet_petits_pois_carotte",
-        "cout_eur": 2.19,
-        "sources_proteines": [
-          {
-            "ingredient": "blanc_poulet",
-            "part_proteines": 0.55,
-            "cout_eur": 0.98
-          }
-        ],
-        "part_cout_sources": 0.45
-      },
-      {
-        "id": "omelette_mexicaine_haricots_poivron",
-        "cout_eur": 2.15,
-        "sources_proteines": [
-          {
-            "ingredient": "oeuf",
-            "part_proteines": 0.74,
-            "cout_eur": 0.87
-          }
-        ],
-        "part_cout_sources": 0.4
-      },
-      {
         "id": "pates_poulet_brocoli_parmesan",
         "cout_eur": 2.15,
         "sources_proteines": [
@@ -1009,6 +1181,18 @@
         "part_cout_sources": 0.54
       },
       {
+        "id": "colin_micro_ondes_citron_semoule_courgette",
+        "cout_eur": 1.98,
+        "sources_proteines": [
+          {
+            "ingredient": "colin_alaska",
+            "part_proteines": 0.7,
+            "cout_eur": 1.32
+          }
+        ],
+        "part_cout_sources": 0.67
+      },
+      {
         "id": "frittata_courgette_feta",
         "cout_eur": 1.96,
         "sources_proteines": [
@@ -1031,6 +1215,18 @@
           }
         ],
         "part_cout_sources": 0.5
+      },
+      {
+        "id": "riz_haricots_rouges_creole",
+        "cout_eur": 1.93,
+        "sources_proteines": [
+          {
+            "ingredient": "haricots_rouges",
+            "part_proteines": 0.68,
+            "cout_eur": 1.08
+          }
+        ],
+        "part_cout_sources": 0.56
       },
       {
         "id": "pates_thon_tomate",
@@ -1216,6 +1412,18 @@
         "part_cout_sources": 0.18
       },
       {
+        "id": "salade_tiede_lentilles_corail_feta",
+        "cout_eur": 1.18,
+        "sources_proteines": [
+          {
+            "ingredient": "lentilles_corail",
+            "part_proteines": 0.83,
+            "cout_eur": 0.36
+          }
+        ],
+        "part_cout_sources": 0.31
+      },
+      {
         "id": "salade_lentilles_oeuf",
         "cout_eur": 1.05,
         "sources_proteines": [
@@ -1228,5 +1436,82 @@
         "part_cout_sources": 0.22
       }
     ]
+  },
+  "variete": {
+    "recettes_comptees": 76,
+    "par_source": {
+      "blanc_poulet": 9,
+      "lentilles_vertes": 7,
+      "colin_alaska": 6,
+      "crevettes": 6,
+      "escalope_dinde": 6,
+      "haricots_rouges": 6,
+      "lentilles_corail": 6,
+      "oeuf": 6,
+      "pois_chiches": 6,
+      "saumon": 6,
+      "thon_naturel": 6,
+      "tofu": 6
+    },
+    "sources_hors_liste": [],
+    "sans_source": [],
+    "vegetariennes": {
+      "nombre": 37,
+      "par_source": {
+        "lentilles_vertes": 7,
+        "haricots_rouges": 6,
+        "lentilles_corail": 6,
+        "oeuf": 6,
+        "pois_chiches": 6,
+        "tofu": 6
+      },
+      "parts": {
+        "lentilles_vertes": 0.19,
+        "haricots_rouges": 0.16,
+        "lentilles_corail": 0.16,
+        "oeuf": 0.16,
+        "pois_chiches": 0.16,
+        "tofu": 0.16
+      }
+    },
+    "recettes_15_min": [
+      "colin_micro_ondes_citron_semoule_courgette",
+      "crevettes_tomate_paprika_semoule",
+      "curry_tofu_epinards_semoule",
+      "omelette_crevettes_petits_pois",
+      "omelette_epinards_feta",
+      "quesadilla_haricots_rouges_mais",
+      "salade_grecque_pois_chiches_feta",
+      "salade_pois_chiches_thon",
+      "salade_thon_haricots_rouges_mais",
+      "wraps_thon_concombre_citron"
+    ],
+    "objectifs": {
+      "min_par_source": {
+        "cible": 6,
+        "valeur": {},
+        "atteint": true
+      },
+      "part_max_source_vegetarienne": {
+        "cible": 0.2,
+        "valeur": {},
+        "atteint": true
+      },
+      "min_15_min": {
+        "cible": 8,
+        "valeur": 10,
+        "atteint": true
+      },
+      "min_vegetariennes": {
+        "cible": 15,
+        "valeur": 37,
+        "atteint": true
+      },
+      "budget_tenu": {
+        "cible": true,
+        "valeur": true,
+        "atteint": true
+      }
+    }
   }
 }

@@ -202,6 +202,14 @@ def test_pipeline_complet(racine: Path) -> None:
         }
     ]
 
+    # Variété : la recette validée a le poulet (étiqueté volaille) pour source principale.
+    variete = rapport["variete"]
+    assert variete["recettes_comptees"] == 1
+    assert variete["par_source"]["poulet"] == 1
+    assert variete["sources_hors_liste"] == ["poulet"]
+    assert variete["vegetariennes"]["nombre"] == 0
+    assert variete["recettes_15_min"] == []
+
 
 def test_recettes_copiees_pour_l_appli(racine: Path) -> None:
     main(["--racine", str(racine)])

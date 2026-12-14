@@ -1,0 +1,63 @@
+{
+  "version_schema": 1,
+  "id": "quesadilla_haricots_rouges_mais",
+  "nom": "Quesadilla aux haricots rouges et maïs",
+  "resume": "Tortillas dorées garnies de haricots écrasés au cumin, maïs et feta.",
+  "cuisine": "mexicaine",
+  "type_plat": "wrap",
+  "temps_preparation_min": 5,
+  "temps_cuisson_min": 10,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "tortilla_ble",
+      "quantite": 2,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "haricots_rouges",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "mais_doux",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "feta",
+      "quantite": 20,
+      "unite": "g",
+      "preparation": "émiettée"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Écraser grossièrement les haricots à la fourchette avec les épices.",
+    "Étaler sur une tortilla, ajouter le maïs et la feta, couvrir de la seconde tortilla.",
+    "Dorer 3 à 4 min de chaque côté dans une poêle sèche, à feu moyen.",
+    "Couper en parts et servir avec la tomate."
+  ]
+}

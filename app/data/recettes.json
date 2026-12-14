@@ -725,9 +725,9 @@
     }
   },
   {
-    "id": "bowl_fajitas_poulet",
-    "nom": "Bowl fajitas au poulet",
-    "resume": "Poulet, poivron et oignon sautés aux épices, riz et crème citron.",
+    "id": "bowl_fajitas_crevettes",
+    "nom": "Bowl fajitas aux crevettes",
+    "resume": "Crevettes, poivron et oignon sautés aux épices, riz et crème citron.",
     "cuisine": "mexicaine",
     "type_plat": "bowl",
     "temps_preparation_min": 10,
@@ -738,15 +738,15 @@
     ],
     "ingredients": [
       {
-        "id": "blanc_poulet",
-        "nom": "Blanc de poulet",
-        "quantite": 100.0,
+        "id": "crevettes",
+        "nom": "Crevettes crues décortiquées",
+        "quantite": 80.0,
         "unite": "g",
-        "masse_g": 100.0,
+        "masse_g": 80.0,
         "nom_piece": null,
-        "rayon": "boucherie",
-        "preparation": "en lanières",
-        "cout_eur": 1.23,
+        "rayon": "surgeles",
+        "preparation": "décongelées",
+        "cout_eur": 2.16,
         "placard": false
       },
       {
@@ -857,9 +857,9 @@
       {
         "id": "sel",
         "nom": "Sel",
-        "quantite": 0.5,
+        "quantite": 0.3,
         "unite": "g",
-        "masse_g": 0.5,
+        "masse_g": 0.3,
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
@@ -869,38 +869,41 @@
     ],
     "etapes": [
       "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
-      "Saisir le poulet, le poivron et l'oignon 8 min dans l'huile avec les épices et le sel.",
+      "Faire revenir le poivron et l'oignon 6 min dans l'huile avec les épices.",
+      "Ajouter les crevettes et le sel, cuire 3 min.",
       "Mélanger le fromage blanc et le jus de citron.",
-      "Servir le poulet et les légumes sur le riz avec la sauce."
+      "Servir les crevettes et les légumes sur le riz avec la sauce."
     ],
     "regimes": [
-      "produit_laitier",
-      "volaille"
+      "fruits_de_mer",
+      "produit_laitier"
     ],
     "allergenes": [
-      "lait"
+      "crustaces",
+      "lait",
+      "sulfites"
     ],
     "sources_proteines": [
-      "blanc_poulet"
+      "crevettes"
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1754.1,
-      "energie_kcal": 416.2,
-      "proteines_g": 31.6,
-      "glucides_g": 48.8,
+      "energie_kj": 1626.1,
+      "energie_kcal": 385.4,
+      "proteines_g": 24.0,
+      "glucides_g": 51.3,
       "sucres_g": 7.6,
-      "lipides_g": 9.3,
-      "ag_satures_g": 2.3,
+      "lipides_g": 8.4,
+      "ag_satures_g": 2.0,
       "fibres_g": 4.2,
-      "sel_g": 0.7
+      "sel_g": 0.8
     },
-    "masse_plat_g": 371,
+    "masse_plat_g": 374,
     "nutriscore": {
       "lettre": "A",
-      "score": -2
+      "score": 0
     },
     "cout_portion": {
-      "eur": 2.35,
+      "eur": 3.28,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -1252,6 +1255,132 @@
     },
     "cout_portion": {
       "eur": 4.63,
+      "complet": true,
+      "ingredients_sans_cout": []
+    }
+  },
+  {
+    "id": "bowl_tofu_patate_douce_airfryer",
+    "nom": "Bowl de tofu et patate douce à l'airfryer, brocoli",
+    "resume": "Tofu au soja et patate douce rôtis à l'airfryer, brocoli vapeur.",
+    "cuisine": "americaine",
+    "type_plat": "bowl",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 20,
+    "temps_total_min": 30,
+    "equipement": [
+      "airfryer",
+      "micro_ondes"
+    ],
+    "ingredients": [
+      {
+        "id": "tofu",
+        "nom": "Tofu nature",
+        "quantite": 130.0,
+        "unite": "g",
+        "masse_g": 130.0,
+        "nom_piece": null,
+        "rayon": "cremerie",
+        "preparation": "en dés",
+        "cout_eur": 1.35,
+        "placard": false
+      },
+      {
+        "id": "patate_douce",
+        "nom": "Patate douce",
+        "quantite": 1.0,
+        "unite": "piece",
+        "masse_g": 130.0,
+        "nom_piece": {
+          "singulier": "patate douce",
+          "pluriel": "patates douces"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "en cubes",
+        "cout_eur": 0.39,
+        "placard": false
+      },
+      {
+        "id": "brocoli_surgele",
+        "nom": "Brocoli surgelé en fleurettes",
+        "quantite": 100.0,
+        "unite": "g",
+        "masse_g": 100.0,
+        "nom_piece": null,
+        "rayon": "surgeles",
+        "preparation": null,
+        "cout_eur": 0.45,
+        "placard": false
+      },
+      {
+        "id": "sauce_soja",
+        "nom": "Sauce soja",
+        "quantite": 6.0,
+        "unite": "g",
+        "masse_g": 6.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.09,
+        "placard": true
+      },
+      {
+        "id": "paprika",
+        "nom": "Paprika",
+        "quantite": 1.0,
+        "unite": "g",
+        "masse_g": 1.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.06,
+        "placard": true
+      },
+      {
+        "id": "huile_olive",
+        "nom": "Huile d'olive",
+        "quantite": 6.0,
+        "unite": "g",
+        "masse_g": 6.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.07,
+        "placard": true
+      }
+    ],
+    "etapes": [
+      "Mélanger la patate douce avec la moitié de l'huile et le paprika, cuire 10 min à 200 °C à l'airfryer.",
+      "Mélanger le tofu avec la sauce soja et le reste de l'huile, l'ajouter et cuire encore 10 min en secouant à mi-cuisson.",
+      "Pendant ce temps, cuire le brocoli 4 min au micro-ondes, couvert, avec un peu d'eau.",
+      "Servir le tofu, la patate douce et le brocoli ensemble."
+    ],
+    "regimes": [],
+    "allergenes": [
+      "gluten",
+      "soja"
+    ],
+    "sources_proteines": [
+      "tofu"
+    ],
+    "nutrition_par_portion": {
+      "energie_kj": 1600.8,
+      "energie_kcal": 382.6,
+      "proteines_g": 22.8,
+      "glucides_g": 27.8,
+      "sucres_g": 7.5,
+      "lipides_g": 17.7,
+      "ag_satures_g": 2.8,
+      "fibres_g": 7.7,
+      "sel_g": 1.0
+    },
+    "masse_plat_g": 377,
+    "nutriscore": {
+      "lettre": "A",
+      "score": 0
+    },
+    "cout_portion": {
+      "eur": 2.4,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -1766,6 +1895,344 @@
     }
   },
   {
+    "id": "colin_micro_ondes_citron_semoule_courgette",
+    "nom": "Colin au citron, courgette et semoule au micro-ondes",
+    "resume": "Colin et courgette cuits ensemble au micro-ondes, semoule minute.",
+    "cuisine": "mediterraneenne",
+    "type_plat": "poelee",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 10,
+    "temps_total_min": 15,
+    "equipement": [
+      "micro_ondes"
+    ],
+    "ingredients": [
+      {
+        "id": "colin_alaska",
+        "nom": "Filet de colin d'Alaska surgelé",
+        "quantite": 110.0,
+        "unite": "g",
+        "masse_g": 110.0,
+        "nom_piece": null,
+        "rayon": "surgeles",
+        "preparation": "surgelé",
+        "cout_eur": 1.32,
+        "placard": false
+      },
+      {
+        "id": "courgette",
+        "nom": "Courgette",
+        "quantite": 0.5,
+        "unite": "piece",
+        "masse_g": 98.0,
+        "nom_piece": {
+          "singulier": "courgette",
+          "pluriel": "courgettes"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "en fines rondelles",
+        "cout_eur": 0.28,
+        "placard": false
+      },
+      {
+        "id": "citron",
+        "nom": "Citron",
+        "quantite": 0.25,
+        "unite": "piece",
+        "masse_g": 12.0,
+        "nom_piece": {
+          "singulier": "citron",
+          "pluriel": "citrons"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "pressé",
+        "cout_eur": 0.16,
+        "placard": false
+      },
+      {
+        "id": "paprika",
+        "nom": "Paprika",
+        "quantite": 1.0,
+        "unite": "g",
+        "masse_g": 1.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.06,
+        "placard": true
+      },
+      {
+        "id": "huile_olive",
+        "nom": "Huile d'olive",
+        "quantite": 5.0,
+        "unite": "g",
+        "masse_g": 5.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.06,
+        "placard": true
+      },
+      {
+        "id": "sel",
+        "nom": "Sel",
+        "quantite": 0.3,
+        "unite": "g",
+        "masse_g": 0.3,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.0,
+        "placard": true
+      },
+      {
+        "id": "semoule",
+        "nom": "Couscous (semoule de blé dur précuite)",
+        "quantite": 50.0,
+        "unite": "g",
+        "masse_g": 50.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.1,
+        "placard": false
+      },
+      {
+        "id": "eau",
+        "nom": "Eau du robinet",
+        "quantite": 65.0,
+        "unite": "g",
+        "masse_g": 65.0,
+        "nom_piece": null,
+        "rayon": "aucun",
+        "preparation": null,
+        "cout_eur": 0.0,
+        "placard": false
+      }
+    ],
+    "etapes": [
+      "Disposer la courgette dans un plat, poser le colin dessus, arroser d'huile et de citron, saler et saupoudrer de paprika.",
+      "Couvrir et cuire 7 à 8 min au micro-ondes à 800 W, jusqu'à ce que le colin s'effeuille.",
+      "Pendant ce temps, chauffer l'eau 1 min au micro-ondes, la verser sur la semoule et couvrir 5 min.",
+      "Égrainer la semoule et servir avec le colin, la courgette et le jus de cuisson."
+    ],
+    "regimes": [
+      "poisson"
+    ],
+    "allergenes": [
+      "gluten",
+      "poissons"
+    ],
+    "sources_proteines": [
+      "colin_alaska"
+    ],
+    "nutrition_par_portion": {
+      "energie_kj": 1395.3,
+      "energie_kcal": 330.8,
+      "proteines_g": 25.5,
+      "glucides_g": 39.1,
+      "sucres_g": 3.9,
+      "lipides_g": 6.8,
+      "ag_satures_g": 1.0,
+      "fibres_g": 3.8,
+      "sel_g": 0.9
+    },
+    "masse_plat_g": 316,
+    "nutriscore": {
+      "lettre": "A",
+      "score": -1
+    },
+    "cout_portion": {
+      "eur": 1.98,
+      "complet": true,
+      "ingredients_sans_cout": []
+    }
+  },
+  {
+    "id": "colin_tikka_four_riz_concombre",
+    "nom": "Colin façon tikka au four, riz et concombre",
+    "resume": "Colin mariné au fromage blanc et aux épices, rôti au four.",
+    "cuisine": "indienne",
+    "type_plat": "plat_au_four",
+    "temps_preparation_min": 15,
+    "temps_cuisson_min": 15,
+    "temps_total_min": 30,
+    "equipement": [
+      "four",
+      "plaques"
+    ],
+    "ingredients": [
+      {
+        "id": "colin_alaska",
+        "nom": "Filet de colin d'Alaska surgelé",
+        "quantite": 130.0,
+        "unite": "g",
+        "masse_g": 130.0,
+        "nom_piece": null,
+        "rayon": "surgeles",
+        "preparation": "décongelé, en gros dés",
+        "cout_eur": 1.56,
+        "placard": false
+      },
+      {
+        "id": "fromage_blanc",
+        "nom": "Fromage blanc nature",
+        "quantite": 60.0,
+        "unite": "g",
+        "masse_g": 60.0,
+        "nom_piece": null,
+        "rayon": "cremerie",
+        "preparation": null,
+        "cout_eur": 0.19,
+        "placard": false
+      },
+      {
+        "id": "curry_poudre",
+        "nom": "Curry en poudre",
+        "quantite": 3.0,
+        "unite": "g",
+        "masse_g": 3.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.13,
+        "placard": true
+      },
+      {
+        "id": "paprika",
+        "nom": "Paprika",
+        "quantite": 1.0,
+        "unite": "g",
+        "masse_g": 1.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.06,
+        "placard": true
+      },
+      {
+        "id": "ail",
+        "nom": "Ail (gousse)",
+        "quantite": 1.0,
+        "unite": "piece",
+        "masse_g": 3.0,
+        "nom_piece": {
+          "singulier": "gousse d'ail",
+          "pluriel": "gousses d'ail"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "écrasé",
+        "cout_eur": 0.04,
+        "placard": false
+      },
+      {
+        "id": "gingembre",
+        "nom": "Gingembre frais",
+        "quantite": 3.0,
+        "unite": "g",
+        "masse_g": 3.0,
+        "nom_piece": null,
+        "rayon": "fruits_legumes",
+        "preparation": "râpé",
+        "cout_eur": 0.02,
+        "placard": false
+      },
+      {
+        "id": "citron",
+        "nom": "Citron",
+        "quantite": 0.25,
+        "unite": "piece",
+        "masse_g": 12.0,
+        "nom_piece": {
+          "singulier": "citron",
+          "pluriel": "citrons"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "pressé",
+        "cout_eur": 0.16,
+        "placard": false
+      },
+      {
+        "id": "riz_basmati",
+        "nom": "Riz basmati sec",
+        "quantite": 60.0,
+        "unite": "g",
+        "masse_g": 60.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.15,
+        "placard": false
+      },
+      {
+        "id": "concombre",
+        "nom": "Concombre",
+        "quantite": 0.25,
+        "unite": "piece",
+        "masse_g": 90.0,
+        "nom_piece": {
+          "singulier": "concombre",
+          "pluriel": "concombres"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "en dés",
+        "cout_eur": 0.47,
+        "placard": false
+      },
+      {
+        "id": "sel",
+        "nom": "Sel",
+        "quantite": 0.4,
+        "unite": "g",
+        "masse_g": 0.4,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.0,
+        "placard": true
+      }
+    ],
+    "etapes": [
+      "Mélanger le colin avec la moitié du fromage blanc, les épices, l'ail, le gingembre, le citron et le sel.",
+      "Étaler dans un plat et rôtir 12 à 15 min à 220 °C.",
+      "Pendant ce temps, cuire le riz dans l'eau bouillante et l'égoutter.",
+      "Mélanger le concombre au reste du fromage blanc et servir avec le colin et le riz."
+    ],
+    "regimes": [
+      "poisson",
+      "produit_laitier"
+    ],
+    "allergenes": [
+      "lait",
+      "moutarde",
+      "poissons"
+    ],
+    "sources_proteines": [
+      "colin_alaska"
+    ],
+    "nutrition_par_portion": {
+      "energie_kj": 1631.9,
+      "energie_kcal": 385.4,
+      "proteines_g": 31.2,
+      "glucides_g": 53.8,
+      "sucres_g": 4.4,
+      "lipides_g": 3.8,
+      "ag_satures_g": 1.5,
+      "fibres_g": 3.6,
+      "sel_g": 1.1
+    },
+    "masse_plat_g": 415,
+    "nutriscore": {
+      "lettre": "A",
+      "score": -1
+    },
+    "cout_portion": {
+      "eur": 2.79,
+      "complet": true,
+      "ingredients_sans_cout": []
+    }
+  },
+  {
     "id": "couscous_legumes_pois_chiches",
     "nom": "Couscous express aux légumes et pois chiches",
     "resume": "Couscous végétarien parfumé au cumin, prêt en 40 minutes.",
@@ -1954,6 +2421,186 @@
     },
     "cout_portion": {
       "eur": 2.33,
+      "complet": true,
+      "ingredients_sans_cout": []
+    }
+  },
+  {
+    "id": "crevettes_tomate_paprika_semoule",
+    "nom": "Crevettes à la tomate et au paprika, semoule",
+    "resume": "Crevettes poêlées dans une sauce tomate épicée, semoule minute.",
+    "cuisine": "mediterraneenne",
+    "type_plat": "poelee",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 10,
+    "temps_total_min": 15,
+    "equipement": [
+      "plaques"
+    ],
+    "ingredients": [
+      {
+        "id": "crevettes",
+        "nom": "Crevettes crues décortiquées",
+        "quantite": 90.0,
+        "unite": "g",
+        "masse_g": 90.0,
+        "nom_piece": null,
+        "rayon": "surgeles",
+        "preparation": "décongelées",
+        "cout_eur": 2.43,
+        "placard": false
+      },
+      {
+        "id": "tomates_concassees",
+        "nom": "Pulpe de tomates (conserve)",
+        "quantite": 100.0,
+        "unite": "g",
+        "masse_g": 100.0,
+        "nom_piece": null,
+        "rayon": "conserves",
+        "preparation": null,
+        "cout_eur": 0.34,
+        "placard": false
+      },
+      {
+        "id": "oignon",
+        "nom": "Oignon",
+        "quantite": 0.25,
+        "unite": "piece",
+        "masse_g": 27.5,
+        "nom_piece": {
+          "singulier": "oignon",
+          "pluriel": "oignons"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "émincé",
+        "cout_eur": 0.08,
+        "placard": false
+      },
+      {
+        "id": "ail",
+        "nom": "Ail (gousse)",
+        "quantite": 1.0,
+        "unite": "piece",
+        "masse_g": 3.0,
+        "nom_piece": {
+          "singulier": "gousse d'ail",
+          "pluriel": "gousses d'ail"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "haché",
+        "cout_eur": 0.04,
+        "placard": false
+      },
+      {
+        "id": "paprika",
+        "nom": "Paprika",
+        "quantite": 2.0,
+        "unite": "g",
+        "masse_g": 2.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.11,
+        "placard": true
+      },
+      {
+        "id": "cumin",
+        "nom": "Cumin moulu",
+        "quantite": 1.0,
+        "unite": "g",
+        "masse_g": 1.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.07,
+        "placard": true
+      },
+      {
+        "id": "huile_olive",
+        "nom": "Huile d'olive",
+        "quantite": 5.0,
+        "unite": "g",
+        "masse_g": 5.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.06,
+        "placard": true
+      },
+      {
+        "id": "sel",
+        "nom": "Sel",
+        "quantite": 0.3,
+        "unite": "g",
+        "masse_g": 0.3,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.0,
+        "placard": true
+      },
+      {
+        "id": "semoule",
+        "nom": "Couscous (semoule de blé dur précuite)",
+        "quantite": 60.0,
+        "unite": "g",
+        "masse_g": 60.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.12,
+        "placard": false
+      },
+      {
+        "id": "eau",
+        "nom": "Eau du robinet",
+        "quantite": 75.0,
+        "unite": "g",
+        "masse_g": 75.0,
+        "nom_piece": null,
+        "rayon": "aucun",
+        "preparation": null,
+        "cout_eur": 0.0,
+        "placard": false
+      }
+    ],
+    "etapes": [
+      "Verser 75 ml d'eau bouillante sur la semoule, couvrir et laisser gonfler 5 min.",
+      "Faire revenir l'oignon 3 min dans l'huile, ajouter l'ail et les épices.",
+      "Ajouter les tomates et le sel, cuire 3 min.",
+      "Ajouter les crevettes et cuire 3 à 4 min, jusqu'à ce qu'elles soient roses.",
+      "Égrainer la semoule et servir avec les crevettes."
+    ],
+    "regimes": [
+      "fruits_de_mer"
+    ],
+    "allergenes": [
+      "crustaces",
+      "gluten",
+      "sulfites"
+    ],
+    "sources_proteines": [
+      "crevettes"
+    ],
+    "nutrition_par_portion": {
+      "energie_kj": 1691.3,
+      "energie_kcal": 400.9,
+      "proteines_g": 27.2,
+      "glucides_g": 53.1,
+      "sucres_g": 6.9,
+      "lipides_g": 7.7,
+      "ag_satures_g": 1.2,
+      "fibres_g": 5.9,
+      "sel_g": 0.8
+    },
+    "masse_plat_g": 364,
+    "nutriscore": {
+      "lettre": "A",
+      "score": -1
+    },
+    "cout_portion": {
+      "eur": 3.25,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -2323,6 +2970,184 @@
     },
     "cout_portion": {
       "eur": 2.31,
+      "complet": true,
+      "ingredients_sans_cout": []
+    }
+  },
+  {
+    "id": "curry_tofu_epinards_semoule",
+    "nom": "Curry express de tofu aux épinards, semoule",
+    "resume": "Tofu et épinards dans une sauce tomate au curry, prêt en 15 min.",
+    "cuisine": "indienne",
+    "type_plat": "curry",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 10,
+    "temps_total_min": 15,
+    "equipement": [
+      "plaques"
+    ],
+    "ingredients": [
+      {
+        "id": "tofu",
+        "nom": "Tofu nature",
+        "quantite": 150.0,
+        "unite": "g",
+        "masse_g": 150.0,
+        "nom_piece": null,
+        "rayon": "cremerie",
+        "preparation": "en dés",
+        "cout_eur": 1.55,
+        "placard": false
+      },
+      {
+        "id": "epinards_surgeles",
+        "nom": "Épinards surgelés (branches ou hachés)",
+        "quantite": 100.0,
+        "unite": "g",
+        "masse_g": 100.0,
+        "nom_piece": null,
+        "rayon": "surgeles",
+        "preparation": null,
+        "cout_eur": 0.22,
+        "placard": false
+      },
+      {
+        "id": "tomates_concassees",
+        "nom": "Pulpe de tomates (conserve)",
+        "quantite": 80.0,
+        "unite": "g",
+        "masse_g": 80.0,
+        "nom_piece": null,
+        "rayon": "conserves",
+        "preparation": null,
+        "cout_eur": 0.27,
+        "placard": false
+      },
+      {
+        "id": "oignon",
+        "nom": "Oignon",
+        "quantite": 0.25,
+        "unite": "piece",
+        "masse_g": 27.5,
+        "nom_piece": {
+          "singulier": "oignon",
+          "pluriel": "oignons"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "émincé",
+        "cout_eur": 0.08,
+        "placard": false
+      },
+      {
+        "id": "ail",
+        "nom": "Ail (gousse)",
+        "quantite": 1.0,
+        "unite": "piece",
+        "masse_g": 3.0,
+        "nom_piece": {
+          "singulier": "gousse d'ail",
+          "pluriel": "gousses d'ail"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "haché",
+        "cout_eur": 0.04,
+        "placard": false
+      },
+      {
+        "id": "curry_poudre",
+        "nom": "Curry en poudre",
+        "quantite": 3.0,
+        "unite": "g",
+        "masse_g": 3.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.13,
+        "placard": true
+      },
+      {
+        "id": "huile_olive",
+        "nom": "Huile d'olive",
+        "quantite": 5.0,
+        "unite": "g",
+        "masse_g": 5.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.06,
+        "placard": true
+      },
+      {
+        "id": "sel",
+        "nom": "Sel",
+        "quantite": 0.4,
+        "unite": "g",
+        "masse_g": 0.4,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.0,
+        "placard": true
+      },
+      {
+        "id": "semoule",
+        "nom": "Couscous (semoule de blé dur précuite)",
+        "quantite": 50.0,
+        "unite": "g",
+        "masse_g": 50.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.1,
+        "placard": false
+      },
+      {
+        "id": "eau",
+        "nom": "Eau du robinet",
+        "quantite": 65.0,
+        "unite": "g",
+        "masse_g": 65.0,
+        "nom_piece": null,
+        "rayon": "aucun",
+        "preparation": null,
+        "cout_eur": 0.0,
+        "placard": false
+      }
+    ],
+    "etapes": [
+      "Verser 65 ml d'eau bouillante sur la semoule, couvrir et laisser gonfler 5 min.",
+      "Faire revenir l'oignon 3 min dans l'huile, ajouter l'ail et le curry.",
+      "Ajouter les tomates et les épinards, cuire 5 min.",
+      "Ajouter le tofu et le sel, chauffer 2 min.",
+      "Égrainer la semoule et servir avec le curry."
+    ],
+    "regimes": [],
+    "allergenes": [
+      "gluten",
+      "moutarde",
+      "soja"
+    ],
+    "sources_proteines": [
+      "tofu"
+    ],
+    "nutrition_par_portion": {
+      "energie_kj": 2194.4,
+      "energie_kcal": 522.9,
+      "proteines_g": 30.8,
+      "glucides_g": 49.0,
+      "sucres_g": 7.1,
+      "lipides_g": 19.8,
+      "ag_satures_g": 3.1,
+      "fibres_g": 9.3,
+      "sel_g": 0.7
+    },
+    "masse_plat_g": 484,
+    "nutriscore": {
+      "lettre": "A",
+      "score": -2
+    },
+    "cout_portion": {
+      "eur": 2.45,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -4222,6 +5047,175 @@
     }
   },
   {
+    "id": "oeufs_rancheros_haricots_rouges",
+    "nom": "Oeufs rancheros aux haricots rouges",
+    "resume": "Haricots rouges mijotés à la tomate et au cumin, oeufs cuits dessus.",
+    "cuisine": "mexicaine",
+    "type_plat": "poelee",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 15,
+    "temps_total_min": 25,
+    "equipement": [
+      "plaques"
+    ],
+    "ingredients": [
+      {
+        "id": "haricots_rouges",
+        "nom": "Haricots rouges (conserve, égouttés)",
+        "quantite": 170.0,
+        "unite": "g",
+        "masse_g": 170.0,
+        "nom_piece": null,
+        "rayon": "conserves",
+        "preparation": "rincés",
+        "cout_eur": 1.14,
+        "placard": false
+      },
+      {
+        "id": "oeuf",
+        "nom": "Oeuf",
+        "quantite": 2.0,
+        "unite": "piece",
+        "masse_g": 100.0,
+        "nom_piece": {
+          "singulier": "oeuf",
+          "pluriel": "oeufs"
+        },
+        "rayon": "cremerie",
+        "preparation": null,
+        "cout_eur": 0.58,
+        "placard": false
+      },
+      {
+        "id": "tomates_concassees",
+        "nom": "Pulpe de tomates (conserve)",
+        "quantite": 100.0,
+        "unite": "g",
+        "masse_g": 100.0,
+        "nom_piece": null,
+        "rayon": "conserves",
+        "preparation": null,
+        "cout_eur": 0.34,
+        "placard": false
+      },
+      {
+        "id": "oignon",
+        "nom": "Oignon",
+        "quantite": 0.25,
+        "unite": "piece",
+        "masse_g": 27.5,
+        "nom_piece": {
+          "singulier": "oignon",
+          "pluriel": "oignons"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "émincé",
+        "cout_eur": 0.08,
+        "placard": false
+      },
+      {
+        "id": "ail",
+        "nom": "Ail (gousse)",
+        "quantite": 1.0,
+        "unite": "piece",
+        "masse_g": 3.0,
+        "nom_piece": {
+          "singulier": "gousse d'ail",
+          "pluriel": "gousses d'ail"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "haché",
+        "cout_eur": 0.04,
+        "placard": false
+      },
+      {
+        "id": "cumin",
+        "nom": "Cumin moulu",
+        "quantite": 1.0,
+        "unite": "g",
+        "masse_g": 1.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.07,
+        "placard": true
+      },
+      {
+        "id": "paprika",
+        "nom": "Paprika",
+        "quantite": 1.0,
+        "unite": "g",
+        "masse_g": 1.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.06,
+        "placard": true
+      },
+      {
+        "id": "huile_olive",
+        "nom": "Huile d'olive",
+        "quantite": 5.0,
+        "unite": "g",
+        "masse_g": 5.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.06,
+        "placard": true
+      },
+      {
+        "id": "sel",
+        "nom": "Sel",
+        "quantite": 0.3,
+        "unite": "g",
+        "masse_g": 0.3,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.0,
+        "placard": true
+      }
+    ],
+    "etapes": [
+      "Faire revenir l'oignon 4 min dans l'huile.",
+      "Ajouter l'ail et les épices, cuire 1 min.",
+      "Ajouter les tomates et les haricots, saler et laisser mijoter 5 min.",
+      "Creuser 2 puits, y casser les oeufs, couvrir et cuire 5 à 6 min à feu doux."
+    ],
+    "regimes": [
+      "oeuf"
+    ],
+    "allergenes": [
+      "oeufs"
+    ],
+    "sources_proteines": [
+      "haricots_rouges",
+      "oeuf"
+    ],
+    "nutrition_par_portion": {
+      "energie_kj": 1723.9,
+      "energie_kcal": 412.6,
+      "proteines_g": 28.9,
+      "glucides_g": 28.6,
+      "sucres_g": 6.4,
+      "lipides_g": 17.5,
+      "ag_satures_g": 4.2,
+      "fibres_g": 14.8,
+      "sel_g": 1.9
+    },
+    "masse_plat_g": 408,
+    "nutriscore": {
+      "lettre": "A",
+      "score": -1
+    },
+    "cout_portion": {
+      "eur": 2.37,
+      "complet": true,
+      "ingredients_sans_cout": []
+    }
+  },
+  {
     "id": "omelette_champignons_pomme_de_terre_micro_ondes",
     "nom": "Omelette aux champignons et pomme de terre au micro-ondes",
     "resume": "Tout au micro-ondes, dans un bol, en 10 minutes.",
@@ -4359,6 +5353,152 @@
     }
   },
   {
+    "id": "omelette_crevettes_petits_pois",
+    "nom": "Omelette aux crevettes et petits pois",
+    "resume": "Omelette moelleuse façon foo yong, crevettes et sauce soja.",
+    "cuisine": "asiatique",
+    "type_plat": "omelette",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 10,
+    "temps_total_min": 15,
+    "equipement": [
+      "plaques"
+    ],
+    "ingredients": [
+      {
+        "id": "crevettes",
+        "nom": "Crevettes crues décortiquées",
+        "quantite": 80.0,
+        "unite": "g",
+        "masse_g": 80.0,
+        "nom_piece": null,
+        "rayon": "surgeles",
+        "preparation": "décongelées, coupées en deux",
+        "cout_eur": 2.16,
+        "placard": false
+      },
+      {
+        "id": "oeuf",
+        "nom": "Oeuf",
+        "quantite": 2.0,
+        "unite": "piece",
+        "masse_g": 100.0,
+        "nom_piece": {
+          "singulier": "oeuf",
+          "pluriel": "oeufs"
+        },
+        "rayon": "cremerie",
+        "preparation": null,
+        "cout_eur": 0.58,
+        "placard": false
+      },
+      {
+        "id": "petits_pois",
+        "nom": "Petits pois surgelés",
+        "quantite": 50.0,
+        "unite": "g",
+        "masse_g": 50.0,
+        "nom_piece": null,
+        "rayon": "surgeles",
+        "preparation": null,
+        "cout_eur": 0.24,
+        "placard": false
+      },
+      {
+        "id": "oignon",
+        "nom": "Oignon",
+        "quantite": 0.25,
+        "unite": "piece",
+        "masse_g": 27.5,
+        "nom_piece": {
+          "singulier": "oignon",
+          "pluriel": "oignons"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "émincé",
+        "cout_eur": 0.08,
+        "placard": false
+      },
+      {
+        "id": "gingembre",
+        "nom": "Gingembre frais",
+        "quantite": 2.0,
+        "unite": "g",
+        "masse_g": 2.0,
+        "nom_piece": null,
+        "rayon": "fruits_legumes",
+        "preparation": "râpé",
+        "cout_eur": 0.02,
+        "placard": false
+      },
+      {
+        "id": "sauce_soja",
+        "nom": "Sauce soja",
+        "quantite": 5.0,
+        "unite": "g",
+        "masse_g": 5.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.07,
+        "placard": true
+      },
+      {
+        "id": "huile_olive",
+        "nom": "Huile d'olive",
+        "quantite": 5.0,
+        "unite": "g",
+        "masse_g": 5.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.06,
+        "placard": true
+      }
+    ],
+    "etapes": [
+      "Faire revenir l'oignon, le gingembre et les petits pois 3 min dans l'huile.",
+      "Ajouter les crevettes et cuire 2 min.",
+      "Verser les oeufs battus avec la sauce soja et cuire 4 min à feu doux, couvert."
+    ],
+    "regimes": [
+      "fruits_de_mer",
+      "oeuf"
+    ],
+    "allergenes": [
+      "crustaces",
+      "gluten",
+      "oeufs",
+      "soja",
+      "sulfites"
+    ],
+    "sources_proteines": [
+      "crevettes",
+      "oeuf"
+    ],
+    "nutrition_par_portion": {
+      "energie_kj": 1323.4,
+      "energie_kcal": 316.5,
+      "proteines_g": 32.2,
+      "glucides_g": 9.3,
+      "sucres_g": 3.3,
+      "lipides_g": 15.9,
+      "ag_satures_g": 3.7,
+      "fibres_g": 3.8,
+      "sel_g": 1.4
+    },
+    "masse_plat_g": 270,
+    "nutriscore": {
+      "lettre": "A",
+      "score": 0
+    },
+    "cout_portion": {
+      "eur": 3.2,
+      "complet": true,
+      "ingredients_sans_cout": []
+    }
+  },
+  {
     "id": "omelette_epinards_feta",
     "nom": "Omelette aux épinards et à la feta",
     "resume": "Omelette moelleuse, prête en un quart d'heure.",
@@ -4475,132 +5615,93 @@
     }
   },
   {
-    "id": "omelette_mexicaine_haricots_poivron",
-    "nom": "Omelette mexicaine aux haricots rouges et poivron",
-    "resume": "Omelette garnie de poivron et de haricots au cumin.",
-    "cuisine": "mexicaine",
-    "type_plat": "omelette",
+    "id": "papillote_saumon_courgette_pommes_de_terre",
+    "nom": "Papillote de saumon au citron, courgette et pommes de terre",
+    "resume": "Saumon et légumes cuits en papillote, tendres et parfumés au citron.",
+    "cuisine": "francaise",
+    "type_plat": "plat_au_four",
     "temps_preparation_min": 10,
-    "temps_cuisson_min": 12,
-    "temps_total_min": 22,
+    "temps_cuisson_min": 25,
+    "temps_total_min": 35,
     "equipement": [
-      "plaques"
+      "four"
     ],
     "ingredients": [
       {
-        "id": "oeuf",
-        "nom": "Oeuf",
-        "quantite": 3.0,
-        "unite": "piece",
-        "masse_g": 150.0,
-        "nom_piece": {
-          "singulier": "oeuf",
-          "pluriel": "oeufs"
-        },
-        "rayon": "cremerie",
-        "preparation": null,
-        "cout_eur": 0.87,
-        "placard": false
-      },
-      {
-        "id": "haricots_rouges",
-        "nom": "Haricots rouges (conserve, égouttés)",
-        "quantite": 60.0,
+        "id": "saumon",
+        "nom": "Pavé de saumon",
+        "quantite": 100.0,
         "unite": "g",
-        "masse_g": 60.0,
+        "masse_g": 100.0,
         "nom_piece": null,
-        "rayon": "conserves",
-        "preparation": "rincés",
-        "cout_eur": 0.4,
+        "rayon": "poissonnerie",
+        "preparation": null,
+        "cout_eur": 2.37,
         "placard": false
       },
       {
-        "id": "poivron_rouge",
-        "nom": "Poivron rouge",
-        "quantite": 0.5,
+        "id": "pomme_de_terre",
+        "nom": "Pomme de terre",
+        "quantite": 1.0,
         "unite": "piece",
-        "masse_g": 59.5,
+        "masse_g": 213.0,
         "nom_piece": {
-          "singulier": "poivron rouge",
-          "pluriel": "poivrons rouges"
+          "singulier": "pomme de terre",
+          "pluriel": "pommes de terre"
         },
         "rayon": "fruits_legumes",
-        "preparation": "en lanières",
-        "cout_eur": 0.3,
+        "preparation": "en fines rondelles",
+        "cout_eur": 0.42,
         "placard": false
       },
       {
-        "id": "oignon",
-        "nom": "Oignon",
+        "id": "courgette",
+        "nom": "Courgette",
+        "quantite": 0.5,
+        "unite": "piece",
+        "masse_g": 98.0,
+        "nom_piece": {
+          "singulier": "courgette",
+          "pluriel": "courgettes"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "en rondelles",
+        "cout_eur": 0.28,
+        "placard": false
+      },
+      {
+        "id": "citron",
+        "nom": "Citron",
         "quantite": 0.25,
         "unite": "piece",
-        "masse_g": 27.5,
+        "masse_g": 12.0,
         "nom_piece": {
-          "singulier": "oignon",
-          "pluriel": "oignons"
+          "singulier": "citron",
+          "pluriel": "citrons"
         },
         "rayon": "fruits_legumes",
-        "preparation": "émincé",
-        "cout_eur": 0.08,
+        "preparation": "pressé",
+        "cout_eur": 0.16,
         "placard": false
-      },
-      {
-        "id": "tomate",
-        "nom": "Tomate",
-        "quantite": 0.5,
-        "unite": "piece",
-        "masse_g": 61.5,
-        "nom_piece": {
-          "singulier": "tomate",
-          "pluriel": "tomates"
-        },
-        "rayon": "fruits_legumes",
-        "preparation": "en dés",
-        "cout_eur": 0.31,
-        "placard": false
-      },
-      {
-        "id": "cumin",
-        "nom": "Cumin moulu",
-        "quantite": 1.0,
-        "unite": "g",
-        "masse_g": 1.0,
-        "nom_piece": null,
-        "rayon": "epicerie",
-        "preparation": null,
-        "cout_eur": 0.07,
-        "placard": true
-      },
-      {
-        "id": "paprika",
-        "nom": "Paprika",
-        "quantite": 1.0,
-        "unite": "g",
-        "masse_g": 1.0,
-        "nom_piece": null,
-        "rayon": "epicerie",
-        "preparation": null,
-        "cout_eur": 0.06,
-        "placard": true
       },
       {
         "id": "huile_olive",
         "nom": "Huile d'olive",
-        "quantite": 5.0,
+        "quantite": 4.0,
         "unite": "g",
-        "masse_g": 5.0,
+        "masse_g": 4.0,
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.06,
+        "cout_eur": 0.05,
         "placard": true
       },
       {
         "id": "sel",
         "nom": "Sel",
-        "quantite": 0.4,
+        "quantite": 0.3,
         "unite": "g",
-        "masse_g": 0.4,
+        "masse_g": 0.3,
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
@@ -4609,37 +5710,38 @@
       }
     ],
     "etapes": [
-      "Faire revenir l'oignon et le poivron 5 min dans l'huile.",
-      "Ajouter les haricots, la tomate et les épices, chauffer 2 min.",
-      "Verser les oeufs battus avec le sel et cuire 4 à 5 min à feu doux à couvert."
+      "Préchauffer le four à 200 °C.",
+      "Disposer les pommes de terre et la courgette sur une feuille de papier cuisson, arroser d'huile et saler.",
+      "Poser le saumon dessus, arroser de citron et fermer la papillote.",
+      "Cuire 25 min au four."
     ],
     "regimes": [
-      "oeuf"
+      "poisson"
     ],
     "allergenes": [
-      "oeufs"
+      "poissons"
     ],
     "sources_proteines": [
-      "oeuf"
+      "saumon"
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1540.4,
-      "energie_kcal": 369.7,
-      "proteines_g": 25.8,
-      "glucides_g": 16.0,
-      "sucres_g": 7.0,
-      "lipides_g": 21.4,
-      "ag_satures_g": 5.1,
-      "fibres_g": 7.7,
-      "sel_g": 1.3
+      "energie_kj": 1759.4,
+      "energie_kcal": 419.2,
+      "proteines_g": 26.0,
+      "glucides_g": 36.5,
+      "sucres_g": 3.7,
+      "lipides_g": 16.9,
+      "ag_satures_g": 2.9,
+      "fibres_g": 6.0,
+      "sel_g": 0.5
     },
-    "masse_plat_g": 366,
+    "masse_plat_g": 382,
     "nutriscore": {
       "lettre": "A",
-      "score": 0
+      "score": -1
     },
     "cout_portion": {
-      "eur": 2.15,
+      "eur": 3.28,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -5133,6 +6235,153 @@
     },
     "cout_portion": {
       "eur": 1.53,
+      "complet": true,
+      "ingredients_sans_cout": []
+    }
+  },
+  {
+    "id": "pates_crevettes_courgette_citron",
+    "nom": "Pâtes aux crevettes, courgette et citron",
+    "resume": "Pâtes complètes, crevettes sautées à l'ail et zeste de citron.",
+    "cuisine": "italienne",
+    "type_plat": "pates",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 12,
+    "temps_total_min": 22,
+    "equipement": [
+      "plaques"
+    ],
+    "ingredients": [
+      {
+        "id": "pates_completes",
+        "nom": "Pâtes complètes sèches",
+        "quantite": 70.0,
+        "unite": "g",
+        "masse_g": 70.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.14,
+        "placard": false
+      },
+      {
+        "id": "crevettes",
+        "nom": "Crevettes crues décortiquées",
+        "quantite": 80.0,
+        "unite": "g",
+        "masse_g": 80.0,
+        "nom_piece": null,
+        "rayon": "surgeles",
+        "preparation": "décongelées",
+        "cout_eur": 2.16,
+        "placard": false
+      },
+      {
+        "id": "courgette",
+        "nom": "Courgette",
+        "quantite": 0.5,
+        "unite": "piece",
+        "masse_g": 98.0,
+        "nom_piece": {
+          "singulier": "courgette",
+          "pluriel": "courgettes"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "en demi-rondelles",
+        "cout_eur": 0.28,
+        "placard": false
+      },
+      {
+        "id": "ail",
+        "nom": "Ail (gousse)",
+        "quantite": 1.0,
+        "unite": "piece",
+        "masse_g": 3.0,
+        "nom_piece": {
+          "singulier": "gousse d'ail",
+          "pluriel": "gousses d'ail"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "haché",
+        "cout_eur": 0.04,
+        "placard": false
+      },
+      {
+        "id": "citron",
+        "nom": "Citron",
+        "quantite": 0.25,
+        "unite": "piece",
+        "masse_g": 12.0,
+        "nom_piece": {
+          "singulier": "citron",
+          "pluriel": "citrons"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "pressé",
+        "cout_eur": 0.16,
+        "placard": false
+      },
+      {
+        "id": "huile_olive",
+        "nom": "Huile d'olive",
+        "quantite": 6.0,
+        "unite": "g",
+        "masse_g": 6.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.07,
+        "placard": true
+      },
+      {
+        "id": "sel",
+        "nom": "Sel",
+        "quantite": 0.3,
+        "unite": "g",
+        "masse_g": 0.3,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.0,
+        "placard": true
+      }
+    ],
+    "etapes": [
+      "Cuire les pâtes 10 à 12 min dans l'eau bouillante et les égoutter.",
+      "Pendant ce temps, faire revenir la courgette 5 min dans l'huile.",
+      "Ajouter l'ail et les crevettes, cuire 3 min.",
+      "Mélanger avec les pâtes, le jus de citron et le sel."
+    ],
+    "regimes": [
+      "fruits_de_mer"
+    ],
+    "allergenes": [
+      "crustaces",
+      "gluten",
+      "sulfites"
+    ],
+    "sources_proteines": [
+      "crevettes",
+      "pates_completes"
+    ],
+    "nutrition_par_portion": {
+      "energie_kj": 1698.2,
+      "energie_kcal": 403.3,
+      "proteines_g": 25.4,
+      "glucides_g": 52.5,
+      "sucres_g": 3.3,
+      "lipides_g": 8.6,
+      "ag_satures_g": 1.4,
+      "fibres_g": 5.5,
+      "sel_g": 0.7
+    },
+    "masse_plat_g": 336,
+    "nutriscore": {
+      "lettre": "A",
+      "score": -2
+    },
+    "cout_portion": {
+      "eur": 2.86,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -6425,53 +7674,94 @@
     }
   },
   {
-    "id": "poulet_tikka_four_riz_concombre",
-    "nom": "Poulet façon tikka au four, riz et concombre",
-    "resume": "Poulet mariné au fromage blanc et aux épices, rôti au four.",
-    "cuisine": "indienne",
-    "type_plat": "plat_au_four",
-    "temps_preparation_min": 15,
-    "temps_cuisson_min": 20,
-    "temps_total_min": 35,
+    "id": "quesadilla_haricots_rouges_mais",
+    "nom": "Quesadilla aux haricots rouges et maïs",
+    "resume": "Tortillas dorées garnies de haricots écrasés au cumin, maïs et feta.",
+    "cuisine": "mexicaine",
+    "type_plat": "wrap",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 10,
+    "temps_total_min": 15,
     "equipement": [
-      "four",
       "plaques"
     ],
     "ingredients": [
       {
-        "id": "blanc_poulet",
-        "nom": "Blanc de poulet",
-        "quantite": 100.0,
-        "unite": "g",
-        "masse_g": 100.0,
-        "nom_piece": null,
-        "rayon": "boucherie",
-        "preparation": "en gros dés",
-        "cout_eur": 1.23,
+        "id": "tortilla_ble",
+        "nom": "Tortilla de blé souple",
+        "quantite": 2.0,
+        "unite": "piece",
+        "masse_g": 80.0,
+        "nom_piece": {
+          "singulier": "tortilla",
+          "pluriel": "tortillas"
+        },
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.73,
         "placard": false
       },
       {
-        "id": "fromage_blanc",
-        "nom": "Fromage blanc nature",
-        "quantite": 60.0,
+        "id": "haricots_rouges",
+        "nom": "Haricots rouges (conserve, égouttés)",
+        "quantite": 120.0,
         "unite": "g",
-        "masse_g": 60.0,
+        "masse_g": 120.0,
+        "nom_piece": null,
+        "rayon": "conserves",
+        "preparation": "rincés",
+        "cout_eur": 0.81,
+        "placard": false
+      },
+      {
+        "id": "mais_doux",
+        "nom": "Maïs doux (conserve)",
+        "quantite": 40.0,
+        "unite": "g",
+        "masse_g": 40.0,
+        "nom_piece": null,
+        "rayon": "conserves",
+        "preparation": null,
+        "cout_eur": 0.18,
+        "placard": false
+      },
+      {
+        "id": "feta",
+        "nom": "Feta",
+        "quantite": 20.0,
+        "unite": "g",
+        "masse_g": 20.0,
         "nom_piece": null,
         "rayon": "cremerie",
-        "preparation": null,
-        "cout_eur": 0.19,
+        "preparation": "émiettée",
+        "cout_eur": 0.25,
         "placard": false
       },
       {
-        "id": "curry_poudre",
-        "nom": "Curry en poudre",
-        "quantite": 3.0,
+        "id": "tomate",
+        "nom": "Tomate",
+        "quantite": 0.5,
+        "unite": "piece",
+        "masse_g": 61.5,
+        "nom_piece": {
+          "singulier": "tomate",
+          "pluriel": "tomates"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "en dés",
+        "cout_eur": 0.31,
+        "placard": false
+      },
+      {
+        "id": "cumin",
+        "nom": "Cumin moulu",
+        "quantite": 1.0,
         "unite": "g",
-        "masse_g": 3.0,
+        "masse_g": 1.0,
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
-        "cout_eur": 0.13,
+        "cout_eur": 0.07,
         "placard": true
       },
       {
@@ -6485,47 +7775,70 @@
         "preparation": null,
         "cout_eur": 0.06,
         "placard": true
-      },
+      }
+    ],
+    "etapes": [
+      "Écraser grossièrement les haricots à la fourchette avec les épices.",
+      "Étaler sur une tortilla, ajouter le maïs et la feta, couvrir de la seconde tortilla.",
+      "Dorer 3 à 4 min de chaque côté dans une poêle sèche, à feu moyen.",
+      "Couper en parts et servir avec la tomate."
+    ],
+    "regimes": [
+      "produit_laitier"
+    ],
+    "allergenes": [
+      "gluten",
+      "lait"
+    ],
+    "sources_proteines": [
+      "haricots_rouges",
+      "tortilla_ble"
+    ],
+    "nutrition_par_portion": {
+      "energie_kj": 2119.0,
+      "energie_kcal": 503.7,
+      "proteines_g": 21.2,
+      "glucides_g": 68.2,
+      "sucres_g": 5.9,
+      "lipides_g": 13.3,
+      "ag_satures_g": 5.1,
+      "fibres_g": 13.1,
+      "sel_g": 2.6
+    },
+    "masse_plat_g": 324,
+    "nutriscore": {
+      "lettre": "B",
+      "score": 2
+    },
+    "cout_portion": {
+      "eur": 2.4,
+      "complet": true,
+      "ingredients_sans_cout": []
+    }
+  },
+  {
+    "id": "riz_haricots_rouges_creole",
+    "nom": "Riz aux haricots rouges à la créole",
+    "resume": "Haricots rouges mijotés à la tomate et au paprika, servis sur du riz.",
+    "cuisine": "americaine",
+    "type_plat": "riz",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 20,
+    "temps_total_min": 30,
+    "equipement": [
+      "plaques"
+    ],
+    "ingredients": [
       {
-        "id": "ail",
-        "nom": "Ail (gousse)",
-        "quantite": 1.0,
-        "unite": "piece",
-        "masse_g": 3.0,
-        "nom_piece": {
-          "singulier": "gousse d'ail",
-          "pluriel": "gousses d'ail"
-        },
-        "rayon": "fruits_legumes",
-        "preparation": "écrasé",
-        "cout_eur": 0.04,
-        "placard": false
-      },
-      {
-        "id": "gingembre",
-        "nom": "Gingembre frais",
-        "quantite": 3.0,
+        "id": "haricots_rouges",
+        "nom": "Haricots rouges (conserve, égouttés)",
+        "quantite": 160.0,
         "unite": "g",
-        "masse_g": 3.0,
+        "masse_g": 160.0,
         "nom_piece": null,
-        "rayon": "fruits_legumes",
-        "preparation": "râpé",
-        "cout_eur": 0.02,
-        "placard": false
-      },
-      {
-        "id": "citron",
-        "nom": "Citron",
-        "quantite": 0.25,
-        "unite": "piece",
-        "masse_g": 12.0,
-        "nom_piece": {
-          "singulier": "citron",
-          "pluriel": "citrons"
-        },
-        "rayon": "fruits_legumes",
-        "preparation": "pressé",
-        "cout_eur": 0.16,
+        "rayon": "conserves",
+        "preparation": "rincés",
+        "cout_eur": 1.08,
         "placard": false
       },
       {
@@ -6541,26 +7854,89 @@
         "placard": false
       },
       {
-        "id": "concombre",
-        "nom": "Concombre",
+        "id": "tomates_concassees",
+        "nom": "Pulpe de tomates (conserve)",
+        "quantite": 100.0,
+        "unite": "g",
+        "masse_g": 100.0,
+        "nom_piece": null,
+        "rayon": "conserves",
+        "preparation": null,
+        "cout_eur": 0.34,
+        "placard": false
+      },
+      {
+        "id": "oignon",
+        "nom": "Oignon",
         "quantite": 0.25,
         "unite": "piece",
-        "masse_g": 90.0,
+        "masse_g": 27.5,
         "nom_piece": {
-          "singulier": "concombre",
-          "pluriel": "concombres"
+          "singulier": "oignon",
+          "pluriel": "oignons"
         },
         "rayon": "fruits_legumes",
-        "preparation": "en dés",
-        "cout_eur": 0.47,
+        "preparation": "émincé",
+        "cout_eur": 0.08,
         "placard": false
+      },
+      {
+        "id": "ail",
+        "nom": "Ail (gousse)",
+        "quantite": 1.0,
+        "unite": "piece",
+        "masse_g": 3.0,
+        "nom_piece": {
+          "singulier": "gousse d'ail",
+          "pluriel": "gousses d'ail"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "haché",
+        "cout_eur": 0.04,
+        "placard": false
+      },
+      {
+        "id": "paprika",
+        "nom": "Paprika",
+        "quantite": 2.0,
+        "unite": "g",
+        "masse_g": 2.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.11,
+        "placard": true
+      },
+      {
+        "id": "cumin",
+        "nom": "Cumin moulu",
+        "quantite": 1.0,
+        "unite": "g",
+        "masse_g": 1.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.07,
+        "placard": true
+      },
+      {
+        "id": "huile_olive",
+        "nom": "Huile d'olive",
+        "quantite": 5.0,
+        "unite": "g",
+        "masse_g": 5.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.06,
+        "placard": true
       },
       {
         "id": "sel",
         "nom": "Sel",
-        "quantite": 0.5,
+        "quantite": 0.3,
         "unite": "g",
-        "masse_g": 0.5,
+        "masse_g": 0.3,
         "nom_piece": null,
         "rayon": "epicerie",
         "preparation": null,
@@ -6569,40 +7945,208 @@
       }
     ],
     "etapes": [
-      "Mélanger le poulet avec la moitié du fromage blanc, les épices, l'ail, le gingembre, le citron et le sel.",
-      "Étaler dans un plat et rôtir 15 à 18 min à 220 °C.",
-      "Pendant ce temps, cuire le riz dans l'eau bouillante et l'égoutter.",
-      "Mélanger le concombre au reste du fromage blanc et servir avec le poulet et le riz."
+      "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
+      "Pendant ce temps, faire revenir l'oignon 4 min dans l'huile, ajouter l'ail et les épices.",
+      "Ajouter les tomates, les haricots et le sel, laisser mijoter 10 min.",
+      "Servir les haricots sur le riz."
     ],
-    "regimes": [
-      "produit_laitier",
-      "volaille"
-    ],
-    "allergenes": [
-      "lait",
-      "moutarde"
-    ],
+    "regimes": [],
+    "allergenes": [],
     "sources_proteines": [
-      "blanc_poulet"
+      "haricots_rouges"
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1695.5,
-      "energie_kcal": 401.1,
-      "proteines_g": 33.4,
-      "glucides_g": 53.2,
-      "sucres_g": 4.4,
-      "lipides_g": 4.5,
-      "ag_satures_g": 1.9,
-      "fibres_g": 3.3,
-      "sel_g": 0.7
+      "energie_kj": 2003.7,
+      "energie_kcal": 475.6,
+      "proteines_g": 19.7,
+      "glucides_g": 74.5,
+      "sucres_g": 6.4,
+      "lipides_g": 8.1,
+      "ag_satures_g": 1.6,
+      "fibres_g": 15.1,
+      "sel_g": 1.5
     },
-    "masse_plat_g": 392,
+    "masse_plat_g": 442,
     "nutriscore": {
       "lettre": "A",
-      "score": -2
+      "score": -5
     },
     "cout_portion": {
-      "eur": 2.45,
+      "eur": 1.93,
+      "complet": true,
+      "ingredients_sans_cout": []
+    }
+  },
+  {
+    "id": "riz_saute_crevettes_petits_pois_carotte",
+    "nom": "Riz sauté aux crevettes, petits pois et carotte",
+    "resume": "Riz sauté au soja et au gingembre, rapide et complet.",
+    "cuisine": "asiatique",
+    "type_plat": "riz",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 20,
+    "temps_total_min": 30,
+    "equipement": [
+      "plaques"
+    ],
+    "ingredients": [
+      {
+        "id": "riz_basmati",
+        "nom": "Riz basmati sec",
+        "quantite": 60.0,
+        "unite": "g",
+        "masse_g": 60.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.15,
+        "placard": false
+      },
+      {
+        "id": "crevettes",
+        "nom": "Crevettes crues décortiquées",
+        "quantite": 80.0,
+        "unite": "g",
+        "masse_g": 80.0,
+        "nom_piece": null,
+        "rayon": "surgeles",
+        "preparation": "décongelées",
+        "cout_eur": 2.16,
+        "placard": false
+      },
+      {
+        "id": "petits_pois",
+        "nom": "Petits pois surgelés",
+        "quantite": 60.0,
+        "unite": "g",
+        "masse_g": 60.0,
+        "nom_piece": null,
+        "rayon": "surgeles",
+        "preparation": null,
+        "cout_eur": 0.28,
+        "placard": false
+      },
+      {
+        "id": "carotte",
+        "nom": "Carotte",
+        "quantite": 1.0,
+        "unite": "piece",
+        "masse_g": 61.0,
+        "nom_piece": {
+          "singulier": "carotte",
+          "pluriel": "carottes"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "en petits dés",
+        "cout_eur": 0.19,
+        "placard": false
+      },
+      {
+        "id": "oeuf",
+        "nom": "Oeuf",
+        "quantite": 1.0,
+        "unite": "piece",
+        "masse_g": 50.0,
+        "nom_piece": {
+          "singulier": "oeuf",
+          "pluriel": "oeufs"
+        },
+        "rayon": "cremerie",
+        "preparation": null,
+        "cout_eur": 0.29,
+        "placard": false
+      },
+      {
+        "id": "oignon",
+        "nom": "Oignon",
+        "quantite": 0.25,
+        "unite": "piece",
+        "masse_g": 27.5,
+        "nom_piece": {
+          "singulier": "oignon",
+          "pluriel": "oignons"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "émincé",
+        "cout_eur": 0.08,
+        "placard": false
+      },
+      {
+        "id": "sauce_soja",
+        "nom": "Sauce soja",
+        "quantite": 8.0,
+        "unite": "g",
+        "masse_g": 8.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.12,
+        "placard": true
+      },
+      {
+        "id": "gingembre",
+        "nom": "Gingembre frais",
+        "quantite": 3.0,
+        "unite": "g",
+        "masse_g": 3.0,
+        "nom_piece": null,
+        "rayon": "fruits_legumes",
+        "preparation": "râpé",
+        "cout_eur": 0.02,
+        "placard": false
+      },
+      {
+        "id": "huile_olive",
+        "nom": "Huile d'olive",
+        "quantite": 6.0,
+        "unite": "g",
+        "masse_g": 6.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.07,
+        "placard": true
+      }
+    ],
+    "etapes": [
+      "Cuire le riz 10 à 12 min dans l'eau bouillante, l'égoutter et l'étaler pour qu'il refroidisse.",
+      "Faire revenir l'oignon, la carotte, les petits pois et le gingembre 4 min dans l'huile.",
+      "Ajouter les crevettes et cuire 3 min, jusqu'à ce qu'elles soient roses.",
+      "Ajouter le riz et faire sauter 3 min.",
+      "Pousser le riz sur le côté, brouiller l'oeuf, mélanger et ajouter la sauce soja."
+    ],
+    "regimes": [
+      "fruits_de_mer",
+      "oeuf"
+    ],
+    "allergenes": [
+      "crustaces",
+      "gluten",
+      "oeufs",
+      "soja",
+      "sulfites"
+    ],
+    "sources_proteines": [
+      "crevettes"
+    ],
+    "nutrition_par_portion": {
+      "energie_kj": 2080.1,
+      "energie_kcal": 493.8,
+      "proteines_g": 31.3,
+      "glucides_g": 60.4,
+      "sucres_g": 6.6,
+      "lipides_g": 12.7,
+      "ag_satures_g": 2.7,
+      "fibres_g": 6.9,
+      "sel_g": 1.8
+    },
+    "masse_plat_g": 439,
+    "nutriscore": {
+      "lettre": "A",
+      "score": 0
+    },
+    "cout_portion": {
+      "eur": 3.37,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -6739,211 +8283,38 @@
     }
   },
   {
-    "id": "riz_saute_poulet_petits_pois_carotte",
-    "nom": "Riz sauté au poulet, petits pois et carotte",
-    "resume": "Riz sauté au soja et au gingembre, rapide et complet.",
-    "cuisine": "asiatique",
-    "type_plat": "riz",
-    "temps_preparation_min": 10,
-    "temps_cuisson_min": 20,
-    "temps_total_min": 30,
-    "equipement": [
-      "plaques"
-    ],
-    "ingredients": [
-      {
-        "id": "riz_basmati",
-        "nom": "Riz basmati sec",
-        "quantite": 60.0,
-        "unite": "g",
-        "masse_g": 60.0,
-        "nom_piece": null,
-        "rayon": "epicerie",
-        "preparation": null,
-        "cout_eur": 0.15,
-        "placard": false
-      },
-      {
-        "id": "blanc_poulet",
-        "nom": "Blanc de poulet",
-        "quantite": 80.0,
-        "unite": "g",
-        "masse_g": 80.0,
-        "nom_piece": null,
-        "rayon": "boucherie",
-        "preparation": "en petits dés",
-        "cout_eur": 0.98,
-        "placard": false
-      },
-      {
-        "id": "petits_pois",
-        "nom": "Petits pois surgelés",
-        "quantite": 60.0,
-        "unite": "g",
-        "masse_g": 60.0,
-        "nom_piece": null,
-        "rayon": "surgeles",
-        "preparation": null,
-        "cout_eur": 0.28,
-        "placard": false
-      },
-      {
-        "id": "carotte",
-        "nom": "Carotte",
-        "quantite": 1.0,
-        "unite": "piece",
-        "masse_g": 61.0,
-        "nom_piece": {
-          "singulier": "carotte",
-          "pluriel": "carottes"
-        },
-        "rayon": "fruits_legumes",
-        "preparation": "en petits dés",
-        "cout_eur": 0.19,
-        "placard": false
-      },
-      {
-        "id": "oeuf",
-        "nom": "Oeuf",
-        "quantite": 1.0,
-        "unite": "piece",
-        "masse_g": 50.0,
-        "nom_piece": {
-          "singulier": "oeuf",
-          "pluriel": "oeufs"
-        },
-        "rayon": "cremerie",
-        "preparation": null,
-        "cout_eur": 0.29,
-        "placard": false
-      },
-      {
-        "id": "oignon",
-        "nom": "Oignon",
-        "quantite": 0.25,
-        "unite": "piece",
-        "masse_g": 27.5,
-        "nom_piece": {
-          "singulier": "oignon",
-          "pluriel": "oignons"
-        },
-        "rayon": "fruits_legumes",
-        "preparation": "émincé",
-        "cout_eur": 0.08,
-        "placard": false
-      },
-      {
-        "id": "sauce_soja",
-        "nom": "Sauce soja",
-        "quantite": 8.0,
-        "unite": "g",
-        "masse_g": 8.0,
-        "nom_piece": null,
-        "rayon": "epicerie",
-        "preparation": null,
-        "cout_eur": 0.12,
-        "placard": true
-      },
-      {
-        "id": "gingembre",
-        "nom": "Gingembre frais",
-        "quantite": 3.0,
-        "unite": "g",
-        "masse_g": 3.0,
-        "nom_piece": null,
-        "rayon": "fruits_legumes",
-        "preparation": "râpé",
-        "cout_eur": 0.02,
-        "placard": false
-      },
-      {
-        "id": "huile_olive",
-        "nom": "Huile d'olive",
-        "quantite": 6.0,
-        "unite": "g",
-        "masse_g": 6.0,
-        "nom_piece": null,
-        "rayon": "epicerie",
-        "preparation": null,
-        "cout_eur": 0.07,
-        "placard": true
-      }
-    ],
-    "etapes": [
-      "Cuire le riz 10 à 12 min dans l'eau bouillante, l'égoutter et l'étaler pour qu'il refroidisse.",
-      "Saisir le poulet 5 min dans l'huile, ajouter l'oignon, la carotte, les petits pois et le gingembre, cuire 4 min.",
-      "Ajouter le riz et faire sauter 3 min.",
-      "Pousser le riz sur le côté, brouiller l'oeuf, mélanger et ajouter la sauce soja."
-    ],
-    "regimes": [
-      "oeuf",
-      "volaille"
-    ],
-    "allergenes": [
-      "gluten",
-      "oeufs",
-      "soja"
-    ],
-    "sources_proteines": [
-      "blanc_poulet"
-    ],
-    "nutrition_par_portion": {
-      "energie_kj": 2115.3,
-      "energie_kcal": 502.6,
-      "proteines_g": 34.3,
-      "glucides_g": 57.9,
-      "sucres_g": 6.6,
-      "lipides_g": 13.3,
-      "ag_satures_g": 2.9,
-      "fibres_g": 6.9,
-      "sel_g": 1.5
-    },
-    "masse_plat_g": 420,
-    "nutriscore": {
-      "lettre": "A",
-      "score": -2
-    },
-    "cout_portion": {
-      "eur": 2.19,
-      "complet": true,
-      "ingredients_sans_cout": []
-    }
-  },
-  {
-    "id": "salade_grecque_poulet",
-    "nom": "Salade grecque au poulet",
-    "resume": "Tomate, concombre, oignon, feta et poulet grillé, sauce citron.",
+    "id": "salade_grecque_pois_chiches_feta",
+    "nom": "Salade grecque aux pois chiches et feta",
+    "resume": "Tomate, concombre, oignon, pois chiches et feta, sauce citron.",
     "cuisine": "mediterraneenne",
     "type_plat": "salade",
-    "temps_preparation_min": 15,
-    "temps_cuisson_min": 8,
-    "temps_total_min": 23,
-    "equipement": [
-      "plaques"
-    ],
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 0,
+    "temps_total_min": 10,
+    "equipement": [],
     "ingredients": [
       {
-        "id": "blanc_poulet",
-        "nom": "Blanc de poulet",
-        "quantite": 90.0,
+        "id": "pois_chiches",
+        "nom": "Pois chiches (conserve, égouttés)",
+        "quantite": 200.0,
         "unite": "g",
-        "masse_g": 90.0,
+        "masse_g": 200.0,
         "nom_piece": null,
-        "rayon": "boucherie",
-        "preparation": "en lamelles",
-        "cout_eur": 1.11,
+        "rayon": "conserves",
+        "preparation": "rincés",
+        "cout_eur": 1.25,
         "placard": false
       },
       {
         "id": "feta",
         "nom": "Feta",
-        "quantite": 25.0,
+        "quantite": 40.0,
         "unite": "g",
-        "masse_g": 25.0,
+        "masse_g": 40.0,
         "nom_piece": null,
         "rayon": "cremerie",
         "preparation": "en dés",
-        "cout_eur": 0.31,
+        "cout_eur": 0.49,
         "placard": false
       },
       {
@@ -7017,54 +8388,40 @@
         "preparation": null,
         "cout_eur": 0.07,
         "placard": true
-      },
-      {
-        "id": "sel",
-        "nom": "Sel",
-        "quantite": 0.3,
-        "unite": "g",
-        "masse_g": 0.3,
-        "nom_piece": null,
-        "rayon": "epicerie",
-        "preparation": null,
-        "cout_eur": 0.0,
-        "placard": true
       }
     ],
     "etapes": [
-      "Saisir le poulet 6 à 8 min dans un peu d'huile, saler.",
-      "Mélanger le reste de l'huile, le jus de citron et le sel.",
-      "Assembler tomate, concombre et oignon, ajouter le poulet et la feta.",
-      "Arroser de sauce."
+      "Mélanger l'huile et le jus de citron.",
+      "Assembler tomate, concombre, oignon et pois chiches.",
+      "Ajouter la feta et arroser de sauce."
     ],
     "regimes": [
-      "produit_laitier",
-      "volaille"
+      "produit_laitier"
     ],
     "allergenes": [
       "lait"
     ],
     "sources_proteines": [
-      "blanc_poulet"
+      "pois_chiches"
     ],
     "nutrition_par_portion": {
-      "energie_kj": 1108.2,
-      "energie_kcal": 265.0,
-      "proteines_g": 26.1,
-      "glucides_g": 7.0,
-      "sucres_g": 5.1,
-      "lipides_g": 14.0,
-      "ag_satures_g": 5.6,
-      "fibres_g": 1.6,
-      "sel_g": 1.0
+      "energie_kj": 1891.6,
+      "energie_kcal": 452.6,
+      "proteines_g": 20.8,
+      "glucides_g": 37.1,
+      "sucres_g": 6.1,
+      "lipides_g": 21.7,
+      "ag_satures_g": 8.3,
+      "fibres_g": 12.6,
+      "sel_g": 2.0
     },
-    "masse_plat_g": 291,
+    "masse_plat_g": 437,
     "nutriscore": {
       "lettre": "A",
-      "score": -1
+      "score": -2
     },
     "cout_portion": {
-      "eur": 2.5,
+      "eur": 2.83,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -7757,9 +9114,153 @@
     }
   },
   {
-    "id": "salade_thai_poulet_concombre",
-    "nom": "Salade thaï au poulet, concombre et carotte",
-    "resume": "Salade croquante, sauce citron, soja et gingembre.",
+    "id": "salade_riz_saumon_concombre",
+    "nom": "Salade de riz au saumon, concombre et tomate",
+    "resume": "Riz, saumon poêlé, concombre et tomate, sauce citron.",
+    "cuisine": "mediterraneenne",
+    "type_plat": "salade",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 15,
+    "temps_total_min": 25,
+    "equipement": [
+      "plaques"
+    ],
+    "ingredients": [
+      {
+        "id": "saumon",
+        "nom": "Pavé de saumon",
+        "quantite": 90.0,
+        "unite": "g",
+        "masse_g": 90.0,
+        "nom_piece": null,
+        "rayon": "poissonnerie",
+        "preparation": null,
+        "cout_eur": 2.13,
+        "placard": false
+      },
+      {
+        "id": "riz_basmati",
+        "nom": "Riz basmati sec",
+        "quantite": 50.0,
+        "unite": "g",
+        "masse_g": 50.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.13,
+        "placard": false
+      },
+      {
+        "id": "concombre",
+        "nom": "Concombre",
+        "quantite": 0.25,
+        "unite": "piece",
+        "masse_g": 90.0,
+        "nom_piece": {
+          "singulier": "concombre",
+          "pluriel": "concombres"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "en dés",
+        "cout_eur": 0.47,
+        "placard": false
+      },
+      {
+        "id": "tomate",
+        "nom": "Tomate",
+        "quantite": 0.5,
+        "unite": "piece",
+        "masse_g": 61.5,
+        "nom_piece": {
+          "singulier": "tomate",
+          "pluriel": "tomates"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "en dés",
+        "cout_eur": 0.31,
+        "placard": false
+      },
+      {
+        "id": "citron",
+        "nom": "Citron",
+        "quantite": 0.25,
+        "unite": "piece",
+        "masse_g": 12.0,
+        "nom_piece": {
+          "singulier": "citron",
+          "pluriel": "citrons"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "pressé",
+        "cout_eur": 0.16,
+        "placard": false
+      },
+      {
+        "id": "huile_olive",
+        "nom": "Huile d'olive",
+        "quantite": 5.0,
+        "unite": "g",
+        "masse_g": 5.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.06,
+        "placard": true
+      },
+      {
+        "id": "sel",
+        "nom": "Sel",
+        "quantite": 0.3,
+        "unite": "g",
+        "masse_g": 0.3,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.0,
+        "placard": true
+      }
+    ],
+    "etapes": [
+      "Cuire le riz 10 à 12 min dans l'eau bouillante, l'égoutter et le laisser tiédir.",
+      "Pendant ce temps, cuire le saumon 4 min de chaque côté à la poêle, puis l'émietter.",
+      "Mélanger l'huile, le jus de citron et le sel.",
+      "Assembler riz, concombre, tomate et saumon, arroser de sauce."
+    ],
+    "regimes": [
+      "poisson"
+    ],
+    "allergenes": [
+      "poissons"
+    ],
+    "sources_proteines": [
+      "saumon"
+    ],
+    "nutrition_par_portion": {
+      "energie_kj": 1783.9,
+      "energie_kcal": 424.5,
+      "proteines_g": 23.0,
+      "glucides_g": 44.4,
+      "sucres_g": 3.8,
+      "lipides_g": 16.9,
+      "ag_satures_g": 2.8,
+      "fibres_g": 1.9,
+      "sel_g": 0.5
+    },
+    "masse_plat_g": 368,
+    "nutriscore": {
+      "lettre": "A",
+      "score": -2
+    },
+    "cout_portion": {
+      "eur": 3.26,
+      "complet": true,
+      "ingredients_sans_cout": []
+    }
+  },
+  {
+    "id": "salade_thai_tofu_concombre",
+    "nom": "Salade thaï au tofu, concombre et carotte",
+    "resume": "Salade croquante au tofu doré, sauce citron, soja et gingembre.",
     "cuisine": "asiatique",
     "type_plat": "salade",
     "temps_preparation_min": 15,
@@ -7770,15 +9271,15 @@
     ],
     "ingredients": [
       {
-        "id": "blanc_poulet",
-        "nom": "Blanc de poulet",
-        "quantite": 100.0,
+        "id": "tofu",
+        "nom": "Tofu nature",
+        "quantite": 150.0,
         "unite": "g",
-        "masse_g": 100.0,
+        "masse_g": 150.0,
         "nom_piece": null,
-        "rayon": "boucherie",
-        "preparation": "en lamelles",
-        "cout_eur": 1.23,
+        "rayon": "cremerie",
+        "preparation": "en dés",
+        "cout_eur": 1.55,
         "placard": false
       },
       {
@@ -7880,6 +9381,158 @@
       {
         "id": "huile_olive",
         "nom": "Huile d'olive",
+        "quantite": 6.0,
+        "unite": "g",
+        "masse_g": 6.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.07,
+        "placard": true
+      }
+    ],
+    "etapes": [
+      "Dorer le tofu 6 à 8 min dans un peu d'huile.",
+      "Mélanger le jus de citron, la sauce soja, le gingembre et le reste de l'huile.",
+      "Assembler laitue, concombre, carotte et coriandre, ajouter le tofu tiède et la sauce."
+    ],
+    "regimes": [],
+    "allergenes": [
+      "gluten",
+      "soja"
+    ],
+    "sources_proteines": [
+      "tofu"
+    ],
+    "nutrition_par_portion": {
+      "energie_kj": 1391.0,
+      "energie_kcal": 332.9,
+      "proteines_g": 23.2,
+      "glucides_g": 12.0,
+      "sucres_g": 6.6,
+      "lipides_g": 19.5,
+      "ag_satures_g": 3.1,
+      "fibres_g": 4.3,
+      "sel_g": 1.2
+    },
+    "masse_plat_g": 435,
+    "nutriscore": {
+      "lettre": "A",
+      "score": -2
+    },
+    "cout_portion": {
+      "eur": 3.35,
+      "complet": true,
+      "ingredients_sans_cout": []
+    }
+  },
+  {
+    "id": "salade_thon_haricots_rouges_mais",
+    "nom": "Salade de thon, haricots rouges et maïs",
+    "resume": "Salade express de placard, sauce citron et paprika.",
+    "cuisine": "americaine",
+    "type_plat": "salade",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 0,
+    "temps_total_min": 10,
+    "equipement": [],
+    "ingredients": [
+      {
+        "id": "thon_naturel",
+        "nom": "Thon au naturel (conserve)",
+        "quantite": 70.0,
+        "unite": "g",
+        "masse_g": 70.0,
+        "nom_piece": null,
+        "rayon": "conserves",
+        "preparation": "égoutté",
+        "cout_eur": 1.37,
+        "placard": false
+      },
+      {
+        "id": "haricots_rouges",
+        "nom": "Haricots rouges (conserve, égouttés)",
+        "quantite": 80.0,
+        "unite": "g",
+        "masse_g": 80.0,
+        "nom_piece": null,
+        "rayon": "conserves",
+        "preparation": "rincés",
+        "cout_eur": 0.54,
+        "placard": false
+      },
+      {
+        "id": "mais_doux",
+        "nom": "Maïs doux (conserve)",
+        "quantite": 50.0,
+        "unite": "g",
+        "masse_g": 50.0,
+        "nom_piece": null,
+        "rayon": "conserves",
+        "preparation": null,
+        "cout_eur": 0.23,
+        "placard": false
+      },
+      {
+        "id": "tomate",
+        "nom": "Tomate",
+        "quantite": 0.5,
+        "unite": "piece",
+        "masse_g": 61.5,
+        "nom_piece": {
+          "singulier": "tomate",
+          "pluriel": "tomates"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "en dés",
+        "cout_eur": 0.31,
+        "placard": false
+      },
+      {
+        "id": "oignon",
+        "nom": "Oignon",
+        "quantite": 0.25,
+        "unite": "piece",
+        "masse_g": 27.5,
+        "nom_piece": {
+          "singulier": "oignon",
+          "pluriel": "oignons"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "finement émincé",
+        "cout_eur": 0.08,
+        "placard": false
+      },
+      {
+        "id": "citron",
+        "nom": "Citron",
+        "quantite": 0.25,
+        "unite": "piece",
+        "masse_g": 12.0,
+        "nom_piece": {
+          "singulier": "citron",
+          "pluriel": "citrons"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "pressé",
+        "cout_eur": 0.16,
+        "placard": false
+      },
+      {
+        "id": "paprika",
+        "nom": "Paprika",
+        "quantite": 1.0,
+        "unite": "g",
+        "masse_g": 1.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.06,
+        "placard": true
+      },
+      {
+        "id": "huile_olive",
+        "nom": "Huile d'olive",
         "quantite": 5.0,
         "unite": "g",
         "masse_g": 5.0,
@@ -7891,38 +9544,181 @@
       }
     ],
     "etapes": [
-      "Saisir le poulet 6 à 8 min dans un peu d'huile.",
-      "Mélanger le jus de citron, la sauce soja, le gingembre et le reste de l'huile.",
-      "Assembler laitue, concombre, carotte et coriandre, ajouter le poulet tiède et la sauce."
+      "Mélanger l'huile, le jus de citron et le paprika.",
+      "Assembler haricots, maïs, tomate et oignon.",
+      "Ajouter le thon émietté et arroser de sauce."
     ],
     "regimes": [
-      "volaille"
+      "poisson"
     ],
     "allergenes": [
-      "gluten",
-      "soja"
+      "poissons"
     ],
     "sources_proteines": [
-      "blanc_poulet"
+      "thon_naturel"
     ],
     "nutrition_par_portion": {
-      "energie_kj": 895.5,
-      "energie_kcal": 213.4,
-      "proteines_g": 26.4,
-      "glucides_g": 7.7,
-      "sucres_g": 5.8,
-      "lipides_g": 7.2,
-      "ag_satures_g": 1.4,
-      "fibres_g": 3.5,
-      "sel_g": 1.3
+      "energie_kj": 1314.0,
+      "energie_kcal": 313.1,
+      "proteines_g": 27.6,
+      "glucides_g": 24.0,
+      "sucres_g": 5.7,
+      "lipides_g": 10.0,
+      "ag_satures_g": 2.0,
+      "fibres_g": 8.6,
+      "sel_g": 1.4
     },
-    "masse_plat_g": 361,
+    "masse_plat_g": 307,
     "nutriscore": {
       "lettre": "A",
-      "score": -4
+      "score": -1
     },
     "cout_portion": {
-      "eur": 3.01,
+      "eur": 2.79,
+      "complet": true,
+      "ingredients_sans_cout": []
+    }
+  },
+  {
+    "id": "salade_tiede_lentilles_corail_feta",
+    "nom": "Salade tiède de lentilles corail, carotte et feta",
+    "resume": "Lentilles corail juste fondantes, carotte, feta, citron et cumin.",
+    "cuisine": "mediterraneenne",
+    "type_plat": "salade",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 8,
+    "temps_total_min": 18,
+    "equipement": [
+      "plaques"
+    ],
+    "ingredients": [
+      {
+        "id": "lentilles_corail",
+        "nom": "Lentilles corail sèches",
+        "quantite": 70.0,
+        "unite": "g",
+        "masse_g": 70.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": "rincées",
+        "cout_eur": 0.36,
+        "placard": false
+      },
+      {
+        "id": "carotte",
+        "nom": "Carotte",
+        "quantite": 1.0,
+        "unite": "piece",
+        "masse_g": 61.0,
+        "nom_piece": {
+          "singulier": "carotte",
+          "pluriel": "carottes"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "râpée",
+        "cout_eur": 0.19,
+        "placard": false
+      },
+      {
+        "id": "oignon",
+        "nom": "Oignon",
+        "quantite": 0.25,
+        "unite": "piece",
+        "masse_g": 27.5,
+        "nom_piece": {
+          "singulier": "oignon",
+          "pluriel": "oignons"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "finement émincé",
+        "cout_eur": 0.08,
+        "placard": false
+      },
+      {
+        "id": "feta",
+        "nom": "Feta",
+        "quantite": 20.0,
+        "unite": "g",
+        "masse_g": 20.0,
+        "nom_piece": null,
+        "rayon": "cremerie",
+        "preparation": "émiettée",
+        "cout_eur": 0.25,
+        "placard": false
+      },
+      {
+        "id": "citron",
+        "nom": "Citron",
+        "quantite": 0.25,
+        "unite": "piece",
+        "masse_g": 12.0,
+        "nom_piece": {
+          "singulier": "citron",
+          "pluriel": "citrons"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "pressé",
+        "cout_eur": 0.16,
+        "placard": false
+      },
+      {
+        "id": "cumin",
+        "nom": "Cumin moulu",
+        "quantite": 1.0,
+        "unite": "g",
+        "masse_g": 1.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.07,
+        "placard": true
+      },
+      {
+        "id": "huile_olive",
+        "nom": "Huile d'olive",
+        "quantite": 6.0,
+        "unite": "g",
+        "masse_g": 6.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.07,
+        "placard": true
+      }
+    ],
+    "etapes": [
+      "Cuire les lentilles 6 à 8 min dans l'eau bouillante, jusqu'à ce qu'elles soient tendres sans se défaire.",
+      "Les égoutter délicatement et les rincer à l'eau tiède.",
+      "Mélanger l'huile, le jus de citron et le cumin.",
+      "Assembler lentilles, carotte, oignon et sauce, parsemer de feta."
+    ],
+    "regimes": [
+      "produit_laitier"
+    ],
+    "allergenes": [
+      "lait"
+    ],
+    "sources_proteines": [
+      "lentilles_corail"
+    ],
+    "nutrition_par_portion": {
+      "energie_kj": 1586.0,
+      "energie_kcal": 377.2,
+      "proteines_g": 23.4,
+      "glucides_g": 37.0,
+      "sucres_g": 5.5,
+      "lipides_g": 12.1,
+      "ag_satures_g": 4.5,
+      "fibres_g": 13.2,
+      "sel_g": 0.7
+    },
+    "masse_plat_g": 310,
+    "nutriscore": {
+      "lettre": "A",
+      "score": -7
+    },
+    "cout_portion": {
+      "eur": 1.18,
       "complet": true,
       "ingredients_sans_cout": []
     }
@@ -9150,6 +10946,180 @@
     },
     "cout_portion": {
       "eur": 3.32,
+      "complet": true,
+      "ingredients_sans_cout": []
+    }
+  },
+  {
+    "id": "tacos_colin_crudites",
+    "nom": "Tacos de colin, crudités et sauce citron",
+    "resume": "Colin poêlé aux épices dans des tortillas, laitue, tomate et sauce citron.",
+    "cuisine": "mexicaine",
+    "type_plat": "wrap",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 10,
+    "temps_total_min": 20,
+    "equipement": [
+      "plaques"
+    ],
+    "ingredients": [
+      {
+        "id": "colin_alaska",
+        "nom": "Filet de colin d'Alaska surgelé",
+        "quantite": 120.0,
+        "unite": "g",
+        "masse_g": 120.0,
+        "nom_piece": null,
+        "rayon": "surgeles",
+        "preparation": "décongelé, en morceaux",
+        "cout_eur": 1.44,
+        "placard": false
+      },
+      {
+        "id": "tortilla_ble",
+        "nom": "Tortilla de blé souple",
+        "quantite": 2.0,
+        "unite": "piece",
+        "masse_g": 80.0,
+        "nom_piece": {
+          "singulier": "tortilla",
+          "pluriel": "tortillas"
+        },
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.73,
+        "placard": false
+      },
+      {
+        "id": "laitue",
+        "nom": "Laitue",
+        "quantite": 0.25,
+        "unite": "piece",
+        "masse_g": 90.0,
+        "nom_piece": {
+          "singulier": "laitue",
+          "pluriel": "laitues"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "émincée",
+        "cout_eur": 0.3,
+        "placard": false
+      },
+      {
+        "id": "tomate",
+        "nom": "Tomate",
+        "quantite": 0.5,
+        "unite": "piece",
+        "masse_g": 61.5,
+        "nom_piece": {
+          "singulier": "tomate",
+          "pluriel": "tomates"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "en dés",
+        "cout_eur": 0.31,
+        "placard": false
+      },
+      {
+        "id": "fromage_blanc",
+        "nom": "Fromage blanc nature",
+        "quantite": 40.0,
+        "unite": "g",
+        "masse_g": 40.0,
+        "nom_piece": null,
+        "rayon": "cremerie",
+        "preparation": null,
+        "cout_eur": 0.12,
+        "placard": false
+      },
+      {
+        "id": "citron",
+        "nom": "Citron",
+        "quantite": 0.25,
+        "unite": "piece",
+        "masse_g": 12.0,
+        "nom_piece": {
+          "singulier": "citron",
+          "pluriel": "citrons"
+        },
+        "rayon": "fruits_legumes",
+        "preparation": "pressé",
+        "cout_eur": 0.16,
+        "placard": false
+      },
+      {
+        "id": "paprika",
+        "nom": "Paprika",
+        "quantite": 1.0,
+        "unite": "g",
+        "masse_g": 1.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.06,
+        "placard": true
+      },
+      {
+        "id": "cumin",
+        "nom": "Cumin moulu",
+        "quantite": 1.0,
+        "unite": "g",
+        "masse_g": 1.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.07,
+        "placard": true
+      },
+      {
+        "id": "huile_olive",
+        "nom": "Huile d'olive",
+        "quantite": 4.0,
+        "unite": "g",
+        "masse_g": 4.0,
+        "nom_piece": null,
+        "rayon": "epicerie",
+        "preparation": null,
+        "cout_eur": 0.05,
+        "placard": true
+      }
+    ],
+    "etapes": [
+      "Saisir le colin 6 min dans l'huile avec les épices.",
+      "Mélanger le fromage blanc et le jus de citron.",
+      "Chauffer les tortillas 30 s à la poêle.",
+      "Garnir de laitue, de tomate et de colin, napper de sauce."
+    ],
+    "regimes": [
+      "poisson",
+      "produit_laitier"
+    ],
+    "allergenes": [
+      "gluten",
+      "lait",
+      "poissons"
+    ],
+    "sources_proteines": [
+      "colin_alaska"
+    ],
+    "nutrition_par_portion": {
+      "energie_kj": 1875.8,
+      "energie_kcal": 445.3,
+      "proteines_g": 30.8,
+      "glucides_g": 48.8,
+      "sucres_g": 6.3,
+      "lipides_g": 12.9,
+      "ag_satures_g": 2.6,
+      "fibres_g": 4.6,
+      "sel_g": 1.8
+    },
+    "masse_plat_g": 382,
+    "nutriscore": {
+      "lettre": "A",
+      "score": 0
+    },
+    "cout_portion": {
+      "eur": 3.23,
       "complet": true,
       "ingredients_sans_cout": []
     }

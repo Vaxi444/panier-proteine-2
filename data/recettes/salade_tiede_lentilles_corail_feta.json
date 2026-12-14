@@ -1,0 +1,63 @@
+{
+  "version_schema": 1,
+  "id": "salade_tiede_lentilles_corail_feta",
+  "nom": "Salade tiède de lentilles corail, carotte et feta",
+  "resume": "Lentilles corail juste fondantes, carotte, feta, citron et cumin.",
+  "cuisine": "mediterraneenne",
+  "type_plat": "salade",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 8,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lentilles_corail",
+      "quantite": 70,
+      "unite": "g",
+      "preparation": "rincées"
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "râpée"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "finement émincé"
+    },
+    {
+      "ingredient": "feta",
+      "quantite": 20,
+      "unite": "g",
+      "preparation": "émiettée"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire les lentilles 6 à 8 min dans l'eau bouillante, jusqu'à ce qu'elles soient tendres sans se défaire.",
+    "Les égoutter délicatement et les rincer à l'eau tiède.",
+    "Mélanger l'huile, le jus de citron et le cumin.",
+    "Assembler lentilles, carotte, oignon et sauce, parsemer de feta."
+  ]
+}

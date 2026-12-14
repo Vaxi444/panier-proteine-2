@@ -1,0 +1,75 @@
+{
+  "version_schema": 1,
+  "id": "tacos_colin_crudites",
+  "nom": "Tacos de colin, crudités et sauce citron",
+  "resume": "Colin poêlé aux épices dans des tortillas, laitue, tomate et sauce citron.",
+  "cuisine": "mexicaine",
+  "type_plat": "wrap",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 10,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "colin_alaska",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": "décongelé, en morceaux"
+    },
+    {
+      "ingredient": "tortilla_ble",
+      "quantite": 2,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "laitue",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "émincée"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 4,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Saisir le colin 6 min dans l'huile avec les épices.",
+    "Mélanger le fromage blanc et le jus de citron.",
+    "Chauffer les tortillas 30 s à la poêle.",
+    "Garnir de laitue, de tomate et de colin, napper de sauce."
+  ]
+}

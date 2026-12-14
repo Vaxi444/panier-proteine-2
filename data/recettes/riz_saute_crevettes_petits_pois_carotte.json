@@ -1,7 +1,7 @@
 {
   "version_schema": 1,
-  "id": "riz_saute_poulet_petits_pois_carotte",
-  "nom": "Riz sauté au poulet, petits pois et carotte",
+  "id": "riz_saute_crevettes_petits_pois_carotte",
+  "nom": "Riz sauté aux crevettes, petits pois et carotte",
   "resume": "Riz sauté au soja et au gingembre, rapide et complet.",
   "cuisine": "asiatique",
   "type_plat": "riz",
@@ -18,10 +18,10 @@
       "preparation": null
     },
     {
-      "ingredient": "blanc_poulet",
+      "ingredient": "crevettes",
       "quantite": 80,
       "unite": "g",
-      "preparation": "en petits dés"
+      "preparation": "décongelées"
     },
     {
       "ingredient": "petits_pois",
@@ -68,7 +68,8 @@
   ],
   "etapes": [
     "Cuire le riz 10 à 12 min dans l'eau bouillante, l'égoutter et l'étaler pour qu'il refroidisse.",
-    "Saisir le poulet 5 min dans l'huile, ajouter l'oignon, la carotte, les petits pois et le gingembre, cuire 4 min.",
+    "Faire revenir l'oignon, la carotte, les petits pois et le gingembre 4 min dans l'huile.",
+    "Ajouter les crevettes et cuire 3 min, jusqu'à ce qu'elles soient roses.",
     "Ajouter le riz et faire sauter 3 min.",
     "Pousser le riz sur le côté, brouiller l'oeuf, mélanger et ajouter la sauce soja."
   ]

@@ -1,25 +1,23 @@
 {
   "version_schema": 1,
-  "id": "salade_grecque_poulet",
-  "nom": "Salade grecque au poulet",
-  "resume": "Tomate, concombre, oignon, feta et poulet grillé, sauce citron.",
+  "id": "salade_grecque_pois_chiches_feta",
+  "nom": "Salade grecque aux pois chiches et feta",
+  "resume": "Tomate, concombre, oignon, pois chiches et feta, sauce citron.",
   "cuisine": "mediterraneenne",
   "type_plat": "salade",
-  "temps_preparation_min": 15,
-  "temps_cuisson_min": 8,
-  "equipement": [
-    "plaques"
-  ],
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 0,
+  "equipement": [],
   "ingredients": [
     {
-      "ingredient": "blanc_poulet",
-      "quantite": 90,
+      "ingredient": "pois_chiches",
+      "quantite": 200,
       "unite": "g",
-      "preparation": "en lamelles"
+      "preparation": "rincés"
     },
     {
       "ingredient": "feta",
-      "quantite": 25,
+      "quantite": 40,
       "unite": "g",
       "preparation": "en dés"
     },
@@ -52,18 +50,11 @@
       "quantite": 6,
       "unite": "g",
       "preparation": null
-    },
-    {
-      "ingredient": "sel",
-      "quantite": 0.3,
-      "unite": "g",
-      "preparation": null
     }
   ],
   "etapes": [
-    "Saisir le poulet 6 à 8 min dans un peu d'huile, saler.",
-    "Mélanger le reste de l'huile, le jus de citron et le sel.",
-    "Assembler tomate, concombre et oignon, ajouter le poulet et la feta.",
-    "Arroser de sauce."
+    "Mélanger l'huile et le jus de citron.",
+    "Assembler tomate, concombre, oignon et pois chiches.",
+    "Ajouter la feta et arroser de sauce."
   ]
 }

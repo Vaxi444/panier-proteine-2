@@ -1,0 +1,63 @@
+{
+  "version_schema": 1,
+  "id": "salade_riz_saumon_concombre",
+  "nom": "Salade de riz au saumon, concombre et tomate",
+  "resume": "Riz, saumon poêlé, concombre et tomate, sauce citron.",
+  "cuisine": "mediterraneenne",
+  "type_plat": "salade",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 15,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "saumon",
+      "quantite": 90,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "concombre",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Cuire le riz 10 à 12 min dans l'eau bouillante, l'égoutter et le laisser tiédir.",
+    "Pendant ce temps, cuire le saumon 4 min de chaque côté à la poêle, puis l'émietter.",
+    "Mélanger l'huile, le jus de citron et le sel.",
+    "Assembler riz, concombre, tomate et saumon, arroser de sauce."
+  ]
+}

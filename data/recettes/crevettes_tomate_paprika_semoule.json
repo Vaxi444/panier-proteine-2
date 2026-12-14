@@ -1,0 +1,83 @@
+{
+  "version_schema": 1,
+  "id": "crevettes_tomate_paprika_semoule",
+  "nom": "Crevettes à la tomate et au paprika, semoule",
+  "resume": "Crevettes poêlées dans une sauce tomate épicée, semoule minute.",
+  "cuisine": "mediterraneenne",
+  "type_plat": "poelee",
+  "temps_preparation_min": 5,
+  "temps_cuisson_min": 10,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "crevettes",
+      "quantite": 90,
+      "unite": "g",
+      "preparation": "décongelées"
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "semoule",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 75,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    "Verser 75 ml d'eau bouillante sur la semoule, couvrir et laisser gonfler 5 min.",
+    "Faire revenir l'oignon 3 min dans l'huile, ajouter l'ail et les épices.",
+    "Ajouter les tomates et le sel, cuire 3 min.",
+    "Ajouter les crevettes et cuire 3 à 4 min, jusqu'à ce qu'elles soient roses.",
+    "Égrainer la semoule et servir avec les crevettes."
+  ]
+}
