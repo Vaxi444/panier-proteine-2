@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "shakshuka",
   "nom": "Shakshuka",
   "resume": "Oeufs pochés dans une sauce tomate au poivron et au cumin.",
@@ -73,9 +73,34 @@
     }
   ],
   "etapes": [
-    "Faire revenir l'oignon et le poivron dans l'huile 5 min.",
-    "Ajouter l'ail, les épices et les tomates, saler et laisser réduire 8 min.",
-    "Creuser 3 puits, y casser les oeufs, couvrir et cuire 6 à 7 min.",
-    "Parsemer de coriandre et servir dans la poêle."
-  ]
+    {
+      "texte": "Émincer 1/2 oignon, couper 1/2 poivron rouge en lanières et hacher 1 gousse d'ail.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon et le poivron 5 min.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Ajouter l'ail, 2 g de cumin et 2 g de paprika et remuer 1 min.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter 150 g de tomates concassées et 0,5 g de sel, laisser réduire 8 min à feu moyen-doux : la sauce doit épaissir.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Creuser 3 puits dans la sauce et y casser 3 oeufs.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Couvrir et cuire 6 à 7 min à feu doux, jusqu'à ce que les blancs soient pris.",
+      "duree_min": 7
+    },
+    {
+      "texte": "Parsemer de 3 g de coriandre ciselée et servir dans la poêle.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Pour des jaunes coulants, retirer du feu dès que les blancs sont pris."
 }

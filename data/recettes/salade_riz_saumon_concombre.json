@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "salade_riz_saumon_concombre",
   "nom": "Salade de riz au saumon, concombre et tomate",
   "resume": "Riz, saumon poêlé, concombre et tomate, sauce citron.",
@@ -55,9 +55,32 @@
     }
   ],
   "etapes": [
-    "Cuire le riz 10 à 12 min dans l'eau bouillante, l'égoutter et le laisser tiédir.",
-    "Pendant ce temps, cuire le saumon 4 min de chaque côté à la poêle, puis l'émietter.",
-    "Mélanger l'huile, le jus de citron et le sel.",
-    "Assembler riz, concombre, tomate et saumon, arroser de sauce."
-  ]
+    {
+      "texte": "Cuire 50 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons.",
+      "duree_min": 12
+    },
+    {
+      "texte": "Pendant ce temps, chauffer une poêle à feu moyen et cuire 90 g de saumon 4 min de chaque côté, jusqu'à ce qu'il soit opaque."
+    },
+    {
+      "texte": "Pendant ce temps, couper 1/4 de concombre et 1/2 tomate en dés."
+    },
+    {
+      "texte": "Égoutter le riz, le rincer à l'eau froide et bien l'égoutter.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Mélanger 5 g d'huile d'olive, le jus de 1/4 de citron et 0,3 g de sel.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Émietter le saumon en retirant la peau.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Assembler riz, concombre, tomate et saumon, arroser de sauce et mélanger.",
+      "duree_min": 2
+    }
+  ],
+  "astuce": "Rincer le riz cuit à l'eau froide : il refroidit vite et ne colle pas."
 }

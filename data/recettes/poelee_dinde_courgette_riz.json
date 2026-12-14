@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "poelee_dinde_courgette_riz",
   "nom": "Poêlée de dinde, courgette et riz",
   "resume": "Poêlée légère au citron et au paprika.",
@@ -67,9 +67,33 @@
     }
   ],
   "etapes": [
-    "Cuire le riz 11 min dans l'eau bouillante, puis l'égoutter.",
-    "Dorer la dinde 5 min dans l'huile avec le paprika.",
-    "Ajouter la courgette, les tomates concassées et l'ail, cuire 6 min et saler.",
-    "Mélanger avec le riz et arroser de jus de citron."
-  ]
+    {
+      "texte": "Cuire 50 g de riz 11 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter."
+    },
+    {
+      "texte": "Pendant ce temps, couper 80 g d'escalope de dinde et 1 courgette en dés, hacher 1 gousse d'ail.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Chauffer 6 g d'huile d'olive dans une poêle à feu vif et dorer la dinde 5 min avec 1 g de paprika.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Baisser à feu moyen, ajouter la courgette, 100 g de tomates concassées et l'ail.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Cuire 6 min en remuant, jusqu'à ce que la courgette soit tendre, puis saler (0,6 g).",
+      "duree_min": 6
+    },
+    {
+      "texte": "Ajouter le riz égoutté et mélanger 1 min.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Arroser du jus de 1/4 de citron et servir.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Ne pas surcharger la poêle : la dinde doit dorer, pas bouillir."
 }

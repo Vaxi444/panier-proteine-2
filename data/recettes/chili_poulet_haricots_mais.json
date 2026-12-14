@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "chili_poulet_haricots_mais",
   "nom": "Chili de poulet aux haricots rouges et maïs",
   "resume": "Chili doux au cumin et paprika, servi avec du riz.",
@@ -79,9 +79,33 @@
     }
   ],
   "etapes": [
-    "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
-    "Faire revenir l'oignon et le poivron 4 min dans l'huile, ajouter le poulet et les épices 3 min.",
-    "Ajouter les tomates, les haricots et le maïs, saler.",
-    "Mijoter 15 min à couvert et servir avec le riz."
-  ]
+    {
+      "texte": "Cuire 50 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter."
+    },
+    {
+      "texte": "Pendant ce temps, couper 80 g de blanc de poulet en petits dés, 1/2 poivron rouge en dés et émincer 1/2 oignon.",
+      "duree_min": 7
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon et le poivron 4 min.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Ajouter le poulet, 2 g de cumin et 2 g de paprika et cuire 3 min à feu moyen-vif, jusqu'à ce que le poulet blanchisse.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter 120 g de tomates concassées, 90 g de haricots rouges rincés, 40 g de maïs égoutté et 0,5 g de sel.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Couvrir et mijoter 15 min à feu doux : le poulet doit être cuit à coeur et la sauce épaisse.",
+      "duree_min": 15
+    },
+    {
+      "texte": "Servir le chili avec le riz.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Une pincée de cumin en plus au moment de servir réveille le chili."
 }

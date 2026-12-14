@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "soupe_haricots_rouges_mexicaine",
   "nom": "Soupe de haricots rouges à la mexicaine",
   "resume": "Soupe épaisse et mixée au cumin, maïs et fromage blanc.",
@@ -87,9 +87,34 @@
     }
   ],
   "etapes": [
-    "Faire revenir l'oignon, l'ail et les épices 3 min dans l'huile.",
-    "Ajouter les haricots, les lentilles, les tomates, 200 ml de bouillon et 100 ml d'eau, cuire 20 min.",
-    "Mixer, puis ajouter le maïs et chauffer 2 min.",
-    "Servir avec le fromage blanc."
-  ]
+    {
+      "texte": "Émincer 1/2 oignon et 1 gousse d'ail ; rincer 130 g de haricots rouges et 40 g de lentilles corail.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon, l'ail, 2 g de cumin et 1 g de paprika 3 min.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter les haricots, les lentilles, 100 g de tomates concassées, 200 ml de bouillon de légumes et 100 ml d'eau ; porter à ébullition.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Cuire 20 min à frémissement, jusqu'à ce que les lentilles soient fondues.",
+      "duree_min": 20
+    },
+    {
+      "texte": "Mixer la soupe jusqu'à ce qu'elle soit lisse.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Ajouter 40 g de maïs égoutté et chauffer 2 min.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Servir avec 50 g de fromage blanc.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Garder 1 cuillère de haricots entiers avant de mixer pour la texture."
 }

@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "pasta_e_ceci",
   "nom": "Pasta e ceci, pâtes aux pois chiches",
   "resume": "Plat italien mi-soupe mi-pâtes, tomate, ail et parmesan.",
@@ -62,9 +62,29 @@
     }
   ],
   "etapes": [
-    "Faire revenir l'oignon et l'ail 2 min dans l'huile.",
-    "Ajouter les tomates, les pois chiches et 250 ml de bouillon, porter à ébullition.",
-    "Ajouter les pâtes et cuire 10 à 12 min en remuant, jusqu'à ce que le liquide soit presque absorbé.",
-    "Servir avec le parmesan."
-  ]
+    {
+      "texte": "Émincer 1/4 d'oignon, hacher 1 gousse d'ail, rincer 130 g de pois chiches.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon et l'ail 2 min.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Ajouter 80 g de tomates concassées, les pois chiches et 250 ml de bouillon de légumes ; porter à ébullition.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter 60 g de pâtes complètes et cuire 10 à 12 min à petits bouillons, en remuant souvent pour qu'elles n'attachent pas.",
+      "duree_min": 12
+    },
+    {
+      "texte": "Le plat est prêt quand les pâtes sont tendres et le liquide presque absorbé ; ajouter un peu d'eau s'il réduit trop vite."
+    },
+    {
+      "texte": "Servir dans une assiette creuse, avec 10 g de parmesan râpé.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Écraser une cuillère de pois chiches dans la casserole rend la soupe plus onctueuse."
 }

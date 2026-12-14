@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "riz_haricots_rouges_creole",
   "nom": "Riz aux haricots rouges à la créole",
   "resume": "Haricots rouges mijotés à la tomate et au paprika, servis sur du riz.",
@@ -67,9 +67,33 @@
     }
   ],
   "etapes": [
-    "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
-    "Pendant ce temps, faire revenir l'oignon 4 min dans l'huile, ajouter l'ail et les épices.",
-    "Ajouter les tomates, les haricots et le sel, laisser mijoter 10 min.",
-    "Servir les haricots sur le riz."
-  ]
+    {
+      "texte": "Cuire 60 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter."
+    },
+    {
+      "texte": "Pendant ce temps, émincer 1/4 d'oignon, hacher 1 gousse d'ail, rincer et égoutter 160 g de haricots rouges.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon 4 min.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Ajouter l'ail, 2 g de paprika et 1 g de cumin et remuer 1 min.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter 100 g de tomates concassées, les haricots et 0,3 g de sel.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Laisser mijoter 10 min à feu doux, en écrasant quelques haricots pour épaissir la sauce.",
+      "duree_min": 10
+    },
+    {
+      "texte": "Servir les haricots sur le riz.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Un peu plus de paprika fumé, si on en a, donne un goût plus créole."
 }

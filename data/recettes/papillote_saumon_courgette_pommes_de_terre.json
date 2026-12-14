@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "papillote_saumon_courgette_pommes_de_terre",
   "nom": "Papillote de saumon au citron, courgette et pommes de terre",
   "resume": "Saumon et légumes cuits en papillote, tendres et parfumés au citron.",
@@ -49,9 +49,33 @@
     }
   ],
   "etapes": [
-    "Préchauffer le four à 200 °C.",
-    "Disposer les pommes de terre et la courgette sur une feuille de papier cuisson, arroser d'huile et saler.",
-    "Poser le saumon dessus, arroser de citron et fermer la papillote.",
-    "Cuire 25 min au four."
-  ]
+    {
+      "texte": "Préchauffer le four à 200 °C."
+    },
+    {
+      "texte": "Couper 1 pomme de terre en rondelles de 3 mm et 1/2 courgette en rondelles.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Disposer les légumes au centre d'une grande feuille de papier cuisson, arroser de 4 g d'huile d'olive et saler avec 0,2 g de sel.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Poser 100 g de saumon dessus, l'arroser du jus de 1/4 de citron et saler avec 0,1 g de sel.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Fermer la papillote en repliant les bords plusieurs fois pour qu'elle soit bien étanche.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Cuire 25 min au four : les pommes de terre doivent être tendres et le saumon se détacher en lamelles.",
+      "duree_min": 25
+    },
+    {
+      "texte": "Ouvrir la papillote avec précaution (vapeur brûlante) et servir.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Couper les pommes de terre très finement (3 mm) : elles cuisent en même temps que le saumon."
 }

@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "dal_lentilles_vertes_epinards",
   "nom": "Dal de lentilles vertes aux épinards",
   "resume": "Lentilles fondantes au curry et aux épinards, avec du riz.",
@@ -80,9 +80,32 @@
     }
   ],
   "etapes": [
-    "Faire revenir l'oignon, l'ail et les épices 2 min dans l'huile.",
-    "Ajouter les lentilles, les tomates et 250 ml d'eau, cuire 25 min à couvert.",
-    "Pendant ce temps, cuire le riz dans l'eau bouillante et l'égoutter.",
-    "Ajouter les épinards au dal 5 min avant la fin, saler et servir avec le riz."
-  ]
+    {
+      "texte": "Émincer 1/2 oignon et hacher 1 gousse d'ail ; rincer 70 g de lentilles vertes.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen, faire revenir l'oignon, l'ail, 3 g de curry et 1 g de cumin, 2 min.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Ajouter les lentilles, 80 g de tomates concassées et 250 ml d'eau, porter à ébullition.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Couvrir et cuire 25 min à feu doux, en remuant de temps en temps.",
+      "duree_min": 25
+    },
+    {
+      "texte": "Pendant ce temps, cuire 40 g de riz 10 à 12 min dans l'eau bouillante, à petits bouillons, puis l'égoutter."
+    },
+    {
+      "texte": "5 min avant la fin, ajouter 100 g d'épinards surgelés au dal : les lentilles doivent être tendres."
+    },
+    {
+      "texte": "Saler (0,5 g) et servir le dal avec le riz.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Saler en fin de cuisson : le sel dès le départ durcit la peau des lentilles vertes."
 }

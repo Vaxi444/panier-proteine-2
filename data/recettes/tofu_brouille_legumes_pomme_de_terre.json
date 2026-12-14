@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "tofu_brouille_legumes_pomme_de_terre",
   "nom": "Tofu brouillé aux légumes et pommes de terre sautées",
   "resume": "Brouillade végétale au curry, poivron et épinards.",
@@ -61,9 +61,28 @@
     }
   ],
   "etapes": [
-    "Faire sauter les pommes de terre 12 min dans la moitié de l'huile, à couvert, en remuant.",
-    "Dans une autre poêle, faire revenir l'oignon et le poivron 4 min dans le reste de l'huile.",
-    "Ajouter le tofu, les épinards, le curry et le sel, cuire 5 min.",
-    "Servir avec les pommes de terre."
-  ]
+    {
+      "texte": "Couper 1 pomme de terre en petits cubes, 1/2 poivron rouge en dés et émincer 1/4 d'oignon.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Chauffer 4 g d'huile d'olive dans une poêle à feu moyen, ajouter la pomme de terre, couvrir et cuire 12 min en remuant de temps en temps, jusqu'à ce qu'elle soit dorée et tendre.",
+      "duree_min": 12
+    },
+    {
+      "texte": "Pendant ce temps, dans une autre poêle, chauffer 4 g d'huile à feu moyen et faire revenir l'oignon et le poivron 4 min."
+    },
+    {
+      "texte": "Émietter 130 g de tofu à la main."
+    },
+    {
+      "texte": "Ajouter le tofu, 80 g d'épinards surgelés, 2 g de curry et 0,5 g de sel et cuire 5 min en remuant, jusqu'à ce que les épinards soient fondus.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Servir le tofu brouillé avec les pommes de terre.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Écraser le tofu à la main en gros morceaux : il imite mieux la texture des oeufs brouillés."
 }

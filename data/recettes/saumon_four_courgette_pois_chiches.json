@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "saumon_four_courgette_pois_chiches",
   "nom": "Saumon au four, courgette et pois chiches rôtis",
   "resume": "Un plat au four : saumon, courgette et pois chiches au paprika.",
@@ -61,9 +61,32 @@
     }
   ],
   "etapes": [
-    "Préchauffer le four à 210 °C.",
-    "Mélanger courgette, pois chiches et oignon avec l'huile, le paprika et le sel dans un plat.",
-    "Rôtir 10 min, ajouter le saumon et cuire encore 10 à 12 min.",
-    "Arroser de jus de citron avant de servir."
-  ]
+    {
+      "texte": "Préchauffer le four à 210 °C."
+    },
+    {
+      "texte": "Couper 1 courgette en demi-rondelles et 1/4 d'oignon en lamelles ; rincer et sécher 80 g de pois chiches.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Mélanger dans un plat la courgette, les pois chiches et l'oignon avec 6 g d'huile d'olive, 1 g de paprika et 0,5 g de sel.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Rôtir 10 min.",
+      "duree_min": 10
+    },
+    {
+      "texte": "Poser 90 g de saumon au milieu des légumes et cuire encore 10 à 12 min : il est cuit quand il se détache en lamelles.",
+      "duree_min": 11
+    },
+    {
+      "texte": "Arroser du jus de 1/4 de citron."
+    },
+    {
+      "texte": "Servir directement dans le plat.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Des pois chiches bien secs deviennent croustillants au four."
 }

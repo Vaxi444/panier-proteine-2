@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "omelette_champignons_pomme_de_terre_micro_ondes",
   "nom": "Omelette aux champignons et pomme de terre au micro-ondes",
   "resume": "Tout au micro-ondes, dans un bol, en 10 minutes.",
@@ -49,9 +49,34 @@
     }
   ],
   "etapes": [
-    "Cuire la pomme de terre 4 min au micro-ondes dans un bol couvert avec 1 cuillère d'eau.",
-    "Ajouter les champignons et l'oignon, cuire 1 min.",
-    "Battre les oeufs avec le fromage blanc et le sel, les verser dans le bol.",
-    "Cuire 3 à 4 min par séquences de 1 min en remuant entre chaque, jusqu'à ce que l'omelette soit prise."
-  ]
+    {
+      "texte": "Couper 1 pomme de terre en petits dés, émincer 3 champignons et 1/4 d'oignon.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Cuire la pomme de terre 4 min au micro-ondes à 800 W, dans un grand bol couvert avec 1 cuillère à soupe d'eau.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Ajouter les champignons et l'oignon, couvrir et cuire 1 min.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Battre 3 oeufs avec 30 g de fromage blanc et 0,4 g de sel.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Verser les oeufs dans le bol et cuire 1 min à 800 W.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Remuer, puis poursuivre par séquences de 1 min en remuant entre chaque, 2 à 3 min au total.",
+      "duree_min": 3
+    },
+    {
+      "texte": "L'omelette est prête quand elle est prise mais encore moelleuse : servir aussitôt.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Remuer entre chaque minute de cuisson : l'omelette cuit de façon égale sans durcir sur les bords."
 }

@@ -134,11 +134,40 @@
       }
     ],
     "etapes": [
-      "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
-      "Faire revenir l'oignon 2 min dans l'huile, ajouter la dinde et la carotte.",
-      "Verser 150 ml de bouillon, couvrir et mijoter 12 min ; ajouter les champignons et cuire 6 min.",
-      "Hors du feu, lier avec le fromage blanc et le jus de citron, servir avec le riz."
+      {
+        "texte": "Couper 100 g d'escalope de dinde en morceaux de 2 cm, 4 champignons en quartiers, 1 carotte en rondelles et émincer 1/2 oignon.",
+        "duree_min": 8
+      },
+      {
+        "texte": "Porter une casserole d'eau à ébullition, y verser 50 g de riz et cuire 10 à 12 min à petits bouillons, jusqu'à ce qu'il soit tendre ; égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, chauffer 3 g d'huile d'olive (1/2 cuillère à café) dans une sauteuse à feu moyen et faire revenir l'oignon 2 min, sans coloration.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Ajouter la dinde et la carotte et remuer 2 min, jusqu'à ce que la dinde blanchisse.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Verser 150 ml de bouillon de légumes, porter à frémissement, couvrir et mijoter 12 min à feu doux.",
+        "duree_min": 12
+      },
+      {
+        "texte": "Ajouter les champignons et cuire 6 min à découvert : ils doivent être tendres et la sauce un peu réduite.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Retirer du feu, attendre 1 min, puis incorporer 50 g de fromage blanc et le jus de 1/4 de citron.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Servir la blanquette sur le riz.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Le fromage blanc tranche s'il bout : toujours l'ajouter hors du feu.",
     "regimes": [
       "produit_laitier",
       "volaille"
@@ -317,11 +346,36 @@
       }
     ],
     "etapes": [
-      "Porter à frémissement 250 ml de bouillon et 150 ml d'eau avec le gingembre et l'ail.",
-      "Ajouter le riz et la carotte, cuire 8 min.",
-      "Ajouter les champignons, les épinards et le tofu, cuire 5 min.",
-      "Ajouter la sauce soja et servir bien chaud."
+      {
+        "texte": "Couper 130 g de tofu en cubes de 2 cm, 3 champignons en lamelles, 1 carotte en fines rondelles, 5 g de gingembre en fines lamelles et émincer 1 gousse d'ail.",
+        "duree_min": 8
+      },
+      {
+        "texte": "Dans une casserole, porter à frémissement 250 ml de bouillon de légumes et 150 ml d'eau avec le gingembre et l'ail, à feu moyen-vif.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter 40 g de riz et la carotte, et cuire 8 min à petit frémissement.",
+        "duree_min": 8
+      },
+      {
+        "texte": "Ajouter les champignons et 80 g d'épinards surgelés et cuire 3 min.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter le tofu et chauffer 2 min sans faire bouillir fort, pour qu'il reste entier.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Hors du feu, ajouter 8 g de sauce soja (2 cuillères à café) : le riz doit être tendre.",
+        "duree_min": null
+      },
+      {
+        "texte": "Servir bien chaud dans un grand bol.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "La sauce soja s'ajoute en fin de cuisson : elle garde son parfum et sale juste ce qu'il faut.",
     "regimes": [],
     "allergenes": [
       "celeri",
@@ -501,12 +555,36 @@
       }
     ],
     "etapes": [
-      "Mélanger la dinde, l'oeuf, l'oignon, l'ail, le paprika et une pincée de sel, former 6 boulettes.",
-      "Les badigeonner d'huile et cuire 10 à 12 min à 190 °C dans l'airfryer, en les retournant à mi-cuisson.",
-      "Cuire les pommes de terre et le brocoli 15 min dans l'eau bouillante salée.",
-      "Écraser les pommes de terre avec le fromage blanc.",
-      "Servir les boulettes avec la purée et le brocoli."
+      {
+        "texte": "Hacher finement 110 g d'escalope de dinde au couteau, puis hacher très finement 1/4 d'oignon et 1 gousse d'ail.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Mélanger la dinde, l'oeuf battu, l'oignon, l'ail, 1 g de paprika et une pincée de sel, puis former 6 boulettes.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Éplucher 1 pomme de terre et demie, la couper en cubes et la cuire 15 min dans l'eau bouillante salée, avec 100 g de brocoli surgelé les 6 dernières minutes.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, badigeonner les boulettes de 3 g d'huile d'olive et les cuire 10 à 12 min à 190 °C dans l'airfryer, en les retournant à mi-cuisson.",
+        "duree_min": 12
+      },
+      {
+        "texte": "Les boulettes sont cuites quand elles sont dorées et que l'intérieur n'est plus rosé.",
+        "duree_min": null
+      },
+      {
+        "texte": "Égoutter les pommes de terre et le brocoli, puis écraser les pommes de terre au presse-purée avec 40 g de fromage blanc et le reste du sel.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Servir les boulettes avec la purée et le brocoli.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Des mains mouillées empêchent la farce de coller en formant les boulettes.",
     "regimes": [
       "oeuf",
       "produit_laitier",
@@ -688,11 +766,36 @@
       }
     ],
     "etapes": [
-      "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
-      "Chauffer les haricots 3 min avec le cumin et le sel.",
-      "Mélanger le fromage blanc et le jus de citron.",
-      "Disposer riz, haricots, maïs, avocat, tomate et oignon dans un bol, ajouter la sauce."
+      {
+        "texte": "Cuire 60 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, couper 1/2 tomate et 1/3 d'avocat en dés et émincer finement 1/4 d'oignon.",
+        "duree_min": 8
+      },
+      {
+        "texte": "Rincer et égoutter 120 g de haricots rouges et égoutter 50 g de maïs.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Chauffer les haricots 3 min à feu moyen dans une petite casserole avec 1 g de cumin (1/2 cuillère à café) et une pincée de sel.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Mélanger 60 g de fromage blanc avec le jus de 1/4 de citron.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Égoutter le riz et le mettre au fond d'un bol.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Disposer dessus les haricots, le maïs, l'avocat, la tomate et l'oignon, puis napper de sauce.",
+        "duree_min": 2
+      }
     ],
+    "astuce": "Rincer l'oignon émincé à l'eau froide adoucit son goût cru.",
     "regimes": [
       "produit_laitier"
     ],
@@ -868,12 +971,36 @@
       }
     ],
     "etapes": [
-      "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
-      "Faire revenir le poivron et l'oignon 6 min dans l'huile avec les épices.",
-      "Ajouter les crevettes et le sel, cuire 3 min.",
-      "Mélanger le fromage blanc et le jus de citron.",
-      "Servir les crevettes et les légumes sur le riz avec la sauce."
+      {
+        "texte": "Cuire 50 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, couper 1/2 poivron rouge en lanières et 1/2 oignon en lamelles ; éponger 80 g de crevettes décongelées.",
+        "duree_min": 7
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen-vif, ajouter le poivron, l'oignon, 2 g de paprika et 1 g de cumin.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Faire revenir 6 min en remuant, jusqu'à ce que les légumes soient tendres et légèrement colorés.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Ajouter les crevettes et 0,3 g de sel et cuire 3 min, jusqu'à ce qu'elles soient roses et opaques.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Mélanger 40 g de fromage blanc avec le jus de 1/4 de citron.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Servir les crevettes et les légumes sur le riz, avec la sauce.",
+        "duree_min": 2
+      }
     ],
+    "astuce": "Les crevettes cuisent vite : dès qu'elles sont roses, c'est prêt, sinon elles durcissent.",
     "regimes": [
       "fruits_de_mer",
       "produit_laitier"
@@ -1064,11 +1191,32 @@
       }
     ],
     "etapes": [
-      "Cuire le riz dans l'eau bouillante selon le paquet.",
-      "Saisir la dinde 5 min dans l'huile avec le cumin, le paprika et le sel.",
-      "Réchauffer les haricots 2 min dans la même poêle.",
-      "Disposer tous les éléments dans un bol et arroser de jus de citron."
+      {
+        "texte": "Cuire 50 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, couper 80 g d'escalope de dinde en lanières, 1/2 tomate et 1/3 d'avocat en dés ; rincer 100 g de haricots rouges et égoutter 50 g de maïs.",
+        "duree_min": 8
+      },
+      {
+        "texte": "Chauffer 4 g d'huile d'olive dans une poêle à feu vif et saisir la dinde 5 min avec 2 g de cumin, 1 g de paprika et 0,5 g de sel, jusqu'à ce qu'elle soit dorée.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Baisser à feu moyen, ajouter les haricots dans la même poêle et réchauffer 2 min.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Disposer le riz dans un bol, puis la dinde, les haricots, le maïs, l'avocat et la tomate.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Arroser du jus de 1/4 de citron et servir.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Réchauffer les haricots dans la poêle de la dinde : ils prennent le goût des épices.",
     "regimes": [
       "volaille"
     ],
@@ -1221,11 +1369,36 @@
       }
     ],
     "etapes": [
-      "Cuire le riz 11 min dans l'eau bouillante, puis l'égoutter.",
-      "Saisir le saumon 2 min par face dans une poêle chaude sans matière grasse.",
-      "Mélanger la sauce soja, le jus de citron et le gingembre.",
-      "Disposer le riz, le saumon et les légumes dans un bol, arroser de sauce."
+      {
+        "texte": "Cuire 50 g de riz 11 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, couper 120 g de saumon en cubes de 3 cm, 1/2 avocat en tranches, 1/4 de concombre en dés et râper 1/2 carotte.",
+        "duree_min": 8
+      },
+      {
+        "texte": "Mélanger 8 g de sauce soja (2 cuillères à café), le jus de 1/4 de citron et 3 g de gingembre râpé.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Chauffer une poêle à feu vif, sans matière grasse.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Saisir le saumon 2 min par face : il doit être doré dehors et encore rosé au centre.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Disposer le riz dans un bol avec le saumon, l'avocat, le concombre et la carotte.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Arroser de sauce et servir.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Un saumon encore un peu nacré au centre reste fondant.",
     "regimes": [
       "poisson"
     ],
@@ -1350,11 +1523,36 @@
       }
     ],
     "etapes": [
-      "Mélanger la patate douce avec la moitié de l'huile et le paprika, cuire 10 min à 200 °C à l'airfryer.",
-      "Mélanger le tofu avec la sauce soja et le reste de l'huile, l'ajouter et cuire encore 10 min en secouant à mi-cuisson.",
-      "Pendant ce temps, cuire le brocoli 4 min au micro-ondes, couvert, avec un peu d'eau.",
-      "Servir le tofu, la patate douce et le brocoli ensemble."
+      {
+        "texte": "Couper 1 patate douce en cubes de 2 cm et 130 g de tofu en dés ; éponger le tofu avec du papier absorbant.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Mélanger la patate douce avec 3 g d'huile d'olive et 1 g de paprika.",
+        "duree_min": 1
+      },
+      {
+        "texte": "La cuire 10 min à 200 °C dans l'airfryer.",
+        "duree_min": 10
+      },
+      {
+        "texte": "Pendant ce temps, mélanger le tofu avec 6 g de sauce soja et 3 g d'huile d'olive.",
+        "duree_min": null
+      },
+      {
+        "texte": "Ajouter le tofu dans le panier et cuire encore 10 min à 200 °C, en secouant à mi-cuisson : la patate douce doit être tendre et le tofu doré.",
+        "duree_min": 10
+      },
+      {
+        "texte": "Pendant ce temps, cuire 100 g de brocoli surgelé 4 min au micro-ondes à 800 W, dans un bol couvert avec 1 cuillère à soupe d'eau, puis l'égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Servir le tofu, la patate douce et le brocoli dans un bol.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Bien éponger le tofu avant de le mariner : il dore et croustille mieux.",
     "regimes": [],
     "allergenes": [
       "gluten",
@@ -1529,12 +1727,40 @@
       }
     ],
     "etapes": [
-      "Cuire les lentilles 20 min dans l'eau bouillante, puis les égoutter.",
-      "Pendant ce temps, faire revenir l'oignon et le poivron dans l'huile 4 min.",
-      "Ajouter l'ail et les épices, cuire 1 min.",
-      "Ajouter les tomates, les haricots et les lentilles, saler.",
-      "Laisser mijoter 15 min à couvert."
+      {
+        "texte": "Rincer 70 g de lentilles vertes, les plonger dans une casserole d'eau froide non salée, porter à ébullition et cuire 20 min à frémissement ; égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, émincer 1/2 oignon, couper 1/2 poivron rouge en dés et hacher 1 gousse d'ail.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon et le poivron 4 min.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Ajouter l'ail, 2 g de cumin et 2 g de paprika et remuer 1 min, sans laisser brûler.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter 130 g de tomates concassées et 60 g de haricots rouges rincés, puis 0,8 g de sel.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter les lentilles égouttées dès qu'elles sont tendres.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Couvrir et laisser mijoter 15 min à feu doux, en remuant de temps en temps : la sauce doit épaissir.",
+        "duree_min": 15
+      },
+      {
+        "texte": "Goûter, rectifier l'assaisonnement et servir bien chaud.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Le chili est encore meilleur le lendemain : il se garde 2 jours au réfrigérateur.",
     "regimes": [],
     "allergenes": [],
     "sources_proteines": [
@@ -1715,11 +1941,36 @@
       }
     ],
     "etapes": [
-      "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
-      "Faire revenir l'oignon et le poivron 4 min dans l'huile, ajouter le poulet et les épices 3 min.",
-      "Ajouter les tomates, les haricots et le maïs, saler.",
-      "Mijoter 15 min à couvert et servir avec le riz."
+      {
+        "texte": "Cuire 50 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, couper 80 g de blanc de poulet en petits dés, 1/2 poivron rouge en dés et émincer 1/2 oignon.",
+        "duree_min": 7
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon et le poivron 4 min.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Ajouter le poulet, 2 g de cumin et 2 g de paprika et cuire 3 min à feu moyen-vif, jusqu'à ce que le poulet blanchisse.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter 120 g de tomates concassées, 90 g de haricots rouges rincés, 40 g de maïs égoutté et 0,5 g de sel.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Couvrir et mijoter 15 min à feu doux : le poulet doit être cuit à coeur et la sauce épaisse.",
+        "duree_min": 15
+      },
+      {
+        "texte": "Servir le chili avec le riz.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Une pincée de cumin en plus au moment de servir réveille le chili.",
     "regimes": [
       "volaille"
     ],
@@ -1858,11 +2109,40 @@
       }
     ],
     "etapes": [
-      "Préchauffer le four à 200 °C.",
-      "Rôtir les pommes de terre avec la moitié de l'huile et le sel 20 min.",
-      "Ajouter le colin arrosé de citron et cuire 12 à 15 min.",
-      "Réchauffer les épinards 5 min à la poêle avec l'ail et le reste d'huile, puis servir."
+      {
+        "texte": "Préchauffer le four à 200 °C.",
+        "duree_min": null
+      },
+      {
+        "texte": "Couper 1 pomme de terre en 8 quartiers et les mélanger dans un plat avec 3 g d'huile d'olive et 0,4 g de sel.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Enfourner 20 min en retournant les quartiers à mi-cuisson : ils doivent commencer à dorer.",
+        "duree_min": 20
+      },
+      {
+        "texte": "Pendant ce temps, éponger 110 g de colin décongelé avec du papier absorbant et presser 1/4 de citron.",
+        "duree_min": null
+      },
+      {
+        "texte": "Poser le colin sur les pommes de terre, l'arroser du jus de citron, saler avec 0,2 g de sel et cuire 12 à 15 min : la chair est cuite quand elle devient opaque et s'effeuille à la fourchette.",
+        "duree_min": 15
+      },
+      {
+        "texte": "Pendant les 5 dernières minutes, chauffer 3 g d'huile dans une poêle à feu moyen et faire revenir 1 gousse d'ail hachée 30 s.",
+        "duree_min": null
+      },
+      {
+        "texte": "Ajouter 150 g d'épinards surgelés et cuire 5 min en remuant, jusqu'à ce que l'eau rendue se soit évaporée.",
+        "duree_min": null
+      },
+      {
+        "texte": "Servir le colin et les pommes de terre avec les épinards.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Décongeler le colin la veille au réfrigérateur : il rend moins d'eau à la cuisson.",
     "regimes": [
       "poisson"
     ],
@@ -2011,11 +2291,32 @@
       }
     ],
     "etapes": [
-      "Disposer la courgette dans un plat, poser le colin dessus, arroser d'huile et de citron, saler et saupoudrer de paprika.",
-      "Couvrir et cuire 7 à 8 min au micro-ondes à 800 W, jusqu'à ce que le colin s'effeuille.",
-      "Pendant ce temps, chauffer l'eau 1 min au micro-ondes, la verser sur la semoule et couvrir 5 min.",
-      "Égrainer la semoule et servir avec le colin, la courgette et le jus de cuisson."
+      {
+        "texte": "Chauffer 65 ml d'eau 1 min au micro-ondes à 800 W, jusqu'à ébullition, la verser sur 50 g de semoule, couvrir et laisser gonfler.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Couper 1/2 courgette en fines rondelles et les étaler dans un plat allant au micro-ondes.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Poser 110 g de colin surgelé dessus, arroser de 5 g d'huile d'olive et du jus de 1/4 de citron, saler (0,3 g) et saupoudrer de 1 g de paprika.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Couvrir d'une assiette ou d'un couvercle et cuire 7 à 8 min au micro-ondes à 800 W.",
+        "duree_min": 8
+      },
+      {
+        "texte": "Vérifier la cuisson : le colin est cuit quand il est opaque et s'effeuille à la fourchette ; sinon, prolonger 1 min.",
+        "duree_min": null
+      },
+      {
+        "texte": "Égrainer la semoule à la fourchette et servir avec le colin, la courgette et le jus de cuisson.",
+        "duree_min": 2
+      }
     ],
+    "astuce": "Le colin peut cuire directement surgelé : prolonger d'1 min s'il est épais.",
     "regimes": [
       "poisson"
     ],
@@ -2193,11 +2494,36 @@
       }
     ],
     "etapes": [
-      "Mélanger le colin avec la moitié du fromage blanc, les épices, l'ail, le gingembre, le citron et le sel.",
-      "Étaler dans un plat et rôtir 12 à 15 min à 220 °C.",
-      "Pendant ce temps, cuire le riz dans l'eau bouillante et l'égoutter.",
-      "Mélanger le concombre au reste du fromage blanc et servir avec le colin et le riz."
+      {
+        "texte": "Préchauffer le four à 220 °C.",
+        "duree_min": null
+      },
+      {
+        "texte": "Éponger 130 g de colin décongelé et le couper en gros dés.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Mélanger 30 g de fromage blanc, 3 g de curry, 1 g de paprika, 1 gousse d'ail écrasée, 3 g de gingembre râpé, le jus de 1/4 de citron et 0,4 g de sel ; enrober le colin.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Étaler le colin dans un plat et rôtir 12 à 15 min : il doit être opaque et légèrement doré sur les bords.",
+        "duree_min": 15
+      },
+      {
+        "texte": "Pendant ce temps, cuire 60 g de riz 10 à 12 min dans l'eau bouillante, à petits bouillons, puis l'égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Couper 1/4 de concombre en dés et le mélanger aux 30 g de fromage blanc restants.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Servir le colin avec le riz et la sauce au concombre.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Laisser mariner le colin 30 min au frais si on a le temps : il sera encore plus parfumé.",
     "regimes": [
       "poisson",
       "produit_laitier"
@@ -2388,12 +2714,36 @@
       }
     ],
     "etapes": [
-      "Faire revenir l'oignon 3 min dans l'huile avec les épices.",
-      "Ajouter la carotte, les tomates, 120 ml de bouillon et 80 ml d'eau, cuire 10 min.",
-      "Ajouter la courgette et les pois chiches et cuire encore 10 min.",
-      "Verser 70 ml d'eau bouillante sur la semoule, couvrir 5 min puis égrainer.",
-      "Servir la semoule avec les légumes et les pois chiches."
+      {
+        "texte": "Émincer 1/2 oignon, couper 1 carotte en rondelles et 1/2 courgette en cubes ; rincer 140 g de pois chiches.",
+        "duree_min": 8
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon 3 min avec 2 g de cumin et 2 g de paprika.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter la carotte, 100 g de tomates concassées, 120 ml de bouillon de légumes et 80 ml d'eau ; porter à frémissement et cuire 10 min.",
+        "duree_min": 10
+      },
+      {
+        "texte": "Ajouter la courgette et les pois chiches et cuire encore 10 min à feu doux : la carotte doit être tendre.",
+        "duree_min": 10
+      },
+      {
+        "texte": "Pendant ce temps, porter 70 ml d'eau à ébullition, la verser sur 60 g de semoule, couvrir et laisser gonfler 5 min.",
+        "duree_min": null
+      },
+      {
+        "texte": "Égrainer la semoule à la fourchette.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Servir la semoule dans une assiette creuse, avec les légumes, les pois chiches et leur bouillon.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Une cuillère du bouillon des légumes sur la semoule la rend plus parfumée.",
     "regimes": [],
     "allergenes": [
       "celeri",
@@ -2566,12 +2916,36 @@
       }
     ],
     "etapes": [
-      "Verser 75 ml d'eau bouillante sur la semoule, couvrir et laisser gonfler 5 min.",
-      "Faire revenir l'oignon 3 min dans l'huile, ajouter l'ail et les épices.",
-      "Ajouter les tomates et le sel, cuire 3 min.",
-      "Ajouter les crevettes et cuire 3 à 4 min, jusqu'à ce qu'elles soient roses.",
-      "Égrainer la semoule et servir avec les crevettes."
+      {
+        "texte": "Porter 75 ml d'eau à ébullition, la verser sur 60 g de semoule, couvrir et laisser gonfler 5 min.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Pendant ce temps, émincer 1/4 d'oignon, hacher 1 gousse d'ail et éponger 90 g de crevettes décongelées.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon 3 min.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter l'ail, 2 g de paprika et 1 g de cumin, remuer 30 s.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter 100 g de tomates concassées et 0,3 g de sel, cuire 3 min à feu moyen.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter les crevettes et cuire 3 min, jusqu'à ce qu'elles soient roses et opaques.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Égrainer la semoule et servir avec les crevettes et la sauce.",
+        "duree_min": null
+      }
     ],
+    "astuce": "Ajouter les crevettes en dernier : elles cuisent en 3 min et restent tendres.",
     "regimes": [
       "fruits_de_mer"
     ],
@@ -2746,12 +3120,36 @@
       }
     ],
     "etapes": [
-      "Cuire le riz 10 à 12 min dans l'eau bouillante, puis l'égoutter.",
-      "Faire revenir l'oignon dans l'huile 3 min, ajouter l'ail, le gingembre et le curry 1 min.",
-      "Ajouter les tomates et les épinards, saler et laisser mijoter 8 min.",
-      "Déposer le colin dans la sauce, couvrir et cuire 6 à 8 min à feu doux, jusqu'à ce qu'il s'effeuille.",
-      "Servir avec le riz."
+      {
+        "texte": "Cuire 60 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, émincer 1/2 oignon, hacher 1 gousse d'ail, râper 5 g de gingembre et couper 110 g de colin décongelé en gros morceaux.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Chauffer 6 g d'huile d'olive dans une sauteuse à feu moyen, faire revenir l'oignon 3 min.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter l'ail, le gingembre et 3 g de curry et remuer 1 min.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter 120 g de tomates concassées, 150 g d'épinards surgelés et 0,5 g de sel ; laisser mijoter 8 min à feu moyen-doux.",
+        "duree_min": 8
+      },
+      {
+        "texte": "Déposer le colin dans la sauce, couvrir et cuire 6 à 8 min à feu doux, jusqu'à ce qu'il soit opaque et s'effeuille.",
+        "duree_min": 8
+      },
+      {
+        "texte": "Servir le curry avec le riz.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Ne pas remuer une fois le colin posé dans la sauce : il resterait en gros morceaux.",
     "regimes": [
       "poisson"
     ],
@@ -2937,11 +3335,40 @@
       }
     ],
     "etapes": [
-      "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
-      "Faire revenir l'oignon dans l'huile 3 min, ajouter l'ail, le gingembre et le curry 1 min.",
-      "Ajouter les tomates, les épinards et les pois chiches, saler et mijoter 12 min.",
-      "Hors du feu, ajouter le fromage blanc et servir avec le riz."
+      {
+        "texte": "Cuire 50 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, émincer 1/2 oignon, hacher 1 gousse d'ail, râper 5 g de gingembre et rincer 160 g de pois chiches.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon 3 min.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter l'ail, le gingembre et 3 g de curry et remuer 1 min.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter 120 g de tomates concassées, 100 g d'épinards surgelés, les pois chiches et 0,5 g de sel.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Laisser mijoter 12 min à feu doux, en remuant de temps en temps, jusqu'à ce que la sauce épaississe.",
+        "duree_min": 12
+      },
+      {
+        "texte": "Hors du feu, incorporer 40 g de fromage blanc.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Servir avec le riz.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Hors du feu, le fromage blanc donne une sauce crémeuse sans trancher.",
     "regimes": [
       "produit_laitier"
     ],
@@ -3115,12 +3542,36 @@
       }
     ],
     "etapes": [
-      "Verser 65 ml d'eau bouillante sur la semoule, couvrir et laisser gonfler 5 min.",
-      "Faire revenir l'oignon 3 min dans l'huile, ajouter l'ail et le curry.",
-      "Ajouter les tomates et les épinards, cuire 5 min.",
-      "Ajouter le tofu et le sel, chauffer 2 min.",
-      "Égrainer la semoule et servir avec le curry."
+      {
+        "texte": "Porter 65 ml d'eau à ébullition, la verser sur 50 g de semoule, couvrir et laisser gonfler 5 min.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Pendant ce temps, émincer 1/4 d'oignon, hacher 1 gousse d'ail et couper 150 g de tofu en dés.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon 3 min.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter l'ail et 3 g de curry et remuer 30 s.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter 80 g de tomates concassées et 100 g d'épinards surgelés et cuire 5 min, jusqu'à ce que les épinards soient fondus.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Ajouter le tofu et 0,4 g de sel et chauffer 2 min, en remuant délicatement.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Égrainer la semoule et servir avec le curry.",
+        "duree_min": null
+      }
     ],
+    "astuce": "Les épinards surgelés cuisent directement dans la sauce, pas besoin de les décongeler.",
     "regimes": [],
     "allergenes": [
       "gluten",
@@ -3317,11 +3768,36 @@
       }
     ],
     "etapes": [
-      "Faire revenir l'oignon, l'ail, le gingembre et les épices dans l'huile 2 min.",
-      "Ajouter les lentilles, les tomates et 250 ml d'eau.",
-      "Cuire 15 à 18 min en remuant, jusqu'à ce que les lentilles soient fondantes.",
-      "Saler et servir avec le fromage blanc et la coriandre."
+      {
+        "texte": "Rincer 90 g de lentilles corail à l'eau froide jusqu'à ce que l'eau soit claire.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Émincer 1/2 oignon, hacher 1 gousse d'ail et râper 5 g de gingembre.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen, faire revenir l'oignon, l'ail et le gingembre avec 4 g de curry et 2 g de cumin, 2 min.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Ajouter les lentilles, 100 g de tomates concassées et 250 ml d'eau, porter à ébullition.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Baisser à feu doux et cuire 15 à 18 min en remuant souvent, jusqu'à ce que les lentilles soient fondantes et le dal épais.",
+        "duree_min": 17
+      },
+      {
+        "texte": "Ajouter 0,8 g de sel et un peu d'eau si le dal est trop épais.",
+        "duree_min": null
+      },
+      {
+        "texte": "Servir avec 50 g de fromage blanc et 3 g de coriandre ciselée.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Les lentilles corail n'ont pas besoin de trempage : un simple rinçage suffit.",
     "regimes": [
       "produit_laitier"
     ],
@@ -3507,11 +3983,36 @@
       }
     ],
     "etapes": [
-      "Faire revenir l'oignon, l'ail et les épices 2 min dans l'huile.",
-      "Ajouter les lentilles, les tomates et 250 ml d'eau, cuire 25 min à couvert.",
-      "Pendant ce temps, cuire le riz dans l'eau bouillante et l'égoutter.",
-      "Ajouter les épinards au dal 5 min avant la fin, saler et servir avec le riz."
+      {
+        "texte": "Émincer 1/2 oignon et hacher 1 gousse d'ail ; rincer 70 g de lentilles vertes.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen, faire revenir l'oignon, l'ail, 3 g de curry et 1 g de cumin, 2 min.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Ajouter les lentilles, 80 g de tomates concassées et 250 ml d'eau, porter à ébullition.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Couvrir et cuire 25 min à feu doux, en remuant de temps en temps.",
+        "duree_min": 25
+      },
+      {
+        "texte": "Pendant ce temps, cuire 40 g de riz 10 à 12 min dans l'eau bouillante, à petits bouillons, puis l'égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "5 min avant la fin, ajouter 100 g d'épinards surgelés au dal : les lentilles doivent être tendres.",
+        "duree_min": null
+      },
+      {
+        "texte": "Saler (0,5 g) et servir le dal avec le riz.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Saler en fin de cuisson : le sel dès le départ durcit la peau des lentilles vertes.",
     "regimes": [],
     "allergenes": [
       "moutarde"
@@ -3701,12 +4202,40 @@
       }
     ],
     "etapes": [
-      "Préchauffer le four à 200 °C.",
-      "Mixer les pois chiches, l'oignon, l'ail, le cumin, la coriandre et le sel, ajouter la semoule.",
-      "Former 8 petites galettes, les badigeonner d'huile et cuire 20 min en les retournant à mi-cuisson.",
-      "Mélanger le fromage blanc et le jus de citron.",
-      "Servir les falafels avec la tomate et la sauce."
+      {
+        "texte": "Préchauffer le four à 200 °C et couvrir une plaque de papier cuisson.",
+        "duree_min": null
+      },
+      {
+        "texte": "Rincer 150 g de pois chiches, puis les sécher soigneusement dans un torchon.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Mixer les pois chiches avec 1/4 d'oignon, 1 gousse d'ail, 2 g de cumin, 3 g de coriandre et 0,5 g de sel en une pâte grossière.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Ajouter 40 g de semoule et mélanger : la pâte doit se tenir quand on la presse.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Former 8 petites galettes, les poser sur la plaque et les badigeonner de 6 g d'huile d'olive.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Cuire 20 min en les retournant à mi-cuisson : elles doivent être dorées des deux côtés.",
+        "duree_min": 20
+      },
+      {
+        "texte": "Pendant ce temps, mélanger 60 g de fromage blanc avec le jus de 1/4 de citron et couper 1/2 tomate en dés.",
+        "duree_min": null
+      },
+      {
+        "texte": "Servir les falafels avec la tomate et la sauce.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Bien sécher les pois chiches : une pâte trop humide s'étale au four.",
     "regimes": [
       "produit_laitier"
     ],
@@ -3850,11 +4379,40 @@
       }
     ],
     "etapes": [
-      "Cuire la pomme de terre et l'oignon 8 min dans l'huile à feu moyen, à couvert.",
-      "Ajouter la courgette et cuire 3 min.",
-      "Battre les oeufs avec le sel, les verser sur les légumes et parsemer de feta.",
-      "Cuire 6 à 8 min à feu doux à couvert, jusqu'à ce que le dessus soit pris."
+      {
+        "texte": "Couper 1 pomme de terre et 1/2 courgette en fines rondelles et émincer 1/4 d'oignon.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une petite poêle à feu moyen, ajouter la pomme de terre et l'oignon.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Couvrir et cuire 8 min en remuant de temps en temps, jusqu'à ce que la pomme de terre soit tendre.",
+        "duree_min": 8
+      },
+      {
+        "texte": "Ajouter la courgette et cuire 3 min à découvert.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Pendant ce temps, battre 3 oeufs avec 0,3 g de sel.",
+        "duree_min": null
+      },
+      {
+        "texte": "Verser les oeufs sur les légumes, parsemer de 20 g de feta émiettée.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Baisser à feu doux, couvrir et cuire 6 à 8 min, jusqu'à ce que le dessus soit pris.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Faire glisser sur une assiette et servir chaud ou tiède.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Un couvercle bien ajusté fait prendre le dessus sans devoir retourner la frittata.",
     "regimes": [
       "oeuf",
       "produit_laitier"
@@ -4023,12 +4581,36 @@
       }
     ],
     "etapes": [
-      "Préchauffer le four à 200 °C et huiler un petit plat.",
-      "Mélanger dans le plat la courgette, les pois chiches, l'oignon et l'ail, saler.",
-      "Battre l'oeuf avec le fromage blanc et verser sur les légumes.",
-      "Parsemer de parmesan.",
-      "Cuire 30 min, jusqu'à ce que la courgette soit tendre et le dessus doré."
+      {
+        "texte": "Préchauffer le four à 200 °C et huiler un petit plat avec 5 g d'huile d'olive.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Couper 1 courgette en fines rondelles, émincer 1/4 d'oignon et hacher 1 gousse d'ail.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Rincer et égoutter 120 g de pois chiches.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Mélanger dans le plat la courgette, les pois chiches, l'oignon, l'ail et 0,5 g de sel.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Battre 1 oeuf avec 60 g de fromage blanc et verser sur les légumes.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Parsemer de 10 g de parmesan râpé.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Cuire 30 min : la courgette doit être tendre sous la pointe d'un couteau et le dessus doré.",
+        "duree_min": 30
+      }
     ],
+    "astuce": "Saler les rondelles de courgette 10 min à l'avance et les éponger : le gratin rendra moins d'eau.",
     "regimes": [
       "oeuf",
       "produit_laitier"
@@ -4168,12 +4750,40 @@
       }
     ],
     "etapes": [
-      "Préchauffer le four à 200 °C.",
-      "Cuire les pâtes dans l'eau bouillante, avec le brocoli les 4 dernières minutes, et égoutter.",
-      "Battre l'oeuf avec le fromage blanc et le sel.",
-      "Mélanger pâtes, brocoli, thon émietté et sauce dans un plat, parsemer de parmesan.",
-      "Gratiner 15 min."
+      {
+        "texte": "Préchauffer le four à 200 °C.",
+        "duree_min": null
+      },
+      {
+        "texte": "Porter une casserole d'eau à ébullition à feu vif, couvercle posé.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Plonger 60 g de pâtes complètes et cuire 8 min à petits bouillons.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Ajouter 1/4 de tête de brocoli en fleurettes et cuire encore 4 min, puis égoutter.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Pendant ce temps, battre 1 oeuf avec 80 g de fromage blanc et 0,3 g de sel, et émietter 80 g de thon égoutté.",
+        "duree_min": null
+      },
+      {
+        "texte": "Mélanger dans un plat les pâtes, le brocoli, le thon et la sauce.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Parsemer de 10 g de parmesan râpé.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Gratiner 15 min, jusqu'à ce que le dessus soit doré et la sauce prise.",
+        "duree_min": 15
+      }
     ],
+    "astuce": "Garder les pâtes un peu fermes : elles finissent de cuire au four.",
     "regimes": [
       "oeuf",
       "poisson",
@@ -4343,12 +4953,40 @@
       }
     ],
     "etapes": [
-      "Cuire les lentilles 20 min dans l'eau bouillante, puis les égoutter ; cuire la patate douce 15 min dans une autre casserole.",
-      "Faire revenir l'oignon et la carotte 5 min dans l'huile, ajouter les tomates, le paprika et les lentilles, saler.",
-      "Écraser la patate douce en purée.",
-      "Mettre les lentilles dans un plat, couvrir de purée et de parmesan.",
-      "Gratiner 10 min à 220 °C."
+      {
+        "texte": "Rincer 70 g de lentilles vertes, les mettre dans une casserole d'eau froide, porter à ébullition et cuire 20 min à frémissement ; égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, éplucher 1 patate douce et demie, la couper en cubes et la cuire 15 min dans une autre casserole d'eau bouillante, jusqu'à ce qu'elle s'écrase facilement.",
+        "duree_min": 8
+      },
+      {
+        "texte": "Préchauffer le four à 220 °C. Émincer 1/2 oignon et couper 1 carotte en petits dés.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon et la carotte 5 min.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Ajouter 80 g de tomates concassées, 1 g de paprika, les lentilles égouttées et 0,5 g de sel, cuire 5 min.",
+        "duree_min": 7
+      },
+      {
+        "texte": "Égoutter la patate douce et l'écraser en purée à la fourchette.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Étaler les lentilles dans un plat, couvrir de purée et parsemer de 10 g de parmesan râpé.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Gratiner 10 min, jusqu'à ce que le dessus soit doré.",
+        "duree_min": 10
+      }
     ],
+    "astuce": "La purée de patate douce n'a besoin de rien : elle est naturellement onctueuse.",
     "regimes": [
       "produit_laitier"
     ],
@@ -4549,11 +5187,36 @@
       }
     ],
     "etapes": [
-      "Faire revenir l'oignon, la carotte et les épices 3 min dans l'huile.",
-      "Ajouter les lentilles, les tomates, 200 ml de bouillon et 150 ml d'eau.",
-      "Cuire 20 min, ajouter les pois chiches et cuire encore 5 min.",
-      "Ajouter le jus de citron et la coriandre au moment de servir."
+      {
+        "texte": "Émincer 1/2 oignon et couper 1 carotte en petits dés ; rincer 45 g de lentilles corail et 100 g de pois chiches.",
+        "duree_min": 7
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen, faire revenir l'oignon et la carotte avec 2 g de cumin et 1 g de paprika, 3 min.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter les lentilles, 120 g de tomates concassées, 200 ml de bouillon de légumes et 150 ml d'eau ; porter à ébullition.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Baisser à feu doux et cuire 20 min à frémissement, en remuant de temps en temps.",
+        "duree_min": 20
+      },
+      {
+        "texte": "Ajouter les pois chiches et cuire encore 5 min : les lentilles doivent être fondues.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Hors du feu, ajouter le jus de 1/4 de citron et 3 g de coriandre ciselée.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Servir dans un grand bol.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "La coriandre et le citron s'ajoutent au dernier moment pour garder leur fraîcheur.",
     "regimes": [],
     "allergenes": [
       "celeri",
@@ -4710,12 +5373,36 @@
       }
     ],
     "etapes": [
-      "Mélanger la dinde, la moitié de l'oignon, les épices et le sel, former 6 boulettes.",
-      "Les dorer 5 min dans l'huile, ajouter le reste de l'oignon 2 min.",
-      "Ajouter les tomates et mijoter 10 min à couvert.",
-      "Verser 60 ml d'eau bouillante sur la semoule, couvrir 5 min et égrainer.",
-      "Servir les kefta et la sauce sur la semoule."
+      {
+        "texte": "Hacher finement 110 g d'escalope de dinde au couteau et 1/2 oignon.",
+        "duree_min": 7
+      },
+      {
+        "texte": "Mélanger la dinde, la moitié de l'oignon, 2 g de cumin, 1 g de paprika et 0,5 g de sel ; former 6 boulettes allongées.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen-vif et dorer les kefta 5 min en les retournant.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Ajouter le reste de l'oignon et cuire 2 min.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Ajouter 120 g de tomates concassées, couvrir et mijoter 10 min à feu doux : les kefta doivent être cuites à coeur.",
+        "duree_min": 10
+      },
+      {
+        "texte": "Pendant ce temps, porter 60 ml d'eau à ébullition, la verser sur 50 g de semoule, couvrir 5 min et égrainer.",
+        "duree_min": null
+      },
+      {
+        "texte": "Servir les kefta et la sauce sur la semoule.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Hacher la dinde au couteau, sans mixer, donne des kefta plus moelleuses.",
     "regimes": [
       "volaille"
     ],
@@ -4864,11 +5551,36 @@
       }
     ],
     "etapes": [
-      "Cuire les lentilles 20 min dans l'eau bouillante ; ajouter le riz les 12 dernières minutes, puis égoutter.",
-      "Pendant ce temps, dorer l'oignon 15 min à feu moyen dans l'huile avec le cumin.",
-      "Mélanger les lentilles et le riz avec la moitié des oignons, saler.",
-      "Servir avec le reste des oignons, le fromage blanc et le concombre."
+      {
+        "texte": "Rincer 60 g de lentilles vertes, les plonger dans une casserole d'eau bouillante et cuire 8 min à frémissement.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, émincer 1 oignon en fines lamelles.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Chauffer 8 g d'huile d'olive dans une poêle à feu moyen, ajouter l'oignon et 2 g de cumin et cuire 15 min en remuant souvent, jusqu'à ce qu'il soit bien doré.",
+        "duree_min": 15
+      },
+      {
+        "texte": "Ajouter 50 g de riz dans la casserole des lentilles et cuire encore 12 min, puis égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, couper 1/4 de concombre en dés.",
+        "duree_min": null
+      },
+      {
+        "texte": "Mélanger les lentilles et le riz avec la moitié des oignons et 0,5 g de sel.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Servir garni du reste des oignons, avec 80 g de fromage blanc et le concombre.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Les oignons doivent être bien bruns, presque caramélisés : c'est tout le goût du plat.",
     "regimes": [
       "produit_laitier"
     ],
@@ -5008,11 +5720,40 @@
       }
     ],
     "etapes": [
-      "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
-      "Brouiller les oeufs battus 1 à 2 min dans la moitié de l'huile, les réserver encore baveux.",
-      "Faire revenir l'oignon et le gingembre 1 min dans le reste de l'huile, ajouter les tomates et cuire 4 min.",
-      "Remettre les oeufs, ajouter la sauce soja, mélanger et servir sur le riz."
+      {
+        "texte": "Cuire 60 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, couper 1 tomate et demie en quartiers, émincer 1/4 d'oignon et râper 3 g de gingembre.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Battre 3 oeufs à la fourchette.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Chauffer 3 g d'huile d'olive dans une poêle à feu moyen, verser les oeufs et les brouiller 1 à 2 min ; les réserver encore baveux.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Ajouter 3 g d'huile dans la poêle et faire revenir l'oignon et le gingembre 1 min.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter les tomates et cuire 4 min à feu moyen-vif, jusqu'à ce qu'elles commencent à fondre.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Remettre les oeufs, ajouter 6 g de sauce soja et mélanger 30 s.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Servir sur le riz.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Retirer les oeufs encore baveux : ils finissent de cuire avec la tomate.",
     "regimes": [
       "oeuf"
     ],
@@ -5178,11 +5919,36 @@
       }
     ],
     "etapes": [
-      "Faire revenir l'oignon 4 min dans l'huile.",
-      "Ajouter l'ail et les épices, cuire 1 min.",
-      "Ajouter les tomates et les haricots, saler et laisser mijoter 5 min.",
-      "Creuser 2 puits, y casser les oeufs, couvrir et cuire 5 à 6 min à feu doux."
+      {
+        "texte": "Émincer 1/4 d'oignon, hacher 1 gousse d'ail, rincer et égoutter 170 g de haricots rouges.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon 4 min.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Ajouter l'ail, 1 g de cumin et 1 g de paprika et remuer 1 min.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter 100 g de tomates concassées, les haricots et 0,3 g de sel, laisser mijoter 5 min.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Creuser 2 puits dans la sauce et y casser 2 oeufs.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Couvrir et cuire 5 à 6 min à feu doux : le blanc doit être pris et le jaune encore coulant.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Servir directement dans la poêle.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Écraser quelques haricots contre la poêle épaissit la sauce.",
     "regimes": [
       "oeuf"
     ],
@@ -5314,11 +6080,36 @@
       }
     ],
     "etapes": [
-      "Cuire la pomme de terre 4 min au micro-ondes dans un bol couvert avec 1 cuillère d'eau.",
-      "Ajouter les champignons et l'oignon, cuire 1 min.",
-      "Battre les oeufs avec le fromage blanc et le sel, les verser dans le bol.",
-      "Cuire 3 à 4 min par séquences de 1 min en remuant entre chaque, jusqu'à ce que l'omelette soit prise."
+      {
+        "texte": "Couper 1 pomme de terre en petits dés, émincer 3 champignons et 1/4 d'oignon.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Cuire la pomme de terre 4 min au micro-ondes à 800 W, dans un grand bol couvert avec 1 cuillère à soupe d'eau.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Ajouter les champignons et l'oignon, couvrir et cuire 1 min.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Battre 3 oeufs avec 30 g de fromage blanc et 0,4 g de sel.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Verser les oeufs dans le bol et cuire 1 min à 800 W.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Remuer, puis poursuivre par séquences de 1 min en remuant entre chaque, 2 à 3 min au total.",
+        "duree_min": 3
+      },
+      {
+        "texte": "L'omelette est prête quand elle est prise mais encore moelleuse : servir aussitôt.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Remuer entre chaque minute de cuisson : l'omelette cuit de façon égale sans durcir sur les bords.",
     "regimes": [
       "oeuf",
       "produit_laitier"
@@ -5457,10 +6248,36 @@
       }
     ],
     "etapes": [
-      "Faire revenir l'oignon, le gingembre et les petits pois 3 min dans l'huile.",
-      "Ajouter les crevettes et cuire 2 min.",
-      "Verser les oeufs battus avec la sauce soja et cuire 4 min à feu doux, couvert."
+      {
+        "texte": "Émincer 1/4 d'oignon, râper 2 g de gingembre et couper 80 g de crevettes décongelées en deux.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Battre 2 oeufs avec 5 g de sauce soja (1 cuillère à café).",
+        "duree_min": 1
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen-vif et faire revenir l'oignon, le gingembre et 50 g de petits pois 3 min.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter les crevettes et cuire 2 min, jusqu'à ce qu'elles rosissent.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Verser les oeufs et baisser à feu doux.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Couvrir et cuire 4 min, jusqu'à ce que l'omelette soit prise.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Faire glisser sur une assiette et servir.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Une poêle bien chaude au départ saisit les crevettes sans qu'elles rendent d'eau.",
     "regimes": [
       "fruits_de_mer",
       "oeuf"
@@ -5576,11 +6393,36 @@
       }
     ],
     "etapes": [
-      "Faire revenir les épinards surgelés 4 min dans l'huile chaude, jusqu'à évaporation de l'eau.",
-      "Battre les oeufs avec le sel.",
-      "Verser les oeufs sur les épinards, ajouter la feta et cuire 4 à 5 min à feu doux.",
-      "Plier l'omelette en deux et servir."
+      {
+        "texte": "Chauffer 4 g d'huile d'olive dans une poêle à feu moyen-vif.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter 100 g d'épinards surgelés et les faire revenir 4 min, jusqu'à ce que toute l'eau se soit évaporée.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Pendant ce temps, battre 3 oeufs avec 0,3 g de sel et émietter 30 g de feta.",
+        "duree_min": null
+      },
+      {
+        "texte": "Baisser à feu doux, verser les oeufs sur les épinards.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Parsemer de feta et cuire 4 à 5 min, jusqu'à ce que le dessus soit presque pris.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Plier l'omelette en deux à la spatule.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Servir aussitôt.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Bien évaporer l'eau des épinards avant d'ajouter les oeufs, sinon l'omelette reste mouillée.",
     "regimes": [
       "oeuf",
       "produit_laitier"
@@ -5710,11 +6552,36 @@
       }
     ],
     "etapes": [
-      "Préchauffer le four à 200 °C.",
-      "Disposer les pommes de terre et la courgette sur une feuille de papier cuisson, arroser d'huile et saler.",
-      "Poser le saumon dessus, arroser de citron et fermer la papillote.",
-      "Cuire 25 min au four."
+      {
+        "texte": "Préchauffer le four à 200 °C.",
+        "duree_min": null
+      },
+      {
+        "texte": "Couper 1 pomme de terre en rondelles de 3 mm et 1/2 courgette en rondelles.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Disposer les légumes au centre d'une grande feuille de papier cuisson, arroser de 4 g d'huile d'olive et saler avec 0,2 g de sel.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Poser 100 g de saumon dessus, l'arroser du jus de 1/4 de citron et saler avec 0,1 g de sel.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Fermer la papillote en repliant les bords plusieurs fois pour qu'elle soit bien étanche.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Cuire 25 min au four : les pommes de terre doivent être tendres et le saumon se détacher en lamelles.",
+        "duree_min": 25
+      },
+      {
+        "texte": "Ouvrir la papillote avec précaution (vapeur brûlante) et servir.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Couper les pommes de terre très finement (3 mm) : elles cuisent en même temps que le saumon.",
     "regimes": [
       "poisson"
     ],
@@ -5863,11 +6730,32 @@
       }
     ],
     "etapes": [
-      "Faire revenir l'oignon et l'ail 2 min dans l'huile.",
-      "Ajouter les tomates, les pois chiches et 250 ml de bouillon, porter à ébullition.",
-      "Ajouter les pâtes et cuire 10 à 12 min en remuant, jusqu'à ce que le liquide soit presque absorbé.",
-      "Servir avec le parmesan."
+      {
+        "texte": "Émincer 1/4 d'oignon, hacher 1 gousse d'ail, rincer 130 g de pois chiches.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon et l'ail 2 min.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Ajouter 80 g de tomates concassées, les pois chiches et 250 ml de bouillon de légumes ; porter à ébullition.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter 60 g de pâtes complètes et cuire 10 à 12 min à petits bouillons, en remuant souvent pour qu'elles n'attachent pas.",
+        "duree_min": 12
+      },
+      {
+        "texte": "Le plat est prêt quand les pâtes sont tendres et le liquide presque absorbé ; ajouter un peu d'eau s'il réduit trop vite.",
+        "duree_min": null
+      },
+      {
+        "texte": "Servir dans une assiette creuse, avec 10 g de parmesan râpé.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Écraser une cuillère de pois chiches dans la casserole rend la soupe plus onctueuse.",
     "regimes": [
       "produit_laitier"
     ],
@@ -6020,11 +6908,36 @@
       }
     ],
     "etapes": [
-      "Cuire les patates douces 8 à 10 min au micro-ondes, jusqu'à ce qu'elles soient tendres.",
-      "Chauffer les haricots et le maïs 1 min avec le paprika et le sel.",
-      "Ouvrir les patates douces en deux, garnir de haricots, maïs et oignon.",
-      "Ajouter le fromage blanc et la feta."
+      {
+        "texte": "Laver 2 patates douces et les piquer plusieurs fois à la fourchette.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Les cuire 8 à 10 min au micro-ondes à 800 W, en les retournant à mi-cuisson : la pointe d'un couteau doit s'enfoncer sans résistance.",
+        "duree_min": 10
+      },
+      {
+        "texte": "Pendant ce temps, rincer 120 g de haricots rouges, égoutter 40 g de maïs et émincer finement 1/4 d'oignon.",
+        "duree_min": null
+      },
+      {
+        "texte": "Mélanger les haricots et le maïs avec 1 g de paprika et 0,3 g de sel, chauffer 1 min au micro-ondes.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ouvrir les patates douces en deux dans la longueur.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Les garnir de haricots, de maïs et d'oignon.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Ajouter 60 g de fromage blanc et 15 g de feta émiettée, puis servir.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Piquer les patates douces de plusieurs coups de fourchette, sinon elles peuvent éclater.",
     "regimes": [
       "produit_laitier"
     ],
@@ -6200,11 +7113,36 @@
       }
     ],
     "etapes": [
-      "Faire revenir l'oignon et la carotte 4 min dans l'huile, ajouter l'ail 1 min.",
-      "Ajouter les lentilles, les tomates et 120 ml d'eau, saler et mijoter 15 à 18 min.",
-      "Pendant ce temps, cuire les pâtes dans l'eau bouillante et les égoutter.",
-      "Servir les pâtes nappées de sauce et parsemées de parmesan."
+      {
+        "texte": "Émincer 1/2 oignon, couper 1 carotte en petits dés et hacher 1 gousse d'ail ; rincer 50 g de lentilles corail.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon et la carotte 4 min, puis l'ail 1 min.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Ajouter les lentilles, 150 g de tomates concassées, 120 ml d'eau et 0,5 g de sel.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Mijoter 15 à 18 min à feu doux, en remuant de temps en temps, jusqu'à ce que les lentilles soient fondues.",
+        "duree_min": 17
+      },
+      {
+        "texte": "Pendant ce temps, cuire 70 g de pâtes complètes 10 à 12 min dans l'eau bouillante, puis les égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Si la sauce est trop épaisse, la détendre avec un peu d'eau de cuisson des pâtes.",
+        "duree_min": null
+      },
+      {
+        "texte": "Servir les pâtes nappées de sauce et parsemées de 5 g de parmesan râpé.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Les lentilles corail fondent dans la sauce et lui donnent la texture d'une bolognaise.",
     "regimes": [
       "produit_laitier"
     ],
@@ -6347,11 +7285,40 @@
       }
     ],
     "etapes": [
-      "Cuire les pâtes 10 à 12 min dans l'eau bouillante et les égoutter.",
-      "Pendant ce temps, faire revenir la courgette 5 min dans l'huile.",
-      "Ajouter l'ail et les crevettes, cuire 3 min.",
-      "Mélanger avec les pâtes, le jus de citron et le sel."
+      {
+        "texte": "Porter une casserole d'eau à ébullition à feu vif, couvercle posé.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Pendant ce temps, couper 1/2 courgette en demi-rondelles, hacher 1 gousse d'ail et éponger 80 g de crevettes décongelées.",
+        "duree_min": null
+      },
+      {
+        "texte": "Plonger 70 g de pâtes complètes dans l'eau bouillante et cuire 10 à 12 min, jusqu'à ce qu'elles soient tendres mais encore fermes.",
+        "duree_min": 11
+      },
+      {
+        "texte": "Pendant ce temps, chauffer 6 g d'huile d'olive dans une poêle à feu moyen et faire revenir la courgette 5 min.",
+        "duree_min": null
+      },
+      {
+        "texte": "Ajouter l'ail et les crevettes et cuire 3 min, jusqu'à ce que les crevettes soient roses.",
+        "duree_min": null
+      },
+      {
+        "texte": "Égoutter les pâtes en gardant 2 cuillères à soupe d'eau de cuisson.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Mélanger les pâtes dans la poêle avec l'eau de cuisson, le jus de 1/4 de citron et 0,3 g de sel, 1 min à feu doux.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Servir aussitôt.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Une cuillère d'eau de cuisson des pâtes lie le citron et l'huile en une sauce légère.",
     "regimes": [
       "fruits_de_mer"
     ],
@@ -6491,10 +7458,40 @@
       }
     ],
     "etapes": [
-      "Cuire les pâtes dans l'eau bouillante ; ajouter le brocoli 4 min avant la fin, puis égoutter.",
-      "Dorer le poulet 6 à 7 min dans l'huile avec l'ail, saler.",
-      "Mélanger pâtes, brocoli et poulet, parsemer de parmesan."
+      {
+        "texte": "Porter une casserole d'eau à ébullition à feu vif, couvercle posé.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Pendant ce temps, couper 90 g de blanc de poulet en dés, 1/4 de tête de brocoli en fleurettes et émincer 1 gousse d'ail.",
+        "duree_min": null
+      },
+      {
+        "texte": "Plonger 70 g de pâtes complètes dans l'eau bouillante et cuire 10 à 12 min ; ajouter le brocoli 4 min avant la fin.",
+        "duree_min": 11
+      },
+      {
+        "texte": "Pendant ce temps, chauffer 5 g d'huile d'olive dans une poêle à feu moyen-vif et dorer le poulet 6 à 7 min avec l'ail.",
+        "duree_min": null
+      },
+      {
+        "texte": "Le poulet est cuit quand il est doré dehors et blanc à coeur ; saler avec 0,3 g de sel.",
+        "duree_min": null
+      },
+      {
+        "texte": "Égoutter les pâtes et le brocoli en gardant 2 cuillères à soupe d'eau de cuisson.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Mélanger pâtes, brocoli, poulet et eau de cuisson dans la poêle, 1 min à feu doux.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Servir parsemé de 10 g de parmesan râpé.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Cuire le brocoli avec les pâtes : une casserole de moins et il reste croquant.",
     "regimes": [
       "produit_laitier",
       "volaille"
@@ -6646,11 +7643,40 @@
       }
     ],
     "etapes": [
-      "Cuire les pâtes dans l'eau bouillante selon le paquet.",
-      "Dorer le poulet 5 min dans l'huile, ajouter les champignons et l'ail, cuire 6 min.",
-      "Hors du feu, ajouter le fromage blanc, le parmesan et le sel.",
-      "Mélanger avec les pâtes égouttées."
+      {
+        "texte": "Porter une casserole d'eau à ébullition à feu vif, couvercle posé.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Pendant ce temps, couper 80 g de blanc de poulet en lanières, émincer 5 champignons et hacher 1 gousse d'ail.",
+        "duree_min": null
+      },
+      {
+        "texte": "Plonger 75 g de pâtes complètes dans l'eau bouillante et cuire 10 à 12 min.",
+        "duree_min": 11
+      },
+      {
+        "texte": "Pendant ce temps, chauffer 5 g d'huile d'olive dans une poêle à feu moyen-vif et dorer le poulet 5 min.",
+        "duree_min": null
+      },
+      {
+        "texte": "Ajouter les champignons et l'ail et cuire 6 min, jusqu'à ce que les champignons soient dorés et le poulet cuit à coeur.",
+        "duree_min": null
+      },
+      {
+        "texte": "Retirer la poêle du feu, ajouter 40 g de fromage blanc, 5 g de parmesan râpé et 0,5 g de sel.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Égoutter les pâtes en gardant un peu d'eau de cuisson et les mélanger à la sauce, en ajoutant de l'eau de cuisson si elle est trop épaisse.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Servir aussitôt.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Laisser les champignons dorer sans trop remuer : ils prennent plus de goût.",
     "regimes": [
       "produit_laitier",
       "volaille"
@@ -6790,11 +7816,40 @@
       }
     ],
     "etapes": [
-      "Cuire les pâtes dans l'eau bouillante et les égoutter.",
-      "Chauffer les épinards 5 min avec l'ail dans une poêle, ajouter le saumon et cuire 4 min.",
-      "Hors du feu, ajouter le fromage blanc, le jus de citron et le sel.",
-      "Mélanger avec les pâtes."
+      {
+        "texte": "Porter une casserole d'eau à ébullition à feu vif, couvercle posé.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Pendant ce temps, couper 80 g de saumon en cubes et hacher 1 gousse d'ail.",
+        "duree_min": null
+      },
+      {
+        "texte": "Plonger 70 g de pâtes complètes dans l'eau bouillante et cuire 10 à 12 min.",
+        "duree_min": 11
+      },
+      {
+        "texte": "Pendant ce temps, chauffer 100 g d'épinards surgelés avec l'ail 5 min dans une poêle à feu moyen, jusqu'à évaporation de l'eau.",
+        "duree_min": null
+      },
+      {
+        "texte": "Ajouter le saumon et cuire 4 min en remuant délicatement : il doit être juste opaque.",
+        "duree_min": null
+      },
+      {
+        "texte": "Hors du feu, ajouter 50 g de fromage blanc, le jus de 1/4 de citron et 0,3 g de sel.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Égoutter les pâtes et les mélanger à la sauce.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Servir aussitôt.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Le fromage blanc s'ajoute hors du feu pour une sauce crémeuse qui ne tranche pas.",
     "regimes": [
       "poisson",
       "produit_laitier"
@@ -6931,11 +7986,40 @@
       }
     ],
     "etapes": [
-      "Cuire les pâtes dans l'eau bouillante selon le paquet.",
-      "Faire revenir l'ail dans l'huile 1 min, ajouter les tomates et saler.",
-      "Laisser réduire 8 min, puis ajouter le thon émietté.",
-      "Mélanger avec les pâtes égouttées et servir avec le parmesan."
+      {
+        "texte": "Porter une grande casserole d'eau à ébullition à feu vif, couvercle posé.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Pendant ce temps, hacher 1 gousse d'ail et égoutter 50 g de thon.",
+        "duree_min": null
+      },
+      {
+        "texte": "Plonger 80 g de pâtes complètes dans l'eau bouillante et cuire 10 à 11 min à petits bouillons, en remuant de temps en temps : elles doivent rester légèrement fermes sous la dent.",
+        "duree_min": 11
+      },
+      {
+        "texte": "Pendant la cuisson des pâtes, chauffer 5 g d'huile d'olive (1 cuillère à café) dans une poêle à feu moyen et faire revenir l'ail 1 min, sans le laisser colorer.",
+        "duree_min": null
+      },
+      {
+        "texte": "Ajouter 150 g de tomates concassées et 0,5 g de sel (une pincée), puis laisser réduire 8 min à feu doux : la sauce doit napper la cuillère.",
+        "duree_min": null
+      },
+      {
+        "texte": "Hors du feu, ajouter le thon émietté à la fourchette.",
+        "duree_min": null
+      },
+      {
+        "texte": "Égoutter les pâtes en gardant 2 cuillères à soupe d'eau de cuisson, les verser dans la sauce avec l'eau et mélanger 1 min à feu doux.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Servir aussitôt, parsemé de 5 g de parmesan râpé.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Ajouter le thon hors du feu : il reste moelleux au lieu de sécher.",
     "regimes": [
       "poisson",
       "produit_laitier"
@@ -7104,11 +8188,36 @@
       }
     ],
     "etapes": [
-      "Cuire le riz 11 min dans l'eau bouillante, puis l'égoutter.",
-      "Dorer la dinde 5 min dans l'huile avec le paprika.",
-      "Ajouter la courgette, les tomates concassées et l'ail, cuire 6 min et saler.",
-      "Mélanger avec le riz et arroser de jus de citron."
+      {
+        "texte": "Cuire 50 g de riz 11 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, couper 80 g d'escalope de dinde et 1 courgette en dés, hacher 1 gousse d'ail.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Chauffer 6 g d'huile d'olive dans une poêle à feu vif et dorer la dinde 5 min avec 1 g de paprika.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Baisser à feu moyen, ajouter la courgette, 100 g de tomates concassées et l'ail.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Cuire 6 min en remuant, jusqu'à ce que la courgette soit tendre, puis saler (0,6 g).",
+        "duree_min": 6
+      },
+      {
+        "texte": "Ajouter le riz égoutté et mélanger 1 min.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Arroser du jus de 1/4 de citron et servir.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Ne pas surcharger la poêle : la dinde doit dorer, pas bouillir.",
     "regimes": [
       "volaille"
     ],
@@ -7273,11 +8382,36 @@
       }
     ],
     "etapes": [
-      "Faire revenir l'oignon 3 min dans l'huile.",
-      "Ajouter les lentilles, les carottes, l'ail, 250 ml de bouillon et 100 ml d'eau, cuire 15 min.",
-      "Ajouter la pomme de terre et cuire encore 15 à 20 min.",
-      "Servir avec le fromage blanc."
+      {
+        "texte": "Émincer 1/2 oignon, couper 1 carotte et demie en rondelles et 1/2 pomme de terre en cubes ; rincer 70 g de lentilles vertes.",
+        "duree_min": 7
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon 3 min.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter les lentilles, les carottes, 1 gousse d'ail entière, 250 ml de bouillon de légumes et 100 ml d'eau ; porter à ébullition.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Couvrir et cuire 15 min à feu doux.",
+        "duree_min": 15
+      },
+      {
+        "texte": "Ajouter la pomme de terre et cuire encore 15 à 20 min, jusqu'à ce que lentilles et pomme de terre soient tendres.",
+        "duree_min": 17
+      },
+      {
+        "texte": "Retirer la gousse d'ail ou l'écraser dans la potée.",
+        "duree_min": null
+      },
+      {
+        "texte": "Servir dans une assiette creuse avec 60 g de fromage blanc.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Les lentilles vertes se tiennent à la cuisson : la potée peut se réchauffer sans devenir purée.",
     "regimes": [
       "produit_laitier"
     ],
@@ -7464,12 +8598,40 @@
       }
     ],
     "etapes": [
-      "Cuire le riz dans l'eau bouillante selon le paquet.",
-      "Faire revenir l'oignon dans l'huile 3 min, ajouter l'ail, le gingembre et le curry 1 min.",
-      "Ajouter le poulet et le dorer 5 min.",
-      "Verser les tomates, saler et laisser mijoter 10 min.",
-      "Hors du feu, incorporer le fromage blanc, parsemer de coriandre et servir avec le riz."
+      {
+        "texte": "Cuire 60 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, couper 90 g de blanc de poulet en morceaux, émincer 1/2 oignon, hacher 1 gousse d'ail et râper 5 g de gingembre.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon 3 min.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter l'ail, le gingembre et 4 g de curry et remuer 1 min.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter le poulet et le dorer 5 min à feu moyen-vif.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Verser 150 g de tomates concassées, saler (0,8 g) et mijoter 10 min à feu doux : le poulet doit être cuit à coeur.",
+        "duree_min": 10
+      },
+      {
+        "texte": "Hors du feu, incorporer 50 g de fromage blanc.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Parsemer de 3 g de coriandre ciselée et servir avec le riz.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Faire revenir le curry 1 min dans l'huile libère ses arômes.",
     "regimes": [
       "produit_laitier",
       "volaille"
@@ -7635,12 +8797,40 @@
       }
     ],
     "etapes": [
-      "Mélanger les frites de patate douce avec la moitié de l'huile et du paprika.",
-      "Les cuire 10 min à 200 °C dans l'airfryer.",
-      "Mélanger le poulet et le brocoli avec le reste de l'huile et du paprika, l'ail et le sel.",
-      "Les ajouter dans le panier et cuire encore 12 à 15 min en secouant à mi-cuisson, jusqu'à ce que le poulet soit cuit à coeur.",
-      "Mélanger le fromage blanc et le jus de citron et servir en sauce."
+      {
+        "texte": "Couper 1 patate douce et demie en frites de 1 cm et 120 g de blanc de poulet en gros dés ; écraser 1 gousse d'ail.",
+        "duree_min": 7
+      },
+      {
+        "texte": "Mélanger les frites avec 4 g d'huile d'olive et 1 g de paprika.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Les cuire 10 min à 200 °C dans l'airfryer.",
+        "duree_min": 10
+      },
+      {
+        "texte": "Pendant ce temps, mélanger le poulet et 100 g de brocoli surgelé avec 4 g d'huile, 1 g de paprika, l'ail et 0,5 g de sel.",
+        "duree_min": null
+      },
+      {
+        "texte": "Ajouter le poulet et le brocoli dans le panier et cuire encore 12 à 15 min à 200 °C, en secouant à mi-cuisson.",
+        "duree_min": 14
+      },
+      {
+        "texte": "Le poulet est cuit quand il est doré et blanc à coeur.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant la cuisson, mélanger 50 g de fromage blanc avec le jus de 1/4 de citron.",
+        "duree_min": null
+      },
+      {
+        "texte": "Servir le poulet, les frites et le brocoli avec la sauce.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Des frites de même épaisseur cuisent de façon égale : environ 1 cm.",
     "regimes": [
       "produit_laitier",
       "volaille"
@@ -7778,11 +8968,36 @@
       }
     ],
     "etapes": [
-      "Écraser grossièrement les haricots à la fourchette avec les épices.",
-      "Étaler sur une tortilla, ajouter le maïs et la feta, couvrir de la seconde tortilla.",
-      "Dorer 3 à 4 min de chaque côté dans une poêle sèche, à feu moyen.",
-      "Couper en parts et servir avec la tomate."
+      {
+        "texte": "Rincer et égoutter 120 g de haricots rouges, puis les écraser grossièrement à la fourchette avec 1 g de cumin et 1 g de paprika.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Étaler les haricots sur 1 tortilla, en laissant 1 cm libre au bord.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Parsemer de 40 g de maïs et de 20 g de feta émiettée, puis couvrir de la seconde tortilla.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Chauffer une poêle sèche à feu moyen et y poser la quesadilla.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Dorer 3 à 4 min, retourner à l'aide d'une assiette et dorer encore 3 à 4 min : elle doit être croustillante et chaude au centre.",
+        "duree_min": 7
+      },
+      {
+        "texte": "Pendant ce temps, couper 1/2 tomate en dés.",
+        "duree_min": null
+      },
+      {
+        "texte": "Couper la quesadilla en 4 parts et servir avec la tomate.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Presser la quesadilla avec une spatule en la cuisant : elle se tient mieux à la découpe.",
     "regimes": [
       "produit_laitier"
     ],
@@ -7945,11 +9160,36 @@
       }
     ],
     "etapes": [
-      "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
-      "Pendant ce temps, faire revenir l'oignon 4 min dans l'huile, ajouter l'ail et les épices.",
-      "Ajouter les tomates, les haricots et le sel, laisser mijoter 10 min.",
-      "Servir les haricots sur le riz."
+      {
+        "texte": "Cuire 60 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, émincer 1/4 d'oignon, hacher 1 gousse d'ail, rincer et égoutter 160 g de haricots rouges.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon 4 min.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Ajouter l'ail, 2 g de paprika et 1 g de cumin et remuer 1 min.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter 100 g de tomates concassées, les haricots et 0,3 g de sel.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Laisser mijoter 10 min à feu doux, en écrasant quelques haricots pour épaissir la sauce.",
+        "duree_min": 10
+      },
+      {
+        "texte": "Servir les haricots sur le riz.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Un peu plus de paprika fumé, si on en a, donne un goût plus créole.",
     "regimes": [],
     "allergenes": [],
     "sources_proteines": [
@@ -8109,12 +9349,36 @@
       }
     ],
     "etapes": [
-      "Cuire le riz 10 à 12 min dans l'eau bouillante, l'égoutter et l'étaler pour qu'il refroidisse.",
-      "Faire revenir l'oignon, la carotte, les petits pois et le gingembre 4 min dans l'huile.",
-      "Ajouter les crevettes et cuire 3 min, jusqu'à ce qu'elles soient roses.",
-      "Ajouter le riz et faire sauter 3 min.",
-      "Pousser le riz sur le côté, brouiller l'oeuf, mélanger et ajouter la sauce soja."
+      {
+        "texte": "Cuire 60 g de riz 10 à 12 min dans une casserole d'eau bouillante, l'égoutter et l'étaler sur une assiette pour qu'il refroidisse.",
+        "duree_min": 12
+      },
+      {
+        "texte": "Pendant ce temps, couper 1 carotte en petits dés, émincer 1/4 d'oignon, râper 3 g de gingembre et éponger 80 g de crevettes décongelées.",
+        "duree_min": null
+      },
+      {
+        "texte": "Chauffer 6 g d'huile d'olive dans une grande poêle à feu vif et faire revenir l'oignon, la carotte, 60 g de petits pois et le gingembre 4 min.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Ajouter les crevettes et cuire 3 min, jusqu'à ce qu'elles soient roses.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter le riz et faire sauter 3 min en remuant sans arrêt.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Pousser le riz sur le côté, casser 1 oeuf dans l'espace libre et le brouiller 1 min avant de tout mélanger.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter 8 g de sauce soja (2 cuillères à café), mélanger et servir.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Un riz bien refroidi et sec ne colle pas au sauté : on peut le cuire la veille.",
     "regimes": [
       "fruits_de_mer",
       "oeuf"
@@ -8244,11 +9508,36 @@
       }
     ],
     "etapes": [
-      "Cuire le riz selon le paquet, puis l'égoutter.",
-      "Faire revenir l'oignon 3 min dans l'huile.",
-      "Ajouter les petits pois et le riz, faire sauter 3 min.",
-      "Pousser le riz sur le côté, brouiller les oeufs 1 min, mélanger et ajouter la sauce soja."
+      {
+        "texte": "Cuire 70 g de riz 10 à 12 min dans une casserole d'eau bouillante, l'égoutter et l'étaler sur une assiette pour qu'il refroidisse.",
+        "duree_min": 12
+      },
+      {
+        "texte": "Pendant ce temps, émincer 1/2 oignon et battre 2 oeufs.",
+        "duree_min": null
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une grande poêle à feu moyen-vif et faire revenir l'oignon 3 min.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter 100 g de petits pois et cuire 2 min.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Ajouter le riz et faire sauter 3 min en remuant sans arrêt.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Pousser le riz sur le côté, verser les oeufs et les brouiller 1 min avant de tout mélanger.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter 8 g de sauce soja (2 cuillères à café), mélanger et servir.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Un riz bien refroidi et sec ne colle pas au sauté : on peut le cuire la veille.",
     "regimes": [
       "oeuf"
     ],
@@ -8391,10 +9680,36 @@
       }
     ],
     "etapes": [
-      "Mélanger l'huile et le jus de citron.",
-      "Assembler tomate, concombre, oignon et pois chiches.",
-      "Ajouter la feta et arroser de sauce."
+      {
+        "texte": "Rincer et égoutter 200 g de pois chiches.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Couper 1/2 tomate en quartiers et 1/4 de concombre en rondelles.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Émincer 1/4 d'oignon en fines lamelles.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Mélanger 6 g d'huile d'olive et le jus de 1/4 de citron dans un saladier.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter l'oignon, la tomate, le concombre et les pois chiches et mélanger.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Couper 40 g de feta en dés et la poser sur la salade.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Servir aussitôt ou garder 1 h au frais.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Saler l'oignon et le laisser 5 min dans le citron l'adoucit.",
     "regimes": [
       "produit_laitier"
     ],
@@ -8588,11 +9903,36 @@
       }
     ],
     "etapes": [
-      "Cuire les lentilles 20 à 25 min dans l'eau frémissante et les égoutter ; cuire l'oeuf 9 min.",
-      "Mélanger l'huile, le jus de citron, les épices et le sel.",
-      "Mélanger les lentilles tièdes, la carotte, la tomate, l'oignon et la coriandre avec la sauce.",
-      "Ajouter l'oeuf écalé coupé en quartiers."
+      {
+        "texte": "Rincer 70 g de lentilles vertes, les mettre dans une casserole d'eau froide, porter à ébullition et cuire 20 à 25 min à frémissement, jusqu'à ce qu'elles soient tendres mais entières.",
+        "duree_min": 25
+      },
+      {
+        "texte": "Pendant ce temps, cuire 1 oeuf 9 min dans une petite casserole d'eau bouillante, le refroidir sous l'eau froide et l'écaler.",
+        "duree_min": null
+      },
+      {
+        "texte": "Râper 1 carotte, couper 1/2 tomate en dés, émincer finement 1/4 d'oignon et ciseler 3 g de coriandre.",
+        "duree_min": null
+      },
+      {
+        "texte": "Mélanger 6 g d'huile d'olive, le jus de 1/4 de citron, 1 g de cumin, 1 g de paprika et 0,5 g de sel.",
+        "duree_min": null
+      },
+      {
+        "texte": "Égoutter les lentilles et les mélanger encore tièdes à la sauce.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Ajouter la carotte, la tomate, l'oignon et la coriandre.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Couper l'oeuf en quartiers et le poser sur la salade.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Assaisonner les lentilles tièdes : elles absorbent mieux la sauce.",
     "regimes": [
       "oeuf"
     ],
@@ -8735,11 +10075,36 @@
       }
     ],
     "etapes": [
-      "Cuire les lentilles 20 à 25 min dans l'eau frémissante, puis les égoutter.",
-      "Cuire l'oeuf 9 min dans l'eau bouillante, le refroidir et l'écaler.",
-      "Mélanger l'huile, le jus de citron et le sel.",
-      "Assembler lentilles, carotte et oignon, ajouter la sauce et l'oeuf coupé en quartiers."
+      {
+        "texte": "Rincer 70 g de lentilles vertes, les mettre dans une casserole d'eau froide, porter à ébullition et cuire 20 à 25 min à frémissement, jusqu'à ce qu'elles soient tendres mais entières.",
+        "duree_min": 25
+      },
+      {
+        "texte": "Pendant ce temps, cuire 1 oeuf 9 min dans une petite casserole d'eau bouillante, le refroidir sous l'eau froide et l'écaler.",
+        "duree_min": null
+      },
+      {
+        "texte": "Couper 1 carotte en petits dés et émincer finement 1/4 d'oignon.",
+        "duree_min": null
+      },
+      {
+        "texte": "Mélanger 8 g d'huile d'olive, le jus de 1/4 de citron et 0,5 g de sel.",
+        "duree_min": null
+      },
+      {
+        "texte": "Égoutter les lentilles et les mélanger encore tièdes à la sauce.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Ajouter la carotte et l'oignon.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Couper l'oeuf en quartiers et le poser sur la salade.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Assaisonner les lentilles tièdes : elles absorbent mieux la sauce.",
     "regimes": [
       "oeuf"
     ],
@@ -8904,10 +10269,32 @@
       }
     ],
     "etapes": [
-      "Rincer et égoutter les pois chiches.",
-      "Mélanger l'huile, le jus de citron et le sel.",
-      "Assembler tous les ingrédients, arroser de sauce et parsemer de coriandre."
+      {
+        "texte": "Rincer et égoutter 120 g de pois chiches.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Couper 1 tomate et 1/4 de concombre en dés.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Émincer finement 1/4 d'oignon et ciseler 3 g de coriandre.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Mélanger 8 g d'huile d'olive, le jus de 1/4 de citron et 0,3 g de sel dans un saladier.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter les pois chiches, la tomate, le concombre et l'oignon et mélanger.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Émietter 50 g de thon égoutté sur la salade et parsemer de coriandre.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Meilleure après 15 min au frais : les pois chiches s'imprègnent de la sauce.",
     "regimes": [
       "poisson"
     ],
@@ -9075,11 +10462,36 @@
       }
     ],
     "etapes": [
-      "Cuire le poulet 5 min par face dans l'huile, puis le trancher.",
-      "Mélanger le fromage blanc, le jus de citron, l'ail et le sel.",
-      "Assembler la laitue, la tomate et le poulet.",
-      "Napper de sauce et ajouter les copeaux de parmesan."
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen-vif.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Cuire 100 g de blanc de poulet 5 min par face : il doit être doré et blanc à coeur.",
+        "duree_min": 10
+      },
+      {
+        "texte": "Pendant ce temps, mélanger 50 g de fromage blanc, le jus de 1/4 de citron, 1 gousse d'ail râpée et 0,4 g de sel.",
+        "duree_min": null
+      },
+      {
+        "texte": "Laver 1/4 de laitue et couper 1/2 tomate en quartiers.",
+        "duree_min": null
+      },
+      {
+        "texte": "Trancher le poulet en lamelles.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Disposer la laitue, la tomate et le poulet dans une assiette.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Napper de sauce et ajouter 8 g de parmesan en copeaux.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Laisser reposer le poulet 2 min avant de le trancher : il reste juteux.",
     "regimes": [
       "produit_laitier",
       "volaille"
@@ -9221,11 +10633,36 @@
       }
     ],
     "etapes": [
-      "Cuire le riz 10 à 12 min dans l'eau bouillante, l'égoutter et le laisser tiédir.",
-      "Pendant ce temps, cuire le saumon 4 min de chaque côté à la poêle, puis l'émietter.",
-      "Mélanger l'huile, le jus de citron et le sel.",
-      "Assembler riz, concombre, tomate et saumon, arroser de sauce."
+      {
+        "texte": "Cuire 50 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons.",
+        "duree_min": 12
+      },
+      {
+        "texte": "Pendant ce temps, chauffer une poêle à feu moyen et cuire 90 g de saumon 4 min de chaque côté, jusqu'à ce qu'il soit opaque.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, couper 1/4 de concombre et 1/2 tomate en dés.",
+        "duree_min": null
+      },
+      {
+        "texte": "Égoutter le riz, le rincer à l'eau froide et bien l'égoutter.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Mélanger 5 g d'huile d'olive, le jus de 1/4 de citron et 0,3 g de sel.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Émietter le saumon en retirant la peau.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Assembler riz, concombre, tomate et saumon, arroser de sauce et mélanger.",
+        "duree_min": 2
+      }
     ],
+    "astuce": "Rincer le riz cuit à l'eau froide : il refroidit vite et ne colle pas.",
     "regimes": [
       "poisson"
     ],
@@ -9392,10 +10829,32 @@
       }
     ],
     "etapes": [
-      "Dorer le tofu 6 à 8 min dans un peu d'huile.",
-      "Mélanger le jus de citron, la sauce soja, le gingembre et le reste de l'huile.",
-      "Assembler laitue, concombre, carotte et coriandre, ajouter le tofu tiède et la sauce."
+      {
+        "texte": "Couper 150 g de tofu en dés et les éponger avec du papier absorbant.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Chauffer 3 g d'huile d'olive dans une poêle à feu moyen-vif et dorer le tofu 6 à 8 min en le retournant.",
+        "duree_min": 8
+      },
+      {
+        "texte": "Pendant ce temps, couper 1/4 de concombre en bâtonnets, râper 1 carotte, émincer 1/4 de laitue et ciseler 3 g de coriandre.",
+        "duree_min": null
+      },
+      {
+        "texte": "Mélanger le jus de 1/2 citron, 8 g de sauce soja, 3 g de gingembre râpé et 3 g d'huile d'olive.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Assembler la laitue, le concombre, la carotte et la coriandre.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Ajouter le tofu tiède et arroser de sauce.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Bien éponger le tofu avant de le poêler : il dore au lieu de rendre de l'eau.",
     "regimes": [],
     "allergenes": [
       "gluten",
@@ -9544,10 +11003,32 @@
       }
     ],
     "etapes": [
-      "Mélanger l'huile, le jus de citron et le paprika.",
-      "Assembler haricots, maïs, tomate et oignon.",
-      "Ajouter le thon émietté et arroser de sauce."
+      {
+        "texte": "Rincer et égoutter 80 g de haricots rouges et égoutter 50 g de maïs.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Couper 1/2 tomate en dés et émincer finement 1/4 d'oignon.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Mélanger 5 g d'huile d'olive, le jus de 1/4 de citron et 1 g de paprika dans un saladier.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter les haricots, le maïs, la tomate et l'oignon et mélanger.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Émietter 70 g de thon égoutté sur la salade.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Mélanger délicatement et servir.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Une salade de placard : se garde 1 jour au frais, sauce à part.",
     "regimes": [
       "poisson"
     ],
@@ -9687,11 +11168,36 @@
       }
     ],
     "etapes": [
-      "Cuire les lentilles 6 à 8 min dans l'eau bouillante, jusqu'à ce qu'elles soient tendres sans se défaire.",
-      "Les égoutter délicatement et les rincer à l'eau tiède.",
-      "Mélanger l'huile, le jus de citron et le cumin.",
-      "Assembler lentilles, carotte, oignon et sauce, parsemer de feta."
+      {
+        "texte": "Rincer 70 g de lentilles corail à l'eau froide.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Les plonger dans une casserole d'eau bouillante et cuire 6 à 8 min à petit frémissement, jusqu'à ce qu'elles soient tendres sans se défaire.",
+        "duree_min": 8
+      },
+      {
+        "texte": "Pendant ce temps, râper 1 carotte et émincer finement 1/4 d'oignon.",
+        "duree_min": null
+      },
+      {
+        "texte": "Égoutter délicatement les lentilles et les rincer à l'eau tiède.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Mélanger 6 g d'huile d'olive, le jus de 1/4 de citron et 1 g de cumin.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Assembler les lentilles, la carotte, l'oignon et la sauce.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Parsemer de 20 g de feta émiettée et servir tiède.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Surveiller les lentilles corail dès 6 min : elles passent vite de tendres à purée.",
     "regimes": [
       "produit_laitier"
     ],
@@ -9843,11 +11349,36 @@
       }
     ],
     "etapes": [
-      "Préchauffer le four à 210 °C.",
-      "Mélanger courgette, pois chiches et oignon avec l'huile, le paprika et le sel dans un plat.",
-      "Rôtir 10 min, ajouter le saumon et cuire encore 10 à 12 min.",
-      "Arroser de jus de citron avant de servir."
+      {
+        "texte": "Préchauffer le four à 210 °C.",
+        "duree_min": null
+      },
+      {
+        "texte": "Couper 1 courgette en demi-rondelles et 1/4 d'oignon en lamelles ; rincer et sécher 80 g de pois chiches.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Mélanger dans un plat la courgette, les pois chiches et l'oignon avec 6 g d'huile d'olive, 1 g de paprika et 0,5 g de sel.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Rôtir 10 min.",
+        "duree_min": 10
+      },
+      {
+        "texte": "Poser 90 g de saumon au milieu des légumes et cuire encore 10 à 12 min : il est cuit quand il se détache en lamelles.",
+        "duree_min": 11
+      },
+      {
+        "texte": "Arroser du jus de 1/4 de citron.",
+        "duree_min": null
+      },
+      {
+        "texte": "Servir directement dans le plat.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Des pois chiches bien secs deviennent croustillants au four.",
     "regimes": [
       "poisson"
     ],
@@ -9987,11 +11518,36 @@
       }
     ],
     "etapes": [
-      "Préchauffer le four à 200 °C.",
-      "Mélanger la patate douce avec la moitié de l'huile, le paprika et le sel, enfourner 15 min.",
-      "Ajouter le brocoli et le saumon, arroser du reste d'huile et cuire 15 min.",
-      "Arroser de jus de citron avant de servir."
+      {
+        "texte": "Préchauffer le four à 200 °C.",
+        "duree_min": null
+      },
+      {
+        "texte": "Couper 1 patate douce et demie en cubes de 2 cm et 1/3 de tête de brocoli en fleurettes.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Mélanger la patate douce dans un plat avec 3 g d'huile d'olive, 1 g de paprika et 0,4 g de sel.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Enfourner 15 min.",
+        "duree_min": 15
+      },
+      {
+        "texte": "Ajouter le brocoli et 120 g de saumon, arroser de 3 g d'huile et saler le saumon avec 0,2 g de sel.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Cuire encore 15 min : la patate douce doit être tendre et le saumon se détacher en lamelles.",
+        "duree_min": 15
+      },
+      {
+        "texte": "Arroser du jus de 1/4 de citron et servir.",
+        "duree_min": null
+      }
     ],
+    "astuce": "Le saumon est parfait quand il est encore légèrement nacré au centre.",
     "regimes": [
       "poisson"
     ],
@@ -10170,11 +11726,36 @@
       }
     ],
     "etapes": [
-      "Faire revenir l'oignon et le poivron dans l'huile 5 min.",
-      "Ajouter l'ail, les épices et les tomates, saler et laisser réduire 8 min.",
-      "Creuser 3 puits, y casser les oeufs, couvrir et cuire 6 à 7 min.",
-      "Parsemer de coriandre et servir dans la poêle."
+      {
+        "texte": "Émincer 1/2 oignon, couper 1/2 poivron rouge en lanières et hacher 1 gousse d'ail.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon et le poivron 5 min.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Ajouter l'ail, 2 g de cumin et 2 g de paprika et remuer 1 min.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter 150 g de tomates concassées et 0,5 g de sel, laisser réduire 8 min à feu moyen-doux : la sauce doit épaissir.",
+        "duree_min": 8
+      },
+      {
+        "texte": "Creuser 3 puits dans la sauce et y casser 3 oeufs.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Couvrir et cuire 6 à 7 min à feu doux, jusqu'à ce que les blancs soient pris.",
+        "duree_min": 7
+      },
+      {
+        "texte": "Parsemer de 3 g de coriandre ciselée et servir dans la poêle.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Pour des jaunes coulants, retirer du feu dès que les blancs sont pris.",
     "regimes": [
       "oeuf"
     ],
@@ -10372,11 +11953,36 @@
       }
     ],
     "etapes": [
-      "Faire revenir l'oignon, l'ail et les épices 3 min dans l'huile.",
-      "Ajouter les haricots, les lentilles, les tomates, 200 ml de bouillon et 100 ml d'eau, cuire 20 min.",
-      "Mixer, puis ajouter le maïs et chauffer 2 min.",
-      "Servir avec le fromage blanc."
+      {
+        "texte": "Émincer 1/2 oignon et 1 gousse d'ail ; rincer 130 g de haricots rouges et 40 g de lentilles corail.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon, l'ail, 2 g de cumin et 1 g de paprika 3 min.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter les haricots, les lentilles, 100 g de tomates concassées, 200 ml de bouillon de légumes et 100 ml d'eau ; porter à ébullition.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Cuire 20 min à frémissement, jusqu'à ce que les lentilles soient fondues.",
+        "duree_min": 20
+      },
+      {
+        "texte": "Mixer la soupe jusqu'à ce qu'elle soit lisse.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Ajouter 40 g de maïs égoutté et chauffer 2 min.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Servir avec 50 g de fromage blanc.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Garder 1 cuillère de haricots entiers avant de mixer pour la texture.",
     "regimes": [
       "produit_laitier"
     ],
@@ -10544,11 +12150,36 @@
       }
     ],
     "etapes": [
-      "Faire revenir l'oignon et le cumin dans l'huile 3 min.",
-      "Ajouter les lentilles, la carotte, 250 ml de bouillon et 150 ml d'eau, cuire 20 min.",
-      "Mixer et ajouter le jus de citron.",
-      "Servir avec le fromage blanc."
+      {
+        "texte": "Émincer 1/2 oignon, couper 1 carotte en rondelles et rincer 70 g de lentilles corail.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon avec 2 g de cumin 3 min.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter les lentilles, la carotte, 250 ml de bouillon de légumes et 150 ml d'eau ; porter à ébullition.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Cuire 20 min à frémissement : la carotte doit s'écraser facilement.",
+        "duree_min": 20
+      },
+      {
+        "texte": "Mixer la soupe jusqu'à ce qu'elle soit lisse.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Ajouter le jus de 1/4 de citron et mélanger.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Servir avec 100 g de fromage blanc.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Le citron ajouté à la fin réveille la douceur des lentilles et de la carotte.",
     "regimes": [
       "produit_laitier"
     ],
@@ -10717,11 +12348,36 @@
       }
     ],
     "etapes": [
-      "Faire revenir l'oignon 3 min dans l'huile.",
-      "Ajouter 300 ml de bouillon, 150 ml d'eau, la carotte et l'ail, porter à ébullition.",
-      "Ajouter le riz et le poulet, cuire 12 min à frémissement.",
-      "Ajouter la courgette et cuire encore 5 min."
+      {
+        "texte": "Émincer 1/2 oignon, couper 1 carotte en rondelles, 1/2 courgette et 90 g de blanc de poulet en petits dés.",
+        "duree_min": 7
+      },
+      {
+        "texte": "Chauffer 3 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon 3 min.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Ajouter 300 ml de bouillon de légumes, 150 ml d'eau, la carotte et 1 gousse d'ail entière ; porter à ébullition.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Ajouter 40 g de riz et le poulet et cuire 12 min à frémissement.",
+        "duree_min": 12
+      },
+      {
+        "texte": "Ajouter la courgette et cuire encore 5 min : le riz et les légumes doivent être tendres.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Retirer la gousse d'ail ou l'écraser dans la soupe.",
+        "duree_min": null
+      },
+      {
+        "texte": "Servir bien chaud.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Une soupe complète : se garde 2 jours au frais, le riz épaissit en refroidissant.",
     "regimes": [
       "volaille"
     ],
@@ -10913,11 +12569,32 @@
       }
     ],
     "etapes": [
-      "Verser 70 ml d'eau bouillante sur la semoule, couvrir 5 min, égrainer et laisser refroidir.",
-      "Couper le concombre et la tomate en petits dés, émincer l'oignon, ciseler la coriandre.",
-      "Mélanger le jus de citron, l'huile, le cumin et le sel.",
-      "Ajouter la semoule, les légumes et le thon émietté, arroser de sauce et mélanger."
+      {
+        "texte": "Porter 70 ml d'eau à ébullition, la verser sur 60 g de semoule, couvrir et laisser gonfler 5 min.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Pendant ce temps, couper 1/4 de concombre et 1/2 tomate en petits dés, émincer finement 1/4 d'oignon et ciseler 3 g de coriandre.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Égrainer la semoule à la fourchette et la laisser refroidir.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Mélanger le jus de 1/2 citron, 8 g d'huile d'olive, 1 g de cumin et 0,5 g de sel.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Ajouter la semoule, les légumes et la coriandre et mélanger.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Émietter 80 g de thon égoutté par-dessus et mélanger délicatement.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Le taboulé est meilleur après 30 min au frais : la semoule s'imprègne de citron.",
     "regimes": [
       "poisson"
     ],
@@ -11085,11 +12762,36 @@
       }
     ],
     "etapes": [
-      "Saisir le colin 6 min dans l'huile avec les épices.",
-      "Mélanger le fromage blanc et le jus de citron.",
-      "Chauffer les tortillas 30 s à la poêle.",
-      "Garnir de laitue, de tomate et de colin, napper de sauce."
+      {
+        "texte": "Éponger 120 g de colin décongelé et le couper en morceaux.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Émincer 1/4 de laitue et couper 1/2 tomate en dés.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Mélanger 40 g de fromage blanc avec le jus de 1/4 de citron.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Chauffer 4 g d'huile d'olive dans une poêle à feu moyen-vif, ajouter le colin, 1 g de paprika et 1 g de cumin.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Saisir 6 min en retournant délicatement, jusqu'à ce que le colin soit opaque et s'effeuille.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Chauffer 2 tortillas 30 s par face dans une poêle sèche.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Garnir les tortillas de laitue, de tomate et de colin, puis napper de sauce.",
+        "duree_min": 2
+      }
     ],
+    "astuce": "Sécher le colin avec du papier absorbant avant de le saisir : il dore au lieu de bouillir.",
     "regimes": [
       "poisson",
       "produit_laitier"
@@ -11292,12 +12994,40 @@
       }
     ],
     "etapes": [
-      "Dorer le poulet 4 min dans l'huile avec l'oignon et les épices.",
-      "Ajouter la carotte, les tomates et 100 ml d'eau, couvrir et mijoter 20 min.",
-      "Ajouter les pois chiches et le jus de citron, saler et cuire 5 min.",
-      "Verser 50 ml d'eau bouillante sur la semoule, couvrir 5 min et égrainer.",
-      "Servir le tajine avec la semoule."
+      {
+        "texte": "Couper 80 g de blanc de poulet en morceaux de 3 cm, émincer 1/2 oignon et couper 1 carotte en rondelles de 5 mm.",
+        "duree_min": 8
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen-vif, y dorer le poulet et l'oignon 4 min en remuant, jusqu'à ce que le poulet soit blanc sur toutes les faces.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Ajouter 2 g de cumin et 1 g de paprika et remuer 30 s pour torréfier les épices, sans les brûler.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter la carotte, 80 g de tomates concassées et 100 ml d'eau, porter à frémissement, couvrir et mijoter 20 min à feu doux : la carotte doit être tendre sous la pointe d'un couteau.",
+        "duree_min": 20
+      },
+      {
+        "texte": "Pendant ce temps, rincer et égoutter 80 g de pois chiches et presser 1/4 de citron.",
+        "duree_min": null
+      },
+      {
+        "texte": "Ajouter les pois chiches, le jus de citron et 0,5 g de sel, et cuire 5 min à découvert pour que la sauce épaississe un peu.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Pendant ce temps, porter 50 ml d'eau à ébullition, la verser sur 40 g de semoule, couvrir et laisser gonfler 5 min.",
+        "duree_min": null
+      },
+      {
+        "texte": "Égrainer la semoule à la fourchette et servir le tajine dessus.",
+        "duree_min": 2
+      }
     ],
+    "astuce": "Encore meilleur réchauffé le lendemain : les épices ont eu le temps d'infuser.",
     "regimes": [
       "volaille"
     ],
@@ -11488,11 +13218,36 @@
       }
     ],
     "etapes": [
-      "Faire revenir l'oignon, l'ail et le poivron 4 min dans l'huile.",
-      "Ajouter les tomates, la carotte, le paprika et 150 ml d'eau, cuire 10 min.",
-      "Ajouter le riz, saler, couvrir et cuire 10 min à feu doux.",
-      "Déposer le colin sur le riz, couvrir et cuire encore 8 min."
+      {
+        "texte": "Émincer 1/2 oignon, hacher 1 gousse d'ail, couper 1/3 de poivron rouge en lanières et 1 carotte en tronçons.",
+        "duree_min": 7
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon, l'ail et le poivron 4 min.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Ajouter 100 g de tomates concassées, la carotte, 1 g de paprika et 150 ml d'eau ; cuire 10 min à frémissement.",
+        "duree_min": 10
+      },
+      {
+        "texte": "Ajouter 60 g de riz et 0,5 g de sel, mélanger une fois, couvrir et cuire 10 min à feu doux.",
+        "duree_min": 10
+      },
+      {
+        "texte": "Pendant ce temps, éponger 110 g de colin décongelé et le couper en morceaux.",
+        "duree_min": null
+      },
+      {
+        "texte": "Déposer le colin sur le riz, couvrir et cuire encore 8 min : le riz doit avoir absorbé le liquide et le colin s'effeuiller.",
+        "duree_min": 8
+      },
+      {
+        "texte": "Servir le riz garni de colin et de légumes.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Ne pas remuer après avoir ajouté le riz : il cuit à la vapeur sans coller.",
     "regimes": [
       "poisson"
     ],
@@ -11644,11 +13399,32 @@
       }
     ],
     "etapes": [
-      "Faire sauter les pommes de terre 12 min dans la moitié de l'huile, à couvert, en remuant.",
-      "Dans une autre poêle, faire revenir l'oignon et le poivron 4 min dans le reste de l'huile.",
-      "Ajouter le tofu, les épinards, le curry et le sel, cuire 5 min.",
-      "Servir avec les pommes de terre."
+      {
+        "texte": "Couper 1 pomme de terre en petits cubes, 1/2 poivron rouge en dés et émincer 1/4 d'oignon.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Chauffer 4 g d'huile d'olive dans une poêle à feu moyen, ajouter la pomme de terre, couvrir et cuire 12 min en remuant de temps en temps, jusqu'à ce qu'elle soit dorée et tendre.",
+        "duree_min": 12
+      },
+      {
+        "texte": "Pendant ce temps, dans une autre poêle, chauffer 4 g d'huile à feu moyen et faire revenir l'oignon et le poivron 4 min.",
+        "duree_min": null
+      },
+      {
+        "texte": "Émietter 130 g de tofu à la main.",
+        "duree_min": null
+      },
+      {
+        "texte": "Ajouter le tofu, 80 g d'épinards surgelés, 2 g de curry et 0,5 g de sel et cuire 5 min en remuant, jusqu'à ce que les épinards soient fondus.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Servir le tofu brouillé avec les pommes de terre.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Écraser le tofu à la main en gros morceaux : il imite mieux la texture des oeufs brouillés.",
     "regimes": [],
     "allergenes": [
       "moutarde",
@@ -11799,11 +13575,36 @@
       }
     ],
     "etapes": [
-      "Cuire le riz dans l'eau bouillante selon le paquet.",
-      "Dorer le tofu 6 min dans l'huile chaude, puis le réserver.",
-      "Faire sauter les légumes 5 min avec l'ail et le gingembre.",
-      "Remettre le tofu, ajouter la sauce soja et servir avec le riz."
+      {
+        "texte": "Cuire 50 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, couper 130 g de tofu en cubes et les éponger ; couper 1/2 poivron rouge en lanières et 1/4 de tête de brocoli en fleurettes.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Hacher 1 gousse d'ail et râper 5 g de gingembre.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu vif et dorer le tofu 6 min en le retournant, puis le réserver.",
+        "duree_min": 6
+      },
+      {
+        "texte": "Dans la même poêle, faire sauter le poivron et le brocoli 5 min avec l'ail et le gingembre : ils doivent rester croquants.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Remettre le tofu, ajouter 10 g de sauce soja et mélanger 1 min.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Servir avec le riz.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Réserver le tofu une fois doré, puis le remettre à la fin : il reste croustillant.",
     "regimes": [],
     "allergenes": [
       "gluten",
@@ -11939,11 +13740,36 @@
       }
     ],
     "etapes": [
-      "Cuire le riz dans l'eau bouillante selon le paquet.",
-      "Faire sauter le brocoli 4 min dans l'huile très chaude avec un fond d'eau.",
-      "Ajouter les crevettes, l'ail et le gingembre, cuire 3 min.",
-      "Déglacer à la sauce soja et servir avec le riz."
+      {
+        "texte": "Cuire 60 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter.",
+        "duree_min": null
+      },
+      {
+        "texte": "Pendant ce temps, couper 1/3 de tête de brocoli en fleurettes, hacher 1 gousse d'ail, râper 5 g de gingembre et éponger 90 g de crevettes décongelées.",
+        "duree_min": 7
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans un wok ou une poêle à feu vif.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter le brocoli et 2 cuillères à soupe d'eau et faire sauter 4 min.",
+        "duree_min": 4
+      },
+      {
+        "texte": "Ajouter les crevettes, l'ail et le gingembre et cuire 3 min, jusqu'à ce que les crevettes soient roses.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Déglacer avec 10 g de sauce soja et mélanger 30 s.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Servir avec le riz.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Un fond d'eau dans le wok cuit le brocoli à la vapeur en gardant son croquant.",
     "regimes": [
       "fruits_de_mer"
     ],
@@ -12128,11 +13954,36 @@
       }
     ],
     "etapes": [
-      "Chauffer les haricots 3 min avec le cumin et le sel, les écraser grossièrement à la fourchette.",
-      "Mélanger le fromage blanc et le jus de citron.",
-      "Chauffer les tortillas 30 s à la poêle sèche.",
-      "Étaler les haricots, ajouter maïs, avocat, tomate, oignon et sauce, puis rouler."
+      {
+        "texte": "Rincer et égoutter 120 g de haricots rouges et égoutter 40 g de maïs.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Chauffer les haricots 3 min à feu moyen avec 1 g de cumin et 0,3 g de sel, puis les écraser grossièrement à la fourchette.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Pendant ce temps, couper 1/3 d'avocat en lamelles, 1/2 tomate en dés et émincer finement 1/4 d'oignon.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Mélanger 40 g de fromage blanc avec le jus de 1/4 de citron.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Chauffer 2 tortillas 30 s par face dans une poêle sèche.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Étaler les haricots sur les tortillas, ajouter le maïs, l'avocat, la tomate, l'oignon et la sauce.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Rouler serré et couper en deux.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Chauffer les tortillas les rend souples : elles se roulent sans se casser.",
     "regimes": [
       "produit_laitier"
     ],
@@ -12318,12 +14169,36 @@
       }
     ],
     "etapes": [
-      "Hacher finement la dinde au couteau et râper la carotte.",
-      "Faire revenir l'oignon, l'ail et le gingembre 2 min dans l'huile.",
-      "Ajouter la dinde et les champignons et cuire 6 à 8 min en remuant, jusqu'à ce que la dinde ne soit plus rosée.",
-      "Hors du feu, ajouter la sauce soja et le jus de citron.",
-      "Garnir les feuilles de laitue de dinde et de carotte, rouler et manger à la main."
+      {
+        "texte": "Hacher finement 120 g d'escalope de dinde au couteau et couper 6 champignons en petits dés.",
+        "duree_min": 7
+      },
+      {
+        "texte": "Râper 1 carotte, émincer finement 1/4 d'oignon, hacher 1 gousse d'ail et râper 5 g de gingembre.",
+        "duree_min": 5
+      },
+      {
+        "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon, l'ail et le gingembre 2 min.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Ajouter la dinde et les champignons et cuire 6 à 8 min à feu moyen-vif en remuant, jusqu'à ce que la dinde ne soit plus rosée.",
+        "duree_min": 7
+      },
+      {
+        "texte": "Hors du feu, ajouter 10 g de sauce soja et le jus de 1/4 de citron.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Détacher les grandes feuilles de 1/4 de laitue, les laver et les sécher.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Garnir les feuilles de dinde et de carotte, rouler et manger à la main.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Choisir les grandes feuilles extérieures de la laitue : elles se roulent mieux.",
     "regimes": [
       "volaille"
     ],
@@ -12506,11 +14381,36 @@
       }
     ],
     "etapes": [
-      "Saisir le poulet 6 à 8 min dans l'huile avec le paprika et le sel.",
-      "Mélanger le fromage blanc et le jus de citron.",
-      "Chauffer les tortillas 30 s à la poêle sèche.",
-      "Garnir de sauce, de laitue, de carotte, de tomate et de poulet, puis rouler."
+      {
+        "texte": "Couper 100 g de blanc de poulet en lanières fines.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Chauffer 4 g d'huile d'olive dans une poêle à feu moyen-vif et saisir le poulet 6 à 8 min avec 2 g de paprika et 0,3 g de sel, jusqu'à ce qu'il soit doré et cuit à coeur.",
+        "duree_min": 7
+      },
+      {
+        "texte": "Pendant ce temps, râper 1 carotte, émincer 1/4 de laitue et couper 1/2 tomate en dés.",
+        "duree_min": null
+      },
+      {
+        "texte": "Mélanger 40 g de fromage blanc avec le jus de 1/4 de citron.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Chauffer 2 tortillas 30 s par face dans une poêle sèche.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Étaler la sauce sur les tortillas, ajouter la laitue, la carotte, la tomate et le poulet.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Rouler serré et couper en deux.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Trancher le poulet en lanières fines : il cuit vite et reste moelleux.",
     "regimes": [
       "produit_laitier",
       "volaille"
@@ -12668,10 +14568,32 @@
       }
     ],
     "etapes": [
-      "Mélanger le thon émietté, le fromage blanc, le jus de citron, l'oignon et le sel.",
-      "Étaler sur les tortillas, ajouter la laitue et le concombre.",
-      "Rouler serré et couper en deux."
+      {
+        "texte": "Émincer finement 1/4 d'oignon et couper 1/4 de concombre en bâtonnets.",
+        "duree_min": 3
+      },
+      {
+        "texte": "Émincer 1/4 de laitue.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Émietter 80 g de thon égoutté et le mélanger avec 50 g de fromage blanc, le jus de 1/4 de citron, l'oignon et 0,2 g de sel.",
+        "duree_min": 2
+      },
+      {
+        "texte": "Étaler la préparation sur 2 tortillas.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Ajouter la laitue et le concombre.",
+        "duree_min": 1
+      },
+      {
+        "texte": "Rouler serré et couper en deux.",
+        "duree_min": 1
+      }
     ],
+    "astuce": "Rouler les wraps dans du papier aluminium : ils se tiennent et s'emportent facilement.",
     "regimes": [
       "poisson",
       "produit_laitier"

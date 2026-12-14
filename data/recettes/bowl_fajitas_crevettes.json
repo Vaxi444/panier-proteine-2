@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "bowl_fajitas_crevettes",
   "nom": "Bowl fajitas aux crevettes",
   "resume": "Crevettes, poivron et oignon sautés aux épices, riz et crème citron.",
@@ -73,10 +73,33 @@
     }
   ],
   "etapes": [
-    "Cuire le riz 10 à 12 min dans l'eau bouillante et l'égoutter.",
-    "Faire revenir le poivron et l'oignon 6 min dans l'huile avec les épices.",
-    "Ajouter les crevettes et le sel, cuire 3 min.",
-    "Mélanger le fromage blanc et le jus de citron.",
-    "Servir les crevettes et les légumes sur le riz avec la sauce."
-  ]
+    {
+      "texte": "Cuire 50 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter."
+    },
+    {
+      "texte": "Pendant ce temps, couper 1/2 poivron rouge en lanières et 1/2 oignon en lamelles ; éponger 80 g de crevettes décongelées.",
+      "duree_min": 7
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen-vif, ajouter le poivron, l'oignon, 2 g de paprika et 1 g de cumin.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Faire revenir 6 min en remuant, jusqu'à ce que les légumes soient tendres et légèrement colorés.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Ajouter les crevettes et 0,3 g de sel et cuire 3 min, jusqu'à ce qu'elles soient roses et opaques.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Mélanger 40 g de fromage blanc avec le jus de 1/4 de citron.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Servir les crevettes et les légumes sur le riz, avec la sauce.",
+      "duree_min": 2
+    }
+  ],
+  "astuce": "Les crevettes cuisent vite : dès qu'elles sont roses, c'est prêt, sinon elles durcissent."
 }

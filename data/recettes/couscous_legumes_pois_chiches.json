@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "couscous_legumes_pois_chiches",
   "nom": "Couscous express aux légumes et pois chiches",
   "resume": "Couscous végétarien parfumé au cumin, prêt en 40 minutes.",
@@ -80,10 +80,33 @@
     }
   ],
   "etapes": [
-    "Faire revenir l'oignon 3 min dans l'huile avec les épices.",
-    "Ajouter la carotte, les tomates, 120 ml de bouillon et 80 ml d'eau, cuire 10 min.",
-    "Ajouter la courgette et les pois chiches et cuire encore 10 min.",
-    "Verser 70 ml d'eau bouillante sur la semoule, couvrir 5 min puis égrainer.",
-    "Servir la semoule avec les légumes et les pois chiches."
-  ]
+    {
+      "texte": "Émincer 1/2 oignon, couper 1 carotte en rondelles et 1/2 courgette en cubes ; rincer 140 g de pois chiches.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon 3 min avec 2 g de cumin et 2 g de paprika.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter la carotte, 100 g de tomates concassées, 120 ml de bouillon de légumes et 80 ml d'eau ; porter à frémissement et cuire 10 min.",
+      "duree_min": 10
+    },
+    {
+      "texte": "Ajouter la courgette et les pois chiches et cuire encore 10 min à feu doux : la carotte doit être tendre.",
+      "duree_min": 10
+    },
+    {
+      "texte": "Pendant ce temps, porter 70 ml d'eau à ébullition, la verser sur 60 g de semoule, couvrir et laisser gonfler 5 min."
+    },
+    {
+      "texte": "Égrainer la semoule à la fourchette.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Servir la semoule dans une assiette creuse, avec les légumes, les pois chiches et leur bouillon.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Une cuillère du bouillon des légumes sur la semoule la rend plus parfumée."
 }

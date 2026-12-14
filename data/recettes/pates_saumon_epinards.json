@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "pates_saumon_epinards",
   "nom": "Pâtes complètes au saumon et épinards",
   "resume": "Saumon émietté, épinards et sauce fromage blanc citronnée.",
@@ -55,9 +55,35 @@
     }
   ],
   "etapes": [
-    "Cuire les pâtes dans l'eau bouillante et les égoutter.",
-    "Chauffer les épinards 5 min avec l'ail dans une poêle, ajouter le saumon et cuire 4 min.",
-    "Hors du feu, ajouter le fromage blanc, le jus de citron et le sel.",
-    "Mélanger avec les pâtes."
-  ]
+    {
+      "texte": "Porter une casserole d'eau à ébullition à feu vif, couvercle posé.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Pendant ce temps, couper 80 g de saumon en cubes et hacher 1 gousse d'ail."
+    },
+    {
+      "texte": "Plonger 70 g de pâtes complètes dans l'eau bouillante et cuire 10 à 12 min.",
+      "duree_min": 11
+    },
+    {
+      "texte": "Pendant ce temps, chauffer 100 g d'épinards surgelés avec l'ail 5 min dans une poêle à feu moyen, jusqu'à évaporation de l'eau."
+    },
+    {
+      "texte": "Ajouter le saumon et cuire 4 min en remuant délicatement : il doit être juste opaque."
+    },
+    {
+      "texte": "Hors du feu, ajouter 50 g de fromage blanc, le jus de 1/4 de citron et 0,3 g de sel.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Égoutter les pâtes et les mélanger à la sauce.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Servir aussitôt.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Le fromage blanc s'ajoute hors du feu pour une sauce crémeuse qui ne tranche pas."
 }

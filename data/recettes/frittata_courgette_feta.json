@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "frittata_courgette_feta",
   "nom": "Frittata courgette et feta",
   "resume": "Omelette épaisse aux légumes, cuite doucement à la poêle.",
@@ -55,9 +55,37 @@
     }
   ],
   "etapes": [
-    "Cuire la pomme de terre et l'oignon 8 min dans l'huile à feu moyen, à couvert.",
-    "Ajouter la courgette et cuire 3 min.",
-    "Battre les oeufs avec le sel, les verser sur les légumes et parsemer de feta.",
-    "Cuire 6 à 8 min à feu doux à couvert, jusqu'à ce que le dessus soit pris."
-  ]
+    {
+      "texte": "Couper 1 pomme de terre et 1/2 courgette en fines rondelles et émincer 1/4 d'oignon.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une petite poêle à feu moyen, ajouter la pomme de terre et l'oignon.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Couvrir et cuire 8 min en remuant de temps en temps, jusqu'à ce que la pomme de terre soit tendre.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Ajouter la courgette et cuire 3 min à découvert.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Pendant ce temps, battre 3 oeufs avec 0,3 g de sel."
+    },
+    {
+      "texte": "Verser les oeufs sur les légumes, parsemer de 20 g de feta émiettée.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Baisser à feu doux, couvrir et cuire 6 à 8 min, jusqu'à ce que le dessus soit pris.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Faire glisser sur une assiette et servir chaud ou tiède.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Un couvercle bien ajusté fait prendre le dessus sans devoir retourner la frittata."
 }

@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "salade_grecque_pois_chiches_feta",
   "nom": "Salade grecque aux pois chiches et feta",
   "resume": "Tomate, concombre, oignon, pois chiches et feta, sauce citron.",
@@ -53,8 +53,34 @@
     }
   ],
   "etapes": [
-    "Mélanger l'huile et le jus de citron.",
-    "Assembler tomate, concombre, oignon et pois chiches.",
-    "Ajouter la feta et arroser de sauce."
-  ]
+    {
+      "texte": "Rincer et égoutter 200 g de pois chiches.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Couper 1/2 tomate en quartiers et 1/4 de concombre en rondelles.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Émincer 1/4 d'oignon en fines lamelles.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Mélanger 6 g d'huile d'olive et le jus de 1/4 de citron dans un saladier.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter l'oignon, la tomate, le concombre et les pois chiches et mélanger.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Couper 40 g de feta en dés et la poser sur la salade.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Servir aussitôt ou garder 1 h au frais.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Saler l'oignon et le laisser 5 min dans le citron l'adoucit."
 }

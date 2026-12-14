@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "quesadilla_haricots_rouges_mais",
   "nom": "Quesadilla aux haricots rouges et maïs",
   "resume": "Tortillas dorées garnies de haricots écrasés au cumin, maïs et feta.",
@@ -55,9 +55,33 @@
     }
   ],
   "etapes": [
-    "Écraser grossièrement les haricots à la fourchette avec les épices.",
-    "Étaler sur une tortilla, ajouter le maïs et la feta, couvrir de la seconde tortilla.",
-    "Dorer 3 à 4 min de chaque côté dans une poêle sèche, à feu moyen.",
-    "Couper en parts et servir avec la tomate."
-  ]
+    {
+      "texte": "Rincer et égoutter 120 g de haricots rouges, puis les écraser grossièrement à la fourchette avec 1 g de cumin et 1 g de paprika.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Étaler les haricots sur 1 tortilla, en laissant 1 cm libre au bord.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Parsemer de 40 g de maïs et de 20 g de feta émiettée, puis couvrir de la seconde tortilla.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Chauffer une poêle sèche à feu moyen et y poser la quesadilla.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Dorer 3 à 4 min, retourner à l'aide d'une assiette et dorer encore 3 à 4 min : elle doit être croustillante et chaude au centre.",
+      "duree_min": 7
+    },
+    {
+      "texte": "Pendant ce temps, couper 1/2 tomate en dés."
+    },
+    {
+      "texte": "Couper la quesadilla en 4 parts et servir avec la tomate.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Presser la quesadilla avec une spatule en la cuisant : elle se tient mieux à la découpe."
 }

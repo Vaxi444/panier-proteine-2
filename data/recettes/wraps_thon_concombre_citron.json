@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "wraps_thon_concombre_citron",
   "nom": "Wraps au thon, concombre et fromage blanc citronné",
   "resume": "Wraps frais sans cuisson, thon, concombre croquant et laitue.",
@@ -59,8 +59,30 @@
     }
   ],
   "etapes": [
-    "Mélanger le thon émietté, le fromage blanc, le jus de citron, l'oignon et le sel.",
-    "Étaler sur les tortillas, ajouter la laitue et le concombre.",
-    "Rouler serré et couper en deux."
-  ]
+    {
+      "texte": "Émincer finement 1/4 d'oignon et couper 1/4 de concombre en bâtonnets.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Émincer 1/4 de laitue.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Émietter 80 g de thon égoutté et le mélanger avec 50 g de fromage blanc, le jus de 1/4 de citron, l'oignon et 0,2 g de sel.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Étaler la préparation sur 2 tortillas.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter la laitue et le concombre.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Rouler serré et couper en deux.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Rouler les wraps dans du papier aluminium : ils se tiennent et s'emportent facilement."
 }

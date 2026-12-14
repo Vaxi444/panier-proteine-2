@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "salade_lentilles_oeuf",
   "nom": "Salade de lentilles, oeuf et carotte",
   "resume": "Salade complète et rassasiante, bonne tiède ou froide.",
@@ -55,9 +55,31 @@
     }
   ],
   "etapes": [
-    "Cuire les lentilles 20 à 25 min dans l'eau frémissante, puis les égoutter.",
-    "Cuire l'oeuf 9 min dans l'eau bouillante, le refroidir et l'écaler.",
-    "Mélanger l'huile, le jus de citron et le sel.",
-    "Assembler lentilles, carotte et oignon, ajouter la sauce et l'oeuf coupé en quartiers."
-  ]
+    {
+      "texte": "Rincer 70 g de lentilles vertes, les mettre dans une casserole d'eau froide, porter à ébullition et cuire 20 à 25 min à frémissement, jusqu'à ce qu'elles soient tendres mais entières.",
+      "duree_min": 25
+    },
+    {
+      "texte": "Pendant ce temps, cuire 1 oeuf 9 min dans une petite casserole d'eau bouillante, le refroidir sous l'eau froide et l'écaler."
+    },
+    {
+      "texte": "Couper 1 carotte en petits dés et émincer finement 1/4 d'oignon."
+    },
+    {
+      "texte": "Mélanger 8 g d'huile d'olive, le jus de 1/4 de citron et 0,5 g de sel."
+    },
+    {
+      "texte": "Égoutter les lentilles et les mélanger encore tièdes à la sauce.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Ajouter la carotte et l'oignon.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Couper l'oeuf en quartiers et le poser sur la salade.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Assaisonner les lentilles tièdes : elles absorbent mieux la sauce."
 }

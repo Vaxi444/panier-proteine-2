@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "thieboudienne_colin_riz",
   "nom": "Riz au poisson façon thiéboudienne",
   "resume": "Colin et légumes mijotés à la tomate, riz cuit dans la sauce.",
@@ -80,9 +80,33 @@
     }
   ],
   "etapes": [
-    "Faire revenir l'oignon, l'ail et le poivron 4 min dans l'huile.",
-    "Ajouter les tomates, la carotte, le paprika et 150 ml d'eau, cuire 10 min.",
-    "Ajouter le riz, saler, couvrir et cuire 10 min à feu doux.",
-    "Déposer le colin sur le riz, couvrir et cuire encore 8 min."
-  ]
+    {
+      "texte": "Émincer 1/2 oignon, hacher 1 gousse d'ail, couper 1/3 de poivron rouge en lanières et 1 carotte en tronçons.",
+      "duree_min": 7
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon, l'ail et le poivron 4 min.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Ajouter 100 g de tomates concassées, la carotte, 1 g de paprika et 150 ml d'eau ; cuire 10 min à frémissement.",
+      "duree_min": 10
+    },
+    {
+      "texte": "Ajouter 60 g de riz et 0,5 g de sel, mélanger une fois, couvrir et cuire 10 min à feu doux.",
+      "duree_min": 10
+    },
+    {
+      "texte": "Pendant ce temps, éponger 110 g de colin décongelé et le couper en morceaux."
+    },
+    {
+      "texte": "Déposer le colin sur le riz, couvrir et cuire encore 8 min : le riz doit avoir absorbé le liquide et le colin s'effeuiller.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Servir le riz garni de colin et de légumes.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Ne pas remuer après avoir ajouté le riz : il cuit à la vapeur sans coller."
 }

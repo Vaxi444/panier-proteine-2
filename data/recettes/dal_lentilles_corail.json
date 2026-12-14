@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "dal_lentilles_corail",
   "nom": "Dal de lentilles corail",
   "resume": "Dal épicé et réconfortant, servi avec du fromage blanc.",
@@ -86,9 +86,33 @@
     }
   ],
   "etapes": [
-    "Faire revenir l'oignon, l'ail, le gingembre et les épices dans l'huile 2 min.",
-    "Ajouter les lentilles, les tomates et 250 ml d'eau.",
-    "Cuire 15 à 18 min en remuant, jusqu'à ce que les lentilles soient fondantes.",
-    "Saler et servir avec le fromage blanc et la coriandre."
-  ]
+    {
+      "texte": "Rincer 90 g de lentilles corail à l'eau froide jusqu'à ce que l'eau soit claire.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Émincer 1/2 oignon, hacher 1 gousse d'ail et râper 5 g de gingembre.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen, faire revenir l'oignon, l'ail et le gingembre avec 4 g de curry et 2 g de cumin, 2 min.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Ajouter les lentilles, 100 g de tomates concassées et 250 ml d'eau, porter à ébullition.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Baisser à feu doux et cuire 15 à 18 min en remuant souvent, jusqu'à ce que les lentilles soient fondantes et le dal épais.",
+      "duree_min": 17
+    },
+    {
+      "texte": "Ajouter 0,8 g de sel et un peu d'eau si le dal est trop épais."
+    },
+    {
+      "texte": "Servir avec 50 g de fromage blanc et 3 g de coriandre ciselée.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Les lentilles corail n'ont pas besoin de trempage : un simple rinçage suffit."
 }

@@ -6,12 +6,21 @@ from typing import Any
 import pytest
 
 from pipeline.analyse import ErreurAnalyse, analyser_ingredient, analyser_recette
-from pipeline.modeles import Allergene, Cuisine, Equipement, Rayon, Regime, TypePlat, Unite
+from pipeline.modeles import (
+    Allergene,
+    Cuisine,
+    Equipement,
+    Etape,
+    Rayon,
+    Regime,
+    TypePlat,
+    Unite,
+)
 
 
 def recette_valide() -> dict[str, Any]:
     return {
-        "version_schema": 1,
+        "version_schema": 2,
         "id": "bowl_pois_chiches_feta",
         "nom": "Bowl pois chiches, feta et concombre",
         "resume": "Bowl frais et rapide, sans cuisson.",
@@ -29,7 +38,14 @@ def recette_valide() -> dict[str, Any]:
             },
             {"ingredient": "oeuf", "quantite": 2, "unite": "piece", "preparation": None},
         ],
-        "etapes": ["Rincer les pois chiches.", "Couper la feta et mélanger."],
+        "etapes": [
+            {"texte": "Rincer 150 g de pois chiches.", "duree_min": 2},
+            {"texte": "Les égoutter."},
+            {"texte": "Couper la feta en dés.", "duree_min": 2},
+            {"texte": "Écaler les oeufs durs."},
+            {"texte": "Mélanger le tout.", "duree_min": 1},
+            {"texte": "Servir aussitôt."},
+        ],
     }
 
 
@@ -88,7 +104,23 @@ def test_recette_valide_analysee() -> None:
     assert recette.ingredients[1].quantite == 2.0
     assert recette.ingredients[1].unite is Unite.PIECE
     assert recette.ingredients[1].preparation is None
-    assert len(recette.etapes) == 2
+    assert len(recette.etapes) == 6
+    assert recette.etapes[0] == Etape("Rincer 150 g de pois chiches.", 2)
+    assert recette.etapes[1] == Etape("Les égoutter.", None)
+    assert recette.astuce is None
+
+
+def test_astuce_facultative_analysee() -> None:
+    donnees = recette_valide()
+    donnees["astuce"] = "Ajouter la feta au dernier moment."
+    assert analyser_recette(donnees).astuce == "Ajouter la feta au dernier moment."
+
+
+@pytest.mark.parametrize("astuce", ["", "  ", None, 3, "x" * 201])
+def test_astuce_invalide(astuce: object) -> None:
+    donnees = recette_valide()
+    donnees["astuce"] = astuce
+    assert any("astuce" in e for e in erreurs_recette(donnees))
 
 
 def test_equipement_analyse() -> None:
@@ -117,7 +149,7 @@ def test_cle_manquante() -> None:
 
 def test_version_schema_inconnue() -> None:
     donnees = recette_valide()
-    donnees["version_schema"] = 2
+    donnees["version_schema"] = 1
     assert any("version_schema" in e for e in erreurs_recette(donnees))
 
 
@@ -254,22 +286,53 @@ def test_aucune_etape() -> None:
     assert any("etapes" in e for e in erreurs_recette(donnees))
 
 
-def test_trop_d_etapes() -> None:
+@pytest.mark.parametrize("nombre", [5, 11])
+def test_nombre_d_etapes_hors_6_a_10(nombre: int) -> None:
     donnees = recette_valide()
-    donnees["etapes"] = [f"Étape {i}." for i in range(9)]
+    donnees["etapes"] = [{"texte": f"Étape {i}."} for i in range(nombre)]
     assert any("etapes" in e for e in erreurs_recette(donnees))
+
+
+@pytest.mark.parametrize("nombre", [6, 10])
+def test_6_a_10_etapes_acceptees(nombre: int) -> None:
+    donnees = recette_valide()
+    donnees["etapes"] = [{"texte": f"Étape {i}."} for i in range(nombre)]
+    assert len(analyser_recette(donnees).etapes) == nombre
+
+
+def test_ancien_format_texte_seul_rejete() -> None:
+    donnees = recette_valide()
+    donnees["etapes"] = [f"Étape {i}." for i in range(6)]
+    assert any("etapes[0]" in e for e in erreurs_recette(donnees))
+
+
+def avec_etape(etape: object) -> dict[str, Any]:
+    donnees = recette_valide()
+    donnees["etapes"][2] = etape
+    return donnees
 
 
 def test_etape_trop_longue() -> None:
-    donnees = recette_valide()
-    donnees["etapes"] = ["x" * 201]
-    assert any("etapes" in e for e in erreurs_recette(donnees))
+    assert any("etapes[2]" in e for e in erreurs_recette(avec_etape({"texte": "x" * 251})))
 
 
 def test_etape_vide() -> None:
-    donnees = recette_valide()
-    donnees["etapes"] = ["  "]
-    assert any("etapes" in e for e in erreurs_recette(donnees))
+    assert any("etapes[2]" in e for e in erreurs_recette(avec_etape({"texte": "  "})))
+
+
+def test_etape_sans_texte() -> None:
+    assert any("texte" in e for e in erreurs_recette(avec_etape({"duree_min": 3})))
+
+
+def test_etape_cle_inconnue() -> None:
+    erreurs = erreurs_recette(avec_etape({"texte": "Cuire.", "temperature": 180}))
+    assert any("temperature" in e for e in erreurs)
+
+
+@pytest.mark.parametrize("duree", [0, -1, 2.5, "5", True, None])
+def test_duree_invalide(duree: object) -> None:
+    erreurs = erreurs_recette(avec_etape({"texte": "Cuire.", "duree_min": duree}))
+    assert any("duree_min" in e for e in erreurs)
 
 
 def test_resume_trop_long() -> None:

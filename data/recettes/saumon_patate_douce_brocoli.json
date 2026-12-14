@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "saumon_patate_douce_brocoli",
   "nom": "Saumon rôti, patate douce et brocoli",
   "resume": "Plaque au four sans surveillance, prête en 40 minutes.",
@@ -55,9 +55,32 @@
     }
   ],
   "etapes": [
-    "Préchauffer le four à 200 °C.",
-    "Mélanger la patate douce avec la moitié de l'huile, le paprika et le sel, enfourner 15 min.",
-    "Ajouter le brocoli et le saumon, arroser du reste d'huile et cuire 15 min.",
-    "Arroser de jus de citron avant de servir."
-  ]
+    {
+      "texte": "Préchauffer le four à 200 °C."
+    },
+    {
+      "texte": "Couper 1 patate douce et demie en cubes de 2 cm et 1/3 de tête de brocoli en fleurettes.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Mélanger la patate douce dans un plat avec 3 g d'huile d'olive, 1 g de paprika et 0,4 g de sel.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Enfourner 15 min.",
+      "duree_min": 15
+    },
+    {
+      "texte": "Ajouter le brocoli et 120 g de saumon, arroser de 3 g d'huile et saler le saumon avec 0,2 g de sel.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Cuire encore 15 min : la patate douce doit être tendre et le saumon se détacher en lamelles.",
+      "duree_min": 15
+    },
+    {
+      "texte": "Arroser du jus de 1/4 de citron et servir."
+    }
+  ],
+  "astuce": "Le saumon est parfait quand il est encore légèrement nacré au centre."
 }

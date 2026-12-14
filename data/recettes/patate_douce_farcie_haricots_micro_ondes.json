@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "patate_douce_farcie_haricots_micro_ondes",
   "nom": "Patates douces farcies aux haricots rouges au micro-ondes",
   "resume": "Patates douces fondantes, garniture haricots, maïs et feta.",
@@ -61,9 +61,33 @@
     }
   ],
   "etapes": [
-    "Cuire les patates douces 8 à 10 min au micro-ondes, jusqu'à ce qu'elles soient tendres.",
-    "Chauffer les haricots et le maïs 1 min avec le paprika et le sel.",
-    "Ouvrir les patates douces en deux, garnir de haricots, maïs et oignon.",
-    "Ajouter le fromage blanc et la feta."
-  ]
+    {
+      "texte": "Laver 2 patates douces et les piquer plusieurs fois à la fourchette.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Les cuire 8 à 10 min au micro-ondes à 800 W, en les retournant à mi-cuisson : la pointe d'un couteau doit s'enfoncer sans résistance.",
+      "duree_min": 10
+    },
+    {
+      "texte": "Pendant ce temps, rincer 120 g de haricots rouges, égoutter 40 g de maïs et émincer finement 1/4 d'oignon."
+    },
+    {
+      "texte": "Mélanger les haricots et le maïs avec 1 g de paprika et 0,3 g de sel, chauffer 1 min au micro-ondes.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ouvrir les patates douces en deux dans la longueur.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Les garnir de haricots, de maïs et d'oignon.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Ajouter 60 g de fromage blanc et 15 g de feta émiettée, puis servir.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Piquer les patates douces de plusieurs coups de fourchette, sinon elles peuvent éclater."
 }

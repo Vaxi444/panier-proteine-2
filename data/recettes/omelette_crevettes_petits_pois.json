@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "omelette_crevettes_petits_pois",
   "nom": "Omelette aux crevettes et petits pois",
   "resume": "Omelette moelleuse façon foo yong, crevettes et sauce soja.",
@@ -55,8 +55,34 @@
     }
   ],
   "etapes": [
-    "Faire revenir l'oignon, le gingembre et les petits pois 3 min dans l'huile.",
-    "Ajouter les crevettes et cuire 2 min.",
-    "Verser les oeufs battus avec la sauce soja et cuire 4 min à feu doux, couvert."
-  ]
+    {
+      "texte": "Émincer 1/4 d'oignon, râper 2 g de gingembre et couper 80 g de crevettes décongelées en deux.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Battre 2 oeufs avec 5 g de sauce soja (1 cuillère à café).",
+      "duree_min": 1
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen-vif et faire revenir l'oignon, le gingembre et 50 g de petits pois 3 min.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter les crevettes et cuire 2 min, jusqu'à ce qu'elles rosissent.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Verser les oeufs et baisser à feu doux.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Couvrir et cuire 4 min, jusqu'à ce que l'omelette soit prise.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Faire glisser sur une assiette et servir.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Une poêle bien chaude au départ saisit les crevettes sans qu'elles rendent d'eau."
 }

@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "oeufs_rancheros_haricots_rouges",
   "nom": "Oeufs rancheros aux haricots rouges",
   "resume": "Haricots rouges mijotés à la tomate et au cumin, oeufs cuits dessus.",
@@ -67,9 +67,34 @@
     }
   ],
   "etapes": [
-    "Faire revenir l'oignon 4 min dans l'huile.",
-    "Ajouter l'ail et les épices, cuire 1 min.",
-    "Ajouter les tomates et les haricots, saler et laisser mijoter 5 min.",
-    "Creuser 2 puits, y casser les oeufs, couvrir et cuire 5 à 6 min à feu doux."
-  ]
+    {
+      "texte": "Émincer 1/4 d'oignon, hacher 1 gousse d'ail, rincer et égoutter 170 g de haricots rouges.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon 4 min.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Ajouter l'ail, 1 g de cumin et 1 g de paprika et remuer 1 min.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter 100 g de tomates concassées, les haricots et 0,3 g de sel, laisser mijoter 5 min.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Creuser 2 puits dans la sauce et y casser 2 oeufs.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Couvrir et cuire 5 à 6 min à feu doux : le blanc doit être pris et le jaune encore coulant.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Servir directement dans la poêle.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Écraser quelques haricots contre la poêle épaissit la sauce."
 }

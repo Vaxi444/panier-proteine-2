@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "soupe_lentilles_carotte_cumin",
   "nom": "Soupe de lentilles corail, carotte et cumin",
   "resume": "Velouté épais et doux, servi avec du fromage blanc.",
@@ -69,9 +69,34 @@
     }
   ],
   "etapes": [
-    "Faire revenir l'oignon et le cumin dans l'huile 3 min.",
-    "Ajouter les lentilles, la carotte, 250 ml de bouillon et 150 ml d'eau, cuire 20 min.",
-    "Mixer et ajouter le jus de citron.",
-    "Servir avec le fromage blanc."
-  ]
+    {
+      "texte": "Émincer 1/2 oignon, couper 1 carotte en rondelles et rincer 70 g de lentilles corail.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon avec 2 g de cumin 3 min.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter les lentilles, la carotte, 250 ml de bouillon de légumes et 150 ml d'eau ; porter à ébullition.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Cuire 20 min à frémissement : la carotte doit s'écraser facilement.",
+      "duree_min": 20
+    },
+    {
+      "texte": "Mixer la soupe jusqu'à ce qu'elle soit lisse.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Ajouter le jus de 1/4 de citron et mélanger.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Servir avec 100 g de fromage blanc.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Le citron ajouté à la fin réveille la douceur des lentilles et de la carotte."
 }

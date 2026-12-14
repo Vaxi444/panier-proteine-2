@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "salade_thon_haricots_rouges_mais",
   "nom": "Salade de thon, haricots rouges et maïs",
   "resume": "Salade express de placard, sauce citron et paprika.",
@@ -59,8 +59,30 @@
     }
   ],
   "etapes": [
-    "Mélanger l'huile, le jus de citron et le paprika.",
-    "Assembler haricots, maïs, tomate et oignon.",
-    "Ajouter le thon émietté et arroser de sauce."
-  ]
+    {
+      "texte": "Rincer et égoutter 80 g de haricots rouges et égoutter 50 g de maïs.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Couper 1/2 tomate en dés et émincer finement 1/4 d'oignon.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Mélanger 5 g d'huile d'olive, le jus de 1/4 de citron et 1 g de paprika dans un saladier.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter les haricots, le maïs, la tomate et l'oignon et mélanger.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Émietter 70 g de thon égoutté sur la salade.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Mélanger délicatement et servir.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Une salade de placard : se garde 1 jour au frais, sauce à part."
 }

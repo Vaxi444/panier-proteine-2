@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "mujaddara_lentilles_riz_oignons",
   "nom": "Mujaddara, lentilles et riz aux oignons",
   "resume": "Lentilles, riz et oignons dorés, fromage blanc au cumin.",
@@ -61,9 +61,31 @@
     }
   ],
   "etapes": [
-    "Cuire les lentilles 20 min dans l'eau bouillante ; ajouter le riz les 12 dernières minutes, puis égoutter.",
-    "Pendant ce temps, dorer l'oignon 15 min à feu moyen dans l'huile avec le cumin.",
-    "Mélanger les lentilles et le riz avec la moitié des oignons, saler.",
-    "Servir avec le reste des oignons, le fromage blanc et le concombre."
-  ]
+    {
+      "texte": "Rincer 60 g de lentilles vertes, les plonger dans une casserole d'eau bouillante et cuire 8 min à frémissement."
+    },
+    {
+      "texte": "Pendant ce temps, émincer 1 oignon en fines lamelles.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Chauffer 8 g d'huile d'olive dans une poêle à feu moyen, ajouter l'oignon et 2 g de cumin et cuire 15 min en remuant souvent, jusqu'à ce qu'il soit bien doré.",
+      "duree_min": 15
+    },
+    {
+      "texte": "Ajouter 50 g de riz dans la casserole des lentilles et cuire encore 12 min, puis égoutter."
+    },
+    {
+      "texte": "Pendant ce temps, couper 1/4 de concombre en dés."
+    },
+    {
+      "texte": "Mélanger les lentilles et le riz avec la moitié des oignons et 0,5 g de sel.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Servir garni du reste des oignons, avec 80 g de fromage blanc et le concombre.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Les oignons doivent être bien bruns, presque caramélisés : c'est tout le goût du plat."
 }

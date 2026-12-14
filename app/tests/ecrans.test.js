@@ -120,6 +120,45 @@ test("fiche : ligne Allergènes et mention sur les étiquettes", () => {
   assert.ok(conteneur.textContent.includes(MENTION));
 });
 
+test("fiche : étapes avec leur durée et encadré Astuce", () => {
+  const base = RECETTES.find((r) => r.id === "tofu_saute_legumes_riz");
+  const recette = {
+    ...base,
+    etapes: [
+      { texte: "Cuire le riz 11 min à petits bouillons.", duree_min: 11 },
+      { texte: "Pendant ce temps, couper le tofu.", duree_min: null },
+    ],
+    astuce: "Bien sécher le tofu pour qu'il dore.",
+  };
+  const app = {
+    etat: { parametres: { id: recette.id, origine: "pile" }, courses: [], pile: null },
+    recette: () => recette,
+    retour() {},
+  };
+  conteneur.replaceChildren();
+  afficherRecette(conteneur, app);
+  const etapes = conteneur.descendants().filter((e) => e.className === "etape");
+  assert.equal(etapes.length, 2);
+  assert.ok(etapes[0].textContent.includes("Cuire le riz 11 min à petits bouillons."));
+  const durees = conteneur.descendants().filter((e) => e.className === "etape__duree");
+  assert.deepEqual(durees.map((e) => e.textContent), ["11 min"]);
+  const astuce = conteneur.descendants().find((e) => e.className === "astuce");
+  assert.equal(astuce.textContent, "Astuce : Bien sécher le tofu pour qu'il dore.");
+});
+
+test("fiche : pas d'encadré Astuce sans astuce", () => {
+  const base = RECETTES.find((r) => r.id === "tofu_saute_legumes_riz");
+  const recette = { ...base, astuce: null };
+  const app = {
+    etat: { parametres: { id: recette.id, origine: "pile" }, courses: [], pile: null },
+    recette: () => recette,
+    retour() {},
+  };
+  conteneur.replaceChildren();
+  afficherRecette(conteneur, app);
+  assert.equal(conteneur.descendants().find((e) => e.className === "astuce"), undefined);
+});
+
 // --- Modes et liste de courses ---
 
 test("mode : sélecteur Ce soir / Mes courses en haut des filtres, mémorisé", () => {

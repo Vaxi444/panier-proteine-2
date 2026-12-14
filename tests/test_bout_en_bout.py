@@ -48,7 +48,7 @@ def ingredient(identifiant: str, code: int | None, **autres: Any) -> dict[str, A
 
 def recette(identifiant: str, *lignes: tuple[str, float, str]) -> dict[str, Any]:
     return {
-        "version_schema": 1,
+        "version_schema": 2,
         "id": identifiant,
         "nom": "Plat test",
         "resume": "Plat de test.",
@@ -60,7 +60,7 @@ def recette(identifiant: str, *lignes: tuple[str, float, str]) -> dict[str, Any]
         "ingredients": [
             {"ingredient": i, "quantite": q, "unite": u, "preparation": None} for i, q, u in lignes
         ],
-        "etapes": ["Cuire."],
+        "etapes": [{"texte": f"Étape {rang}.", "duree_min": 1} for rang in range(6)],
     }
 
 

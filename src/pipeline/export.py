@@ -63,7 +63,10 @@ def _exporter_recette(
         "temps_total_min": recette.temps_total_min,
         "equipement": [equipement.value for equipement in recette.equipement],
         "ingredients": ingredients,
-        "etapes": list(recette.etapes),
+        "etapes": [
+            {"texte": etape.texte, "duree_min": etape.duree_min} for etape in recette.etapes
+        ],
+        "astuce": recette.astuce,
         # Réunion des étiquettes des ingrédients : exclusions "Je ne mange pas" de l'appli.
         "regimes": sorted(
             {

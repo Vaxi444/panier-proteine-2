@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "poulet_paprika_patate_douce_airfryer",
   "nom": "Poulet paprika, frites de patate douce et brocoli à l'airfryer",
   "resume": "Tout cuit dans le panier de l'airfryer, sauce fromage blanc citron.",
@@ -67,10 +67,35 @@
     }
   ],
   "etapes": [
-    "Mélanger les frites de patate douce avec la moitié de l'huile et du paprika.",
-    "Les cuire 10 min à 200 °C dans l'airfryer.",
-    "Mélanger le poulet et le brocoli avec le reste de l'huile et du paprika, l'ail et le sel.",
-    "Les ajouter dans le panier et cuire encore 12 à 15 min en secouant à mi-cuisson, jusqu'à ce que le poulet soit cuit à coeur.",
-    "Mélanger le fromage blanc et le jus de citron et servir en sauce."
-  ]
+    {
+      "texte": "Couper 1 patate douce et demie en frites de 1 cm et 120 g de blanc de poulet en gros dés ; écraser 1 gousse d'ail.",
+      "duree_min": 7
+    },
+    {
+      "texte": "Mélanger les frites avec 4 g d'huile d'olive et 1 g de paprika.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Les cuire 10 min à 200 °C dans l'airfryer.",
+      "duree_min": 10
+    },
+    {
+      "texte": "Pendant ce temps, mélanger le poulet et 100 g de brocoli surgelé avec 4 g d'huile, 1 g de paprika, l'ail et 0,5 g de sel."
+    },
+    {
+      "texte": "Ajouter le poulet et le brocoli dans le panier et cuire encore 12 à 15 min à 200 °C, en secouant à mi-cuisson.",
+      "duree_min": 14
+    },
+    {
+      "texte": "Le poulet est cuit quand il est doré et blanc à coeur."
+    },
+    {
+      "texte": "Pendant la cuisson, mélanger 50 g de fromage blanc avec le jus de 1/4 de citron."
+    },
+    {
+      "texte": "Servir le poulet, les frites et le brocoli avec la sauce.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Des frites de même épaisseur cuisent de façon égale : environ 1 cm."
 }

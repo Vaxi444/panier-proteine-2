@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "omelette_epinards_feta",
   "nom": "Omelette aux épinards et à la feta",
   "resume": "Omelette moelleuse, prête en un quart d'heure.",
@@ -43,9 +43,33 @@
     }
   ],
   "etapes": [
-    "Faire revenir les épinards surgelés 4 min dans l'huile chaude, jusqu'à évaporation de l'eau.",
-    "Battre les oeufs avec le sel.",
-    "Verser les oeufs sur les épinards, ajouter la feta et cuire 4 à 5 min à feu doux.",
-    "Plier l'omelette en deux et servir."
-  ]
+    {
+      "texte": "Chauffer 4 g d'huile d'olive dans une poêle à feu moyen-vif.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter 100 g d'épinards surgelés et les faire revenir 4 min, jusqu'à ce que toute l'eau se soit évaporée.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Pendant ce temps, battre 3 oeufs avec 0,3 g de sel et émietter 30 g de feta."
+    },
+    {
+      "texte": "Baisser à feu doux, verser les oeufs sur les épinards.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Parsemer de feta et cuire 4 à 5 min, jusqu'à ce que le dessus soit presque pris.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Plier l'omelette en deux à la spatule.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Servir aussitôt.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Bien évaporer l'eau des épinards avant d'ajouter les oeufs, sinon l'omelette reste mouillée."
 }

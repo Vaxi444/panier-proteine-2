@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "boulettes_dinde_airfryer_puree",
   "nom": "Boulettes de dinde à l'airfryer, purée maison",
   "resume": "Boulettes dorées sans friture et purée au fromage blanc.",
@@ -74,10 +74,32 @@
     }
   ],
   "etapes": [
-    "Mélanger la dinde, l'oeuf, l'oignon, l'ail, le paprika et une pincée de sel, former 6 boulettes.",
-    "Les badigeonner d'huile et cuire 10 à 12 min à 190 °C dans l'airfryer, en les retournant à mi-cuisson.",
-    "Cuire les pommes de terre et le brocoli 15 min dans l'eau bouillante salée.",
-    "Écraser les pommes de terre avec le fromage blanc.",
-    "Servir les boulettes avec la purée et le brocoli."
-  ]
+    {
+      "texte": "Hacher finement 110 g d'escalope de dinde au couteau, puis hacher très finement 1/4 d'oignon et 1 gousse d'ail.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Mélanger la dinde, l'oeuf battu, l'oignon, l'ail, 1 g de paprika et une pincée de sel, puis former 6 boulettes.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Éplucher 1 pomme de terre et demie, la couper en cubes et la cuire 15 min dans l'eau bouillante salée, avec 100 g de brocoli surgelé les 6 dernières minutes."
+    },
+    {
+      "texte": "Pendant ce temps, badigeonner les boulettes de 3 g d'huile d'olive et les cuire 10 à 12 min à 190 °C dans l'airfryer, en les retournant à mi-cuisson.",
+      "duree_min": 12
+    },
+    {
+      "texte": "Les boulettes sont cuites quand elles sont dorées et que l'intérieur n'est plus rosé."
+    },
+    {
+      "texte": "Égoutter les pommes de terre et le brocoli, puis écraser les pommes de terre au presse-purée avec 40 g de fromage blanc et le reste du sel.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Servir les boulettes avec la purée et le brocoli.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Des mains mouillées empêchent la farce de coller en formant les boulettes."
 }

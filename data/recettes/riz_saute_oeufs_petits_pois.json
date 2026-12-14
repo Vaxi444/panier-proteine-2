@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "riz_saute_oeufs_petits_pois",
   "nom": "Riz sauté aux oeufs et petits pois",
   "resume": "Riz sauté façon cantonais, aux oeufs et à la sauce soja.",
@@ -49,9 +49,33 @@
     }
   ],
   "etapes": [
-    "Cuire le riz selon le paquet, puis l'égoutter.",
-    "Faire revenir l'oignon 3 min dans l'huile.",
-    "Ajouter les petits pois et le riz, faire sauter 3 min.",
-    "Pousser le riz sur le côté, brouiller les oeufs 1 min, mélanger et ajouter la sauce soja."
-  ]
+    {
+      "texte": "Cuire 70 g de riz 10 à 12 min dans une casserole d'eau bouillante, l'égoutter et l'étaler sur une assiette pour qu'il refroidisse.",
+      "duree_min": 12
+    },
+    {
+      "texte": "Pendant ce temps, émincer 1/2 oignon et battre 2 oeufs."
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une grande poêle à feu moyen-vif et faire revenir l'oignon 3 min.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter 100 g de petits pois et cuire 2 min.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Ajouter le riz et faire sauter 3 min en remuant sans arrêt.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Pousser le riz sur le côté, verser les oeufs et les brouiller 1 min avant de tout mélanger.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter 8 g de sauce soja (2 cuillères à café), mélanger et servir.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Un riz bien refroidi et sec ne colle pas au sauté : on peut le cuire la veille."
 }

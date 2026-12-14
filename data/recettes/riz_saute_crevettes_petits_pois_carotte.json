@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "riz_saute_crevettes_petits_pois_carotte",
   "nom": "Riz sauté aux crevettes, petits pois et carotte",
   "resume": "Riz sauté au soja et au gingembre, rapide et complet.",
@@ -67,10 +67,33 @@
     }
   ],
   "etapes": [
-    "Cuire le riz 10 à 12 min dans l'eau bouillante, l'égoutter et l'étaler pour qu'il refroidisse.",
-    "Faire revenir l'oignon, la carotte, les petits pois et le gingembre 4 min dans l'huile.",
-    "Ajouter les crevettes et cuire 3 min, jusqu'à ce qu'elles soient roses.",
-    "Ajouter le riz et faire sauter 3 min.",
-    "Pousser le riz sur le côté, brouiller l'oeuf, mélanger et ajouter la sauce soja."
-  ]
+    {
+      "texte": "Cuire 60 g de riz 10 à 12 min dans une casserole d'eau bouillante, l'égoutter et l'étaler sur une assiette pour qu'il refroidisse.",
+      "duree_min": 12
+    },
+    {
+      "texte": "Pendant ce temps, couper 1 carotte en petits dés, émincer 1/4 d'oignon, râper 3 g de gingembre et éponger 80 g de crevettes décongelées."
+    },
+    {
+      "texte": "Chauffer 6 g d'huile d'olive dans une grande poêle à feu vif et faire revenir l'oignon, la carotte, 60 g de petits pois et le gingembre 4 min.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Ajouter les crevettes et cuire 3 min, jusqu'à ce qu'elles soient roses.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter le riz et faire sauter 3 min en remuant sans arrêt.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Pousser le riz sur le côté, casser 1 oeuf dans l'espace libre et le brouiller 1 min avant de tout mélanger.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter 8 g de sauce soja (2 cuillères à café), mélanger et servir.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Un riz bien refroidi et sec ne colle pas au sauté : on peut le cuire la veille."
 }

@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "wraps_poulet_paprika_crudites",
   "nom": "Wraps de poulet au paprika et crudités",
   "resume": "Poulet grillé au paprika, carotte, laitue et sauce fromage blanc citron.",
@@ -73,9 +73,33 @@
     }
   ],
   "etapes": [
-    "Saisir le poulet 6 à 8 min dans l'huile avec le paprika et le sel.",
-    "Mélanger le fromage blanc et le jus de citron.",
-    "Chauffer les tortillas 30 s à la poêle sèche.",
-    "Garnir de sauce, de laitue, de carotte, de tomate et de poulet, puis rouler."
-  ]
+    {
+      "texte": "Couper 100 g de blanc de poulet en lanières fines.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Chauffer 4 g d'huile d'olive dans une poêle à feu moyen-vif et saisir le poulet 6 à 8 min avec 2 g de paprika et 0,3 g de sel, jusqu'à ce qu'il soit doré et cuit à coeur.",
+      "duree_min": 7
+    },
+    {
+      "texte": "Pendant ce temps, râper 1 carotte, émincer 1/4 de laitue et couper 1/2 tomate en dés."
+    },
+    {
+      "texte": "Mélanger 40 g de fromage blanc avec le jus de 1/4 de citron.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Chauffer 2 tortillas 30 s par face dans une poêle sèche.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Étaler la sauce sur les tortillas, ajouter la laitue, la carotte, la tomate et le poulet.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Rouler serré et couper en deux.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Trancher le poulet en lanières fines : il cuit vite et reste moelleux."
 }

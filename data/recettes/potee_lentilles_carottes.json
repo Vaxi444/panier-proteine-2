@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "potee_lentilles_carottes",
   "nom": "Potée de lentilles vertes aux carottes",
   "resume": "Lentilles mijotées au bouillon avec carottes et pommes de terre.",
@@ -68,9 +68,33 @@
     }
   ],
   "etapes": [
-    "Faire revenir l'oignon 3 min dans l'huile.",
-    "Ajouter les lentilles, les carottes, l'ail, 250 ml de bouillon et 100 ml d'eau, cuire 15 min.",
-    "Ajouter la pomme de terre et cuire encore 15 à 20 min.",
-    "Servir avec le fromage blanc."
-  ]
+    {
+      "texte": "Émincer 1/2 oignon, couper 1 carotte et demie en rondelles et 1/2 pomme de terre en cubes ; rincer 70 g de lentilles vertes.",
+      "duree_min": 7
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon 3 min.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter les lentilles, les carottes, 1 gousse d'ail entière, 250 ml de bouillon de légumes et 100 ml d'eau ; porter à ébullition.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Couvrir et cuire 15 min à feu doux.",
+      "duree_min": 15
+    },
+    {
+      "texte": "Ajouter la pomme de terre et cuire encore 15 à 20 min, jusqu'à ce que lentilles et pomme de terre soient tendres.",
+      "duree_min": 17
+    },
+    {
+      "texte": "Retirer la gousse d'ail ou l'écraser dans la potée."
+    },
+    {
+      "texte": "Servir dans une assiette creuse avec 60 g de fromage blanc.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Les lentilles vertes se tiennent à la cuisson : la potée peut se réchauffer sans devenir purée."
 }

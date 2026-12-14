@@ -11,6 +11,7 @@ from pipeline.modeles import (
     AlimentCiqual,
     Cuisine,
     Equipement,
+    Etape,
     Ingredient,
     LigneIngredient,
     Rayon,
@@ -82,7 +83,7 @@ def recette(*lignes: tuple[str, float, Unite]) -> Recette:
         temps_cuisson_min=10,
         equipement=(Equipement.PLAQUES,),
         ingredients=tuple(LigneIngredient(i, q, u, None) for i, q, u in lignes),
-        etapes=("Cuire.",),
+        etapes=(Etape("Cuire."),),
     )
 
 

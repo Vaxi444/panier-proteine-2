@@ -148,6 +148,14 @@ class LigneIngredient:
 
 
 @dataclass(frozen=True)
+class Etape:
+    texte: str
+    duree_min: int | None = None
+    """Durée de l'étape quand elle n'est pas faite pendant une autre ("pendant ce
+    temps...") : la somme des durées se compare au temps total de la recette."""
+
+
+@dataclass(frozen=True)
 class Recette:
     id: str
     nom: str
@@ -158,7 +166,8 @@ class Recette:
     temps_cuisson_min: int
     equipement: tuple[Equipement, ...]
     ingredients: tuple[LigneIngredient, ...]
-    etapes: tuple[str, ...]
+    etapes: tuple[Etape, ...]
+    astuce: str | None = None
 
     @property
     def temps_total_min(self) -> int:

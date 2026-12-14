@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "salade_poulet_cesar_legere",
   "nom": "Salade César légère au poulet",
   "resume": "César revisitée, sauce au fromage blanc et parmesan.",
@@ -67,9 +67,32 @@
     }
   ],
   "etapes": [
-    "Cuire le poulet 5 min par face dans l'huile, puis le trancher.",
-    "Mélanger le fromage blanc, le jus de citron, l'ail et le sel.",
-    "Assembler la laitue, la tomate et le poulet.",
-    "Napper de sauce et ajouter les copeaux de parmesan."
-  ]
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen-vif.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Cuire 100 g de blanc de poulet 5 min par face : il doit être doré et blanc à coeur.",
+      "duree_min": 10
+    },
+    {
+      "texte": "Pendant ce temps, mélanger 50 g de fromage blanc, le jus de 1/4 de citron, 1 gousse d'ail râpée et 0,4 g de sel."
+    },
+    {
+      "texte": "Laver 1/4 de laitue et couper 1/2 tomate en quartiers."
+    },
+    {
+      "texte": "Trancher le poulet en lamelles.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Disposer la laitue, la tomate et le poulet dans une assiette.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Napper de sauce et ajouter 8 g de parmesan en copeaux.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Laisser reposer le poulet 2 min avant de le trancher : il reste juteux."
 }

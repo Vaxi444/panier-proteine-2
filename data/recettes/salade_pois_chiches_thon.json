@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "salade_pois_chiches_thon",
   "nom": "Salade de pois chiches au thon",
   "resume": "Salade sans cuisson, fraîche et riche en protéines.",
@@ -65,8 +65,30 @@
     }
   ],
   "etapes": [
-    "Rincer et égoutter les pois chiches.",
-    "Mélanger l'huile, le jus de citron et le sel.",
-    "Assembler tous les ingrédients, arroser de sauce et parsemer de coriandre."
-  ]
+    {
+      "texte": "Rincer et égoutter 120 g de pois chiches.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Couper 1 tomate et 1/4 de concombre en dés.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Émincer finement 1/4 d'oignon et ciseler 3 g de coriandre.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Mélanger 8 g d'huile d'olive, le jus de 1/4 de citron et 0,3 g de sel dans un saladier.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter les pois chiches, la tomate, le concombre et l'oignon et mélanger.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Émietter 50 g de thon égoutté sur la salade et parsemer de coriandre.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Meilleure après 15 min au frais : les pois chiches s'imprègnent de la sauce."
 }

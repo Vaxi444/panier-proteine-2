@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "bouillon_tofu_gingembre_legumes",
   "nom": "Bouillon au gingembre, tofu et légumes",
   "resume": "Soupe claire au soja et gingembre, tofu, champignons et riz.",
@@ -74,9 +74,33 @@
     }
   ],
   "etapes": [
-    "Porter à frémissement 250 ml de bouillon et 150 ml d'eau avec le gingembre et l'ail.",
-    "Ajouter le riz et la carotte, cuire 8 min.",
-    "Ajouter les champignons, les épinards et le tofu, cuire 5 min.",
-    "Ajouter la sauce soja et servir bien chaud."
-  ]
+    {
+      "texte": "Couper 130 g de tofu en cubes de 2 cm, 3 champignons en lamelles, 1 carotte en fines rondelles, 5 g de gingembre en fines lamelles et émincer 1 gousse d'ail.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Dans une casserole, porter à frémissement 250 ml de bouillon de légumes et 150 ml d'eau avec le gingembre et l'ail, à feu moyen-vif.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter 40 g de riz et la carotte, et cuire 8 min à petit frémissement.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Ajouter les champignons et 80 g d'épinards surgelés et cuire 3 min.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter le tofu et chauffer 2 min sans faire bouillir fort, pour qu'il reste entier.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Hors du feu, ajouter 8 g de sauce soja (2 cuillères à café) : le riz doit être tendre."
+    },
+    {
+      "texte": "Servir bien chaud dans un grand bol.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "La sauce soja s'ajoute en fin de cuisson : elle garde son parfum et sale juste ce qu'il faut."
 }

@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "curry_tofu_epinards_semoule",
   "nom": "Curry express de tofu aux épinards, semoule",
   "resume": "Tofu et épinards dans une sauce tomate au curry, prêt en 15 min.",
@@ -74,10 +74,33 @@
     }
   ],
   "etapes": [
-    "Verser 65 ml d'eau bouillante sur la semoule, couvrir et laisser gonfler 5 min.",
-    "Faire revenir l'oignon 3 min dans l'huile, ajouter l'ail et le curry.",
-    "Ajouter les tomates et les épinards, cuire 5 min.",
-    "Ajouter le tofu et le sel, chauffer 2 min.",
-    "Égrainer la semoule et servir avec le curry."
-  ]
+    {
+      "texte": "Porter 65 ml d'eau à ébullition, la verser sur 50 g de semoule, couvrir et laisser gonfler 5 min.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Pendant ce temps, émincer 1/4 d'oignon, hacher 1 gousse d'ail et couper 150 g de tofu en dés.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon 3 min.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter l'ail et 3 g de curry et remuer 30 s.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter 80 g de tomates concassées et 100 g d'épinards surgelés et cuire 5 min, jusqu'à ce que les épinards soient fondus.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Ajouter le tofu et 0,4 g de sel et chauffer 2 min, en remuant délicatement.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Égrainer la semoule et servir avec le curry."
+    }
+  ],
+  "astuce": "Les épinards surgelés cuisent directement dans la sauce, pas besoin de les décongeler."
 }

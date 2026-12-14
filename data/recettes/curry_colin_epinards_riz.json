@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "curry_colin_epinards_riz",
   "nom": "Curry de colin aux épinards et tomate, riz",
   "resume": "Poisson blanc mijoté dans une sauce tomate au curry et aux épinards.",
@@ -73,10 +73,33 @@
     }
   ],
   "etapes": [
-    "Cuire le riz 10 à 12 min dans l'eau bouillante, puis l'égoutter.",
-    "Faire revenir l'oignon dans l'huile 3 min, ajouter l'ail, le gingembre et le curry 1 min.",
-    "Ajouter les tomates et les épinards, saler et laisser mijoter 8 min.",
-    "Déposer le colin dans la sauce, couvrir et cuire 6 à 8 min à feu doux, jusqu'à ce qu'il s'effeuille.",
-    "Servir avec le riz."
-  ]
+    {
+      "texte": "Cuire 60 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter."
+    },
+    {
+      "texte": "Pendant ce temps, émincer 1/2 oignon, hacher 1 gousse d'ail, râper 5 g de gingembre et couper 110 g de colin décongelé en gros morceaux.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Chauffer 6 g d'huile d'olive dans une sauteuse à feu moyen, faire revenir l'oignon 3 min.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter l'ail, le gingembre et 3 g de curry et remuer 1 min.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter 120 g de tomates concassées, 150 g d'épinards surgelés et 0,5 g de sel ; laisser mijoter 8 min à feu moyen-doux.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Déposer le colin dans la sauce, couvrir et cuire 6 à 8 min à feu doux, jusqu'à ce qu'il soit opaque et s'effeuille.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Servir le curry avec le riz.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Ne pas remuer une fois le colin posé dans la sauce : il resterait en gros morceaux."
 }

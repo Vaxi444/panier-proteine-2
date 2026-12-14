@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "crevettes_tomate_paprika_semoule",
   "nom": "Crevettes à la tomate et au paprika, semoule",
   "resume": "Crevettes poêlées dans une sauce tomate épicée, semoule minute.",
@@ -74,10 +74,33 @@
     }
   ],
   "etapes": [
-    "Verser 75 ml d'eau bouillante sur la semoule, couvrir et laisser gonfler 5 min.",
-    "Faire revenir l'oignon 3 min dans l'huile, ajouter l'ail et les épices.",
-    "Ajouter les tomates et le sel, cuire 3 min.",
-    "Ajouter les crevettes et cuire 3 à 4 min, jusqu'à ce qu'elles soient roses.",
-    "Égrainer la semoule et servir avec les crevettes."
-  ]
+    {
+      "texte": "Porter 75 ml d'eau à ébullition, la verser sur 60 g de semoule, couvrir et laisser gonfler 5 min.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Pendant ce temps, émincer 1/4 d'oignon, hacher 1 gousse d'ail et éponger 90 g de crevettes décongelées.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon 3 min.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter l'ail, 2 g de paprika et 1 g de cumin, remuer 30 s.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter 100 g de tomates concassées et 0,3 g de sel, cuire 3 min à feu moyen.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter les crevettes et cuire 3 min, jusqu'à ce qu'elles soient roses et opaques.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Égrainer la semoule et servir avec les crevettes et la sauce."
+    }
+  ],
+  "astuce": "Ajouter les crevettes en dernier : elles cuisent en 3 min et restent tendres."
 }
