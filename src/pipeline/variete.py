@@ -5,7 +5,8 @@ Règles (journal des décisions, SPEC section 12) :
 - source principale : ingrédient qui apporte la plus grande part des protéines du
   plat (première des sources de protéines, au moins 30 %) ;
 - au moins `MIN_PAR_SOURCE` recettes pour chaque source de `SOURCES_VISEES` ;
-- parmi les végétariennes, aucune source principale au-dessus de 20 % ;
+- pas de part maximale par source : la répartition des végétariennes par source
+  est une information, pas un objectif ;
 - au moins `MIN_RECETTES_RAPIDES` recettes en `TEMPS_RAPIDE_MAX_MIN` min ou moins
   (préparation + cuisson) ;
 - au moins `MIN_VEGETARIENNES` recettes végétariennes, objectifs de budget tenus ;
@@ -35,7 +36,6 @@ SOURCES_VISEES: tuple[str, ...] = (
 )
 """Sources de protéines principales suivies : une source absente compte 0."""
 MIN_PAR_SOURCE = 6
-PART_MAX_SOURCE_VEGETARIENNE = 0.20
 MIN_RECETTES_RAPIDES = 8
 TEMPS_RAPIDE_MAX_MIN = 15
 MIN_VEGETARIENNES = 15
@@ -86,11 +86,6 @@ def synthese_variete(fiches: Sequence[FicheVariete], budget_tenu: bool) -> dict[
     sous_le_minimum = {
         source: compte[source] for source in SOURCES_VISEES if compte[source] < MIN_PAR_SOURCE
     }
-    au_dessus = {
-        source: part
-        for source, part in sorted(parts_vege.items())
-        if part > PART_MAX_SOURCE_VEGETARIENNE
-    }
     return {
         "recettes_comptees": len(fiches),
         "par_source": _par_nombre(compte),
@@ -104,9 +99,6 @@ def synthese_variete(fiches: Sequence[FicheVariete], budget_tenu: bool) -> dict[
         "recettes_15_min": rapides,
         "objectifs": {
             "min_par_source": _objectif(MIN_PAR_SOURCE, sous_le_minimum, not sous_le_minimum),
-            "part_max_source_vegetarienne": _objectif(
-                PART_MAX_SOURCE_VEGETARIENNE, au_dessus, not au_dessus
-            ),
             "min_15_min": _objectif(
                 MIN_RECETTES_RAPIDES, len(rapides), len(rapides) >= MIN_RECETTES_RAPIDES
             ),

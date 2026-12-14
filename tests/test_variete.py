@@ -73,24 +73,14 @@ def test_par_source_trie_par_nombre_decroissant_puis_nom() -> None:
     assert list(par_source)[1:] == sorted(list(par_source)[1:])
 
 
-def test_part_vegetarienne_au_dessus_de_20_pourcent() -> None:
-    # 36 végétariennes, 6 par source ; 3 oeufs de plus : 9/39 = 23 %.
+def test_pas_de_part_maximale_par_source_vegetarienne() -> None:
+    # 9 oeufs sur 39 végétariennes (23 %) : information, pas un objectif.
     fiches = [*base_equilibree(), *(fiche(f"o{i}", "oeuf", vegetarienne=True) for i in range(3))]
     synthese = synthese_variete(fiches, budget_tenu=True)
-    objectif = synthese["objectifs"]["part_max_source_vegetarienne"]
-    assert objectif["cible"] == 0.2
-    assert objectif["valeur"] == {"oeuf": 0.23}
-    assert not objectif["atteint"]
+    assert "part_max_source_vegetarienne" not in synthese["objectifs"]
     assert synthese["vegetariennes"]["par_source"]["oeuf"] == 9
-
-
-def test_part_vegetarienne_de_20_pourcent_exactement_admise() -> None:
-    fiches = [fiche(f"v{i}", f"s{i % 5}", vegetarienne=True) for i in range(10)]
-    objectif = synthese_variete(fiches, budget_tenu=True)["objectifs"][
-        "part_max_source_vegetarienne"
-    ]
-    assert objectif["valeur"] == {}
-    assert objectif["atteint"]
+    assert synthese["vegetariennes"]["parts"]["oeuf"] == 0.23
+    assert all(objectif["atteint"] for objectif in synthese["objectifs"].values())
 
 
 def test_recettes_rapides_15_min_inclus() -> None:
