@@ -154,6 +154,7 @@ def test_ingredients_exportes_avec_unite_et_masse() -> None:
             "preparation": None,
             "cout_eur": 0.9,
             "placard": False,
+            "mesure": None,
         },
         {
             "id": "epinards",
@@ -166,6 +167,7 @@ def test_ingredients_exportes_avec_unite_et_masse() -> None:
             "preparation": None,
             "cout_eur": None,
             "placard": False,
+            "mesure": None,
         },
     ]
 
@@ -296,3 +298,30 @@ def test_ingredient_de_placard_exporte() -> None:
     referentiel = {**REFERENTIEL, "epinards": replace(REFERENTIEL["epinards"], placard=True)}
     [sortie] = construire_recettes([validee("omelette")], referentiel, COUTS, SOURCES)
     assert [ligne["placard"] for ligne in sortie["ingredients"]] == [False, True]
+
+
+def test_mesure_menagere_et_references_des_etapes() -> None:
+    referentiel = {
+        **REFERENTIEL,
+        "sel": replace(ingredient("sel", "Sel"), g_par_cuillere_a_cafe=6.0, source_cuillere="USDA"),
+    }
+    base = validee("omelette")
+    plat = replace(
+        base,
+        recette=replace(
+            base.recette,
+            ingredients=(
+                *base.recette.ingredients,
+                LigneIngredient("sel", 0.5, Unite.GRAMME, None),
+            ),
+            etapes=(Etape("Battre les oeufs avec {sel} de sel.", 2), Etape("Cuire {epinards}.")),
+        ),
+    )
+    cout = replace(_cout_omelette(), par_ingredient={"oeuf": 0.9, "epinards": None, "sel": 0.01})
+    [sortie] = construire_recettes([plat], referentiel, {"omelette": cout}, SOURCES)
+    mesures = {ligne["id"]: ligne["mesure"] for ligne in sortie["ingredients"]}
+    assert mesures == {"oeuf": None, "epinards": None, "sel": "1 pincée"}
+    assert [etape["texte"] for etape in sortie["etapes"]] == [
+        "Battre les oeufs avec 1 pincée de sel.",
+        "Cuire 100 g.",
+    ]

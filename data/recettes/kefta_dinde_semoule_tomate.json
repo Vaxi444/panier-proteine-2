@@ -73,11 +73,11 @@
       "duree_min": 7
     },
     {
-      "texte": "Mélanger la dinde, la moitié de l'oignon, 2 g de cumin, 1 g de paprika et 0,5 g de sel ; former 6 boulettes allongées.",
+      "texte": "Mélanger la dinde, la moitié de l'oignon, {cumin} de cumin, {paprika} de paprika et {sel} de sel ; former 6 boulettes allongées.",
       "duree_min": 4
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen-vif et dorer les kefta 5 min en les retournant.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une sauteuse à feu moyen-vif et dorer les kefta 5 min en les retournant.",
       "duree_min": 5
     },
     {

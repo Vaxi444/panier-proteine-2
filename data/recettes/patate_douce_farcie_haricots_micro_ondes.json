@@ -73,7 +73,7 @@
       "texte": "Pendant ce temps, rincer 120 g de haricots rouges, égoutter 40 g de maïs et émincer finement 1/4 d'oignon."
     },
     {
-      "texte": "Mélanger les haricots et le maïs avec 1 g de paprika et 0,3 g de sel, chauffer 1 min au micro-ondes.",
+      "texte": "Mélanger les haricots et le maïs avec {paprika} de paprika et {sel} de sel, chauffer 1 min au micro-ondes.",
       "duree_min": 1
     },
     {

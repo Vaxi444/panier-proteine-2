@@ -85,7 +85,7 @@
       "duree_min": 5
     },
     {
-      "texte": "Pendant ce temps, couper 1/4 de concombre et 1/2 tomate en petits dés, émincer finement 1/4 d'oignon et ciseler 3 g de coriandre.",
+      "texte": "Pendant ce temps, couper 1/4 de concombre et 1/2 tomate en petits dés, émincer finement 1/4 d'oignon et ciseler {coriandre} de coriandre.",
       "duree_min": 6
     },
     {
@@ -93,7 +93,7 @@
       "duree_min": 2
     },
     {
-      "texte": "Mélanger le jus de 1/2 citron, 8 g d'huile d'olive, 1 g de cumin et 0,5 g de sel.",
+      "texte": "Mélanger le jus de 1/2 citron, {huile_olive} d'huile d'olive, {cumin} de cumin et {sel} de sel.",
       "duree_min": 2
     },
     {

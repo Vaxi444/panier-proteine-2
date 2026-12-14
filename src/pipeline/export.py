@@ -8,6 +8,7 @@ from collections.abc import Callable, Iterable, Mapping, Sequence
 from typing import Any
 
 from pipeline.budget import SourceProteines
+from pipeline.mesures import quantite_affichee, rendre_texte
 from pipeline.modeles import Ingredient, Recette, RecetteValidee, Rejet
 from pipeline.nutrition import masse_ligne_g
 from pipeline.prix import CoutRecette
@@ -50,6 +51,8 @@ def _exporter_recette(
                 "preparation": ligne.preparation,
                 "cout_eur": _euros(cout.par_ingredient[ligne.ingredient]),
                 "placard": ingredient.placard,
+                # Mesure ménagère (sous 15 g) affichée sur la fiche ; grammes ailleurs.
+                "mesure": quantite_affichee(ligne, ingredient),
             }
         )
     return {
@@ -64,7 +67,11 @@ def _exporter_recette(
         "equipement": [equipement.value for equipement in recette.equipement],
         "ingredients": ingredients,
         "etapes": [
-            {"texte": etape.texte, "duree_min": etape.duree_min} for etape in recette.etapes
+            {
+                "texte": rendre_texte(etape.texte, recette.ingredients, referentiel),
+                "duree_min": etape.duree_min,
+            }
+            for etape in recette.etapes
         ],
         "astuce": recette.astuce,
         # Réunion des étiquettes des ingrédients : exclusions "Je ne mange pas" de l'appli.

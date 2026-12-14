@@ -83,15 +83,15 @@
       "duree_min": 3
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon 3 min.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon 3 min.",
       "duree_min": 3
     },
     {
-      "texte": "Ajouter l'ail, 2 g de paprika et 1 g de cumin, remuer 30 s.",
+      "texte": "Ajouter l'ail, {paprika} de paprika et {cumin} de cumin, remuer 30 s.",
       "duree_min": 1
     },
     {
-      "texte": "Ajouter 100 g de tomates concassées et 0,3 g de sel, cuire 3 min à feu moyen.",
+      "texte": "Ajouter 100 g de tomates concassées et {sel} de sel, cuire 3 min à feu moyen.",
       "duree_min": 3
     },
     {

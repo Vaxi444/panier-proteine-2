@@ -55,7 +55,7 @@
       "duree_min": 6
     },
     {
-      "texte": "Mélanger la patate douce avec 3 g d'huile d'olive et 1 g de paprika.",
+      "texte": "Mélanger la patate douce avec la moitié de l'huile d'olive et {paprika} de paprika.",
       "duree_min": 1
     },
     {
@@ -63,7 +63,7 @@
       "duree_min": 10
     },
     {
-      "texte": "Pendant ce temps, mélanger le tofu avec 6 g de sauce soja et 3 g d'huile d'olive."
+      "texte": "Pendant ce temps, mélanger le tofu avec {sauce_soja} de sauce soja et le reste de l'huile."
     },
     {
       "texte": "Ajouter le tofu dans le panier et cuire encore 10 min à 200 °C, en secouant à mi-cuisson : la patate douce doit être tendre et le tofu doré.",

@@ -87,10 +87,10 @@
       "texte": "Pendant ce temps, cuire 1 oeuf 9 min dans une petite casserole d'eau bouillante, le refroidir sous l'eau froide et l'écaler."
     },
     {
-      "texte": "Râper 1 carotte, couper 1/2 tomate en dés, émincer finement 1/4 d'oignon et ciseler 3 g de coriandre."
+      "texte": "Râper 1 carotte, couper 1/2 tomate en dés, émincer finement 1/4 d'oignon et ciseler {coriandre} de coriandre."
     },
     {
-      "texte": "Mélanger 6 g d'huile d'olive, le jus de 1/4 de citron, 1 g de cumin, 1 g de paprika et 0,5 g de sel."
+      "texte": "Mélanger {huile_olive} d'huile d'olive, le jus de 1/4 de citron, {cumin} de cumin, {paprika} de paprika et {sel} de sel."
     },
     {
       "texte": "Égoutter les lentilles et les mélanger encore tièdes à la sauce.",

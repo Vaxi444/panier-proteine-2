@@ -74,11 +74,11 @@
       "duree_min": 3
     },
     {
-      "texte": "Émincer finement 1/4 d'oignon et ciseler 3 g de coriandre.",
+      "texte": "Émincer finement 1/4 d'oignon et ciseler {coriandre} de coriandre.",
       "duree_min": 2
     },
     {
-      "texte": "Mélanger 8 g d'huile d'olive, le jus de 1/4 de citron et 0,3 g de sel dans un saladier.",
+      "texte": "Mélanger {huile_olive} d'huile d'olive, le jus de 1/4 de citron et {sel} de sel dans un saladier.",
       "duree_min": 1
     },
     {

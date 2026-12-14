@@ -73,13 +73,13 @@
       "duree_min": 11
     },
     {
-      "texte": "Pendant ce temps, chauffer 5 g d'huile d'olive dans une poêle à feu moyen-vif et dorer le poulet 5 min."
+      "texte": "Pendant ce temps, chauffer {huile_olive} d'huile d'olive dans une poêle à feu moyen-vif et dorer le poulet 5 min."
     },
     {
       "texte": "Ajouter les champignons et l'ail et cuire 6 min, jusqu'à ce que les champignons soient dorés et le poulet cuit à coeur."
     },
     {
-      "texte": "Retirer la poêle du feu, ajouter 40 g de fromage blanc, 5 g de parmesan râpé et 0,5 g de sel.",
+      "texte": "Retirer la poêle du feu, ajouter 40 g de fromage blanc, {parmesan} de parmesan râpé et {sel} de sel.",
       "duree_min": 1
     },
     {

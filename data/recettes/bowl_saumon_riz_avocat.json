@@ -69,7 +69,7 @@
       "duree_min": 8
     },
     {
-      "texte": "Mélanger 8 g de sauce soja (2 cuillères à café), le jus de 1/4 de citron et 3 g de gingembre râpé.",
+      "texte": "Mélanger {sauce_soja} de sauce soja, le jus de 1/4 de citron et {gingembre} de gingembre râpé.",
       "duree_min": 1
     },
     {

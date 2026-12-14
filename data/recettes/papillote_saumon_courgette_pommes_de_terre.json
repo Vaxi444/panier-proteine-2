@@ -57,11 +57,11 @@
       "duree_min": 5
     },
     {
-      "texte": "Disposer les légumes au centre d'une grande feuille de papier cuisson, arroser de 4 g d'huile d'olive et saler avec 0,2 g de sel.",
+      "texte": "Disposer les légumes au centre d'une grande feuille de papier cuisson, arroser de {huile_olive} d'huile d'olive et saler avec une bonne partie du sel.",
       "duree_min": 2
     },
     {
-      "texte": "Poser 100 g de saumon dessus, l'arroser du jus de 1/4 de citron et saler avec 0,1 g de sel.",
+      "texte": "Poser 100 g de saumon dessus, l'arroser du jus de 1/4 de citron et saler avec le reste du sel.",
       "duree_min": 1
     },
     {

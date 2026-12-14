@@ -67,10 +67,10 @@
       "duree_min": 11
     },
     {
-      "texte": "Pendant ce temps, chauffer 5 g d'huile d'olive dans une poêle à feu moyen-vif et dorer le poulet 6 à 7 min avec l'ail."
+      "texte": "Pendant ce temps, chauffer {huile_olive} d'huile d'olive dans une poêle à feu moyen-vif et dorer le poulet 6 à 7 min avec l'ail."
     },
     {
-      "texte": "Le poulet est cuit quand il est doré dehors et blanc à coeur ; saler avec 0,3 g de sel."
+      "texte": "Le poulet est cuit quand il est doré dehors et blanc à coeur ; saler avec {sel} de sel."
     },
     {
       "texte": "Égoutter les pâtes et le brocoli en gardant 2 cuillères à soupe d'eau de cuisson.",
@@ -81,7 +81,7 @@
       "duree_min": 1
     },
     {
-      "texte": "Servir parsemé de 10 g de parmesan râpé.",
+      "texte": "Servir parsemé de {parmesan} de parmesan râpé.",
       "duree_min": 1
     }
   ],

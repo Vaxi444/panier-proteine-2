@@ -69,7 +69,7 @@
       "duree_min": 5
     },
     {
-      "texte": "Chauffer 8 g d'huile d'olive dans une poêle à feu moyen, ajouter l'oignon et 2 g de cumin et cuire 15 min en remuant souvent, jusqu'à ce qu'il soit bien doré.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une poêle à feu moyen, ajouter l'oignon et {cumin} de cumin et cuire 15 min en remuant souvent, jusqu'à ce qu'il soit bien doré.",
       "duree_min": 15
     },
     {
@@ -79,7 +79,7 @@
       "texte": "Pendant ce temps, couper 1/4 de concombre en dés."
     },
     {
-      "texte": "Mélanger les lentilles et le riz avec la moitié des oignons et 0,5 g de sel.",
+      "texte": "Mélanger les lentilles et le riz avec la moitié des oignons et {sel} de sel.",
       "duree_min": 2
     },
     {

@@ -69,7 +69,7 @@
       "duree_min": 6
     },
     {
-      "texte": "Mélanger dans un plat la courgette, les pois chiches et l'oignon avec 6 g d'huile d'olive, 1 g de paprika et 0,5 g de sel.",
+      "texte": "Mélanger dans un plat la courgette, les pois chiches et l'oignon avec {huile_olive} d'huile d'olive, {paprika} de paprika et {sel} de sel.",
       "duree_min": 2
     },
     {

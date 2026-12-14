@@ -81,7 +81,7 @@
       "duree_min": 7
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen-vif, ajouter le poivron, l'oignon, 2 g de paprika et 1 g de cumin.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une poêle à feu moyen-vif, ajouter le poivron, l'oignon, {paprika} de paprika et {cumin} de cumin.",
       "duree_min": 1
     },
     {
@@ -89,7 +89,7 @@
       "duree_min": 6
     },
     {
-      "texte": "Ajouter les crevettes et 0,3 g de sel et cuire 3 min, jusqu'à ce qu'elles soient roses et opaques.",
+      "texte": "Ajouter les crevettes et {sel} de sel et cuire 3 min, jusqu'à ce qu'elles soient roses et opaques.",
       "duree_min": 3
     },
     {

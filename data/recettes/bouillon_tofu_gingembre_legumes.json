@@ -75,7 +75,7 @@
   ],
   "etapes": [
     {
-      "texte": "Couper 130 g de tofu en cubes de 2 cm, 3 champignons en lamelles, 1 carotte en fines rondelles, 5 g de gingembre en fines lamelles et émincer 1 gousse d'ail.",
+      "texte": "Couper 130 g de tofu en cubes de 2 cm, 3 champignons en lamelles, 1 carotte en fines rondelles, {gingembre} de gingembre en fines lamelles et émincer 1 gousse d'ail.",
       "duree_min": 8
     },
     {
@@ -95,7 +95,7 @@
       "duree_min": 2
     },
     {
-      "texte": "Hors du feu, ajouter 8 g de sauce soja (2 cuillères à café) : le riz doit être tendre."
+      "texte": "Hors du feu, ajouter {sauce_soja} de sauce soja : le riz doit être tendre."
     },
     {
       "texte": "Servir bien chaud dans un grand bol.",

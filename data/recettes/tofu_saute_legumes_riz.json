@@ -69,11 +69,11 @@
       "duree_min": 6
     },
     {
-      "texte": "Hacher 1 gousse d'ail et râper 5 g de gingembre.",
+      "texte": "Hacher 1 gousse d'ail et râper {gingembre} de gingembre.",
       "duree_min": 2
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu vif et dorer le tofu 6 min en le retournant, puis le réserver.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une poêle à feu vif et dorer le tofu 6 min en le retournant, puis le réserver.",
       "duree_min": 6
     },
     {
@@ -81,7 +81,7 @@
       "duree_min": 5
     },
     {
-      "texte": "Remettre le tofu, ajouter 10 g de sauce soja et mélanger 1 min.",
+      "texte": "Remettre le tofu, ajouter {sauce_soja} de sauce soja et mélanger 1 min.",
       "duree_min": 1
     },
     {

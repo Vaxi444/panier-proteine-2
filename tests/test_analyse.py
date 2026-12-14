@@ -736,3 +736,67 @@ def test_placard_cle_obligatoire() -> None:
     donnees = ingredient_valide()
     del donnees["placard"]
     assert any("placard" in e for e in erreurs_ingredient(donnees))
+
+
+# --- Mesures ménagères ---
+
+
+def test_reference_d_etape_vers_un_ingredient_de_la_recette() -> None:
+    donnees = recette_valide()
+    donnees["etapes"][0]["texte"] = "Rincer {pois_chiches_cuits} de pois chiches."
+    assert (
+        analyser_recette(donnees).etapes[0].texte == "Rincer {pois_chiches_cuits} de pois chiches."
+    )
+
+
+def test_reference_d_etape_inconnue_rejetee() -> None:
+    donnees = recette_valide()
+    donnees["etapes"][0]["texte"] = "Ajouter {cumin} de cumin."
+    assert any("{cumin}" in e for e in erreurs_recette(donnees))
+
+
+def test_reference_d_etape_vers_un_ingredient_en_pieces_rejetee() -> None:
+    donnees = recette_valide()
+    donnees["etapes"][0]["texte"] = "Battre {oeuf}."
+    assert any("{oeuf}" in e for e in erreurs_recette(donnees))
+
+
+def test_reference_dans_l_astuce_rejetee() -> None:
+    donnees = recette_valide()
+    donnees["astuce"] = "Moins de {pois_chiches_cuits}."
+    assert any("astuce" in e for e in erreurs_recette(donnees))
+
+
+def test_conversion_en_cuilleres_analysee() -> None:
+    donnees = ingredient_valide()
+    donnees["g_par_cuillere_a_cafe"] = 2.1
+    donnees["source_cuillere"] = "USDA FoodData Central SR Legacy 170923, 1 tsp = 2,1 g"
+    ingredient = analyser_ingredient(donnees)
+    assert ingredient.g_par_cuillere_a_cafe == 2.1
+    assert ingredient.source_cuillere is not None
+
+
+def test_conversion_en_cuilleres_facultative() -> None:
+    ingredient = analyser_ingredient(ingredient_valide())
+    assert ingredient.g_par_cuillere_a_cafe is None
+    assert ingredient.source_cuillere is None
+
+
+def test_conversion_sans_source_refusee() -> None:
+    donnees = ingredient_valide()
+    donnees["g_par_cuillere_a_cafe"] = 2.1
+    assert any("source_cuillere" in e for e in erreurs_ingredient(donnees))
+
+
+def test_source_sans_conversion_refusee() -> None:
+    donnees = ingredient_valide()
+    donnees["source_cuillere"] = "USDA"
+    assert any("source_cuillere" in e for e in erreurs_ingredient(donnees))
+
+
+@pytest.mark.parametrize("valeur", [0, -1, "2", None])
+def test_conversion_invalide(valeur: object) -> None:
+    donnees = ingredient_valide()
+    donnees["g_par_cuillere_a_cafe"] = valeur
+    donnees["source_cuillere"] = "USDA"
+    assert any("g_par_cuillere_a_cafe" in e for e in erreurs_ingredient(donnees))

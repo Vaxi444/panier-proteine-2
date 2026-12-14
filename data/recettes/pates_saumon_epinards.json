@@ -73,7 +73,7 @@
       "texte": "Ajouter le saumon et cuire 4 min en remuant délicatement : il doit être juste opaque."
     },
     {
-      "texte": "Hors du feu, ajouter 50 g de fromage blanc, le jus de 1/4 de citron et 0,3 g de sel.",
+      "texte": "Hors du feu, ajouter 50 g de fromage blanc, le jus de 1/4 de citron et {sel} de sel.",
       "duree_min": 1
     },
     {

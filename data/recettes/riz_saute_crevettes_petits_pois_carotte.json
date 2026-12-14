@@ -72,10 +72,10 @@
       "duree_min": 12
     },
     {
-      "texte": "Pendant ce temps, couper 1 carotte en petits dés, émincer 1/4 d'oignon, râper 3 g de gingembre et éponger 80 g de crevettes décongelées."
+      "texte": "Pendant ce temps, couper 1 carotte en petits dés, émincer 1/4 d'oignon, râper {gingembre} de gingembre et éponger 80 g de crevettes décongelées."
     },
     {
-      "texte": "Chauffer 6 g d'huile d'olive dans une grande poêle à feu vif et faire revenir l'oignon, la carotte, 60 g de petits pois et le gingembre 4 min.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une grande poêle à feu vif et faire revenir l'oignon, la carotte, 60 g de petits pois et le gingembre 4 min.",
       "duree_min": 4
     },
     {
@@ -91,7 +91,7 @@
       "duree_min": 1
     },
     {
-      "texte": "Ajouter 8 g de sauce soja (2 cuillères à café), mélanger et servir.",
+      "texte": "Ajouter {sauce_soja} de sauce soja, mélanger et servir.",
       "duree_min": 1
     }
   ],

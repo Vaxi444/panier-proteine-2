@@ -82,7 +82,7 @@
       "duree_min": 3
     },
     {
-      "texte": "Mélanger 30 g de fromage blanc, 3 g de curry, 1 g de paprika, 1 gousse d'ail écrasée, 3 g de gingembre râpé, le jus de 1/4 de citron et 0,4 g de sel ; enrober le colin.",
+      "texte": "Mélanger 30 g de fromage blanc, {curry_poudre} de curry, {paprika} de paprika, 1 gousse d'ail écrasée, {gingembre} de gingembre râpé, le jus de 1/4 de citron et {sel} de sel ; enrober le colin.",
       "duree_min": 5
     },
     {

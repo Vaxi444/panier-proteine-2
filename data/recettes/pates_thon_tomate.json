@@ -67,10 +67,10 @@
       "duree_min": 11
     },
     {
-      "texte": "Pendant la cuisson des pâtes, chauffer 5 g d'huile d'olive (1 cuillère à café) dans une poêle à feu moyen et faire revenir l'ail 1 min, sans le laisser colorer."
+      "texte": "Pendant la cuisson des pâtes, chauffer {huile_olive} d'huile d'olive dans une poêle à feu moyen et faire revenir l'ail 1 min, sans le laisser colorer."
     },
     {
-      "texte": "Ajouter 150 g de tomates concassées et 0,5 g de sel (une pincée), puis laisser réduire 8 min à feu doux : la sauce doit napper la cuillère."
+      "texte": "Ajouter 150 g de tomates concassées et {sel} de sel, puis laisser réduire 8 min à feu doux : la sauce doit napper la cuillère."
     },
     {
       "texte": "Hors du feu, ajouter le thon émietté à la fourchette."
@@ -80,7 +80,7 @@
       "duree_min": 2
     },
     {
-      "texte": "Servir aussitôt, parsemé de 5 g de parmesan râpé.",
+      "texte": "Servir aussitôt, parsemé de {parmesan} de parmesan râpé.",
       "duree_min": 1
     }
   ],

@@ -89,8 +89,15 @@ def ingredient(
 
 
 REFERENTIEL = {
+    "epice": ingredient("epice", 2),
+    "epice_convertie": replace(
+        ingredient("epice_convertie", 2), g_par_cuillere_a_cafe=2.0, source_cuillere="USDA"
+    ),
     "poulet": ingredient("poulet", 1),
-    "legume": ingredient("legume", 2, flv=True),
+    # Densité fictive : les tests de bornes ne portent pas sur les mesures ménagères.
+    "legume": replace(
+        ingredient("legume", 2, flv=True), g_par_cuillere_a_cafe=3.0, source_cuillere="fictive"
+    ),
     "charcuterie": ingredient("charcuterie", 3),
     "porc_gras": ingredient("porc_gras", 4, viande_rouge=True),
     "dinde_grasse": ingredient("dinde_grasse", 4),
@@ -290,5 +297,34 @@ def test_somme_des_durees_egale_au_temps_total_sans_avertissement() -> None:
         etapes=(Etape("Couper.", 11), Etape("Cuire.", 9)),
     )
     resultat = valider_recette(plat, REFERENTIEL, TABLE)
+    assert isinstance(resultat, RecetteValidee)
+    assert resultat.avertissements == []
+
+
+# --- Mesures ménagères ---
+
+
+def test_petite_quantite_sans_conversion_avertissement() -> None:
+    resultat = valider_recette(
+        recette(("poulet", 150), ("legume", 150), ("epice", 6)), REFERENTIEL, TABLE
+    )
+    assert isinstance(resultat, RecetteValidee)
+    assert resultat.avertissements == [
+        "epice : 6 g sans conversion en cuillères, densité de l'eau utilisée (approximation)"
+    ]
+
+
+def test_petite_quantite_convertie_sans_avertissement() -> None:
+    resultat = valider_recette(
+        recette(("poulet", 150), ("legume", 150), ("epice_convertie", 6)), REFERENTIEL, TABLE
+    )
+    assert isinstance(resultat, RecetteValidee)
+    assert resultat.avertissements == []
+
+
+def test_quantite_de_15_g_sans_conversion_sans_avertissement() -> None:
+    resultat = valider_recette(
+        recette(("poulet", 150), ("legume", 150), ("epice", 15)), REFERENTIEL, TABLE
+    )
     assert isinstance(resultat, RecetteValidee)
     assert resultat.avertissements == []

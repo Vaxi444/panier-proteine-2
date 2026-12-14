@@ -68,7 +68,7 @@
   ],
   "etapes": [
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen-vif.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une poêle à feu moyen-vif.",
       "duree_min": 1
     },
     {
@@ -76,7 +76,7 @@
       "duree_min": 10
     },
     {
-      "texte": "Pendant ce temps, mélanger 50 g de fromage blanc, le jus de 1/4 de citron, 1 gousse d'ail râpée et 0,4 g de sel."
+      "texte": "Pendant ce temps, mélanger 50 g de fromage blanc, le jus de 1/4 de citron, 1 gousse d'ail râpée et {sel} de sel."
     },
     {
       "texte": "Laver 1/4 de laitue et couper 1/2 tomate en quartiers."
@@ -90,7 +90,7 @@
       "duree_min": 2
     },
     {
-      "texte": "Napper de sauce et ajouter 8 g de parmesan en copeaux.",
+      "texte": "Napper de sauce et ajouter {parmesan} de parmesan en copeaux.",
       "duree_min": 1
     }
   ],

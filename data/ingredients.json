@@ -430,7 +430,9 @@
       "oeufs"
     ],
     "justification_etiquettes": "lait, sel, présure ; allergène oeufs par prudence : le Grana Padano, souvent vendu pour du parmesan, contient du lysozyme d'oeuf (E1105)",
-    "placard": false
+    "placard": false,
+    "g_par_cuillere_a_cafe": 1.67,
+    "source_cuillere": "USDA FoodData Central, SR Legacy (avril 2018), fdc_id 171247 \"Cheese, parmesan, grated\" : 1 tbsp = 5 g, soit 1,67 g par c. à café"
   },
   {
     "id": "pates_completes",
@@ -1076,7 +1078,9 @@
     "regimes": [],
     "allergenes": [],
     "justification_etiquettes": null,
-    "placard": false
+    "placard": false,
+    "g_par_cuillere_a_cafe": 2.0,
+    "source_cuillere": "USDA FoodData Central, SR Legacy (avril 2018), fdc_id 169231 \"Ginger root, raw\" : 1 tsp = 2 g"
   },
   {
     "id": "coriandre",
@@ -1102,7 +1106,9 @@
     "regimes": [],
     "allergenes": [],
     "justification_etiquettes": null,
-    "placard": false
+    "placard": false,
+    "g_par_cuillere_a_cafe": 0.33,
+    "source_cuillere": "USDA FoodData Central, SR Legacy (avril 2018), fdc_id 169997 \"Coriander (cilantro) leaves, raw\" : 1/4 cup = 4 g (12 c. à café), soit 0,33 g par c. à café"
   },
   {
     "id": "citron",
@@ -1157,7 +1163,9 @@
     "regimes": [],
     "allergenes": [],
     "justification_etiquettes": "huile d'olive seule",
-    "placard": true
+    "placard": true,
+    "g_par_cuillere_a_cafe": 4.5,
+    "source_cuillere": "USDA FoodData Central, SR Legacy (avril 2018), fdc_id 171413 \"Oil, olive, salad or cooking\" : 1 tsp = 4,5 g"
   },
   {
     "id": "sauce_soja",
@@ -1186,7 +1194,9 @@
       "soja"
     ],
     "justification_etiquettes": "sauce soja classique brassée avec du blé (le tamari sans gluten est un autre produit)",
-    "placard": true
+    "placard": true,
+    "g_par_cuillere_a_cafe": 5.3,
+    "source_cuillere": "USDA FoodData Central, SR Legacy (avril 2018), fdc_id 174277 \"Soy sauce made from soy and wheat (shoyu)\" : 1 tsp = 5,3 g"
   },
   {
     "id": "curry_poudre",
@@ -1214,7 +1224,9 @@
       "moutarde"
     ],
     "justification_etiquettes": "mélanges courants avec graines de moutarde",
-    "placard": true
+    "placard": true,
+    "g_par_cuillere_a_cafe": 2.0,
+    "source_cuillere": "USDA FoodData Central, SR Legacy (avril 2018), fdc_id 170924 \"Spices, curry powder\" : 1 tsp = 2 g"
   },
   {
     "id": "cumin",
@@ -1240,7 +1252,9 @@
     "regimes": [],
     "allergenes": [],
     "justification_etiquettes": "épice pure (traces non comptées)",
-    "placard": true
+    "placard": true,
+    "g_par_cuillere_a_cafe": 2.1,
+    "source_cuillere": "USDA FoodData Central, SR Legacy (avril 2018), fdc_id 170923 \"Spices, cumin seed\" : 1 tsp, whole = 2,1 g ; graines entières, approximation pour le cumin moulu"
   },
   {
     "id": "paprika",
@@ -1266,7 +1280,9 @@
     "regimes": [],
     "allergenes": [],
     "justification_etiquettes": "épice pure (traces non comptées)",
-    "placard": true
+    "placard": true,
+    "g_par_cuillere_a_cafe": 2.3,
+    "source_cuillere": "USDA FoodData Central, SR Legacy (avril 2018), fdc_id 171329 \"Spices, paprika\" : 1 tsp = 2,3 g"
   },
   {
     "id": "sel",
@@ -1292,7 +1308,9 @@
     "regimes": [],
     "allergenes": [],
     "justification_etiquettes": "sel seul",
-    "placard": true
+    "placard": true,
+    "g_par_cuillere_a_cafe": 6.0,
+    "source_cuillere": "USDA FoodData Central, SR Legacy (avril 2018), fdc_id 173468 \"Salt, table\" : 1 tsp = 6 g"
   },
   {
     "id": "eau",

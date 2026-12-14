@@ -87,7 +87,7 @@
       "duree_min": 8
     },
     {
-      "texte": "Chauffer 4 g d'huile d'olive dans une poêle à feu vif et saisir la dinde 5 min avec 2 g de cumin, 1 g de paprika et 0,5 g de sel, jusqu'à ce qu'elle soit dorée.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une poêle à feu vif et saisir la dinde 5 min avec {cumin} de cumin, {paprika} de paprika et {sel} de sel, jusqu'à ce qu'elle soit dorée.",
       "duree_min": 5
     },
     {

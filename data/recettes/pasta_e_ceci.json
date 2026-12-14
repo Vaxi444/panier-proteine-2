@@ -67,7 +67,7 @@
       "duree_min": 4
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon et l'ail 2 min.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon et l'ail 2 min.",
       "duree_min": 2
     },
     {
@@ -82,7 +82,7 @@
       "texte": "Le plat est prêt quand les pâtes sont tendres et le liquide presque absorbé ; ajouter un peu d'eau s'il réduit trop vite."
     },
     {
-      "texte": "Servir dans une assiette creuse, avec 10 g de parmesan râpé.",
+      "texte": "Servir dans une assiette creuse, avec {parmesan} de parmesan râpé.",
       "duree_min": 1
     }
   ],

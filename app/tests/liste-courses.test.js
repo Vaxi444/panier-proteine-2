@@ -70,6 +70,11 @@ test("somme des quantités d'un même ingrédient, affichage arrondi, coût exac
   assert.equal(liste.cout.eur, 0.29);
 });
 
+test("mesure ménagère de la fiche ignorée : la liste de courses reste en grammes", () => {
+  const liste = listeCourses([recette("a", [ligne("parmesan", 10, { mesure: "2 c. à soupe" })])], []);
+  assert.equal(rayon(liste, "epicerie").lignes[0].quantite, "10 g");
+});
+
 test("pièces : quantité utilisée et nombre entier à acheter", () => {
   const liste = listeCourses(
     [

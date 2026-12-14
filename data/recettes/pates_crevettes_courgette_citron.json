@@ -67,7 +67,7 @@
       "duree_min": 11
     },
     {
-      "texte": "Pendant ce temps, chauffer 6 g d'huile d'olive dans une poêle à feu moyen et faire revenir la courgette 5 min."
+      "texte": "Pendant ce temps, chauffer {huile_olive} d'huile d'olive dans une poêle à feu moyen et faire revenir la courgette 5 min."
     },
     {
       "texte": "Ajouter l'ail et les crevettes et cuire 3 min, jusqu'à ce que les crevettes soient roses."
@@ -77,7 +77,7 @@
       "duree_min": 1
     },
     {
-      "texte": "Mélanger les pâtes dans la poêle avec l'eau de cuisson, le jus de 1/4 de citron et 0,3 g de sel, 1 min à feu doux.",
+      "texte": "Mélanger les pâtes dans la poêle avec l'eau de cuisson, le jus de 1/4 de citron et {sel} de sel, 1 min à feu doux.",
       "duree_min": 1
     },
     {

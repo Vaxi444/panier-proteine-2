@@ -80,7 +80,7 @@
       "duree_min": 1
     },
     {
-      "texte": "Chauffer 4 g d'huile d'olive dans une poêle à feu moyen-vif, ajouter le colin, 1 g de paprika et 1 g de cumin.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une poêle à feu moyen-vif, ajouter le colin, {paprika} de paprika et {cumin} de cumin.",
       "duree_min": 1
     },
     {

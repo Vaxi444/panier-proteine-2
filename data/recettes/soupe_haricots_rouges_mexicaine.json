@@ -92,7 +92,7 @@
       "duree_min": 5
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon, l'ail, 2 g de cumin et 1 g de paprika 3 min.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon, l'ail, {cumin} de cumin et {paprika} de paprika 3 min.",
       "duree_min": 3
     },
     {

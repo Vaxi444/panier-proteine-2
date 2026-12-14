@@ -131,6 +131,11 @@ class Ingredient:
     placard: bool = False
     """Fond de placard (sel, huile, épices, sauce soja, bouillon) : listé à part dans
     les courses, "à vérifier", sans quantité ; son coût reste compté."""
+    g_par_cuillere_a_cafe: float | None = None
+    """Masse d'une cuillère à café rase (5 ml), pour afficher les petites quantités en
+    mesures ménagères ; None : densité de l'eau, approximation signalée."""
+    source_cuillere: str | None = None
+    """D'où vient `g_par_cuillere_a_cafe` ; obligatoire avec lui, interdit sans."""
 
 
 @dataclass(frozen=True)

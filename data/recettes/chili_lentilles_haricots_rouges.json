@@ -81,15 +81,15 @@
       "duree_min": 6
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon et le poivron 4 min.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon et le poivron 4 min.",
       "duree_min": 4
     },
     {
-      "texte": "Ajouter l'ail, 2 g de cumin et 2 g de paprika et remuer 1 min, sans laisser brûler.",
+      "texte": "Ajouter l'ail, {cumin} de cumin et {paprika} de paprika et remuer 1 min, sans laisser brûler.",
       "duree_min": 1
     },
     {
-      "texte": "Ajouter 130 g de tomates concassées et 60 g de haricots rouges rincés, puis 0,8 g de sel.",
+      "texte": "Ajouter 130 g de tomates concassées et 60 g de haricots rouges rincés, puis {sel} de sel.",
       "duree_min": 1
     },
     {

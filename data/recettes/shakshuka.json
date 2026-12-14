@@ -78,15 +78,15 @@
       "duree_min": 6
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon et le poivron 5 min.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon et le poivron 5 min.",
       "duree_min": 5
     },
     {
-      "texte": "Ajouter l'ail, 2 g de cumin et 2 g de paprika et remuer 1 min.",
+      "texte": "Ajouter l'ail, {cumin} de cumin et {paprika} de paprika et remuer 1 min.",
       "duree_min": 1
     },
     {
-      "texte": "Ajouter 150 g de tomates concassées et 0,5 g de sel, laisser réduire 8 min à feu moyen-doux : la sauce doit épaissir.",
+      "texte": "Ajouter 150 g de tomates concassées et {sel} de sel, laisser réduire 8 min à feu moyen-doux : la sauce doit épaissir.",
       "duree_min": 8
     },
     {
@@ -98,7 +98,7 @@
       "duree_min": 7
     },
     {
-      "texte": "Parsemer de 3 g de coriandre ciselée et servir dans la poêle.",
+      "texte": "Parsemer de {coriandre} de coriandre ciselée et servir dans la poêle.",
       "duree_min": 1
     }
   ],

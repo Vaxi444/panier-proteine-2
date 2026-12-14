@@ -91,11 +91,11 @@
       "duree_min": 8
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen-vif, y dorer le poulet et l'oignon 4 min en remuant, jusqu'à ce que le poulet soit blanc sur toutes les faces.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une sauteuse à feu moyen-vif, y dorer le poulet et l'oignon 4 min en remuant, jusqu'à ce que le poulet soit blanc sur toutes les faces.",
       "duree_min": 4
     },
     {
-      "texte": "Ajouter 2 g de cumin et 1 g de paprika et remuer 30 s pour torréfier les épices, sans les brûler.",
+      "texte": "Ajouter {cumin} de cumin et {paprika} de paprika et remuer 30 s pour torréfier les épices, sans les brûler.",
       "duree_min": 1
     },
     {
@@ -106,7 +106,7 @@
       "texte": "Pendant ce temps, rincer et égoutter 80 g de pois chiches et presser 1/4 de citron."
     },
     {
-      "texte": "Ajouter les pois chiches, le jus de citron et 0,5 g de sel, et cuire 5 min à découvert pour que la sauce épaississe un peu.",
+      "texte": "Ajouter les pois chiches, le jus de citron et {sel} de sel, et cuire 5 min à découvert pour que la sauce épaississe un peu.",
       "duree_min": 5
     },
     {

@@ -56,15 +56,15 @@
   ],
   "etapes": [
     {
-      "texte": "Émincer 1/4 d'oignon, râper 2 g de gingembre et couper 80 g de crevettes décongelées en deux.",
+      "texte": "Émincer 1/4 d'oignon, râper {gingembre} de gingembre et couper 80 g de crevettes décongelées en deux.",
       "duree_min": 3
     },
     {
-      "texte": "Battre 2 oeufs avec 5 g de sauce soja (1 cuillère à café).",
+      "texte": "Battre 2 oeufs avec {sauce_soja} de sauce soja.",
       "duree_min": 1
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen-vif et faire revenir l'oignon, le gingembre et 50 g de petits pois 3 min.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une poêle à feu moyen-vif et faire revenir l'oignon, le gingembre et 50 g de petits pois 3 min.",
       "duree_min": 3
     },
     {

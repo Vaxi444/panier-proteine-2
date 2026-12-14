@@ -75,15 +75,15 @@
       "duree_min": 5
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon 4 min.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon 4 min.",
       "duree_min": 4
     },
     {
-      "texte": "Ajouter l'ail, 2 g de paprika et 1 g de cumin et remuer 1 min.",
+      "texte": "Ajouter l'ail, {paprika} de paprika et {cumin} de cumin et remuer 1 min.",
       "duree_min": 1
     },
     {
-      "texte": "Ajouter 100 g de tomates concassées, les haricots et 0,3 g de sel.",
+      "texte": "Ajouter 100 g de tomates concassées, les haricots et {sel} de sel.",
       "duree_min": 1
     },
     {

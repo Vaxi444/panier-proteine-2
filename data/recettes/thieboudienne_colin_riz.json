@@ -85,15 +85,15 @@
       "duree_min": 7
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon, l'ail et le poivron 4 min.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon, l'ail et le poivron 4 min.",
       "duree_min": 4
     },
     {
-      "texte": "Ajouter 100 g de tomates concassées, la carotte, 1 g de paprika et 150 ml d'eau ; cuire 10 min à frémissement.",
+      "texte": "Ajouter 100 g de tomates concassées, la carotte, {paprika} de paprika et 150 ml d'eau ; cuire 10 min à frémissement.",
       "duree_min": 10
     },
     {
-      "texte": "Ajouter 60 g de riz et 0,5 g de sel, mélanger une fois, couvrir et cuire 10 min à feu doux.",
+      "texte": "Ajouter 60 g de riz et {sel} de sel, mélanger une fois, couvrir et cuire 10 min à feu doux.",
       "duree_min": 10
     },
     {
