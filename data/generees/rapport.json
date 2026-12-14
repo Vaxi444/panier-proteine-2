@@ -1492,11 +1492,6 @@
         "valeur": {},
         "atteint": true
       },
-      "part_max_source_vegetarienne": {
-        "cible": 0.2,
-        "valeur": {},
-        "atteint": true
-      },
       "min_15_min": {
         "cible": 8,
         "valeur": 10,

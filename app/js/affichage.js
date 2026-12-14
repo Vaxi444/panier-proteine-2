@@ -92,7 +92,9 @@ export function ligneIngredient(ingredient) {
     const nom = quantiteNette(ingredient.quantite) >= 2 ? ingredient.nom_piece.pluriel : ingredient.nom_piece.singulier;
     return { libelle: `${quantite} ${nom}`, quantite: "" };
   }
-  return { libelle: ingredient.nom, quantite: quantiteGrammes(ingredient.quantite) };
+  // Mesure ménagère calculée par le pipeline (moins de 15 g) : fiche seulement,
+  // la liste de courses additionne les grammes.
+  return { libelle: ingredient.nom, quantite: ingredient.mesure ?? quantiteGrammes(ingredient.quantite) };
 }
 
 /** "Asiatique · Soupe · 3 € max · 30 min" */

@@ -6,6 +6,7 @@ corrigée ici.
 
 from collections.abc import Mapping
 
+from pipeline.mesures import sous_le_seuil
 from pipeline.modeles import (
     AlimentCiqual,
     Ingredient,
@@ -48,6 +49,18 @@ def _controler_ingredients(
     return motifs, avertissements
 
 
+def _controler_mesures(recette: Recette, referentiel: Mapping[str, Ingredient]) -> list[str]:
+    """Petite quantité sans conversion en cuillères : densité de l'eau, avertissement."""
+    return [
+        f"{ligne.ingredient} : {ligne.quantite:g} g sans conversion en cuillères, "
+        "densité de l'eau utilisée (approximation)"
+        for ligne in recette.ingredients
+        if sous_le_seuil(ligne)
+        and ligne.ingredient in referentiel
+        and referentiel[ligne.ingredient].g_par_cuillere_a_cafe is None
+    ]
+
+
 def _controler_durees(recette: Recette) -> list[str]:
     """Somme des durées d'étapes au-delà du temps total : avertissement, pas rejet
     (une étape faite pendant une autre ne porte pas de durée)."""
@@ -67,6 +80,7 @@ def valider_recette(
 ) -> RecetteValidee | Rejet:
     motifs, avertissements = _controler_ingredients(recette, referentiel)
     avertissements += _controler_durees(recette)
+    avertissements += _controler_mesures(recette, referentiel)
     try:
         profil = calculer_profil(recette, referentiel, table)
     except ErreurNutrition as erreur:

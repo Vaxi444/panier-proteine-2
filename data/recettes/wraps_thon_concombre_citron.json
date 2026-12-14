@@ -68,7 +68,7 @@
       "duree_min": 1
     },
     {
-      "texte": "Émietter 80 g de thon égoutté et le mélanger avec 50 g de fromage blanc, le jus de 1/4 de citron, l'oignon et 0,2 g de sel.",
+      "texte": "Émietter 80 g de thon égoutté et le mélanger avec 50 g de fromage blanc, le jus de 1/4 de citron, l'oignon et {sel} de sel.",
       "duree_min": 2
     },
     {

@@ -78,7 +78,7 @@
       "duree_min": 3
     },
     {
-      "texte": "Chauffer 4 g d'huile d'olive dans une poêle à feu moyen-vif et saisir le poulet 6 à 8 min avec 2 g de paprika et 0,3 g de sel, jusqu'à ce qu'il soit doré et cuit à coeur.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une poêle à feu moyen-vif et saisir le poulet 6 à 8 min avec {paprika} de paprika et {sel} de sel, jusqu'à ce qu'il soit doré et cuit à coeur.",
       "duree_min": 7
     },
     {

@@ -72,14 +72,14 @@
       "duree_min": 3
     },
     {
-      "texte": "Chauffer 3 g d'huile d'olive dans une poêle à feu moyen-vif et dorer le tofu 6 à 8 min en le retournant.",
+      "texte": "Chauffer la moitié de l'huile d'olive dans une poêle à feu moyen-vif et dorer le tofu 6 à 8 min en le retournant.",
       "duree_min": 8
     },
     {
-      "texte": "Pendant ce temps, couper 1/4 de concombre en bâtonnets, râper 1 carotte, émincer 1/4 de laitue et ciseler 3 g de coriandre."
+      "texte": "Pendant ce temps, couper 1/4 de concombre en bâtonnets, râper 1 carotte, émincer 1/4 de laitue et ciseler {coriandre} de coriandre."
     },
     {
-      "texte": "Mélanger le jus de 1/2 citron, 8 g de sauce soja, 3 g de gingembre râpé et 3 g d'huile d'olive.",
+      "texte": "Mélanger le jus de 1/2 citron, {sauce_soja} de sauce soja, {gingembre} de gingembre râpé et le reste de l'huile.",
       "duree_min": 2
     },
     {

@@ -171,3 +171,10 @@ test("résumé des filtres : mode en tête quand il est connu", () => {
   assert.equal(resumeFiltres({ ...base, mode: "courses" }), "Mes courses · Asiatique");
   assert.equal(resumeFiltres({ cuisines: [], types: [], budgetMax: null, tempsMax: null, mode: "ce_soir" }), "Ce soir · Toutes les recettes");
 });
+
+test("fiche : petite quantité en mesure ménagère, grammes sinon", () => {
+  const cumin = { nom: "Cumin moulu", quantite: 2, unite: "g", mesure: "1 c. à café" };
+  assert.deepEqual(ligneIngredient(cumin), { libelle: "Cumin moulu", quantite: "1 c. à café" });
+  const riz = { nom: "Riz basmati", quantite: 60, unite: "g", mesure: null };
+  assert.deepEqual(ligneIngredient(riz), { libelle: "Riz basmati", quantite: "60 g" });
+});

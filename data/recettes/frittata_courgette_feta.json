@@ -60,7 +60,7 @@
       "duree_min": 5
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une petite poêle à feu moyen, ajouter la pomme de terre et l'oignon.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une petite poêle à feu moyen, ajouter la pomme de terre et l'oignon.",
       "duree_min": 1
     },
     {
@@ -72,7 +72,7 @@
       "duree_min": 3
     },
     {
-      "texte": "Pendant ce temps, battre 3 oeufs avec 0,3 g de sel."
+      "texte": "Pendant ce temps, battre 3 oeufs avec {sel} de sel."
     },
     {
       "texte": "Verser les oeufs sur les légumes, parsemer de 20 g de feta émiettée.",

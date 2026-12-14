@@ -62,7 +62,7 @@
       "duree_min": 1
     },
     {
-      "texte": "Battre 3 oeufs avec 30 g de fromage blanc et 0,4 g de sel.",
+      "texte": "Battre 3 oeufs avec 30 g de fromage blanc et {sel} de sel.",
       "duree_min": 2
     },
     {

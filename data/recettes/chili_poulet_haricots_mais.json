@@ -87,15 +87,15 @@
       "duree_min": 7
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon et le poivron 4 min.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon et le poivron 4 min.",
       "duree_min": 4
     },
     {
-      "texte": "Ajouter le poulet, 2 g de cumin et 2 g de paprika et cuire 3 min à feu moyen-vif, jusqu'à ce que le poulet blanchisse.",
+      "texte": "Ajouter le poulet, {cumin} de cumin et {paprika} de paprika et cuire 3 min à feu moyen-vif, jusqu'à ce que le poulet blanchisse.",
       "duree_min": 3
     },
     {
-      "texte": "Ajouter 120 g de tomates concassées, 90 g de haricots rouges rincés, 40 g de maïs égoutté et 0,5 g de sel.",
+      "texte": "Ajouter 120 g de tomates concassées, 90 g de haricots rouges rincés, 40 g de maïs égoutté et {sel} de sel.",
       "duree_min": 1
     },
     {

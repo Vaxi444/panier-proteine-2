@@ -9,6 +9,7 @@ from collections.abc import Mapping
 from enum import StrEnum
 from typing import Any, TypeVar
 
+from pipeline.mesures import references
 from pipeline.modeles import (
     NUTRIMENTS_NEGATIFS,
     Allergene,
@@ -26,7 +27,7 @@ from pipeline.modeles import (
 
 VERSION_SCHEMA = 2
 LONGUEUR_MAX_RESUME = 90
-NOMBRE_MIN_ETAPES = 6
+NOMBRE_MIN_ETAPES = 5
 NOMBRE_MAX_ETAPES = 10
 LONGUEUR_MAX_ETAPE = 250
 LONGUEUR_MAX_ASTUCE = 200
@@ -53,6 +54,7 @@ CLES_ETAPE = frozenset({"texte"})
 CLES_ETAPE_FACULTATIVES = frozenset({"duree_min"})
 CLES_LIGNE = frozenset({"ingredient", "quantite", "unite", "preparation"})
 CLES_LIGNE_FACULTATIVES = frozenset({"dans_le_liquide"})
+CLES_INGREDIENT_FACULTATIVES = frozenset({"g_par_cuillere_a_cafe", "source_cuillere"})
 CLES_INGREDIENT = frozenset(
     {
         "id",
@@ -281,6 +283,23 @@ def _analyser_etapes(valeur: object, erreurs: list[str]) -> tuple[Etape, ...]:
     return tuple(etape for etape in etapes if etape is not None)
 
 
+def _controler_references(
+    etapes: tuple[Etape, ...], astuce: str | None, lignes: tuple[LigneIngredient, ...]
+) -> list[str]:
+    """{ingredient} d'une étape : ingrédient de la recette, en grammes ; aucune
+    référence dans l'astuce (elle ne porte pas de quantité)."""
+    en_grammes = {ligne.ingredient for ligne in lignes if ligne.unite is Unite.GRAMME}
+    erreurs = [
+        f"etapes[{rang}] : {{{nom}}} ne désigne pas un ingrédient en grammes de la recette"
+        for rang, etape in enumerate(etapes)
+        for nom in references(etape.texte)
+        if nom not in en_grammes
+    ]
+    if astuce is not None and references(astuce):
+        erreurs.append("astuce : pas de référence {ingredient} dans l'astuce")
+    return erreurs
+
+
 def analyser_recette(donnees: object) -> Recette:
     """Convertit le JSON d'une recette en `Recette`, ou lève `ErreurAnalyse`."""
     if not isinstance(donnees, Mapping):
@@ -308,6 +327,7 @@ def analyser_recette(donnees: object) -> Recette:
         if "astuce" in donnees
         else None
     )
+    erreurs.extend(_controler_references(etapes, astuce, lignes))
 
     if erreurs or cuisine is None or type_plat is None:
         raise ErreurAnalyse(erreurs)
@@ -428,7 +448,7 @@ def analyser_ingredient(donnees: object) -> Ingredient:
     if not isinstance(donnees, Mapping):
         raise ErreurAnalyse(["ingrédient : objet JSON attendu"])
     erreurs: list[str] = []
-    if not _verifier_cles(donnees, CLES_INGREDIENT, "", erreurs):
+    if not _verifier_cles(donnees, CLES_INGREDIENT, "", erreurs, CLES_INGREDIENT_FACULTATIVES):
         raise ErreurAnalyse(erreurs)
 
     identifiant = _slug(donnees["id"], "id", erreurs)
@@ -478,6 +498,16 @@ def analyser_ingredient(donnees: object) -> Ingredient:
     fourchette = _analyser_fourchette(donnees["prix_kg_plausible"], erreurs)
 
     placard = _booleen(donnees["placard"], "placard", erreurs)
+    g_par_cac: float | None = None
+    if "g_par_cuillere_a_cafe" in donnees:
+        g_par_cac = _nombre_strictement_positif(
+            donnees["g_par_cuillere_a_cafe"], "g_par_cuillere_a_cafe", erreurs
+        )
+    source_cuillere = _texte_ou_null(donnees.get("source_cuillere"), "source_cuillere", erreurs)
+    if "g_par_cuillere_a_cafe" in donnees and source_cuillere is None:
+        erreurs.append("source_cuillere : obligatoire avec g_par_cuillere_a_cafe (densité sourcée)")
+    if "g_par_cuillere_a_cafe" not in donnees and source_cuillere is not None:
+        erreurs.append("source_cuillere : réservé aux ingrédients avec g_par_cuillere_a_cafe")
     regimes = _liste_enum(Regime, donnees["regimes"], "regimes", erreurs)
     allergenes = _liste_enum(Allergene, donnees["allergenes"], "allergenes", erreurs)
     justification = _texte_ou_null(
@@ -516,4 +546,6 @@ def analyser_ingredient(donnees: object) -> Ingredient:
         allergenes=allergenes,
         justification_etiquettes=justification,
         placard=placard,
+        g_par_cuillere_a_cafe=g_par_cac,
+        source_cuillere=source_cuillere,
     )

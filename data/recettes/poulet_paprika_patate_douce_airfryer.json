@@ -72,7 +72,7 @@
       "duree_min": 7
     },
     {
-      "texte": "Mélanger les frites avec 4 g d'huile d'olive et 1 g de paprika.",
+      "texte": "Mélanger les frites avec la moitié de l'huile d'olive et la moitié du paprika.",
       "duree_min": 1
     },
     {
@@ -80,7 +80,7 @@
       "duree_min": 10
     },
     {
-      "texte": "Pendant ce temps, mélanger le poulet et 100 g de brocoli surgelé avec 4 g d'huile, 1 g de paprika, l'ail et 0,5 g de sel."
+      "texte": "Pendant ce temps, mélanger le poulet et 100 g de brocoli surgelé avec le reste de l'huile et du paprika, l'ail et {sel} de sel."
     },
     {
       "texte": "Ajouter le poulet et le brocoli dans le panier et cuire encore 12 à 15 min à 200 °C, en secouant à mi-cuisson.",

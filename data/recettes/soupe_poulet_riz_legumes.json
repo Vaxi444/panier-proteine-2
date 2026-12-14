@@ -74,7 +74,7 @@
       "duree_min": 7
     },
     {
-      "texte": "Chauffer 3 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon 3 min.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon 3 min.",
       "duree_min": 3
     },
     {
@@ -91,10 +91,6 @@
     },
     {
       "texte": "Retirer la gousse d'ail ou l'écraser dans la soupe."
-    },
-    {
-      "texte": "Servir bien chaud.",
-      "duree_min": 1
     }
   ],
   "astuce": "Une soupe complète : se garde 2 jours au frais, le riz épaissit en refroidissant."

@@ -75,7 +75,7 @@
       "duree_min": 6
     },
     {
-      "texte": "Chauffer 6 g d'huile d'olive dans une poêle à feu vif et dorer la dinde 5 min avec 1 g de paprika.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une poêle à feu vif et dorer la dinde 5 min avec {paprika} de paprika.",
       "duree_min": 5
     },
     {
@@ -83,7 +83,7 @@
       "duree_min": 1
     },
     {
-      "texte": "Cuire 6 min en remuant, jusqu'à ce que la courgette soit tendre, puis saler (0,6 g).",
+      "texte": "Cuire 6 min en remuant, jusqu'à ce que la courgette soit tendre, puis saler avec {sel} de sel.",
       "duree_min": 6
     },
     {

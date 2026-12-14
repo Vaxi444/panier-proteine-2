@@ -59,7 +59,7 @@
       "texte": "Cuire 60 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter."
     },
     {
-      "texte": "Pendant ce temps, couper 1 tomate et demie en quartiers, émincer 1/4 d'oignon et râper 3 g de gingembre.",
+      "texte": "Pendant ce temps, couper 1 tomate et demie en quartiers, émincer 1/4 d'oignon et râper {gingembre} de gingembre.",
       "duree_min": 6
     },
     {
@@ -67,11 +67,11 @@
       "duree_min": 1
     },
     {
-      "texte": "Chauffer 3 g d'huile d'olive dans une poêle à feu moyen, verser les oeufs et les brouiller 1 à 2 min ; les réserver encore baveux.",
+      "texte": "Chauffer la moitié de l'huile d'olive dans une poêle à feu moyen, verser les oeufs et les brouiller 1 à 2 min ; les réserver encore baveux.",
       "duree_min": 2
     },
     {
-      "texte": "Ajouter 3 g d'huile dans la poêle et faire revenir l'oignon et le gingembre 1 min.",
+      "texte": "Ajouter le reste de l'huile dans la poêle et faire revenir l'oignon et le gingembre 1 min.",
       "duree_min": 1
     },
     {
@@ -79,7 +79,7 @@
       "duree_min": 4
     },
     {
-      "texte": "Remettre les oeufs, ajouter 6 g de sauce soja et mélanger 30 s.",
+      "texte": "Remettre les oeufs, ajouter {sauce_soja} de sauce soja et mélanger 30 s.",
       "duree_min": 1
     },
     {

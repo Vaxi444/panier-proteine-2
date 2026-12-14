@@ -59,11 +59,11 @@
       "texte": "Cuire 60 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter."
     },
     {
-      "texte": "Pendant ce temps, couper 1/3 de tête de brocoli en fleurettes, hacher 1 gousse d'ail, râper 5 g de gingembre et éponger 90 g de crevettes décongelées.",
+      "texte": "Pendant ce temps, couper 1/3 de tête de brocoli en fleurettes, hacher 1 gousse d'ail, râper {gingembre} de gingembre et éponger 90 g de crevettes décongelées.",
       "duree_min": 7
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans un wok ou une poêle à feu vif.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans un wok ou une poêle à feu vif.",
       "duree_min": 1
     },
     {
@@ -75,7 +75,7 @@
       "duree_min": 3
     },
     {
-      "texte": "Déglacer avec 10 g de sauce soja et mélanger 30 s.",
+      "texte": "Déglacer avec {sauce_soja} de sauce soja et mélanger 30 s.",
       "duree_min": 1
     },
     {

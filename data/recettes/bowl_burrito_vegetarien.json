@@ -85,7 +85,7 @@
       "duree_min": 2
     },
     {
-      "texte": "Chauffer les haricots 3 min à feu moyen dans une petite casserole avec 1 g de cumin (1/2 cuillère à café) et une pincée de sel.",
+      "texte": "Chauffer les haricots 3 min à feu moyen dans une petite casserole avec {cumin} de cumin et une pincée de sel.",
       "duree_min": 3
     },
     {

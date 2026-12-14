@@ -78,7 +78,7 @@
       "duree_min": 2
     },
     {
-      "texte": "Chauffer les haricots 3 min à feu moyen avec 1 g de cumin et 0,3 g de sel, puis les écraser grossièrement à la fourchette.",
+      "texte": "Chauffer les haricots 3 min à feu moyen avec {cumin} de cumin et {sel} de sel, puis les écraser grossièrement à la fourchette.",
       "duree_min": 3
     },
     {

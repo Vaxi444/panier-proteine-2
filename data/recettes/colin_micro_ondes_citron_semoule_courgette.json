@@ -71,7 +71,7 @@
       "duree_min": 2
     },
     {
-      "texte": "Poser 110 g de colin surgelé dessus, arroser de 5 g d'huile d'olive et du jus de 1/4 de citron, saler (0,3 g) et saupoudrer de 1 g de paprika.",
+      "texte": "Poser 110 g de colin surgelé dessus, arroser de {huile_olive} d'huile d'olive et du jus de 1/4 de citron, saler avec {sel} de sel et saupoudrer de {paprika} de paprika.",
       "duree_min": 1
     },
     {

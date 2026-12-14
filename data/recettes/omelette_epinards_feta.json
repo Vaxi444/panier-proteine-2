@@ -44,7 +44,7 @@
   ],
   "etapes": [
     {
-      "texte": "Chauffer 4 g d'huile d'olive dans une poêle à feu moyen-vif.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une poêle à feu moyen-vif.",
       "duree_min": 1
     },
     {
@@ -52,7 +52,7 @@
       "duree_min": 4
     },
     {
-      "texte": "Pendant ce temps, battre 3 oeufs avec 0,3 g de sel et émietter 30 g de feta."
+      "texte": "Pendant ce temps, battre 3 oeufs avec {sel} de sel et émietter 30 g de feta."
     },
     {
       "texte": "Baisser à feu doux, verser les oeufs sur les épinards.",
@@ -64,10 +64,6 @@
     },
     {
       "texte": "Plier l'omelette en deux à la spatule.",
-      "duree_min": 1
-    },
-    {
-      "texte": "Servir aussitôt.",
       "duree_min": 1
     }
   ],

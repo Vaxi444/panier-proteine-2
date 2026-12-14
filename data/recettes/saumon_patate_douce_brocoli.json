@@ -63,7 +63,7 @@
       "duree_min": 6
     },
     {
-      "texte": "Mélanger la patate douce dans un plat avec 3 g d'huile d'olive, 1 g de paprika et 0,4 g de sel.",
+      "texte": "Mélanger la patate douce dans un plat avec la moitié de l'huile d'olive, {paprika} de paprika et une bonne partie du sel.",
       "duree_min": 2
     },
     {
@@ -71,7 +71,7 @@
       "duree_min": 15
     },
     {
-      "texte": "Ajouter le brocoli et 120 g de saumon, arroser de 3 g d'huile et saler le saumon avec 0,2 g de sel.",
+      "texte": "Ajouter le brocoli et 120 g de saumon, arroser du reste de l'huile et saler le saumon avec le reste du sel.",
       "duree_min": 2
     },
     {

@@ -79,11 +79,11 @@
       "duree_min": 6
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon et la carotte 4 min, puis l'ail 1 min.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon et la carotte 4 min, puis l'ail 1 min.",
       "duree_min": 5
     },
     {
-      "texte": "Ajouter les lentilles, 150 g de tomates concassées, 120 ml d'eau et 0,5 g de sel.",
+      "texte": "Ajouter les lentilles, 150 g de tomates concassées, 120 ml d'eau et {sel} de sel.",
       "duree_min": 1
     },
     {
@@ -97,7 +97,7 @@
       "texte": "Si la sauce est trop épaisse, la détendre avec un peu d'eau de cuisson des pâtes."
     },
     {
-      "texte": "Servir les pâtes nappées de sauce et parsemées de 5 g de parmesan râpé.",
+      "texte": "Servir les pâtes nappées de sauce et parsemées de {parmesan} de parmesan râpé.",
       "duree_min": 1
     }
   ],

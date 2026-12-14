@@ -68,7 +68,7 @@
       "duree_min": 2
     },
     {
-      "texte": "Mélanger 5 g d'huile d'olive, le jus de 1/4 de citron et 1 g de paprika dans un saladier.",
+      "texte": "Mélanger {huile_olive} d'huile d'olive, le jus de 1/4 de citron et {paprika} de paprika dans un saladier.",
       "duree_min": 1
     },
     {
@@ -77,10 +77,6 @@
     },
     {
       "texte": "Émietter 70 g de thon égoutté sur la salade.",
-      "duree_min": 1
-    },
-    {
-      "texte": "Mélanger délicatement et servir.",
       "duree_min": 1
     }
   ],

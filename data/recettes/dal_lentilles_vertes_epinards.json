@@ -85,7 +85,7 @@
       "duree_min": 5
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen, faire revenir l'oignon, l'ail, 3 g de curry et 1 g de cumin, 2 min.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une casserole à feu moyen, faire revenir l'oignon, l'ail, {curry_poudre} de curry et {cumin} de cumin, 2 min.",
       "duree_min": 2
     },
     {
@@ -103,7 +103,7 @@
       "texte": "5 min avant la fin, ajouter 100 g d'épinards surgelés au dal : les lentilles doivent être tendres."
     },
     {
-      "texte": "Saler (0,5 g) et servir le dal avec le riz.",
+      "texte": "Saler avec {sel} de sel et servir le dal avec le riz.",
       "duree_min": 1
     }
   ],

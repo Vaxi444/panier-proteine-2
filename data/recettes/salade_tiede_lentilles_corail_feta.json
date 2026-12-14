@@ -71,7 +71,7 @@
       "duree_min": 2
     },
     {
-      "texte": "Mélanger 6 g d'huile d'olive, le jus de 1/4 de citron et 1 g de cumin.",
+      "texte": "Mélanger {huile_olive} d'huile d'olive, le jus de 1/4 de citron et {cumin} de cumin.",
       "duree_min": 1
     },
     {

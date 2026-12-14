@@ -66,17 +66,17 @@
       "duree_min": 6
     },
     {
-      "texte": "Chauffer 4 g d'huile d'olive dans une poêle à feu moyen, ajouter la pomme de terre, couvrir et cuire 12 min en remuant de temps en temps, jusqu'à ce qu'elle soit dorée et tendre.",
+      "texte": "Chauffer la moitié de l'huile d'olive dans une poêle à feu moyen, ajouter la pomme de terre, couvrir et cuire 12 min en remuant de temps en temps, jusqu'à ce qu'elle soit dorée et tendre.",
       "duree_min": 12
     },
     {
-      "texte": "Pendant ce temps, dans une autre poêle, chauffer 4 g d'huile à feu moyen et faire revenir l'oignon et le poivron 4 min."
+      "texte": "Pendant ce temps, dans une autre poêle, chauffer le reste de l'huile à feu moyen et faire revenir l'oignon et le poivron 4 min."
     },
     {
       "texte": "Émietter 130 g de tofu à la main."
     },
     {
-      "texte": "Ajouter le tofu, 80 g d'épinards surgelés, 2 g de curry et 0,5 g de sel et cuire 5 min en remuant, jusqu'à ce que les épinards soient fondus.",
+      "texte": "Ajouter le tofu, 80 g d'épinards surgelés, {curry_poudre} de curry et {sel} de sel et cuire 5 min en remuant, jusqu'à ce que les épinards soient fondus.",
       "duree_min": 5
     },
     {

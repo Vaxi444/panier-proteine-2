@@ -79,14 +79,14 @@
       "duree_min": 6
     },
     {
-      "texte": "Mélanger la dinde, l'oeuf battu, l'oignon, l'ail, 1 g de paprika et une pincée de sel, puis former 6 boulettes.",
+      "texte": "Mélanger la dinde, l'oeuf battu, l'oignon, l'ail, {paprika} de paprika et une pincée de sel, puis former 6 boulettes.",
       "duree_min": 4
     },
     {
       "texte": "Éplucher 1 pomme de terre et demie, la couper en cubes et la cuire 15 min dans l'eau bouillante salée, avec 100 g de brocoli surgelé les 6 dernières minutes."
     },
     {
-      "texte": "Pendant ce temps, badigeonner les boulettes de 3 g d'huile d'olive et les cuire 10 à 12 min à 190 °C dans l'airfryer, en les retournant à mi-cuisson.",
+      "texte": "Pendant ce temps, badigeonner les boulettes de {huile_olive} d'huile d'olive et les cuire 10 à 12 min à 190 °C dans l'airfryer, en les retournant à mi-cuisson.",
       "duree_min": 12
     },
     {

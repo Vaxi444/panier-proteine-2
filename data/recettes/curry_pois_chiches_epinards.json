@@ -83,19 +83,19 @@
       "texte": "Cuire 50 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter."
     },
     {
-      "texte": "Pendant ce temps, émincer 1/2 oignon, hacher 1 gousse d'ail, râper 5 g de gingembre et rincer 160 g de pois chiches.",
+      "texte": "Pendant ce temps, émincer 1/2 oignon, hacher 1 gousse d'ail, râper {gingembre} de gingembre et rincer 160 g de pois chiches.",
       "duree_min": 6
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon 3 min.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon 3 min.",
       "duree_min": 3
     },
     {
-      "texte": "Ajouter l'ail, le gingembre et 3 g de curry et remuer 1 min.",
+      "texte": "Ajouter l'ail, le gingembre et {curry_poudre} de curry et remuer 1 min.",
       "duree_min": 1
     },
     {
-      "texte": "Ajouter 120 g de tomates concassées, 100 g d'épinards surgelés, les pois chiches et 0,5 g de sel.",
+      "texte": "Ajouter 120 g de tomates concassées, 100 g d'épinards surgelés, les pois chiches et {sel} de sel.",
       "duree_min": 1
     },
     {

@@ -56,7 +56,7 @@
   ],
   "etapes": [
     {
-      "texte": "Rincer et égoutter 120 g de haricots rouges, puis les écraser grossièrement à la fourchette avec 1 g de cumin et 1 g de paprika.",
+      "texte": "Rincer et égoutter 120 g de haricots rouges, puis les écraser grossièrement à la fourchette avec {cumin} de cumin et {paprika} de paprika.",
       "duree_min": 3
     },
     {

@@ -73,7 +73,7 @@
       "duree_min": 7
     },
     {
-      "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon 3 min.",
+      "texte": "Chauffer {huile_olive} d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon 3 min.",
       "duree_min": 3
     },
     {

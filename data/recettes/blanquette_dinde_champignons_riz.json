@@ -75,7 +75,7 @@
       "texte": "Porter une casserole d'eau à ébullition, y verser 50 g de riz et cuire 10 à 12 min à petits bouillons, jusqu'à ce qu'il soit tendre ; égoutter."
     },
     {
-      "texte": "Pendant ce temps, chauffer 3 g d'huile d'olive (1/2 cuillère à café) dans une sauteuse à feu moyen et faire revenir l'oignon 2 min, sans coloration.",
+      "texte": "Pendant ce temps, chauffer {huile_olive} d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon 2 min, sans coloration.",
       "duree_min": 2
     },
     {
