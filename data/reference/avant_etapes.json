@@ -1,0 +1,6222 @@
+{
+  "source": "data/generees/recettes.json du commit 995375b, avant la réécriture des étapes",
+  "recettes": {
+    "blanquette_dinde_champignons_riz": {
+      "ingredients": [
+        {
+          "id": "escalope_dinde",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": "en morceaux"
+        },
+        {
+          "id": "champignons",
+          "quantite": 4.0,
+          "unite": "piece",
+          "masse_g": 72.0,
+          "preparation": "en quartiers"
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 61.0,
+          "preparation": "en rondelles"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "riz_basmati",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "bouillon_legumes",
+          "quantite": 150.0,
+          "unite": "g",
+          "masse_g": 150.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1748.0,
+        "energie_kcal": 413.9,
+        "proteines_g": 34.0,
+        "glucides_g": 50.1,
+        "sucres_g": 9.2,
+        "lipides_g": 7.6,
+        "ag_satures_g": 2.3,
+        "fibres_g": 4.0,
+        "sel_g": 1.5
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 597
+    },
+    "bouillon_tofu_gingembre_legumes": {
+      "ingredients": [
+        {
+          "id": "tofu",
+          "quantite": 130.0,
+          "unite": "g",
+          "masse_g": 130.0,
+          "preparation": "en cubes"
+        },
+        {
+          "id": "riz_basmati",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": null
+        },
+        {
+          "id": "champignons",
+          "quantite": 3.0,
+          "unite": "piece",
+          "masse_g": 54.0,
+          "preparation": "émincés"
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 61.0,
+          "preparation": "en fines rondelles"
+        },
+        {
+          "id": "epinards_surgeles",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": null
+        },
+        {
+          "id": "gingembre",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": "en fines lamelles"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "sauce_soja",
+          "quantite": 8.0,
+          "unite": "g",
+          "masse_g": 8.0,
+          "preparation": null
+        },
+        {
+          "id": "bouillon_legumes",
+          "quantite": 250.0,
+          "unite": "g",
+          "masse_g": 250.0,
+          "preparation": null
+        },
+        {
+          "id": "eau",
+          "quantite": 150.0,
+          "unite": "g",
+          "masse_g": 150.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1717.3,
+        "energie_kcal": 408.0,
+        "proteines_g": 25.7,
+        "glucides_g": 43.8,
+        "sucres_g": 5.5,
+        "lipides_g": 12.6,
+        "ag_satures_g": 2.4,
+        "fibres_g": 5.8,
+        "sel_g": 2.9
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": 0
+      },
+      "masse_plat_g": 781
+    },
+    "boulettes_dinde_airfryer_puree": {
+      "ingredients": [
+        {
+          "id": "escalope_dinde",
+          "quantite": 110.0,
+          "unite": "g",
+          "masse_g": 110.0,
+          "preparation": "hachée au couteau"
+        },
+        {
+          "id": "oeuf",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 50.0,
+          "preparation": "battu"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "très finement haché"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "pomme_de_terre",
+          "quantite": 1.5,
+          "unite": "piece",
+          "masse_g": 319.5,
+          "preparation": "épluchée, en cubes"
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": null
+        },
+        {
+          "id": "brocoli_surgele",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2297.2,
+        "energie_kcal": 545.2,
+        "proteines_g": 45.2,
+        "glucides_g": 57.3,
+        "sucres_g": 6.8,
+        "lipides_g": 11.9,
+        "ag_satures_g": 3.2,
+        "fibres_g": 10.8,
+        "sel_g": 1.1
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 576
+    },
+    "bowl_burrito_vegetarien": {
+      "ingredients": [
+        {
+          "id": "riz_basmati",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "haricots_rouges",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "mais_doux",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": "égoutté"
+        },
+        {
+          "id": "avocat",
+          "quantite": 0.3333333333333333,
+          "unite": "piece",
+          "masse_g": 33.33333333333333,
+          "preparation": "en dés"
+        },
+        {
+          "id": "tomate",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 61.5,
+          "preparation": "en dés"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "finement émincé"
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "cumin",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2258.0,
+        "energie_kcal": 536.0,
+        "proteines_g": 21.3,
+        "glucides_g": 78.7,
+        "sucres_g": 8.5,
+        "lipides_g": 11.9,
+        "ag_satures_g": 3.6,
+        "fibres_g": 13.0,
+        "sel_g": 1.7
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": 0
+      },
+      "masse_plat_g": 509
+    },
+    "bowl_fajitas_crevettes": {
+      "ingredients": [
+        {
+          "id": "crevettes",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": "décongelées"
+        },
+        {
+          "id": "poivron_rouge",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 59.5,
+          "preparation": "en lanières"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "en lamelles"
+        },
+        {
+          "id": "riz_basmati",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "paprika",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "cumin",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.3,
+          "unite": "g",
+          "masse_g": 0.3,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1626.1,
+        "energie_kcal": 385.4,
+        "proteines_g": 24.0,
+        "glucides_g": 51.3,
+        "sucres_g": 7.6,
+        "lipides_g": 8.4,
+        "ag_satures_g": 2.0,
+        "fibres_g": 4.2,
+        "sel_g": 0.8
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": 0
+      },
+      "masse_plat_g": 374
+    },
+    "bowl_mexicain_dinde_haricots": {
+      "ingredients": [
+        {
+          "id": "riz_basmati",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "escalope_dinde",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": "en lanières"
+        },
+        {
+          "id": "haricots_rouges",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "mais_doux",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": "égoutté"
+        },
+        {
+          "id": "avocat",
+          "quantite": 0.3333333333333333,
+          "unite": "piece",
+          "masse_g": 33.33333333333333,
+          "preparation": "en dés"
+        },
+        {
+          "id": "tomate",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 61.5,
+          "preparation": "en dés"
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "cumin",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 4.0,
+          "unite": "g",
+          "masse_g": 4.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2326.9,
+        "energie_kcal": 553.0,
+        "proteines_g": 33.6,
+        "glucides_g": 64.8,
+        "sucres_g": 4.7,
+        "lipides_g": 15.1,
+        "ag_satures_g": 3.0,
+        "fibres_g": 11.5,
+        "sel_g": 1.7
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 443
+    },
+    "bowl_saumon_riz_avocat": {
+      "ingredients": [
+        {
+          "id": "riz_basmati",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "saumon",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": "en cubes"
+        },
+        {
+          "id": "avocat",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 50.0,
+          "preparation": "en tranches"
+        },
+        {
+          "id": "concombre",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 90.0,
+          "preparation": "en dés"
+        },
+        {
+          "id": "carotte",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 30.5,
+          "preparation": "râpée"
+        },
+        {
+          "id": "sauce_soja",
+          "quantite": 8.0,
+          "unite": "g",
+          "masse_g": 8.0,
+          "preparation": null
+        },
+        {
+          "id": "gingembre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2266.2,
+        "energie_kcal": 540.6,
+        "proteines_g": 30.4,
+        "glucides_g": 43.9,
+        "sucres_g": 3.5,
+        "lipides_g": 25.8,
+        "ag_satures_g": 5.0,
+        "fibres_g": 4.2,
+        "sel_g": 1.3
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 419
+    },
+    "bowl_tofu_patate_douce_airfryer": {
+      "ingredients": [
+        {
+          "id": "tofu",
+          "quantite": 130.0,
+          "unite": "g",
+          "masse_g": 130.0,
+          "preparation": "en dés"
+        },
+        {
+          "id": "patate_douce",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 130.0,
+          "preparation": "en cubes"
+        },
+        {
+          "id": "brocoli_surgele",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "sauce_soja",
+          "quantite": 6.0,
+          "unite": "g",
+          "masse_g": 6.0,
+          "preparation": null
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 6.0,
+          "unite": "g",
+          "masse_g": 6.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1600.8,
+        "energie_kcal": 382.6,
+        "proteines_g": 22.8,
+        "glucides_g": 27.8,
+        "sucres_g": 7.5,
+        "lipides_g": 17.7,
+        "ag_satures_g": 2.8,
+        "fibres_g": 7.7,
+        "sel_g": 1.0
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": 0
+      },
+      "masse_plat_g": 377
+    },
+    "chili_lentilles_haricots_rouges": {
+      "ingredients": [
+        {
+          "id": "lentilles_vertes",
+          "quantite": 70.0,
+          "unite": "g",
+          "masse_g": 70.0,
+          "preparation": "rincées"
+        },
+        {
+          "id": "haricots_rouges",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 130.0,
+          "unite": "g",
+          "masse_g": 130.0,
+          "preparation": null
+        },
+        {
+          "id": "poivron_rouge",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 59.5,
+          "preparation": "en dés"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "cumin",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "paprika",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.8,
+          "unite": "g",
+          "masse_g": 0.8,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1797.0,
+        "energie_kcal": 427.6,
+        "proteines_g": 26.2,
+        "glucides_g": 52.3,
+        "sucres_g": 11.3,
+        "lipides_g": 8.8,
+        "ag_satures_g": 1.4,
+        "fibres_g": 21.9,
+        "sel_g": 1.4
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -7
+      },
+      "masse_plat_g": 497
+    },
+    "chili_poulet_haricots_mais": {
+      "ingredients": [
+        {
+          "id": "blanc_poulet",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": "en petits dés"
+        },
+        {
+          "id": "haricots_rouges",
+          "quantite": 90.0,
+          "unite": "g",
+          "masse_g": 90.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "mais_doux",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": "égoutté"
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": null
+        },
+        {
+          "id": "poivron_rouge",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 59.5,
+          "preparation": "en dés"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "cumin",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "paprika",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "riz_basmati",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2237.2,
+        "energie_kcal": 531.1,
+        "proteines_g": 34.1,
+        "glucides_g": 70.6,
+        "sucres_g": 11.4,
+        "lipides_g": 10.0,
+        "ag_satures_g": 1.9,
+        "fibres_g": 14.0,
+        "sel_g": 1.6
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 555
+    },
+    "colin_four_pommes_de_terre_epinards": {
+      "ingredients": [
+        {
+          "id": "colin_alaska",
+          "quantite": 110.0,
+          "unite": "g",
+          "masse_g": 110.0,
+          "preparation": "décongelé"
+        },
+        {
+          "id": "pomme_de_terre",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 213.0,
+          "preparation": "en quartiers"
+        },
+        {
+          "id": "epinards_surgeles",
+          "quantite": 150.0,
+          "unite": "g",
+          "masse_g": 150.0,
+          "preparation": null
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 6.0,
+          "unite": "g",
+          "masse_g": 6.0,
+          "preparation": null
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "sel",
+          "quantite": 0.6,
+          "unite": "g",
+          "masse_g": 0.6,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1521.4,
+        "energie_kcal": 360.9,
+        "proteines_g": 26.5,
+        "glucides_g": 40.5,
+        "sucres_g": 2.7,
+        "lipides_g": 7.5,
+        "ag_satures_g": 1.1,
+        "fibres_g": 9.0,
+        "sel_g": 1.4
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": 0
+      },
+      "masse_plat_g": 435
+    },
+    "colin_micro_ondes_citron_semoule_courgette": {
+      "ingredients": [
+        {
+          "id": "colin_alaska",
+          "quantite": 110.0,
+          "unite": "g",
+          "masse_g": 110.0,
+          "preparation": "surgelé"
+        },
+        {
+          "id": "courgette",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 98.0,
+          "preparation": "en fines rondelles"
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.3,
+          "unite": "g",
+          "masse_g": 0.3,
+          "preparation": null
+        },
+        {
+          "id": "semoule",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "eau",
+          "quantite": 65.0,
+          "unite": "g",
+          "masse_g": 65.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1395.3,
+        "energie_kcal": 330.8,
+        "proteines_g": 25.5,
+        "glucides_g": 39.1,
+        "sucres_g": 3.9,
+        "lipides_g": 6.8,
+        "ag_satures_g": 1.0,
+        "fibres_g": 3.8,
+        "sel_g": 0.9
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 316
+    },
+    "colin_tikka_four_riz_concombre": {
+      "ingredients": [
+        {
+          "id": "colin_alaska",
+          "quantite": 130.0,
+          "unite": "g",
+          "masse_g": 130.0,
+          "preparation": "décongelé, en gros dés"
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "curry_poudre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": null
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "écrasé"
+        },
+        {
+          "id": "gingembre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "riz_basmati",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "concombre",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 90.0,
+          "preparation": "en dés"
+        },
+        {
+          "id": "sel",
+          "quantite": 0.4,
+          "unite": "g",
+          "masse_g": 0.4,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1631.9,
+        "energie_kcal": 385.4,
+        "proteines_g": 31.2,
+        "glucides_g": 53.8,
+        "sucres_g": 4.4,
+        "lipides_g": 3.8,
+        "ag_satures_g": 1.5,
+        "fibres_g": 3.6,
+        "sel_g": 1.1
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 415
+    },
+    "couscous_legumes_pois_chiches": {
+      "ingredients": [
+        {
+          "id": "semoule",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "courgette",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 98.0,
+          "preparation": "en cubes"
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 61.0,
+          "preparation": "en rondelles"
+        },
+        {
+          "id": "pois_chiches",
+          "quantite": 140.0,
+          "unite": "g",
+          "masse_g": 140.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "cumin",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "paprika",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "bouillon_legumes",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": null
+        },
+        {
+          "id": "eau",
+          "quantite": 150.0,
+          "unite": "g",
+          "masse_g": 150.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2249.4,
+        "energie_kcal": 534.8,
+        "proteines_g": 21.3,
+        "glucides_g": 78.2,
+        "sucres_g": 13.8,
+        "lipides_g": 11.9,
+        "ag_satures_g": 1.9,
+        "fibres_g": 16.7,
+        "sel_g": 1.7
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 793
+    },
+    "crevettes_tomate_paprika_semoule": {
+      "ingredients": [
+        {
+          "id": "crevettes",
+          "quantite": 90.0,
+          "unite": "g",
+          "masse_g": 90.0,
+          "preparation": "décongelées"
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "paprika",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "cumin",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.3,
+          "unite": "g",
+          "masse_g": 0.3,
+          "preparation": null
+        },
+        {
+          "id": "semoule",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "eau",
+          "quantite": 75.0,
+          "unite": "g",
+          "masse_g": 75.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1691.3,
+        "energie_kcal": 400.9,
+        "proteines_g": 27.2,
+        "glucides_g": 53.1,
+        "sucres_g": 6.9,
+        "lipides_g": 7.7,
+        "ag_satures_g": 1.2,
+        "fibres_g": 5.9,
+        "sel_g": 0.8
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 364
+    },
+    "curry_colin_epinards_riz": {
+      "ingredients": [
+        {
+          "id": "colin_alaska",
+          "quantite": 110.0,
+          "unite": "g",
+          "masse_g": 110.0,
+          "preparation": "décongelé, en gros morceaux"
+        },
+        {
+          "id": "riz_basmati",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "epinards_surgeles",
+          "quantite": 150.0,
+          "unite": "g",
+          "masse_g": 150.0,
+          "preparation": null
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "gingembre",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "curry_poudre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 6.0,
+          "unite": "g",
+          "masse_g": 6.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1926.8,
+        "energie_kcal": 456.9,
+        "proteines_g": 28.9,
+        "glucides_g": 60.8,
+        "sucres_g": 7.3,
+        "lipides_g": 9.1,
+        "ag_satures_g": 1.3,
+        "fibres_g": 9.7,
+        "sel_g": 1.5
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 570
+    },
+    "curry_pois_chiches_epinards": {
+      "ingredients": [
+        {
+          "id": "pois_chiches",
+          "quantite": 160.0,
+          "unite": "g",
+          "masse_g": 160.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "epinards_surgeles",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "gingembre",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "curry_poudre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": null
+        },
+        {
+          "id": "riz_basmati",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2278.4,
+        "energie_kcal": 541.8,
+        "proteines_g": 22.6,
+        "glucides_g": 76.4,
+        "sucres_g": 9.4,
+        "lipides_g": 12.7,
+        "ag_satures_g": 2.4,
+        "fibres_g": 16.9,
+        "sel_g": 1.7
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -4
+      },
+      "masse_plat_g": 611
+    },
+    "curry_tofu_epinards_semoule": {
+      "ingredients": [
+        {
+          "id": "tofu",
+          "quantite": 150.0,
+          "unite": "g",
+          "masse_g": 150.0,
+          "preparation": "en dés"
+        },
+        {
+          "id": "epinards_surgeles",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "curry_poudre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.4,
+          "unite": "g",
+          "masse_g": 0.4,
+          "preparation": null
+        },
+        {
+          "id": "semoule",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "eau",
+          "quantite": 65.0,
+          "unite": "g",
+          "masse_g": 65.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2194.4,
+        "energie_kcal": 522.9,
+        "proteines_g": 30.8,
+        "glucides_g": 49.0,
+        "sucres_g": 7.1,
+        "lipides_g": 19.8,
+        "ag_satures_g": 3.1,
+        "fibres_g": 9.3,
+        "sel_g": 0.7
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 484
+    },
+    "dal_lentilles_corail": {
+      "ingredients": [
+        {
+          "id": "lentilles_corail",
+          "quantite": 90.0,
+          "unite": "g",
+          "masse_g": 90.0,
+          "preparation": "rincées"
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "gingembre",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "curry_poudre",
+          "quantite": 4.0,
+          "unite": "g",
+          "masse_g": 4.0,
+          "preparation": null
+        },
+        {
+          "id": "cumin",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.8,
+          "unite": "g",
+          "masse_g": 0.8,
+          "preparation": null
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "coriandre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": "ciselée"
+        },
+        {
+          "id": "eau",
+          "quantite": 250.0,
+          "unite": "g",
+          "masse_g": 250.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1888.7,
+        "energie_kcal": 448.2,
+        "proteines_g": 31.6,
+        "glucides_g": 50.9,
+        "sucres_g": 9.2,
+        "lipides_g": 9.3,
+        "ag_satures_g": 2.1,
+        "fibres_g": 19.3,
+        "sel_g": 1.1
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -4
+      },
+      "masse_plat_g": 568
+    },
+    "dal_lentilles_vertes_epinards": {
+      "ingredients": [
+        {
+          "id": "lentilles_vertes",
+          "quantite": 70.0,
+          "unite": "g",
+          "masse_g": 70.0,
+          "preparation": null
+        },
+        {
+          "id": "epinards_surgeles",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "curry_poudre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": null
+        },
+        {
+          "id": "cumin",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "riz_basmati",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        },
+        {
+          "id": "eau",
+          "quantite": 250.0,
+          "unite": "g",
+          "masse_g": 250.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2121.8,
+        "energie_kcal": 503.6,
+        "proteines_g": 25.4,
+        "glucides_g": 72.9,
+        "sucres_g": 6.6,
+        "lipides_g": 8.3,
+        "ag_satures_g": 1.2,
+        "fibres_g": 18.8,
+        "sel_g": 0.9
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 663
+    },
+    "falafels_four_tomate_sauce_blanche": {
+      "ingredients": [
+        {
+          "id": "pois_chiches",
+          "quantite": 150.0,
+          "unite": "g",
+          "masse_g": 150.0,
+          "preparation": "rincés et séchés"
+        },
+        {
+          "id": "semoule",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": null
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": null
+        },
+        {
+          "id": "cumin",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "coriandre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": null
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "tomate",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 61.5,
+          "preparation": "en dés"
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 6.0,
+          "unite": "g",
+          "masse_g": 6.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1962.8,
+        "energie_kcal": 467.2,
+        "proteines_g": 20.7,
+        "glucides_g": 59.4,
+        "sucres_g": 8.2,
+        "lipides_g": 13.5,
+        "ag_satures_g": 2.8,
+        "fibres_g": 11.6,
+        "sel_g": 1.4
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 415
+    },
+    "frittata_courgette_feta": {
+      "ingredients": [
+        {
+          "id": "oeuf",
+          "quantite": 3.0,
+          "unite": "piece",
+          "masse_g": 150.0,
+          "preparation": null
+        },
+        {
+          "id": "courgette",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 98.0,
+          "preparation": "en fines rondelles"
+        },
+        {
+          "id": "pomme_de_terre",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 213.0,
+          "preparation": "en fines rondelles"
+        },
+        {
+          "id": "feta",
+          "quantite": 20.0,
+          "unite": "g",
+          "masse_g": 20.0,
+          "preparation": "émiettée"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "émincé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.3,
+          "unite": "g",
+          "masse_g": 0.3,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2129.9,
+        "energie_kcal": 509.2,
+        "proteines_g": 28.0,
+        "glucides_g": 38.1,
+        "sucres_g": 4.8,
+        "lipides_g": 25.3,
+        "ag_satures_g": 8.3,
+        "fibres_g": 6.2,
+        "sel_g": 1.3
+      },
+      "nutriscore": {
+        "lettre": "B",
+        "score": 1
+      },
+      "masse_plat_g": 480
+    },
+    "gratin_courgette_pois_chiches_parmesan": {
+      "ingredients": [
+        {
+          "id": "courgette",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 196.0,
+          "preparation": "en fines rondelles"
+        },
+        {
+          "id": "pois_chiches",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": "rincés et égouttés"
+        },
+        {
+          "id": "oeuf",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "parmesan",
+          "quantite": 10.0,
+          "unite": "g",
+          "masse_g": 10.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1648.6,
+        "energie_kcal": 394.6,
+        "proteines_g": 24.8,
+        "glucides_g": 26.2,
+        "sucres_g": 7.7,
+        "lipides_g": 19.0,
+        "ag_satures_g": 6.0,
+        "fibres_g": 9.2,
+        "sel_g": 1.6
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 472
+    },
+    "gratin_pates_thon_brocoli": {
+      "ingredients": [
+        {
+          "id": "pates_completes",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "thon_naturel",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": "égoutté"
+        },
+        {
+          "id": "brocoli",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 100.0,
+          "preparation": "en fleurettes"
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": null
+        },
+        {
+          "id": "oeuf",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "parmesan",
+          "quantite": 10.0,
+          "unite": "g",
+          "masse_g": 10.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "sel",
+          "quantite": 0.3,
+          "unite": "g",
+          "masse_g": 0.3,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2226.0,
+        "energie_kcal": 529.8,
+        "proteines_g": 46.8,
+        "glucides_g": 45.9,
+        "sucres_g": 5.9,
+        "lipides_g": 15.4,
+        "ag_satures_g": 6.1,
+        "fibres_g": 6.3,
+        "sel_g": 1.4
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 437
+    },
+    "hachis_lentilles_patate_douce": {
+      "ingredients": [
+        {
+          "id": "lentilles_vertes",
+          "quantite": 70.0,
+          "unite": "g",
+          "masse_g": 70.0,
+          "preparation": null
+        },
+        {
+          "id": "patate_douce",
+          "quantite": 1.5,
+          "unite": "piece",
+          "masse_g": 195.0,
+          "preparation": "épluchée, en cubes"
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 61.0,
+          "preparation": "en petits dés"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": null
+        },
+        {
+          "id": "parmesan",
+          "quantite": 10.0,
+          "unite": "g",
+          "masse_g": 10.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2247.8,
+        "energie_kcal": 534.4,
+        "proteines_g": 25.9,
+        "glucides_g": 74.3,
+        "sucres_g": 17.2,
+        "lipides_g": 10.6,
+        "ag_satures_g": 3.3,
+        "fibres_g": 21.8,
+        "sel_g": 1.2
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 594
+    },
+    "harira_lentilles_pois_chiches": {
+      "ingredients": [
+        {
+          "id": "lentilles_corail",
+          "quantite": 45.0,
+          "unite": "g",
+          "masse_g": 45.0,
+          "preparation": null
+        },
+        {
+          "id": "pois_chiches",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 61.0,
+          "preparation": "en petits dés"
+        },
+        {
+          "id": "cumin",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "coriandre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": "ciselée"
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "bouillon_legumes",
+          "quantite": 200.0,
+          "unite": "g",
+          "masse_g": 200.0,
+          "preparation": null
+        },
+        {
+          "id": "eau",
+          "quantite": 150.0,
+          "unite": "g",
+          "masse_g": 150.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1710.7,
+        "energie_kcal": 406.9,
+        "proteines_g": 23.0,
+        "glucides_g": 48.4,
+        "sucres_g": 11.4,
+        "lipides_g": 10.2,
+        "ag_satures_g": 1.7,
+        "fibres_g": 17.9,
+        "sel_g": 2.1
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 754
+    },
+    "kefta_dinde_semoule_tomate": {
+      "ingredients": [
+        {
+          "id": "escalope_dinde",
+          "quantite": 110.0,
+          "unite": "g",
+          "masse_g": 110.0,
+          "preparation": "hachée au couteau"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "finement haché"
+        },
+        {
+          "id": "cumin",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": null
+        },
+        {
+          "id": "semoule",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        },
+        {
+          "id": "eau",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1715.8,
+        "energie_kcal": 407.0,
+        "proteines_g": 34.8,
+        "glucides_g": 45.0,
+        "sucres_g": 8.4,
+        "lipides_g": 8.8,
+        "ag_satures_g": 1.4,
+        "fibres_g": 5.9,
+        "sel_g": 1.0
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 375
+    },
+    "mujaddara_lentilles_riz_oignons": {
+      "ingredients": [
+        {
+          "id": "lentilles_vertes",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "riz_basmati",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 110.0,
+          "preparation": "en fines lamelles"
+        },
+        {
+          "id": "cumin",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": null
+        },
+        {
+          "id": "concombre",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 90.0,
+          "preparation": "en dés"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 8.0,
+          "unite": "g",
+          "masse_g": 8.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2403.3,
+        "energie_kcal": 570.7,
+        "proteines_g": 26.6,
+        "glucides_g": 79.1,
+        "sucres_g": 10.6,
+        "lipides_g": 13.2,
+        "ag_satures_g": 3.4,
+        "fibres_g": 12.9,
+        "sel_g": 0.8
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 564
+    },
+    "oeufs_brouilles_tomate_chinoise_riz": {
+      "ingredients": [
+        {
+          "id": "oeuf",
+          "quantite": 3.0,
+          "unite": "piece",
+          "masse_g": 150.0,
+          "preparation": null
+        },
+        {
+          "id": "tomate",
+          "quantite": 1.5,
+          "unite": "piece",
+          "masse_g": 184.5,
+          "preparation": "en quartiers"
+        },
+        {
+          "id": "riz_basmati",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "émincé"
+        },
+        {
+          "id": "sauce_soja",
+          "quantite": 6.0,
+          "unite": "g",
+          "masse_g": 6.0,
+          "preparation": null
+        },
+        {
+          "id": "gingembre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 6.0,
+          "unite": "g",
+          "masse_g": 6.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2198.5,
+        "energie_kcal": 524.1,
+        "proteines_g": 25.3,
+        "glucides_g": 55.9,
+        "sucres_g": 7.4,
+        "lipides_g": 22.3,
+        "ag_satures_g": 5.1,
+        "fibres_g": 3.1,
+        "sel_g": 1.3
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 520
+    },
+    "oeufs_rancheros_haricots_rouges": {
+      "ingredients": [
+        {
+          "id": "haricots_rouges",
+          "quantite": 170.0,
+          "unite": "g",
+          "masse_g": 170.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "oeuf",
+          "quantite": 2.0,
+          "unite": "piece",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "cumin",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.3,
+          "unite": "g",
+          "masse_g": 0.3,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1723.9,
+        "energie_kcal": 412.6,
+        "proteines_g": 28.9,
+        "glucides_g": 28.6,
+        "sucres_g": 6.4,
+        "lipides_g": 17.5,
+        "ag_satures_g": 4.2,
+        "fibres_g": 14.8,
+        "sel_g": 1.9
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 408
+    },
+    "omelette_champignons_pomme_de_terre_micro_ondes": {
+      "ingredients": [
+        {
+          "id": "oeuf",
+          "quantite": 3.0,
+          "unite": "piece",
+          "masse_g": 150.0,
+          "preparation": null
+        },
+        {
+          "id": "pomme_de_terre",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 213.0,
+          "preparation": "en petits dés"
+        },
+        {
+          "id": "champignons",
+          "quantite": 3.0,
+          "unite": "piece",
+          "masse_g": 54.0,
+          "preparation": "émincés"
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 30.0,
+          "unite": "g",
+          "masse_g": 30.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "finement émincé"
+        },
+        {
+          "id": "sel",
+          "quantite": 0.4,
+          "unite": "g",
+          "masse_g": 0.4,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1783.2,
+        "energie_kcal": 425.2,
+        "proteines_g": 27.1,
+        "glucides_g": 38.5,
+        "sucres_g": 5.1,
+        "lipides_g": 16.3,
+        "ag_satures_g": 4.7,
+        "fibres_g": 5.7,
+        "sel_g": 1.0
+      },
+      "nutriscore": {
+        "lettre": "B",
+        "score": 1
+      },
+      "masse_plat_g": 441
+    },
+    "omelette_crevettes_petits_pois": {
+      "ingredients": [
+        {
+          "id": "crevettes",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": "décongelées, coupées en deux"
+        },
+        {
+          "id": "oeuf",
+          "quantite": 2.0,
+          "unite": "piece",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "petits_pois",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "émincé"
+        },
+        {
+          "id": "gingembre",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "sauce_soja",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1323.4,
+        "energie_kcal": 316.5,
+        "proteines_g": 32.2,
+        "glucides_g": 9.3,
+        "sucres_g": 3.3,
+        "lipides_g": 15.9,
+        "ag_satures_g": 3.7,
+        "fibres_g": 3.8,
+        "sel_g": 1.4
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": 0
+      },
+      "masse_plat_g": 270
+    },
+    "omelette_epinards_feta": {
+      "ingredients": [
+        {
+          "id": "oeuf",
+          "quantite": 3.0,
+          "unite": "piece",
+          "masse_g": 150.0,
+          "preparation": null
+        },
+        {
+          "id": "epinards_surgeles",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "feta",
+          "quantite": 30.0,
+          "unite": "g",
+          "masse_g": 30.0,
+          "preparation": "émiettée"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 4.0,
+          "unite": "g",
+          "masse_g": 4.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.3,
+          "unite": "g",
+          "masse_g": 0.3,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1515.0,
+        "energie_kcal": 364.5,
+        "proteines_g": 26.4,
+        "glucides_g": 3.3,
+        "sucres_g": 0.6,
+        "lipides_g": 26.4,
+        "ag_satures_g": 9.7,
+        "fibres_g": 2.7,
+        "sel_g": 1.6
+      },
+      "nutriscore": {
+        "lettre": "C",
+        "score": 3
+      },
+      "masse_plat_g": 284
+    },
+    "papillote_saumon_courgette_pommes_de_terre": {
+      "ingredients": [
+        {
+          "id": "saumon",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "pomme_de_terre",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 213.0,
+          "preparation": "en fines rondelles"
+        },
+        {
+          "id": "courgette",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 98.0,
+          "preparation": "en rondelles"
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 4.0,
+          "unite": "g",
+          "masse_g": 4.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.3,
+          "unite": "g",
+          "masse_g": 0.3,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1759.4,
+        "energie_kcal": 419.2,
+        "proteines_g": 26.0,
+        "glucides_g": 36.5,
+        "sucres_g": 3.7,
+        "lipides_g": 16.9,
+        "ag_satures_g": 2.9,
+        "fibres_g": 6.0,
+        "sel_g": 0.5
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 382
+    },
+    "pasta_e_ceci": {
+      "ingredients": [
+        {
+          "id": "pates_completes",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "pois_chiches",
+          "quantite": 130.0,
+          "unite": "g",
+          "masse_g": 130.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": null
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "émincé"
+        },
+        {
+          "id": "parmesan",
+          "quantite": 10.0,
+          "unite": "g",
+          "masse_g": 10.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "bouillon_legumes",
+          "quantite": 250.0,
+          "unite": "g",
+          "masse_g": 250.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2100.9,
+        "energie_kcal": 500.5,
+        "proteines_g": 21.2,
+        "glucides_g": 66.6,
+        "sucres_g": 6.1,
+        "lipides_g": 13.9,
+        "ag_satures_g": 3.8,
+        "fibres_g": 12.8,
+        "sel_g": 2.5
+      },
+      "nutriscore": {
+        "lettre": "B",
+        "score": 1
+      },
+      "masse_plat_g": 566
+    },
+    "patate_douce_farcie_haricots_micro_ondes": {
+      "ingredients": [
+        {
+          "id": "patate_douce",
+          "quantite": 2.0,
+          "unite": "piece",
+          "masse_g": 260.0,
+          "preparation": "piquée à la fourchette"
+        },
+        {
+          "id": "haricots_rouges",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "mais_doux",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": "égoutté"
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "feta",
+          "quantite": 15.0,
+          "unite": "g",
+          "masse_g": 15.0,
+          "preparation": "émiettée"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "finement émincé"
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.3,
+          "unite": "g",
+          "masse_g": 0.3,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2039.9,
+        "energie_kcal": 484.6,
+        "proteines_g": 22.2,
+        "glucides_g": 71.7,
+        "sucres_g": 16.8,
+        "lipides_g": 7.8,
+        "ag_satures_g": 4.5,
+        "fibres_g": 18.3,
+        "sel_g": 2.1
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": 0
+      },
+      "masse_plat_g": 532
+    },
+    "pates_bolognaise_lentilles": {
+      "ingredients": [
+        {
+          "id": "pates_completes",
+          "quantite": 70.0,
+          "unite": "g",
+          "masse_g": 70.0,
+          "preparation": null
+        },
+        {
+          "id": "lentilles_corail",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 150.0,
+          "unite": "g",
+          "masse_g": 150.0,
+          "preparation": null
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 61.0,
+          "preparation": "en petits dés"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        },
+        {
+          "id": "parmesan",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "eau",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2332.7,
+        "energie_kcal": 553.6,
+        "proteines_g": 26.7,
+        "glucides_g": 82.4,
+        "sucres_g": 12.3,
+        "lipides_g": 9.9,
+        "ag_satures_g": 2.3,
+        "fibres_g": 17.5,
+        "sel_g": 0.9
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 586
+    },
+    "pates_crevettes_courgette_citron": {
+      "ingredients": [
+        {
+          "id": "pates_completes",
+          "quantite": 70.0,
+          "unite": "g",
+          "masse_g": 70.0,
+          "preparation": null
+        },
+        {
+          "id": "crevettes",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": "décongelées"
+        },
+        {
+          "id": "courgette",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 98.0,
+          "preparation": "en demi-rondelles"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 6.0,
+          "unite": "g",
+          "masse_g": 6.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.3,
+          "unite": "g",
+          "masse_g": 0.3,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1698.2,
+        "energie_kcal": 403.3,
+        "proteines_g": 25.4,
+        "glucides_g": 52.5,
+        "sucres_g": 3.3,
+        "lipides_g": 8.6,
+        "ag_satures_g": 1.4,
+        "fibres_g": 5.5,
+        "sel_g": 0.7
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 336
+    },
+    "pates_poulet_brocoli_parmesan": {
+      "ingredients": [
+        {
+          "id": "pates_completes",
+          "quantite": 70.0,
+          "unite": "g",
+          "masse_g": 70.0,
+          "preparation": null
+        },
+        {
+          "id": "blanc_poulet",
+          "quantite": 90.0,
+          "unite": "g",
+          "masse_g": 90.0,
+          "preparation": "en dés"
+        },
+        {
+          "id": "brocoli",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 100.0,
+          "preparation": "en fleurettes"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "parmesan",
+          "quantite": 10.0,
+          "unite": "g",
+          "masse_g": 10.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.3,
+          "unite": "g",
+          "masse_g": 0.3,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1964.5,
+        "energie_kcal": 467.3,
+        "proteines_g": 35.5,
+        "glucides_g": 50.1,
+        "sucres_g": 3.0,
+        "lipides_g": 11.4,
+        "ag_satures_g": 3.5,
+        "fibres_g": 7.0,
+        "sel_g": 0.6
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 324
+    },
+    "pates_poulet_champignons": {
+      "ingredients": [
+        {
+          "id": "pates_completes",
+          "quantite": 75.0,
+          "unite": "g",
+          "masse_g": 75.0,
+          "preparation": null
+        },
+        {
+          "id": "blanc_poulet",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": "en lanières"
+        },
+        {
+          "id": "champignons",
+          "quantite": 5.0,
+          "unite": "piece",
+          "masse_g": 90.0,
+          "preparation": "émincés"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": null
+        },
+        {
+          "id": "parmesan",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1979.6,
+        "energie_kcal": 470.7,
+        "proteines_g": 34.1,
+        "glucides_g": 54.5,
+        "sucres_g": 4.3,
+        "lipides_g": 11.0,
+        "ag_satures_g": 3.3,
+        "fibres_g": 5.7,
+        "sel_g": 0.8
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 351
+    },
+    "pates_saumon_epinards": {
+      "ingredients": [
+        {
+          "id": "pates_completes",
+          "quantite": 70.0,
+          "unite": "g",
+          "masse_g": 70.0,
+          "preparation": null
+        },
+        {
+          "id": "saumon",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": "en cubes"
+        },
+        {
+          "id": "epinards_surgeles",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "sel",
+          "quantite": 0.3,
+          "unite": "g",
+          "masse_g": 0.3,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2015.3,
+        "energie_kcal": 479.4,
+        "proteines_g": 31.2,
+        "glucides_g": 53.2,
+        "sucres_g": 4.0,
+        "lipides_g": 13.5,
+        "ag_satures_g": 3.1,
+        "fibres_g": 7.3,
+        "sel_g": 0.7
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 373
+    },
+    "pates_thon_tomate": {
+      "ingredients": [
+        {
+          "id": "pates_completes",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": null
+        },
+        {
+          "id": "thon_naturel",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": "égoutté"
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 150.0,
+          "unite": "g",
+          "masse_g": 150.0,
+          "preparation": null
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "parmesan",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1920.0,
+        "energie_kcal": 456.6,
+        "proteines_g": 26.4,
+        "glucides_g": 60.1,
+        "sucres_g": 6.3,
+        "lipides_g": 11.0,
+        "ag_satures_g": 2.6,
+        "fibres_g": 7.8,
+        "sel_g": 1.1
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 369
+    },
+    "poelee_dinde_courgette_riz": {
+      "ingredients": [
+        {
+          "id": "escalope_dinde",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": "en dés"
+        },
+        {
+          "id": "riz_basmati",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "courgette",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 196.0,
+          "preparation": "en dés"
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 6.0,
+          "unite": "g",
+          "masse_g": 6.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.6,
+          "unite": "g",
+          "masse_g": 0.6,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1606.8,
+        "energie_kcal": 381.1,
+        "proteines_g": 26.4,
+        "glucides_g": 47.3,
+        "sucres_g": 7.1,
+        "lipides_g": 8.8,
+        "ag_satures_g": 1.4,
+        "fibres_g": 4.8,
+        "sel_g": 0.9
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -4
+      },
+      "masse_plat_g": 497
+    },
+    "potee_lentilles_carottes": {
+      "ingredients": [
+        {
+          "id": "lentilles_vertes",
+          "quantite": 70.0,
+          "unite": "g",
+          "masse_g": 70.0,
+          "preparation": null
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.5,
+          "unite": "piece",
+          "masse_g": 91.5,
+          "preparation": "en rondelles"
+        },
+        {
+          "id": "pomme_de_terre",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 106.5,
+          "preparation": "en cubes"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": null
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "bouillon_legumes",
+          "quantite": 250.0,
+          "unite": "g",
+          "masse_g": 250.0,
+          "preparation": null
+        },
+        {
+          "id": "eau",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1973.3,
+        "energie_kcal": 468.8,
+        "proteines_g": 26.4,
+        "glucides_g": 60.7,
+        "sucres_g": 11.5,
+        "lipides_g": 9.5,
+        "ag_satures_g": 2.8,
+        "fibres_g": 17.6,
+        "sel_g": 1.8
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": 0
+      },
+      "masse_plat_g": 724
+    },
+    "poulet_curry_tomate_riz": {
+      "ingredients": [
+        {
+          "id": "riz_basmati",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "blanc_poulet",
+          "quantite": 90.0,
+          "unite": "g",
+          "masse_g": 90.0,
+          "preparation": "en morceaux"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "gingembre",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "curry_poudre",
+          "quantite": 4.0,
+          "unite": "g",
+          "masse_g": 4.0,
+          "preparation": null
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 150.0,
+          "unite": "g",
+          "masse_g": 150.0,
+          "preparation": null
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.8,
+          "unite": "g",
+          "masse_g": 0.8,
+          "preparation": null
+        },
+        {
+          "id": "coriandre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": "ciselée"
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1961.2,
+        "energie_kcal": 465.4,
+        "proteines_g": 32.2,
+        "glucides_g": 58.7,
+        "sucres_g": 9.6,
+        "lipides_g": 10.1,
+        "ag_satures_g": 2.5,
+        "fibres_g": 6.8,
+        "sel_g": 1.1
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 488
+    },
+    "poulet_paprika_patate_douce_airfryer": {
+      "ingredients": [
+        {
+          "id": "blanc_poulet",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": "en gros dés"
+        },
+        {
+          "id": "patate_douce",
+          "quantite": 1.5,
+          "unite": "piece",
+          "masse_g": 195.0,
+          "preparation": "en frites épaisses"
+        },
+        {
+          "id": "brocoli_surgele",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 8.0,
+          "unite": "g",
+          "masse_g": 8.0,
+          "preparation": null
+        },
+        {
+          "id": "paprika",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "écrasé"
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1845.6,
+        "energie_kcal": 439.6,
+        "proteines_g": 38.1,
+        "glucides_g": 38.0,
+        "sucres_g": 11.9,
+        "lipides_g": 12.2,
+        "ag_satures_g": 2.9,
+        "fibres_g": 9.5,
+        "sel_g": 1.0
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 469
+    },
+    "quesadilla_haricots_rouges_mais": {
+      "ingredients": [
+        {
+          "id": "tortilla_ble",
+          "quantite": 2.0,
+          "unite": "piece",
+          "masse_g": 80.0,
+          "preparation": null
+        },
+        {
+          "id": "haricots_rouges",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "mais_doux",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": null
+        },
+        {
+          "id": "feta",
+          "quantite": 20.0,
+          "unite": "g",
+          "masse_g": 20.0,
+          "preparation": "émiettée"
+        },
+        {
+          "id": "tomate",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 61.5,
+          "preparation": "en dés"
+        },
+        {
+          "id": "cumin",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2119.0,
+        "energie_kcal": 503.7,
+        "proteines_g": 21.2,
+        "glucides_g": 68.2,
+        "sucres_g": 5.9,
+        "lipides_g": 13.3,
+        "ag_satures_g": 5.1,
+        "fibres_g": 13.1,
+        "sel_g": 2.6
+      },
+      "nutriscore": {
+        "lettre": "B",
+        "score": 2
+      },
+      "masse_plat_g": 324
+    },
+    "riz_haricots_rouges_creole": {
+      "ingredients": [
+        {
+          "id": "haricots_rouges",
+          "quantite": 160.0,
+          "unite": "g",
+          "masse_g": 160.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "riz_basmati",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "paprika",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "cumin",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.3,
+          "unite": "g",
+          "masse_g": 0.3,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2003.7,
+        "energie_kcal": 475.6,
+        "proteines_g": 19.7,
+        "glucides_g": 74.5,
+        "sucres_g": 6.4,
+        "lipides_g": 8.1,
+        "ag_satures_g": 1.6,
+        "fibres_g": 15.1,
+        "sel_g": 1.5
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -5
+      },
+      "masse_plat_g": 442
+    },
+    "riz_saute_crevettes_petits_pois_carotte": {
+      "ingredients": [
+        {
+          "id": "riz_basmati",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "crevettes",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": "décongelées"
+        },
+        {
+          "id": "petits_pois",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 61.0,
+          "preparation": "en petits dés"
+        },
+        {
+          "id": "oeuf",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "émincé"
+        },
+        {
+          "id": "sauce_soja",
+          "quantite": 8.0,
+          "unite": "g",
+          "masse_g": 8.0,
+          "preparation": null
+        },
+        {
+          "id": "gingembre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 6.0,
+          "unite": "g",
+          "masse_g": 6.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2080.1,
+        "energie_kcal": 493.8,
+        "proteines_g": 31.3,
+        "glucides_g": 60.4,
+        "sucres_g": 6.6,
+        "lipides_g": 12.7,
+        "ag_satures_g": 2.7,
+        "fibres_g": 6.9,
+        "sel_g": 1.8
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": 0
+      },
+      "masse_plat_g": 439
+    },
+    "riz_saute_oeufs_petits_pois": {
+      "ingredients": [
+        {
+          "id": "riz_basmati",
+          "quantite": 70.0,
+          "unite": "g",
+          "masse_g": 70.0,
+          "preparation": null
+        },
+        {
+          "id": "oeuf",
+          "quantite": 2.0,
+          "unite": "piece",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "petits_pois",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "sauce_soja",
+          "quantite": 8.0,
+          "unite": "g",
+          "masse_g": 8.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2241.8,
+        "energie_kcal": 533.2,
+        "proteines_g": 24.8,
+        "glucides_g": 68.0,
+        "sucres_g": 6.5,
+        "lipides_g": 16.0,
+        "ag_satures_g": 3.7,
+        "fibres_g": 8.2,
+        "sel_g": 1.6
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 435
+    },
+    "salade_grecque_pois_chiches_feta": {
+      "ingredients": [
+        {
+          "id": "pois_chiches",
+          "quantite": 200.0,
+          "unite": "g",
+          "masse_g": 200.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "feta",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": "en dés"
+        },
+        {
+          "id": "tomate",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 61.5,
+          "preparation": "en quartiers"
+        },
+        {
+          "id": "concombre",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 90.0,
+          "preparation": "en rondelles"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "en fines lamelles"
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 6.0,
+          "unite": "g",
+          "masse_g": 6.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1891.6,
+        "energie_kcal": 452.6,
+        "proteines_g": 20.8,
+        "glucides_g": 37.1,
+        "sucres_g": 6.1,
+        "lipides_g": 21.7,
+        "ag_satures_g": 8.3,
+        "fibres_g": 12.6,
+        "sel_g": 2.0
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 437
+    },
+    "salade_lentilles_marocaine_oeuf": {
+      "ingredients": [
+        {
+          "id": "lentilles_vertes",
+          "quantite": 70.0,
+          "unite": "g",
+          "masse_g": 70.0,
+          "preparation": null
+        },
+        {
+          "id": "oeuf",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 61.0,
+          "preparation": "râpée"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "finement émincé"
+        },
+        {
+          "id": "tomate",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 61.5,
+          "preparation": "en dés"
+        },
+        {
+          "id": "cumin",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "coriandre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": "ciselée"
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 6.0,
+          "unite": "g",
+          "masse_g": 6.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1700.0,
+        "energie_kcal": 405.3,
+        "proteines_g": 25.6,
+        "glucides_g": 39.2,
+        "sucres_g": 7.5,
+        "lipides_g": 13.3,
+        "ag_satures_g": 2.6,
+        "fibres_g": 14.9,
+        "sel_g": 0.9
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -3
+      },
+      "masse_plat_g": 403
+    },
+    "salade_lentilles_oeuf": {
+      "ingredients": [
+        {
+          "id": "lentilles_vertes",
+          "quantite": 70.0,
+          "unite": "g",
+          "masse_g": 70.0,
+          "preparation": null
+        },
+        {
+          "id": "oeuf",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 61.0,
+          "preparation": "en petits dés"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "finement émincé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 8.0,
+          "unite": "g",
+          "masse_g": 8.0,
+          "preparation": null
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1690.2,
+        "energie_kcal": 403.4,
+        "proteines_g": 24.8,
+        "glucides_g": 36.3,
+        "sucres_g": 5.4,
+        "lipides_g": 14.7,
+        "ag_satures_g": 2.9,
+        "fibres_g": 13.8,
+        "sel_g": 0.8
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -4
+      },
+      "masse_plat_g": 339
+    },
+    "salade_pois_chiches_thon": {
+      "ingredients": [
+        {
+          "id": "pois_chiches",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "thon_naturel",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": "égoutté"
+        },
+        {
+          "id": "tomate",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 123.0,
+          "preparation": "en dés"
+        },
+        {
+          "id": "concombre",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 90.0,
+          "preparation": "en dés"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "finement émincé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 8.0,
+          "unite": "g",
+          "masse_g": 8.0,
+          "preparation": null
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "sel",
+          "quantite": 0.3,
+          "unite": "g",
+          "masse_g": 0.3,
+          "preparation": null
+        },
+        {
+          "id": "coriandre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": "ciselée"
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1437.8,
+        "energie_kcal": 343.4,
+        "proteines_g": 23.2,
+        "glucides_g": 27.2,
+        "sucres_g": 7.7,
+        "lipides_g": 14.1,
+        "ag_satures_g": 2.2,
+        "fibres_g": 8.8,
+        "sel_g": 1.4
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -6
+      },
+      "masse_plat_g": 434
+    },
+    "salade_poulet_cesar_legere": {
+      "ingredients": [
+        {
+          "id": "blanc_poulet",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "laitue",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 90.0,
+          "preparation": "lavée"
+        },
+        {
+          "id": "tomate",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 61.5,
+          "preparation": "en quartiers"
+        },
+        {
+          "id": "parmesan",
+          "quantite": 8.0,
+          "unite": "g",
+          "masse_g": 8.0,
+          "preparation": "en copeaux"
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.4,
+          "unite": "g",
+          "masse_g": 0.4,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1078.6,
+        "energie_kcal": 257.4,
+        "proteines_g": 31.3,
+        "glucides_g": 6.2,
+        "sucres_g": 4.9,
+        "lipides_g": 11.1,
+        "ag_satures_g": 3.9,
+        "fibres_g": 1.8,
+        "sel_g": 0.7
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 307
+    },
+    "salade_riz_saumon_concombre": {
+      "ingredients": [
+        {
+          "id": "saumon",
+          "quantite": 90.0,
+          "unite": "g",
+          "masse_g": 90.0,
+          "preparation": null
+        },
+        {
+          "id": "riz_basmati",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "concombre",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 90.0,
+          "preparation": "en dés"
+        },
+        {
+          "id": "tomate",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 61.5,
+          "preparation": "en dés"
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.3,
+          "unite": "g",
+          "masse_g": 0.3,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1783.9,
+        "energie_kcal": 424.5,
+        "proteines_g": 23.0,
+        "glucides_g": 44.4,
+        "sucres_g": 3.8,
+        "lipides_g": 16.9,
+        "ag_satures_g": 2.8,
+        "fibres_g": 1.9,
+        "sel_g": 0.5
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 368
+    },
+    "salade_thai_tofu_concombre": {
+      "ingredients": [
+        {
+          "id": "tofu",
+          "quantite": 150.0,
+          "unite": "g",
+          "masse_g": 150.0,
+          "preparation": "en dés"
+        },
+        {
+          "id": "concombre",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 90.0,
+          "preparation": "en bâtonnets"
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 61.0,
+          "preparation": "râpée"
+        },
+        {
+          "id": "laitue",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 90.0,
+          "preparation": "en lanières"
+        },
+        {
+          "id": "coriandre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": "ciselée"
+        },
+        {
+          "id": "citron",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 24.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "sauce_soja",
+          "quantite": 8.0,
+          "unite": "g",
+          "masse_g": 8.0,
+          "preparation": null
+        },
+        {
+          "id": "gingembre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 6.0,
+          "unite": "g",
+          "masse_g": 6.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1391.0,
+        "energie_kcal": 332.9,
+        "proteines_g": 23.2,
+        "glucides_g": 12.0,
+        "sucres_g": 6.6,
+        "lipides_g": 19.5,
+        "ag_satures_g": 3.1,
+        "fibres_g": 4.3,
+        "sel_g": 1.2
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 435
+    },
+    "salade_thon_haricots_rouges_mais": {
+      "ingredients": [
+        {
+          "id": "thon_naturel",
+          "quantite": 70.0,
+          "unite": "g",
+          "masse_g": 70.0,
+          "preparation": "égoutté"
+        },
+        {
+          "id": "haricots_rouges",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "mais_doux",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "tomate",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 61.5,
+          "preparation": "en dés"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "finement émincé"
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1314.0,
+        "energie_kcal": 313.1,
+        "proteines_g": 27.6,
+        "glucides_g": 24.0,
+        "sucres_g": 5.7,
+        "lipides_g": 10.0,
+        "ag_satures_g": 2.0,
+        "fibres_g": 8.6,
+        "sel_g": 1.4
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 307
+    },
+    "salade_tiede_lentilles_corail_feta": {
+      "ingredients": [
+        {
+          "id": "lentilles_corail",
+          "quantite": 70.0,
+          "unite": "g",
+          "masse_g": 70.0,
+          "preparation": "rincées"
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 61.0,
+          "preparation": "râpée"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "finement émincé"
+        },
+        {
+          "id": "feta",
+          "quantite": 20.0,
+          "unite": "g",
+          "masse_g": 20.0,
+          "preparation": "émiettée"
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "cumin",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 6.0,
+          "unite": "g",
+          "masse_g": 6.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1586.0,
+        "energie_kcal": 377.2,
+        "proteines_g": 23.4,
+        "glucides_g": 37.0,
+        "sucres_g": 5.5,
+        "lipides_g": 12.1,
+        "ag_satures_g": 4.5,
+        "fibres_g": 13.2,
+        "sel_g": 0.7
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -7
+      },
+      "masse_plat_g": 310
+    },
+    "saumon_four_courgette_pois_chiches": {
+      "ingredients": [
+        {
+          "id": "saumon",
+          "quantite": 90.0,
+          "unite": "g",
+          "masse_g": 90.0,
+          "preparation": null
+        },
+        {
+          "id": "courgette",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 196.0,
+          "preparation": "en demi-rondelles"
+        },
+        {
+          "id": "pois_chiches",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": "rincés et séchés"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "en lamelles"
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 6.0,
+          "unite": "g",
+          "masse_g": 6.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1567.3,
+        "energie_kcal": 375.3,
+        "proteines_g": 26.7,
+        "glucides_g": 17.6,
+        "sucres_g": 5.5,
+        "lipides_g": 20.3,
+        "ag_satures_g": 3.3,
+        "fibres_g": 7.4,
+        "sel_g": 1.1
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 403
+    },
+    "saumon_patate_douce_brocoli": {
+      "ingredients": [
+        {
+          "id": "saumon",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": null
+        },
+        {
+          "id": "patate_douce",
+          "quantite": 1.5,
+          "unite": "piece",
+          "masse_g": 195.0,
+          "preparation": "en cubes"
+        },
+        {
+          "id": "brocoli",
+          "quantite": 0.3333333333333333,
+          "unite": "piece",
+          "masse_g": 133.33333333333331,
+          "preparation": "en fleurettes"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 6.0,
+          "unite": "g",
+          "masse_g": 6.0,
+          "preparation": null
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.6,
+          "unite": "g",
+          "masse_g": 0.6,
+          "preparation": null
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2064.6,
+        "energie_kcal": 493.0,
+        "proteines_g": 31.7,
+        "glucides_g": 36.7,
+        "sucres_g": 10.8,
+        "lipides_g": 21.6,
+        "ag_satures_g": 3.6,
+        "fibres_g": 10.0,
+        "sel_g": 1.2
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": 0
+      },
+      "masse_plat_g": 460
+    },
+    "shakshuka": {
+      "ingredients": [
+        {
+          "id": "oeuf",
+          "quantite": 3.0,
+          "unite": "piece",
+          "masse_g": 150.0,
+          "preparation": null
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 150.0,
+          "unite": "g",
+          "masse_g": 150.0,
+          "preparation": null
+        },
+        {
+          "id": "poivron_rouge",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 59.5,
+          "preparation": "en lanières"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "cumin",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "paprika",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        },
+        {
+          "id": "coriandre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": "ciselée"
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1453.4,
+        "energie_kcal": 349.1,
+        "proteines_g": 23.1,
+        "glucides_g": 14.2,
+        "sucres_g": 10.7,
+        "lipides_g": 21.9,
+        "ag_satures_g": 4.9,
+        "fibres_g": 6.7,
+        "sel_g": 1.1
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 430
+    },
+    "soupe_haricots_rouges_mexicaine": {
+      "ingredients": [
+        {
+          "id": "haricots_rouges",
+          "quantite": 130.0,
+          "unite": "g",
+          "masse_g": 130.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "lentilles_corail",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": null
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": null
+        },
+        {
+          "id": "cumin",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "mais_doux",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": "égoutté"
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "bouillon_legumes",
+          "quantite": 200.0,
+          "unite": "g",
+          "masse_g": 200.0,
+          "preparation": null
+        },
+        {
+          "id": "eau",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1955.6,
+        "energie_kcal": 465.0,
+        "proteines_g": 29.7,
+        "glucides_g": 53.6,
+        "sucres_g": 11.1,
+        "lipides_g": 10.6,
+        "ag_satures_g": 2.9,
+        "fibres_g": 20.0,
+        "sel_g": 2.6
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 726
+    },
+    "soupe_lentilles_carotte_cumin": {
+      "ingredients": [
+        {
+          "id": "lentilles_corail",
+          "quantite": 70.0,
+          "unite": "g",
+          "masse_g": 70.0,
+          "preparation": "rincées"
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 61.0,
+          "preparation": "en rondelles"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "cumin",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "bouillon_legumes",
+          "quantite": 250.0,
+          "unite": "g",
+          "masse_g": 250.0,
+          "preparation": null
+        },
+        {
+          "id": "eau",
+          "quantite": 150.0,
+          "unite": "g",
+          "masse_g": 150.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1744.2,
+        "energie_kcal": 414.0,
+        "proteines_g": 29.0,
+        "glucides_g": 44.1,
+        "sucres_g": 11.2,
+        "lipides_g": 10.3,
+        "ag_satures_g": 3.5,
+        "fibres_g": 13.7,
+        "sel_g": 1.9
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": 0
+      },
+      "masse_plat_g": 705
+    },
+    "soupe_poulet_riz_legumes": {
+      "ingredients": [
+        {
+          "id": "blanc_poulet",
+          "quantite": 90.0,
+          "unite": "g",
+          "masse_g": 90.0,
+          "preparation": "en petits dés"
+        },
+        {
+          "id": "riz_basmati",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": null
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 61.0,
+          "preparation": "en rondelles"
+        },
+        {
+          "id": "courgette",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 98.0,
+          "preparation": "en dés"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": null
+        },
+        {
+          "id": "bouillon_legumes",
+          "quantite": 300.0,
+          "unite": "g",
+          "masse_g": 300.0,
+          "preparation": null
+        },
+        {
+          "id": "eau",
+          "quantite": 150.0,
+          "unite": "g",
+          "masse_g": 150.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1435.1,
+        "energie_kcal": 340.2,
+        "proteines_g": 27.3,
+        "glucides_g": 41.7,
+        "sucres_g": 7.9,
+        "lipides_g": 6.1,
+        "ag_satures_g": 1.6,
+        "fibres_g": 4.3,
+        "sel_g": 2.1
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": 0
+      },
+      "masse_plat_g": 800
+    },
+    "taboule_thon_concombre_citron": {
+      "ingredients": [
+        {
+          "id": "semoule",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "thon_naturel",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": "égoutté"
+        },
+        {
+          "id": "concombre",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 90.0,
+          "preparation": "en petits dés"
+        },
+        {
+          "id": "tomate",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 61.5,
+          "preparation": "en petits dés"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "finement émincé"
+        },
+        {
+          "id": "coriandre",
+          "quantite": 3.0,
+          "unite": "g",
+          "masse_g": 3.0,
+          "preparation": "ciselée"
+        },
+        {
+          "id": "citron",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 24.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 8.0,
+          "unite": "g",
+          "masse_g": 8.0,
+          "preparation": null
+        },
+        {
+          "id": "cumin",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        },
+        {
+          "id": "eau",
+          "quantite": 70.0,
+          "unite": "g",
+          "masse_g": 70.0,
+          "preparation": "bouillante"
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1916.5,
+        "energie_kcal": 455.4,
+        "proteines_g": 30.4,
+        "glucides_g": 51.2,
+        "sucres_g": 7.6,
+        "lipides_g": 12.8,
+        "ag_satures_g": 2.3,
+        "fibres_g": 4.5,
+        "sel_g": 1.2
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 426
+    },
+    "tacos_colin_crudites": {
+      "ingredients": [
+        {
+          "id": "colin_alaska",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": "décongelé, en morceaux"
+        },
+        {
+          "id": "tortilla_ble",
+          "quantite": 2.0,
+          "unite": "piece",
+          "masse_g": 80.0,
+          "preparation": null
+        },
+        {
+          "id": "laitue",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 90.0,
+          "preparation": "émincée"
+        },
+        {
+          "id": "tomate",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 61.5,
+          "preparation": "en dés"
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": null
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "cumin",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 4.0,
+          "unite": "g",
+          "masse_g": 4.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1875.8,
+        "energie_kcal": 445.3,
+        "proteines_g": 30.8,
+        "glucides_g": 48.8,
+        "sucres_g": 6.3,
+        "lipides_g": 12.9,
+        "ag_satures_g": 2.6,
+        "fibres_g": 4.6,
+        "sel_g": 1.8
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": 0
+      },
+      "masse_plat_g": 382
+    },
+    "tajine_poulet_carotte_pois_chiches": {
+      "ingredients": [
+        {
+          "id": "blanc_poulet",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": "en morceaux"
+        },
+        {
+          "id": "pois_chiches",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 61.0,
+          "preparation": "en rondelles"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": null
+        },
+        {
+          "id": "cumin",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "semoule",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        },
+        {
+          "id": "eau",
+          "quantite": 150.0,
+          "unite": "g",
+          "masse_g": 150.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1893.0,
+        "energie_kcal": 450.1,
+        "proteines_g": 31.6,
+        "glucides_g": 51.7,
+        "sucres_g": 10.4,
+        "lipides_g": 10.5,
+        "ag_satures_g": 1.7,
+        "fibres_g": 10.9,
+        "sel_g": 1.2
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 548
+    },
+    "thieboudienne_colin_riz": {
+      "ingredients": [
+        {
+          "id": "colin_alaska",
+          "quantite": 110.0,
+          "unite": "g",
+          "masse_g": 110.0,
+          "preparation": "décongelé, en morceaux"
+        },
+        {
+          "id": "riz_basmati",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 61.0,
+          "preparation": "en tronçons"
+        },
+        {
+          "id": "tomates_concassees",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 55.0,
+          "preparation": "émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "poivron_rouge",
+          "quantite": 0.3333333333333333,
+          "unite": "piece",
+          "masse_g": 39.666666666666664,
+          "preparation": "en lanières"
+        },
+        {
+          "id": "paprika",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        },
+        {
+          "id": "eau",
+          "quantite": 150.0,
+          "unite": "g",
+          "masse_g": 150.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1763.6,
+        "energie_kcal": 417.7,
+        "proteines_g": 25.2,
+        "glucides_g": 60.9,
+        "sucres_g": 10.8,
+        "lipides_g": 7.5,
+        "ag_satures_g": 1.1,
+        "fibres_g": 7.1,
+        "sel_g": 1.3
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 560
+    },
+    "tofu_brouille_legumes_pomme_de_terre": {
+      "ingredients": [
+        {
+          "id": "tofu",
+          "quantite": 130.0,
+          "unite": "g",
+          "masse_g": 130.0,
+          "preparation": "émietté"
+        },
+        {
+          "id": "pomme_de_terre",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 213.0,
+          "preparation": "en petits cubes"
+        },
+        {
+          "id": "poivron_rouge",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 59.5,
+          "preparation": "en dés"
+        },
+        {
+          "id": "epinards_surgeles",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": null
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "émincé"
+        },
+        {
+          "id": "curry_poudre",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 8.0,
+          "unite": "g",
+          "masse_g": 8.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.5,
+          "unite": "g",
+          "masse_g": 0.5,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2083.2,
+        "energie_kcal": 496.8,
+        "proteines_g": 25.1,
+        "glucides_g": 46.0,
+        "sucres_g": 7.0,
+        "lipides_g": 20.3,
+        "ag_satures_g": 3.2,
+        "fibres_g": 10.9,
+        "sel_g": 0.7
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 487
+    },
+    "tofu_saute_legumes_riz": {
+      "ingredients": [
+        {
+          "id": "tofu",
+          "quantite": 130.0,
+          "unite": "g",
+          "masse_g": 130.0,
+          "preparation": "en cubes"
+        },
+        {
+          "id": "riz_basmati",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "poivron_rouge",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 59.5,
+          "preparation": "en lanières"
+        },
+        {
+          "id": "brocoli",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 100.0,
+          "preparation": "en fleurettes"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "gingembre",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "sauce_soja",
+          "quantite": 10.0,
+          "unite": "g",
+          "masse_g": 10.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1985.2,
+        "energie_kcal": 472.4,
+        "proteines_g": 25.4,
+        "glucides_g": 49.5,
+        "sucres_g": 5.4,
+        "lipides_g": 17.1,
+        "ag_satures_g": 2.7,
+        "fibres_g": 6.1,
+        "sel_g": 1.4
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 432
+    },
+    "wok_crevettes_brocoli": {
+      "ingredients": [
+        {
+          "id": "riz_basmati",
+          "quantite": 60.0,
+          "unite": "g",
+          "masse_g": 60.0,
+          "preparation": null
+        },
+        {
+          "id": "crevettes",
+          "quantite": 90.0,
+          "unite": "g",
+          "masse_g": 90.0,
+          "preparation": "décongelées"
+        },
+        {
+          "id": "brocoli",
+          "quantite": 0.3333333333333333,
+          "unite": "piece",
+          "masse_g": 133.33333333333331,
+          "preparation": "en fleurettes"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "gingembre",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "sauce_soja",
+          "quantite": 10.0,
+          "unite": "g",
+          "masse_g": 10.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1673.5,
+        "energie_kcal": 396.1,
+        "proteines_g": 26.8,
+        "glucides_g": 53.7,
+        "sucres_g": 2.4,
+        "lipides_g": 6.7,
+        "ag_satures_g": 1.1,
+        "fibres_g": 4.5,
+        "sel_g": 1.8
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": 0
+      },
+      "masse_plat_g": 389
+    },
+    "wraps_haricots_rouges_avocat_mais": {
+      "ingredients": [
+        {
+          "id": "tortilla_ble",
+          "quantite": 2.0,
+          "unite": "piece",
+          "masse_g": 80.0,
+          "preparation": null
+        },
+        {
+          "id": "haricots_rouges",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": "rincés"
+        },
+        {
+          "id": "mais_doux",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": "égoutté"
+        },
+        {
+          "id": "avocat",
+          "quantite": 0.3333333333333333,
+          "unite": "piece",
+          "masse_g": 33.33333333333333,
+          "preparation": "en lamelles"
+        },
+        {
+          "id": "tomate",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 61.5,
+          "preparation": "en dés"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "finement émincé"
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": null
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "cumin",
+          "quantite": 1.0,
+          "unite": "g",
+          "masse_g": 1.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.3,
+          "unite": "g",
+          "masse_g": 0.3,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2336.1,
+        "energie_kcal": 555.8,
+        "proteines_g": 21.8,
+        "glucides_g": 71.5,
+        "sucres_g": 9.1,
+        "lipides_g": 16.7,
+        "ag_satures_g": 4.1,
+        "fibres_g": 14.4,
+        "sel_g": 2.6
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": 0
+      },
+      "masse_plat_g": 416
+    },
+    "wraps_laitue_dinde_champignons": {
+      "ingredients": [
+        {
+          "id": "escalope_dinde",
+          "quantite": 120.0,
+          "unite": "g",
+          "masse_g": 120.0,
+          "preparation": "hachée au couteau"
+        },
+        {
+          "id": "champignons",
+          "quantite": 6.0,
+          "unite": "piece",
+          "masse_g": 108.0,
+          "preparation": "en petits dés"
+        },
+        {
+          "id": "laitue",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 90.0,
+          "preparation": "grandes feuilles détachées"
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 61.0,
+          "preparation": "râpée"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "finement émincé"
+        },
+        {
+          "id": "ail",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 3.0,
+          "preparation": "haché"
+        },
+        {
+          "id": "gingembre",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": "râpé"
+        },
+        {
+          "id": "sauce_soja",
+          "quantite": 10.0,
+          "unite": "g",
+          "masse_g": 10.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 5.0,
+          "unite": "g",
+          "masse_g": 5.0,
+          "preparation": null
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1059.0,
+        "energie_kcal": 252.0,
+        "proteines_g": 33.7,
+        "glucides_g": 9.1,
+        "sucres_g": 7.0,
+        "lipides_g": 8.0,
+        "ag_satures_g": 1.4,
+        "fibres_g": 4.7,
+        "sel_g": 1.9
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -3
+      },
+      "masse_plat_g": 411
+    },
+    "wraps_poulet_paprika_crudites": {
+      "ingredients": [
+        {
+          "id": "tortilla_ble",
+          "quantite": 2.0,
+          "unite": "piece",
+          "masse_g": 80.0,
+          "preparation": null
+        },
+        {
+          "id": "blanc_poulet",
+          "quantite": 100.0,
+          "unite": "g",
+          "masse_g": 100.0,
+          "preparation": "en lanières"
+        },
+        {
+          "id": "carotte",
+          "quantite": 1.0,
+          "unite": "piece",
+          "masse_g": 61.0,
+          "preparation": "râpée"
+        },
+        {
+          "id": "laitue",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 90.0,
+          "preparation": "en lanières"
+        },
+        {
+          "id": "tomate",
+          "quantite": 0.5,
+          "unite": "piece",
+          "masse_g": 61.5,
+          "preparation": "en dés"
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 40.0,
+          "unite": "g",
+          "masse_g": 40.0,
+          "preparation": null
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "paprika",
+          "quantite": 2.0,
+          "unite": "g",
+          "masse_g": 2.0,
+          "preparation": null
+        },
+        {
+          "id": "huile_olive",
+          "quantite": 4.0,
+          "unite": "g",
+          "masse_g": 4.0,
+          "preparation": null
+        },
+        {
+          "id": "sel",
+          "quantite": 0.3,
+          "unite": "g",
+          "masse_g": 0.3,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 2043.1,
+        "energie_kcal": 485.5,
+        "proteines_g": 35.1,
+        "glucides_g": 51.1,
+        "sucres_g": 9.3,
+        "lipides_g": 13.9,
+        "ag_satures_g": 3.2,
+        "fibres_g": 6.4,
+        "sel_g": 1.7
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -2
+      },
+      "masse_plat_g": 427
+    },
+    "wraps_thon_concombre_citron": {
+      "ingredients": [
+        {
+          "id": "tortilla_ble",
+          "quantite": 2.0,
+          "unite": "piece",
+          "masse_g": 80.0,
+          "preparation": null
+        },
+        {
+          "id": "thon_naturel",
+          "quantite": 80.0,
+          "unite": "g",
+          "masse_g": 80.0,
+          "preparation": "égoutté"
+        },
+        {
+          "id": "concombre",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 90.0,
+          "preparation": "en bâtonnets"
+        },
+        {
+          "id": "laitue",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 90.0,
+          "preparation": "en lanières"
+        },
+        {
+          "id": "oignon",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 27.5,
+          "preparation": "finement émincé"
+        },
+        {
+          "id": "fromage_blanc",
+          "quantite": 50.0,
+          "unite": "g",
+          "masse_g": 50.0,
+          "preparation": null
+        },
+        {
+          "id": "citron",
+          "quantite": 0.25,
+          "unite": "piece",
+          "masse_g": 12.0,
+          "preparation": "pressé"
+        },
+        {
+          "id": "sel",
+          "quantite": 0.2,
+          "unite": "g",
+          "masse_g": 0.2,
+          "preparation": null
+        }
+      ],
+      "nutrition_par_portion": {
+        "energie_kj": 1899.6,
+        "energie_kcal": 450.8,
+        "proteines_g": 33.6,
+        "glucides_g": 50.0,
+        "sucres_g": 7.4,
+        "lipides_g": 11.2,
+        "ag_satures_g": 3.1,
+        "fibres_g": 4.3,
+        "sel_g": 2.0
+      },
+      "nutriscore": {
+        "lettre": "A",
+        "score": -1
+      },
+      "masse_plat_g": 430
+    }
+  }
+}

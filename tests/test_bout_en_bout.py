@@ -11,6 +11,7 @@ import pytest
 
 from pipeline.__main__ import main
 from pipeline.ciqual import table_en_json
+from pipeline.controle import reference_depuis
 from pipeline.modeles import AlimentCiqual
 
 
@@ -290,3 +291,37 @@ def test_prix_d_un_ingredient_inconnu(racine: Path, capsys: pytest.CaptureFixtur
     ecrire(racine / "data" / "prix.json", contenu)
     assert main(["--racine", str(racine)]) == 2
     assert "tofu" in capsys.readouterr().err
+
+
+def test_controle_etapes_absent_sans_reference(racine: Path) -> None:
+    main(["--racine", str(racine)])
+    assert lire(racine / "data" / "generees" / "rapport.json")["controle_etapes"] is None
+
+
+def test_controle_etapes_contre_la_reference(racine: Path) -> None:
+    main(["--racine", str(racine)])
+    recettes = lire(racine / "data" / "generees" / "recettes.json")
+    ecrire(
+        racine / "data" / "reference" / "avant_etapes.json",
+        reference_depuis(recettes, "génération précédente"),
+    )
+    # Seules les étapes changent : ingrédients et nutriments identiques.
+    chemin = racine / "data" / "recettes" / "poulet_courgette.json"
+    plat = lire(chemin)
+    plat["etapes"][0]["texte"] = "Couper le poulet en dés."
+    plat["astuce"] = "Saisir à feu vif."
+    ecrire(chemin, plat)
+    main(["--racine", str(racine)])
+    controle = lire(racine / "data" / "generees" / "rapport.json")["controle_etapes"]
+    assert controle["source"] == "génération précédente"
+    assert controle["recettes_comparees"] == 1
+    assert controle["identiques"] is True
+
+    # Une quantité modifiée est signalée.
+    plat["ingredients"][0]["quantite"] = 160
+    ecrire(chemin, plat)
+    main(["--racine", str(racine)])
+    controle = lire(racine / "data" / "generees" / "rapport.json")["controle_etapes"]
+    assert controle["ingredients_modifies"] == ["poulet_courgette"]
+    assert controle["nutriments_modifies"] == ["poulet_courgette"]
+    assert controle["identiques"] is False

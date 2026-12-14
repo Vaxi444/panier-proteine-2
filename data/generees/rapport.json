@@ -1513,5 +1513,14 @@
         "atteint": true
       }
     }
+  },
+  "controle_etapes": {
+    "source": "data/generees/recettes.json du commit 995375b, avant la réécriture des étapes",
+    "recettes_comparees": 76,
+    "ingredients_modifies": [],
+    "nutriments_modifies": [],
+    "absentes_de_la_reference": [],
+    "absentes_des_recettes": [],
+    "identiques": true
   }
 }

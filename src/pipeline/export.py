@@ -165,7 +165,9 @@ def construire_rapport(
     prix: Mapping[str, list[dict[str, Any]]],
     budget: Mapping[str, Any],
     variete: Mapping[str, Any],
+    controle_etapes: Mapping[str, Any] | None,
 ) -> dict[str, Any]:
+    """`controle_etapes` : comparaison à la référence figée, None sans référence."""
     return {
         "resume": {"validees": len(validees), "rejetees": len(rejets)},
         "ingredients_a_ajouter": manquants,
@@ -182,4 +184,5 @@ def construire_rapport(
         "prix": dict(prix),
         "budget": dict(budget),
         "variete": dict(variete),
+        "controle_etapes": None if controle_etapes is None else dict(controle_etapes),
     }

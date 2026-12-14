@@ -218,6 +218,7 @@ def test_rapport() -> None:
         prix={"prix_absents": [{"ingredient": "epinards", "recettes": ["ok"]}]},
         budget={"mediane_eur": 2.1},
         variete={"recettes_comptees": 2},
+        controle_etapes={"identiques": True},
     )
     assert rapport == {
         "resume": {"validees": 2, "rejetees": 2},
@@ -235,6 +236,7 @@ def test_rapport() -> None:
         "prix": {"prix_absents": [{"ingredient": "epinards", "recettes": ["ok"]}]},
         "budget": {"mediane_eur": 2.1},
         "variete": {"recettes_comptees": 2},
+        "controle_etapes": {"identiques": True},
     }
 
 

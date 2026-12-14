@@ -12,6 +12,7 @@ from datetime import date
 from pathlib import Path
 
 from pipeline.budget import sources_proteines, synthese_budget
+from pipeline.controle import comparer_a_reference
 from pipeline.export import (
     construire_rapport,
     construire_recettes,
@@ -25,6 +26,7 @@ from pipeline.fichiers import (
     charger_referentiel,
     charger_table_ciqual,
     ecrire_json,
+    lire_json,
 )
 from pipeline.modeles import RecetteValidee, Rejet
 from pipeline.prix import cout_recette, problemes_prix
@@ -97,12 +99,20 @@ def main(arguments: Sequence[str] | None = None) -> int:
         budget_tenu=all(objectif["atteint"] for objectif in budget["objectifs"].values()),
     )
     recettes_appli = construire_recettes(validees, referentiel, couts, sources)
+    chemin_reference = donnees / "reference" / "avant_etapes.json"
+    controle_etapes = (
+        comparer_a_reference(recettes_appli, lire_json(chemin_reference))
+        if chemin_reference.is_file()
+        else None
+    )
     ecrire_json(donnees / "generees" / "recettes.json", recettes_appli)
     # Copie lue par la PWA (app/ est servi seul) : jamais modifiée à la main.
     ecrire_json(options.racine / "app" / "data" / "recettes.json", recettes_appli)
     ecrire_json(
         donnees / "generees" / "rapport.json",
-        construire_rapport(validees, rejets, manquants, a_relier, synthese_prix, budget, variete),
+        construire_rapport(
+            validees, rejets, manquants, a_relier, synthese_prix, budget, variete, controle_etapes
+        ),
     )
 
     print(f"{len(validees)} recette(s) validée(s), {len(rejets)} rejetée(s).")
@@ -136,6 +146,16 @@ def main(arguments: Sequence[str] | None = None) -> int:
         "  sources principales : "
         + ", ".join(f"{source} {nombre}" for source, nombre in variete["par_source"].items())
     )
+    if controle_etapes is not None:
+        print(
+            f"  contrôle des étapes ({controle_etapes['source']}) : "
+            f"{controle_etapes['recettes_comparees']} recette(s) comparée(s), "
+            + (
+                "ingrédients et nutriments identiques"
+                if controle_etapes["identiques"]
+                else "DIFFÉRENCES (voir rapport.json, section controle_etapes)"
+            )
+        )
     for categorie, ingredients in synthese_prix.items():
         if ingredients:
             noms = ", ".join(i["ingredient"] for i in ingredients)
