@@ -286,15 +286,15 @@ def test_aucune_etape() -> None:
     assert any("etapes" in e for e in erreurs_recette(donnees))
 
 
-@pytest.mark.parametrize("nombre", [5, 11])
-def test_nombre_d_etapes_hors_6_a_10(nombre: int) -> None:
+@pytest.mark.parametrize("nombre", [4, 11])
+def test_nombre_d_etapes_hors_5_a_10(nombre: int) -> None:
     donnees = recette_valide()
     donnees["etapes"] = [{"texte": f"Étape {i}."} for i in range(nombre)]
     assert any("etapes" in e for e in erreurs_recette(donnees))
 
 
-@pytest.mark.parametrize("nombre", [6, 10])
-def test_6_a_10_etapes_acceptees(nombre: int) -> None:
+@pytest.mark.parametrize("nombre", [5, 10])
+def test_5_a_10_etapes_acceptees(nombre: int) -> None:
     donnees = recette_valide()
     donnees["etapes"] = [{"texte": f"Étape {i}."} for i in range(nombre)]
     assert len(analyser_recette(donnees).etapes) == nombre

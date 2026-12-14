@@ -388,10 +388,6 @@
       {
         "texte": "Hors du feu, ajouter 1 1/2 c. à café de sauce soja : le riz doit être tendre.",
         "duree_min": null
-      },
-      {
-        "texte": "Servir bien chaud dans un grand bol.",
-        "duree_min": 1
       }
     ],
     "astuce": "La sauce soja s'ajoute en fin de cuisson : elle garde son parfum et sale juste ce qu'il faut.",
@@ -5460,10 +5456,6 @@
       {
         "texte": "Hors du feu, ajouter le jus de 1/4 de citron et 3 c. à soupe de coriandre ciselée.",
         "duree_min": 1
-      },
-      {
-        "texte": "Servir dans un grand bol.",
-        "duree_min": 1
       }
     ],
     "astuce": "La coriandre et le citron s'ajoutent au dernier moment pour garder leur fraîcheur.",
@@ -6225,10 +6217,6 @@
       {
         "texte": "Couvrir et cuire 5 à 6 min à feu doux : le blanc doit être pris et le jaune encore coulant.",
         "duree_min": 6
-      },
-      {
-        "texte": "Servir directement dans la poêle.",
-        "duree_min": 1
       }
     ],
     "astuce": "Écraser quelques haricots contre la poêle épaissit la sauce.",
@@ -6567,10 +6555,6 @@
       {
         "texte": "Couvrir et cuire 4 min, jusqu'à ce que l'omelette soit prise.",
         "duree_min": 4
-      },
-      {
-        "texte": "Faire glisser sur une assiette et servir.",
-        "duree_min": 1
       }
     ],
     "astuce": "Une poêle bien chaude au départ saisit les crevettes sans qu'elles rendent d'eau.",
@@ -6716,10 +6700,6 @@
       },
       {
         "texte": "Plier l'omelette en deux à la spatule.",
-        "duree_min": 1
-      },
-      {
-        "texte": "Servir aussitôt.",
         "duree_min": 1
       }
     ],
@@ -7652,10 +7632,6 @@
       {
         "texte": "Mélanger les pâtes dans la poêle avec l'eau de cuisson, le jus de 1/4 de citron et 1 pincée de sel, 1 min à feu doux.",
         "duree_min": 1
-      },
-      {
-        "texte": "Servir aussitôt.",
-        "duree_min": 1
       }
     ],
     "astuce": "Une cuillère d'eau de cuisson des pâtes lie le citron et l'huile en une sauce légère.",
@@ -8025,10 +8001,6 @@
       {
         "texte": "Égoutter les pâtes en gardant un peu d'eau de cuisson et les mélanger à la sauce, en ajoutant de l'eau de cuisson si elle est trop épaisse.",
         "duree_min": 2
-      },
-      {
-        "texte": "Servir aussitôt.",
-        "duree_min": 1
       }
     ],
     "astuce": "Laisser les champignons dorer sans trop remuer : ils prennent plus de goût.",
@@ -8205,10 +8177,6 @@
       {
         "texte": "Égoutter les pâtes et les mélanger à la sauce.",
         "duree_min": 2
-      },
-      {
-        "texte": "Servir aussitôt.",
-        "duree_min": 1
       }
     ],
     "astuce": "Le fromage blanc s'ajoute hors du feu pour une sauce crémeuse qui ne tranche pas.",
@@ -11527,10 +11495,6 @@
       {
         "texte": "Émietter 70 g de thon égoutté sur la salade.",
         "duree_min": 1
-      },
-      {
-        "texte": "Mélanger délicatement et servir.",
-        "duree_min": 1
       }
     ],
     "astuce": "Une salade de placard : se garde 1 jour au frais, sauce à part.",
@@ -11892,10 +11856,6 @@
       {
         "texte": "Arroser du jus de 1/4 de citron.",
         "duree_min": null
-      },
-      {
-        "texte": "Servir directement dans le plat.",
-        "duree_min": 1
       }
     ],
     "astuce": "Des pois chiches bien secs deviennent croustillants au four.",
@@ -12938,10 +12898,6 @@
       {
         "texte": "Retirer la gousse d'ail ou l'écraser dans la soupe.",
         "duree_min": null
-      },
-      {
-        "texte": "Servir bien chaud.",
-        "duree_min": 1
       }
     ],
     "astuce": "Une soupe complète : se garde 2 jours au frais, le riz épaissit en refroidissant.",

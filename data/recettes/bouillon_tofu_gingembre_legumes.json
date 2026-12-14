@@ -96,10 +96,6 @@
     },
     {
       "texte": "Hors du feu, ajouter {sauce_soja} de sauce soja : le riz doit être tendre."
-    },
-    {
-      "texte": "Servir bien chaud dans un grand bol.",
-      "duree_min": 1
     }
   ],
   "astuce": "La sauce soja s'ajoute en fin de cuisson : elle garde son parfum et sale juste ce qu'il faut."
