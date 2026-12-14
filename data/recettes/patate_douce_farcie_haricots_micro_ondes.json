@@ -1,0 +1,93 @@
+{
+  "version_schema": 2,
+  "id": "patate_douce_farcie_haricots_micro_ondes",
+  "nom": "Patates douces farcies aux haricots rouges au micro-ondes",
+  "resume": "Patates douces fondantes, garniture haricots, maïs et feta.",
+  "cuisine": "americaine",
+  "type_plat": "plat_au_four",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 12,
+  "equipement": [
+    "micro_ondes"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "patate_douce",
+      "quantite": 2,
+      "unite": "piece",
+      "preparation": "piquée à la fourchette"
+    },
+    {
+      "ingredient": "haricots_rouges",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "mais_doux",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": "égoutté"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "feta",
+      "quantite": 15,
+      "unite": "g",
+      "preparation": "émiettée"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "finement émincé"
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Laver 2 patates douces et les piquer plusieurs fois à la fourchette.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Les cuire 8 à 10 min au micro-ondes à 800 W, en les retournant à mi-cuisson : la pointe d'un couteau doit s'enfoncer sans résistance.",
+      "duree_min": 10
+    },
+    {
+      "texte": "Pendant ce temps, rincer 120 g de haricots rouges, égoutter 40 g de maïs et émincer finement 1/4 d'oignon."
+    },
+    {
+      "texte": "Mélanger les haricots et le maïs avec 1 g de paprika et 0,3 g de sel, chauffer 1 min au micro-ondes.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ouvrir les patates douces en deux dans la longueur.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Les garnir de haricots, de maïs et d'oignon.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Ajouter 60 g de fromage blanc et 15 g de feta émiettée, puis servir.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Piquer les patates douces de plusieurs coups de fourchette, sinon elles peuvent éclater."
+}

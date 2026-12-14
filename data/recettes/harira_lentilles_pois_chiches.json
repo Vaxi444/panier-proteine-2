@@ -1,0 +1,119 @@
+{
+  "version_schema": 2,
+  "id": "harira_lentilles_pois_chiches",
+  "nom": "Harira aux lentilles et pois chiches",
+  "resume": "Soupe marocaine épaisse, tomate, cumin et citron.",
+  "cuisine": "africaine",
+  "type_plat": "soupe",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 30,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lentilles_corail",
+      "quantite": 45,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "pois_chiches",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en petits dés"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "coriandre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "ciselée"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "bouillon_legumes",
+      "quantite": 200,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Émincer 1/2 oignon et couper 1 carotte en petits dés ; rincer 45 g de lentilles corail et 100 g de pois chiches.",
+      "duree_min": 7
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen, faire revenir l'oignon et la carotte avec 2 g de cumin et 1 g de paprika, 3 min.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter les lentilles, 120 g de tomates concassées, 200 ml de bouillon de légumes et 150 ml d'eau ; porter à ébullition.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Baisser à feu doux et cuire 20 min à frémissement, en remuant de temps en temps.",
+      "duree_min": 20
+    },
+    {
+      "texte": "Ajouter les pois chiches et cuire encore 5 min : les lentilles doivent être fondues.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Hors du feu, ajouter le jus de 1/4 de citron et 3 g de coriandre ciselée.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Servir dans un grand bol.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "La coriandre et le citron s'ajoutent au dernier moment pour garder leur fraîcheur."
+}

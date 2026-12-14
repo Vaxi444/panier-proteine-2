@@ -1,0 +1,103 @@
+{
+  "version_schema": 2,
+  "id": "blanquette_dinde_champignons_riz",
+  "nom": "Blanquette légère de dinde aux champignons",
+  "resume": "Dinde et champignons au bouillon, sauce au fromage blanc, riz.",
+  "cuisine": "francaise",
+  "type_plat": "mijote",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "escalope_dinde",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": "en morceaux"
+    },
+    {
+      "ingredient": "champignons",
+      "quantite": 4,
+      "unite": "piece",
+      "preparation": "en quartiers"
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en rondelles"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "bouillon_legumes",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Couper 100 g d'escalope de dinde en morceaux de 2 cm, 4 champignons en quartiers, 1 carotte en rondelles et émincer 1/2 oignon.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Porter une casserole d'eau à ébullition, y verser 50 g de riz et cuire 10 à 12 min à petits bouillons, jusqu'à ce qu'il soit tendre ; égoutter."
+    },
+    {
+      "texte": "Pendant ce temps, chauffer 3 g d'huile d'olive (1/2 cuillère à café) dans une sauteuse à feu moyen et faire revenir l'oignon 2 min, sans coloration.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Ajouter la dinde et la carotte et remuer 2 min, jusqu'à ce que la dinde blanchisse.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Verser 150 ml de bouillon de légumes, porter à frémissement, couvrir et mijoter 12 min à feu doux.",
+      "duree_min": 12
+    },
+    {
+      "texte": "Ajouter les champignons et cuire 6 min à découvert : ils doivent être tendres et la sauce un peu réduite.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Retirer du feu, attendre 1 min, puis incorporer 50 g de fromage blanc et le jus de 1/4 de citron.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Servir la blanquette sur le riz.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Le fromage blanc tranche s'il bout : toujours l'ajouter hors du feu."
+}

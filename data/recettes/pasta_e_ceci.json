@@ -1,0 +1,90 @@
+{
+  "version_schema": 2,
+  "id": "pasta_e_ceci",
+  "nom": "Pasta e ceci, pâtes aux pois chiches",
+  "resume": "Plat italien mi-soupe mi-pâtes, tomate, ail et parmesan.",
+  "cuisine": "italienne",
+  "type_plat": "pates",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 20,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pates_completes",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "pois_chiches",
+      "quantite": 130,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "parmesan",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "bouillon_legumes",
+      "quantite": 250,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Émincer 1/4 d'oignon, hacher 1 gousse d'ail, rincer 130 g de pois chiches.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon et l'ail 2 min.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Ajouter 80 g de tomates concassées, les pois chiches et 250 ml de bouillon de légumes ; porter à ébullition.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter 60 g de pâtes complètes et cuire 10 à 12 min à petits bouillons, en remuant souvent pour qu'elles n'attachent pas.",
+      "duree_min": 12
+    },
+    {
+      "texte": "Le plat est prêt quand les pâtes sont tendres et le liquide presque absorbé ; ajouter un peu d'eau s'il réduit trop vite."
+    },
+    {
+      "texte": "Servir dans une assiette creuse, avec 10 g de parmesan râpé.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Écraser une cuillère de pois chiches dans la casserole rend la soupe plus onctueuse."
+}

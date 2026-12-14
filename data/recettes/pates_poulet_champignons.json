@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "pates_poulet_champignons",
   "nom": "Pâtes complètes au poulet et champignons",
   "resume": "Pâtes crémeuses sans crème, au fromage blanc et parmesan.",
@@ -25,8 +25,8 @@
     },
     {
       "ingredient": "champignons",
-      "quantite": 90,
-      "unite": "g",
+      "quantite": 5,
+      "unite": "piece",
       "preparation": "émincés"
     },
     {
@@ -61,9 +61,35 @@
     }
   ],
   "etapes": [
-    "Cuire les pâtes dans l'eau bouillante selon le paquet.",
-    "Dorer le poulet 5 min dans l'huile, ajouter les champignons et l'ail, cuire 6 min.",
-    "Hors du feu, ajouter le fromage blanc, le parmesan et le sel.",
-    "Mélanger avec les pâtes égouttées."
-  ]
+    {
+      "texte": "Porter une casserole d'eau à ébullition à feu vif, couvercle posé.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Pendant ce temps, couper 80 g de blanc de poulet en lanières, émincer 5 champignons et hacher 1 gousse d'ail."
+    },
+    {
+      "texte": "Plonger 75 g de pâtes complètes dans l'eau bouillante et cuire 10 à 12 min.",
+      "duree_min": 11
+    },
+    {
+      "texte": "Pendant ce temps, chauffer 5 g d'huile d'olive dans une poêle à feu moyen-vif et dorer le poulet 5 min."
+    },
+    {
+      "texte": "Ajouter les champignons et l'ail et cuire 6 min, jusqu'à ce que les champignons soient dorés et le poulet cuit à coeur."
+    },
+    {
+      "texte": "Retirer la poêle du feu, ajouter 40 g de fromage blanc, 5 g de parmesan râpé et 0,5 g de sel.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Égoutter les pâtes en gardant un peu d'eau de cuisson et les mélanger à la sauce, en ajoutant de l'eau de cuisson si elle est trop épaisse.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Servir aussitôt.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Laisser les champignons dorer sans trop remuer : ils prennent plus de goût."
 }

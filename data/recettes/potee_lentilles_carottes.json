@@ -1,0 +1,100 @@
+{
+  "version_schema": 2,
+  "id": "potee_lentilles_carottes",
+  "nom": "Potée de lentilles vertes aux carottes",
+  "resume": "Lentilles mijotées au bouillon avec carottes et pommes de terre.",
+  "cuisine": "francaise",
+  "type_plat": "mijote",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 35,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lentilles_vertes",
+      "quantite": 70,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1.5,
+      "unite": "piece",
+      "preparation": "en rondelles"
+    },
+    {
+      "ingredient": "pomme_de_terre",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en cubes"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "bouillon_legumes",
+      "quantite": 250,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Émincer 1/2 oignon, couper 1 carotte et demie en rondelles et 1/2 pomme de terre en cubes ; rincer 70 g de lentilles vertes.",
+      "duree_min": 7
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon 3 min.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter les lentilles, les carottes, 1 gousse d'ail entière, 250 ml de bouillon de légumes et 100 ml d'eau ; porter à ébullition.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Couvrir et cuire 15 min à feu doux.",
+      "duree_min": 15
+    },
+    {
+      "texte": "Ajouter la pomme de terre et cuire encore 15 à 20 min, jusqu'à ce que lentilles et pomme de terre soient tendres.",
+      "duree_min": 17
+    },
+    {
+      "texte": "Retirer la gousse d'ail ou l'écraser dans la potée."
+    },
+    {
+      "texte": "Servir dans une assiette creuse avec 60 g de fromage blanc.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Les lentilles vertes se tiennent à la cuisson : la potée peut se réchauffer sans devenir purée."
+}

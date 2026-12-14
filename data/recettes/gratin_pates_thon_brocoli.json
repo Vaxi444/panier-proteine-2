@@ -1,0 +1,91 @@
+{
+  "version_schema": 2,
+  "id": "gratin_pates_thon_brocoli",
+  "nom": "Gratin de pâtes au thon et brocoli",
+  "resume": "Gratin crémeux au fromage blanc, doré au parmesan.",
+  "cuisine": "francaise",
+  "type_plat": "gratin",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "plaques",
+    "four"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pates_completes",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "thon_naturel",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "égoutté"
+    },
+    {
+      "ingredient": "brocoli",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en fleurettes"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oeuf",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "parmesan",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Préchauffer le four à 200 °C."
+    },
+    {
+      "texte": "Porter une casserole d'eau à ébullition à feu vif, couvercle posé.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Plonger 60 g de pâtes complètes et cuire 8 min à petits bouillons.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Ajouter 1/4 de tête de brocoli en fleurettes et cuire encore 4 min, puis égoutter.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Pendant ce temps, battre 1 oeuf avec 80 g de fromage blanc et 0,3 g de sel, et émietter 80 g de thon égoutté."
+    },
+    {
+      "texte": "Mélanger dans un plat les pâtes, le brocoli, le thon et la sauce.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Parsemer de 10 g de parmesan râpé.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Gratiner 15 min, jusqu'à ce que le dessus soit doré et la sauce prise.",
+      "duree_min": 15
+    }
+  ],
+  "astuce": "Garder les pâtes un peu fermes : elles finissent de cuire au four."
+}

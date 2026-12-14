@@ -1,0 +1,104 @@
+{
+  "version_schema": 2,
+  "id": "hachis_lentilles_patate_douce",
+  "nom": "Hachis de lentilles et purée de patate douce",
+  "resume": "Lentilles mijotées sous une purée de patate douce gratinée.",
+  "cuisine": "francaise",
+  "type_plat": "gratin",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 35,
+  "equipement": [
+    "plaques",
+    "four"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lentilles_vertes",
+      "quantite": 70,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "patate_douce",
+      "quantite": 1.5,
+      "unite": "piece",
+      "preparation": "épluchée, en cubes"
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en petits dés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "parmesan",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Rincer 70 g de lentilles vertes, les mettre dans une casserole d'eau froide, porter à ébullition et cuire 20 min à frémissement ; égoutter."
+    },
+    {
+      "texte": "Pendant ce temps, éplucher 1 patate douce et demie, la couper en cubes et la cuire 15 min dans une autre casserole d'eau bouillante, jusqu'à ce qu'elle s'écrase facilement.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Préchauffer le four à 220 °C. Émincer 1/2 oignon et couper 1 carotte en petits dés.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon et la carotte 5 min.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Ajouter 80 g de tomates concassées, 1 g de paprika, les lentilles égouttées et 0,5 g de sel, cuire 5 min.",
+      "duree_min": 7
+    },
+    {
+      "texte": "Égoutter la patate douce et l'écraser en purée à la fourchette.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Étaler les lentilles dans un plat, couvrir de purée et parsemer de 10 g de parmesan râpé.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Gratiner 10 min, jusqu'à ce que le dessus soit doré.",
+      "duree_min": 10
+    }
+  ],
+  "astuce": "La purée de patate douce n'a besoin de rien : elle est naturellement onctueuse."
+}

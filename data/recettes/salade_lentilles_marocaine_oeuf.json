@@ -1,0 +1,109 @@
+{
+  "version_schema": 2,
+  "id": "salade_lentilles_marocaine_oeuf",
+  "nom": "Salade de lentilles à la marocaine et oeuf",
+  "resume": "Lentilles au cumin, carotte, citron et coriandre.",
+  "cuisine": "africaine",
+  "type_plat": "salade",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lentilles_vertes",
+      "quantite": 70,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oeuf",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "râpée"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "finement émincé"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "coriandre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "ciselée"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Rincer 70 g de lentilles vertes, les mettre dans une casserole d'eau froide, porter à ébullition et cuire 20 à 25 min à frémissement, jusqu'à ce qu'elles soient tendres mais entières.",
+      "duree_min": 25
+    },
+    {
+      "texte": "Pendant ce temps, cuire 1 oeuf 9 min dans une petite casserole d'eau bouillante, le refroidir sous l'eau froide et l'écaler."
+    },
+    {
+      "texte": "Râper 1 carotte, couper 1/2 tomate en dés, émincer finement 1/4 d'oignon et ciseler 3 g de coriandre."
+    },
+    {
+      "texte": "Mélanger 6 g d'huile d'olive, le jus de 1/4 de citron, 1 g de cumin, 1 g de paprika et 0,5 g de sel."
+    },
+    {
+      "texte": "Égoutter les lentilles et les mélanger encore tièdes à la sauce.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Ajouter la carotte, la tomate, l'oignon et la coriandre.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Couper l'oeuf en quartiers et le poser sur la salade.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Assaisonner les lentilles tièdes : elles absorbent mieux la sauce."
+}

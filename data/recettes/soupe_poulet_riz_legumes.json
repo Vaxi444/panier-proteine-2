@@ -1,0 +1,101 @@
+{
+  "version_schema": 2,
+  "id": "soupe_poulet_riz_legumes",
+  "nom": "Soupe de poulet au riz et aux légumes",
+  "resume": "Soupe réconfortante : poulet, carotte, courgette et riz au bouillon.",
+  "cuisine": "americaine",
+  "type_plat": "soupe",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 90,
+      "unite": "g",
+      "preparation": "en petits dés",
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en rondelles"
+    },
+    {
+      "ingredient": "courgette",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "bouillon_legumes",
+      "quantite": 300,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Émincer 1/2 oignon, couper 1 carotte en rondelles, 1/2 courgette et 90 g de blanc de poulet en petits dés.",
+      "duree_min": 7
+    },
+    {
+      "texte": "Chauffer 3 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon 3 min.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter 300 ml de bouillon de légumes, 150 ml d'eau, la carotte et 1 gousse d'ail entière ; porter à ébullition.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Ajouter 40 g de riz et le poulet et cuire 12 min à frémissement.",
+      "duree_min": 12
+    },
+    {
+      "texte": "Ajouter la courgette et cuire encore 5 min : le riz et les légumes doivent être tendres.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Retirer la gousse d'ail ou l'écraser dans la soupe."
+    },
+    {
+      "texte": "Servir bien chaud.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Une soupe complète : se garde 2 jours au frais, le riz épaissit en refroidissant."
+}

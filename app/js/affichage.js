@@ -36,7 +36,8 @@ export const LIBELLES_EQUIPEMENT = {
 };
 
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"];
-const FRACTIONS = { 0.25: "1/4", 0.5: "1/2", 0.75: "3/4" };
+// Pièces en quarts ou en tiers (SPEC section 12), comptées en douzièmes.
+const FRACTIONS = { 3: "1/4", 4: "1/3", 6: "1/2", 8: "2/3", 9: "3/4" };
 
 function nombre(valeur, decimales = 0) {
   return valeur.toFixed(decimales).replace(".", ",");
@@ -60,12 +61,18 @@ export function formaterTemps(minutes) {
   return `${minutes} min`;
 }
 
-/** 3 -> "3", 0.5 -> "1/2", 1.5 -> "1 1/2" ; autre décimale : virgule. */
-function quantitePieces(quantite) {
+/** Quantité débarrassée du bruit de calcul flottant (somme de tiers). */
+export function quantiteNette(quantite) {
+  return Math.round(quantite * 1e6) / 1e6;
+}
+
+/** 3 -> "3", 0.5 -> "1/2", 1/3 -> "1/3", 1.5 -> "1 1/2" ; autre décimale : virgule. */
+function quantitePieces(brute) {
+  const quantite = quantiteNette(brute);
   const entier = Math.floor(quantite);
-  const reste = Math.round((quantite - entier) * 100) / 100;
-  if (reste === 0) return String(entier);
-  const fraction = FRACTIONS[reste];
+  const douziemes = (quantite - entier) * 12;
+  if (douziemes === 0) return String(entier);
+  const fraction = Math.abs(douziemes - Math.round(douziemes)) < 1e-4 ? FRACTIONS[Math.round(douziemes)] : undefined;
   if (fraction === undefined) return nombre(quantite, 2).replace(/,?0+$/, "");
   return entier === 0 ? fraction : `${entier} ${fraction}`;
 }
@@ -82,7 +89,7 @@ export function ligneIngredient(ingredient) {
   if (ingredient.unite === "piece") {
     const quantite = quantitePieces(ingredient.quantite);
     if (!ingredient.nom_piece) return { libelle: ingredient.nom, quantite };
-    const nom = ingredient.quantite >= 2 ? ingredient.nom_piece.pluriel : ingredient.nom_piece.singulier;
+    const nom = quantiteNette(ingredient.quantite) >= 2 ? ingredient.nom_piece.pluriel : ingredient.nom_piece.singulier;
     return { libelle: `${quantite} ${nom}`, quantite: "" };
   }
   return { libelle: ingredient.nom, quantite: quantiteGrammes(ingredient.quantite) };

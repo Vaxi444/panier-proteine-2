@@ -1,0 +1,90 @@
+{
+  "version_schema": 2,
+  "id": "colin_micro_ondes_citron_semoule_courgette",
+  "nom": "Colin au citron, courgette et semoule au micro-ondes",
+  "resume": "Colin et courgette cuits ensemble au micro-ondes, semoule minute.",
+  "cuisine": "mediterraneenne",
+  "type_plat": "poelee",
+  "temps_preparation_min": 5,
+  "temps_cuisson_min": 10,
+  "equipement": [
+    "micro_ondes"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "colin_alaska",
+      "quantite": 110,
+      "unite": "g",
+      "preparation": "surgelé"
+    },
+    {
+      "ingredient": "courgette",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en fines rondelles"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "semoule",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 65,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Chauffer 65 ml d'eau 1 min au micro-ondes à 800 W, jusqu'à ébullition, la verser sur 50 g de semoule, couvrir et laisser gonfler.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Couper 1/2 courgette en fines rondelles et les étaler dans un plat allant au micro-ondes.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Poser 110 g de colin surgelé dessus, arroser de 5 g d'huile d'olive et du jus de 1/4 de citron, saler (0,3 g) et saupoudrer de 1 g de paprika.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Couvrir d'une assiette ou d'un couvercle et cuire 7 à 8 min au micro-ondes à 800 W.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Vérifier la cuisson : le colin est cuit quand il est opaque et s'effeuille à la fourchette ; sinon, prolonger 1 min."
+    },
+    {
+      "texte": "Égrainer la semoule à la fourchette et servir avec le colin, la courgette et le jus de cuisson.",
+      "duree_min": 2
+    }
+  ],
+  "astuce": "Le colin peut cuire directement surgelé : prolonger d'1 min s'il est épais."
+}

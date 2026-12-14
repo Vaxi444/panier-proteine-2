@@ -14,6 +14,7 @@ from pipeline.modeles import (
     Allergene,
     Cuisine,
     Equipement,
+    Etape,
     Ingredient,
     LigneIngredient,
     Rayon,
@@ -23,10 +24,12 @@ from pipeline.modeles import (
     Unite,
 )
 
-VERSION_SCHEMA = 1
+VERSION_SCHEMA = 2
 LONGUEUR_MAX_RESUME = 90
-NOMBRE_MAX_ETAPES = 8
-LONGUEUR_MAX_ETAPE = 200
+NOMBRE_MIN_ETAPES = 6
+NOMBRE_MAX_ETAPES = 10
+LONGUEUR_MAX_ETAPE = 250
+LONGUEUR_MAX_ASTUCE = 200
 
 MOTIF_SLUG = re.compile(r"[a-z0-9_]+")
 
@@ -45,6 +48,9 @@ CLES_RECETTE = frozenset(
         "etapes",
     }
 )
+CLES_RECETTE_FACULTATIVES = frozenset({"astuce"})
+CLES_ETAPE = frozenset({"texte"})
+CLES_ETAPE_FACULTATIVES = frozenset({"duree_min"})
 CLES_LIGNE = frozenset({"ingredient", "quantite", "unite", "preparation"})
 CLES_LIGNE_FACULTATIVES = frozenset({"dans_le_liquide"})
 CLES_INGREDIENT = frozenset(
@@ -61,6 +67,7 @@ CLES_INGREDIENT = frozenset(
         "quantite_max_g",
         "poids_piece_g",
         "nom_piece",
+        "source_poids_piece",
         "code_ciqual_cuit",
         "approximation",
         "absences_a_zero",
@@ -160,6 +167,21 @@ def _enum(classe: type[E], valeur: object, champ: str, erreurs: list[str]) -> E 
 
 # --- Recettes ---
 
+FRACTIONS_PIECE = 12
+"""Quantités en pièces : multiples de 1/4 ou de 1/3, comptées en douzièmes."""
+TOLERANCE_PIECE = 0.005
+"""0.33 et 0.67 (deux décimales) désignent 1/3 et 2/3 exacts."""
+
+
+def quantite_pieces(quantite: float) -> float | None:
+    """Quantité en pièces lue en quarts ou en tiers exacts (0.33 -> 1/3), None sinon."""
+    douziemes = round(quantite * FRACTIONS_PIECE)
+    if abs(quantite - douziemes / FRACTIONS_PIECE) > TOLERANCE_PIECE:
+        return None
+    if douziemes % 3 != 0 and douziemes % 4 != 0:
+        return None
+    return douziemes / FRACTIONS_PIECE
+
 
 def _analyser_ligne(donnees: object, rang: int, erreurs: list[str]) -> LigneIngredient | None:
     contexte = f"ingredients[{rang}] : "
@@ -178,6 +200,15 @@ def _analyser_ligne(donnees: object, rang: int, erreurs: list[str]) -> LigneIngr
     )
     if len(erreurs) > avant or unite is None:
         return None
+    if unite is Unite.PIECE:
+        exacte = quantite_pieces(quantite)
+        if exacte is None:
+            erreurs.append(
+                f"{contexte}quantite : {quantite:g} pièce(s), en quarts ou en tiers attendue "
+                "(0.25, 0.33, 0.5, 0.67, 0.75...)"
+            )
+            return None
+        quantite = exacte
     return LigneIngredient(
         ingredient=ingredient,
         quantite=quantite,
@@ -218,14 +249,36 @@ def _analyser_equipement(valeur: object, erreurs: list[str]) -> tuple[Equipement
     return tuple(resultat)
 
 
-def _analyser_etapes(valeur: object, erreurs: list[str]) -> tuple[str, ...]:
-    if not isinstance(valeur, list) or not 1 <= len(valeur) <= NOMBRE_MAX_ETAPES:
-        erreurs.append(f"etapes : liste de 1 à {NOMBRE_MAX_ETAPES} étapes attendue")
+def _analyser_etape(donnees: object, rang: int, erreurs: list[str]) -> Etape | None:
+    """Étape {"texte": ..., "duree_min": entier >= 1 facultatif}."""
+    contexte = f"etapes[{rang}] : "
+    if not isinstance(donnees, Mapping):
+        erreurs.append(f"{contexte}objet {{texte, duree_min facultative}} attendu")
+        return None
+    if not _verifier_cles(donnees, CLES_ETAPE, contexte, erreurs, CLES_ETAPE_FACULTATIVES):
+        return None
+    avant = len(erreurs)
+    texte = _texte(donnees["texte"], f"{contexte}texte", erreurs, LONGUEUR_MAX_ETAPE)
+    brute = donnees.get("duree_min")
+    duree: int | None = None
+    if "duree_min" in donnees:
+        if isinstance(brute, int) and not isinstance(brute, bool) and brute >= 1:
+            duree = brute
+        else:
+            erreurs.append(f"{contexte}duree_min : entier >= 1 attendu, reçu {brute!r}")
+    if len(erreurs) > avant:
+        return None
+    return Etape(texte=texte, duree_min=duree)
+
+
+def _analyser_etapes(valeur: object, erreurs: list[str]) -> tuple[Etape, ...]:
+    if not isinstance(valeur, list) or not (NOMBRE_MIN_ETAPES <= len(valeur) <= NOMBRE_MAX_ETAPES):
+        erreurs.append(
+            f"etapes : liste de {NOMBRE_MIN_ETAPES} à {NOMBRE_MAX_ETAPES} étapes attendue"
+        )
         return ()
-    return tuple(
-        _texte(etape, f"etapes[{rang}]", erreurs, LONGUEUR_MAX_ETAPE)
-        for rang, etape in enumerate(valeur)
-    )
+    etapes = [_analyser_etape(element, rang, erreurs) for rang, element in enumerate(valeur)]
+    return tuple(etape for etape in etapes if etape is not None)
 
 
 def analyser_recette(donnees: object) -> Recette:
@@ -233,7 +286,7 @@ def analyser_recette(donnees: object) -> Recette:
     if not isinstance(donnees, Mapping):
         raise ErreurAnalyse(["recette : objet JSON attendu"])
     erreurs: list[str] = []
-    if not _verifier_cles(donnees, CLES_RECETTE, "", erreurs):
+    if not _verifier_cles(donnees, CLES_RECETTE, "", erreurs, CLES_RECETTE_FACULTATIVES):
         raise ErreurAnalyse(erreurs)
 
     if donnees["version_schema"] != VERSION_SCHEMA or not _est_entier(donnees["version_schema"]):
@@ -250,6 +303,11 @@ def analyser_recette(donnees: object) -> Recette:
     equipement = _analyser_equipement(donnees["equipement"], erreurs)
     lignes = _analyser_lignes(donnees["ingredients"], erreurs)
     etapes = _analyser_etapes(donnees["etapes"], erreurs)
+    astuce = (
+        _texte(donnees["astuce"], "astuce", erreurs, LONGUEUR_MAX_ASTUCE)
+        if "astuce" in donnees
+        else None
+    )
 
     if erreurs or cuisine is None or type_plat is None:
         raise ErreurAnalyse(erreurs)
@@ -264,6 +322,7 @@ def analyser_recette(donnees: object) -> Recette:
         equipement=equipement,
         ingredients=lignes,
         etapes=etapes,
+        astuce=astuce,
     )
 
 
@@ -399,6 +458,13 @@ def analyser_ingredient(donnees: object) -> Ingredient:
     if poids_piece is not None:
         poids_piece = _nombre_strictement_positif(poids_piece, "poids_piece_g", erreurs)
     nom_piece = _analyser_nom_piece(donnees["nom_piece"], donnees["poids_piece_g"], erreurs)
+    source_poids_piece = _texte_ou_null(
+        donnees["source_poids_piece"], "source_poids_piece", erreurs
+    )
+    if donnees["poids_piece_g"] is None and source_poids_piece is not None:
+        erreurs.append("source_poids_piece : réservé aux ingrédients avec poids_piece_g")
+    if donnees["poids_piece_g"] is not None and source_poids_piece is None:
+        erreurs.append("source_poids_piece : obligatoire avec poids_piece_g (masse utile sourcée)")
     code_cuit = donnees["code_ciqual_cuit"]
     if code_cuit is not None:
         if not _est_entier(code_cuit) or code_cuit <= 0:
@@ -445,6 +511,7 @@ def analyser_ingredient(donnees: object) -> Ingredient:
         absences_a_zero=absences,
         prix_kg_plausible=fourchette,
         nom_piece=nom_piece,
+        source_poids_piece=source_poids_piece,
         regimes=regimes,
         allergenes=allergenes,
         justification_etiquettes=justification,

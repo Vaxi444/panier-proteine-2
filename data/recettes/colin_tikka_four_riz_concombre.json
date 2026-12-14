@@ -1,0 +1,105 @@
+{
+  "version_schema": 2,
+  "id": "colin_tikka_four_riz_concombre",
+  "nom": "Colin façon tikka au four, riz et concombre",
+  "resume": "Colin mariné au fromage blanc et aux épices, rôti au four.",
+  "cuisine": "indienne",
+  "type_plat": "plat_au_four",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 15,
+  "equipement": [
+    "four",
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "colin_alaska",
+      "quantite": 130,
+      "unite": "g",
+      "preparation": "décongelé, en gros dés"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "curry_poudre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "écrasé"
+    },
+    {
+      "ingredient": "gingembre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "concombre",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.4,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Préchauffer le four à 220 °C."
+    },
+    {
+      "texte": "Éponger 130 g de colin décongelé et le couper en gros dés.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Mélanger 30 g de fromage blanc, 3 g de curry, 1 g de paprika, 1 gousse d'ail écrasée, 3 g de gingembre râpé, le jus de 1/4 de citron et 0,4 g de sel ; enrober le colin.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Étaler le colin dans un plat et rôtir 12 à 15 min : il doit être opaque et légèrement doré sur les bords.",
+      "duree_min": 15
+    },
+    {
+      "texte": "Pendant ce temps, cuire 60 g de riz 10 à 12 min dans l'eau bouillante, à petits bouillons, puis l'égoutter."
+    },
+    {
+      "texte": "Couper 1/4 de concombre en dés et le mélanger aux 30 g de fromage blanc restants.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Servir le colin avec le riz et la sauce au concombre.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Laisser mariner le colin 30 min au frais si on a le temps : il sera encore plus parfumé."
+}

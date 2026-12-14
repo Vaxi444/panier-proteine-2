@@ -13,6 +13,7 @@
     "quantite_max_g": 250,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -40,6 +41,7 @@
     "quantite_max_g": 250,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -70,6 +72,7 @@
       "singulier": "oeuf",
       "pluriel": "oeufs"
     },
+    "source_poids_piece": "USDA FoodData Central, SR Legacy 171287 (Egg, whole, raw, fresh) : 1 large = 50 g, contenu sans coquille ; calibre M français (53 à 63 g avec coquille) du même ordre",
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -99,6 +102,7 @@
     "quantite_max_g": 200,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -128,6 +132,7 @@
     "quantite_max_g": 250,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -157,6 +162,7 @@
     "quantite_max_g": 250,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -187,6 +193,7 @@
     "quantite_max_g": 200,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -216,6 +223,7 @@
     "quantite_max_g": 120,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -241,6 +249,7 @@
     "quantite_max_g": 120,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -266,6 +275,7 @@
     "quantite_max_g": 250,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -291,6 +301,7 @@
     "quantite_max_g": 250,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -316,6 +327,7 @@
     "quantite_max_g": 250,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -343,6 +355,7 @@
     "quantite_max_g": 200,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -372,6 +385,7 @@
     "quantite_max_g": 60,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -401,6 +415,7 @@
     "quantite_max_g": 30,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -431,6 +446,7 @@
     "quantite_max_g": 120,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -458,6 +474,7 @@
     "quantite_max_g": 100,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -483,6 +500,7 @@
     "quantite_max_g": 100,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -508,6 +526,7 @@
     "quantite_max_g": 100,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -522,6 +541,37 @@
     "placard": false
   },
   {
+    "id": "tortilla_ble",
+    "nom": "Tortilla de blé souple",
+    "code_ciqual": 7815,
+    "code_ciqual_cuit": null,
+    "nova": 4,
+    "exception_nova4": "Tortillas de blé industrielles (émulsifiants, conservateurs) : exception décidée par l'utilisateur le 11/12/2026 pour les wraps ; pas d'équivalent peu transformé courant en magasin",
+    "rayon": "epicerie",
+    "fruit_legume_legumineuse": false,
+    "viande_rouge": false,
+    "quantite_min_g": 30,
+    "quantite_max_g": 130,
+    "poids_piece_g": 40,
+    "nom_piece": {
+      "singulier": "tortilla",
+      "pluriel": "tortillas"
+    },
+    "source_poids_piece": "paquet courant de 320 g pour 8 tortillas (Open Prices : \"Tortillas souples de maïs 8 paquets - 320g\", \"Tortillas de blé 320G\"), soit 40 g par tortilla",
+    "approximation": null,
+    "absences_a_zero": {},
+    "prix_kg_plausible": {
+      "min": 3,
+      "max": 15
+    },
+    "regimes": [],
+    "allergenes": [
+      "gluten"
+    ],
+    "justification_etiquettes": "farine de blé, eau, huile végétale, sel, poudre levante, émulsifiants : gluten (blé) ; traces non comptées",
+    "placard": false
+  },
+  {
     "id": "pomme_de_terre",
     "nom": "Pomme de terre",
     "code_ciqual": 4008,
@@ -533,8 +583,12 @@
     "viande_rouge": false,
     "quantite_min_g": 100,
     "quantite_max_g": 350,
-    "poids_piece_g": null,
-    "nom_piece": null,
+    "poids_piece_g": 213,
+    "nom_piece": {
+      "singulier": "pomme de terre",
+      "pluriel": "pommes de terre"
+    },
+    "source_poids_piece": "USDA FoodData Central, SR Legacy 170026 (Potatoes, flesh and skin, raw) : 1 medium = 213 g ; calibre français probablement plus petit, confiance moyenne",
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -558,8 +612,12 @@
     "viande_rouge": false,
     "quantite_min_g": 100,
     "quantite_max_g": 350,
-    "poids_piece_g": null,
-    "nom_piece": null,
+    "poids_piece_g": 130,
+    "nom_piece": {
+      "singulier": "patate douce",
+      "pluriel": "patates douces"
+    },
+    "source_poids_piece": "USDA FoodData Central, SR Legacy 168482 (Sweet potato, raw) : 1 sweetpotato 5\" long = 130 g ; les patates douces vendues en France sont souvent plus grosses (calibre moyen-gros, Greenweez), confiance faible",
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -583,11 +641,12 @@
     "viande_rouge": false,
     "quantite_min_g": 50,
     "quantite_max_g": 300,
-    "poids_piece_g": 120,
+    "poids_piece_g": 123,
     "nom_piece": {
       "singulier": "tomate",
       "pluriel": "tomates"
     },
+    "source_poids_piece": "USDA FoodData Central, SR Legacy 170457 (Tomatoes, red, ripe, raw) : 1 medium whole = 123 g",
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -613,6 +672,7 @@
     "quantite_max_g": 300,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -636,11 +696,12 @@
     "viande_rouge": false,
     "quantite_min_g": 50,
     "quantite_max_g": 300,
-    "poids_piece_g": 200,
+    "poids_piece_g": 196,
     "nom_piece": {
       "singulier": "courgette",
       "pluriel": "courgettes"
     },
+    "source_poids_piece": "USDA FoodData Central, SR Legacy 169291 (Squash, summer, zucchini, includes skin, raw) : 1 medium = 196 g",
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -664,11 +725,12 @@
     "viande_rouge": false,
     "quantite_min_g": 30,
     "quantite_max_g": 250,
-    "poids_piece_g": 150,
+    "poids_piece_g": 119,
     "nom_piece": {
       "singulier": "poivron rouge",
       "pluriel": "poivrons rouges"
     },
+    "source_poids_piece": "USDA FoodData Central, SR Legacy 170108 (Peppers, sweet, red, raw) : 1 medium = 119 g, partie comestible ; les poivrons vendus en France sont souvent plus gros (1 large = 164 g), à contrôler par une pesée",
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -692,11 +754,12 @@
     "viande_rouge": false,
     "quantite_min_g": 20,
     "quantite_max_g": 150,
-    "poids_piece_g": 100,
+    "poids_piece_g": 110,
     "nom_piece": {
       "singulier": "oignon",
       "pluriel": "oignons"
     },
+    "source_poids_piece": "USDA FoodData Central, SR Legacy 170000 (Onions, raw) : 1 medium = 110 g, épluché",
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -720,11 +783,12 @@
     "viande_rouge": false,
     "quantite_min_g": 2,
     "quantite_max_g": 20,
-    "poids_piece_g": 5,
+    "poids_piece_g": 3,
     "nom_piece": {
       "singulier": "gousse d'ail",
       "pluriel": "gousses d'ail"
     },
+    "source_poids_piece": "USDA FoodData Central, SR Legacy 169230 (Garlic, raw) : 1 clove = 3 g",
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -748,11 +812,12 @@
     "viande_rouge": false,
     "quantite_min_g": 30,
     "quantite_max_g": 250,
-    "poids_piece_g": 100,
+    "poids_piece_g": 61,
     "nom_piece": {
       "singulier": "carotte",
       "pluriel": "carottes"
     },
+    "source_poids_piece": "USDA FoodData Central, SR Legacy 170393 (Carrots, raw) : 1 medium = 61 g ; les carottes vendues en France sont souvent plus grosses (1 large = 72 g), à contrôler par une pesée",
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -776,8 +841,12 @@
     "viande_rouge": false,
     "quantite_min_g": 50,
     "quantite_max_g": 300,
-    "poids_piece_g": null,
-    "nom_piece": null,
+    "poids_piece_g": 400,
+    "nom_piece": {
+      "singulier": "brocoli",
+      "pluriel": "brocolis"
+    },
+    "source_poids_piece": "tête de brocoli crue : 300 à 500 g (les-calories.com, 18/08/2025), milieu de la fourchette ; 600 g par pièce sur une fiche Greenweez (Espagne, 1 200 g les 2) ; confiance faible",
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -803,6 +872,7 @@
     "quantite_max_g": 300,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -826,8 +896,12 @@
     "viande_rouge": false,
     "quantite_min_g": 50,
     "quantite_max_g": 250,
-    "poids_piece_g": null,
-    "nom_piece": null,
+    "poids_piece_g": 18,
+    "nom_piece": {
+      "singulier": "champignon de Paris",
+      "pluriel": "champignons de Paris"
+    },
+    "source_poids_piece": "USDA FoodData Central, SR Legacy 169251 (Mushrooms, white, raw) : 1 medium = 18 g",
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -851,8 +925,12 @@
     "viande_rouge": false,
     "quantite_min_g": 50,
     "quantite_max_g": 250,
-    "poids_piece_g": null,
-    "nom_piece": null,
+    "poids_piece_g": 360,
+    "nom_piece": {
+      "singulier": "concombre",
+      "pluriel": "concombres"
+    },
+    "source_poids_piece": "étiquette d'un concombre vendu à la pièce (Open Prices) : \"360 g\", mangé avec la peau (Ciqual : pulpe et peau)",
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -876,8 +954,12 @@
     "viande_rouge": false,
     "quantite_min_g": 30,
     "quantite_max_g": 200,
-    "poids_piece_g": null,
-    "nom_piece": null,
+    "poids_piece_g": 360,
+    "nom_piece": {
+      "singulier": "laitue",
+      "pluriel": "laitues"
+    },
+    "source_poids_piece": "USDA FoodData Central, SR Legacy 169249 (Lettuce, green leaf, raw) : 1 head = 360 g ; confiance faible (taille des laitues françaises non sourcée, 1 head butterhead = 163 g)",
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -901,8 +983,12 @@
     "viande_rouge": false,
     "quantite_min_g": 30,
     "quantite_max_g": 150,
-    "poids_piece_g": null,
-    "nom_piece": null,
+    "poids_piece_g": 100,
+    "nom_piece": {
+      "singulier": "avocat",
+      "pluriel": "avocats"
+    },
+    "source_poids_piece": "chair par pièce : étiquette \"2 pièces / 300 g\" (Open Prices) x 2/3 de chair ; part de chair : ordre de grandeur, à contrôler par une pesée",
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -928,6 +1014,7 @@
     "quantite_max_g": 150,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -953,6 +1040,7 @@
     "quantite_max_g": 200,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -978,6 +1066,7 @@
     "quantite_max_g": 20,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -1003,6 +1092,7 @@
     "quantite_max_g": 15,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -1016,7 +1106,7 @@
   },
   {
     "id": "citron",
-    "nom": "Jus de citron pressé",
+    "nom": "Citron",
     "code_ciqual": 2007,
     "code_ciqual_cuit": null,
     "nova": 1,
@@ -1026,8 +1116,12 @@
     "viande_rouge": false,
     "quantite_min_g": 5,
     "quantite_max_g": 30,
-    "poids_piece_g": null,
-    "nom_piece": null,
+    "poids_piece_g": 48,
+    "nom_piece": {
+      "singulier": "citron",
+      "pluriel": "citrons"
+    },
+    "source_poids_piece": "USDA FoodData Central, SR Legacy 167747 (Lemon juice, raw) : 1 lemon yields = 48 g de jus",
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -1053,6 +1147,7 @@
     "quantite_max_g": 20,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -1078,6 +1173,7 @@
     "quantite_max_g": 20,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -1106,6 +1202,7 @@
     "quantite_max_g": 10,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -1133,6 +1230,7 @@
     "quantite_max_g": 10,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": "Ciqual ne donne que le cumin en graines ; le cumin moulu est la même graine broyée",
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -1158,6 +1256,7 @@
     "quantite_max_g": 10,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -1183,6 +1282,7 @@
     "quantite_max_g": 3,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -1208,6 +1308,7 @@
     "quantite_max_g": 600,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": null,
@@ -1230,6 +1331,7 @@
     "quantite_max_g": 500,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": "Ciqual : bouillon de légumes déshydraté reconstitué, sans précision de produit ; quantité exprimée en bouillon reconstitué",
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -1258,6 +1360,7 @@
     "quantite_max_g": 250,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": "Aliment cuit : lieu noir cuit (Ciqual 26015), Ciqual n'a pas de colin d'Alaska cuit ; sert seulement au rendement de cuisson",
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -1287,6 +1390,7 @@
     "quantite_max_g": 120,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -1312,6 +1416,7 @@
     "quantite_max_g": 300,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": "Épinards crus (Ciqual 20059) : Ciqual n'a pas d'épinards surgelés ; blanchis avant surgélation, teneur en eau proche du cru",
     "absences_a_zero": {},
     "prix_kg_plausible": {
@@ -1337,6 +1442,7 @@
     "quantite_max_g": 300,
     "poids_piece_g": null,
     "nom_piece": null,
+    "source_poids_piece": null,
     "approximation": null,
     "absences_a_zero": {},
     "prix_kg_plausible": {

@@ -1,0 +1,111 @@
+{
+  "version_schema": 2,
+  "id": "chili_poulet_haricots_mais",
+  "nom": "Chili de poulet aux haricots rouges et maïs",
+  "resume": "Chili doux au cumin et paprika, servi avec du riz.",
+  "cuisine": "mexicaine",
+  "type_plat": "mijote",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "en petits dés"
+    },
+    {
+      "ingredient": "haricots_rouges",
+      "quantite": 90,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "mais_doux",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": "égoutté"
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "poivron_rouge",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Cuire 50 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter."
+    },
+    {
+      "texte": "Pendant ce temps, couper 80 g de blanc de poulet en petits dés, 1/2 poivron rouge en dés et émincer 1/2 oignon.",
+      "duree_min": 7
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon et le poivron 4 min.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Ajouter le poulet, 2 g de cumin et 2 g de paprika et cuire 3 min à feu moyen-vif, jusqu'à ce que le poulet blanchisse.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter 120 g de tomates concassées, 90 g de haricots rouges rincés, 40 g de maïs égoutté et 0,5 g de sel.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Couvrir et mijoter 15 min à feu doux : le poulet doit être cuit à coeur et la sauce épaisse.",
+      "duree_min": 15
+    },
+    {
+      "texte": "Servir le chili avec le riz.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Une pincée de cumin en plus au moment de servir réveille le chili."
+}

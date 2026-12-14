@@ -6,12 +6,21 @@ from typing import Any
 import pytest
 
 from pipeline.analyse import ErreurAnalyse, analyser_ingredient, analyser_recette
-from pipeline.modeles import Allergene, Cuisine, Equipement, Rayon, Regime, TypePlat, Unite
+from pipeline.modeles import (
+    Allergene,
+    Cuisine,
+    Equipement,
+    Etape,
+    Rayon,
+    Regime,
+    TypePlat,
+    Unite,
+)
 
 
 def recette_valide() -> dict[str, Any]:
     return {
-        "version_schema": 1,
+        "version_schema": 2,
         "id": "bowl_pois_chiches_feta",
         "nom": "Bowl pois chiches, feta et concombre",
         "resume": "Bowl frais et rapide, sans cuisson.",
@@ -29,7 +38,14 @@ def recette_valide() -> dict[str, Any]:
             },
             {"ingredient": "oeuf", "quantite": 2, "unite": "piece", "preparation": None},
         ],
-        "etapes": ["Rincer les pois chiches.", "Couper la feta et mélanger."],
+        "etapes": [
+            {"texte": "Rincer 150 g de pois chiches.", "duree_min": 2},
+            {"texte": "Les égoutter."},
+            {"texte": "Couper la feta en dés.", "duree_min": 2},
+            {"texte": "Écaler les oeufs durs."},
+            {"texte": "Mélanger le tout.", "duree_min": 1},
+            {"texte": "Servir aussitôt."},
+        ],
     }
 
 
@@ -47,6 +63,7 @@ def ingredient_valide() -> dict[str, Any]:
         "quantite_max_g": 250,
         "poids_piece_g": None,
         "nom_piece": None,
+        "source_poids_piece": None,
         "code_ciqual_cuit": None,
         "approximation": None,
         "absences_a_zero": {},
@@ -87,7 +104,23 @@ def test_recette_valide_analysee() -> None:
     assert recette.ingredients[1].quantite == 2.0
     assert recette.ingredients[1].unite is Unite.PIECE
     assert recette.ingredients[1].preparation is None
-    assert len(recette.etapes) == 2
+    assert len(recette.etapes) == 6
+    assert recette.etapes[0] == Etape("Rincer 150 g de pois chiches.", 2)
+    assert recette.etapes[1] == Etape("Les égoutter.", None)
+    assert recette.astuce is None
+
+
+def test_astuce_facultative_analysee() -> None:
+    donnees = recette_valide()
+    donnees["astuce"] = "Ajouter la feta au dernier moment."
+    assert analyser_recette(donnees).astuce == "Ajouter la feta au dernier moment."
+
+
+@pytest.mark.parametrize("astuce", ["", "  ", None, 3, "x" * 201])
+def test_astuce_invalide(astuce: object) -> None:
+    donnees = recette_valide()
+    donnees["astuce"] = astuce
+    assert any("astuce" in e for e in erreurs_recette(donnees))
 
 
 def test_equipement_analyse() -> None:
@@ -116,7 +149,7 @@ def test_cle_manquante() -> None:
 
 def test_version_schema_inconnue() -> None:
     donnees = recette_valide()
-    donnees["version_schema"] = 2
+    donnees["version_schema"] = 1
     assert any("version_schema" in e for e in erreurs_recette(donnees))
 
 
@@ -176,6 +209,43 @@ def test_demi_piece_acceptee() -> None:
     assert analyser_recette(donnees).ingredients[1].quantite == 0.5
 
 
+@pytest.mark.parametrize(
+    ("ecrite", "lue"),
+    [
+        (0.25, 0.25),
+        (0.33, 1 / 3),
+        (0.67, 2 / 3),
+        (0.75, 0.75),
+        (1.33, 4 / 3),
+        (1.5, 1.5),
+        (2, 2.0),
+    ],
+)
+def test_pieces_en_quarts_ou_en_tiers(ecrite: float, lue: float) -> None:
+    donnees = recette_valide()
+    donnees["ingredients"][1]["quantite"] = ecrite
+    assert analyser_recette(donnees).ingredients[1].quantite == pytest.approx(lue, abs=1e-12)
+
+
+def test_tiers_lus_exacts() -> None:
+    donnees = recette_valide()
+    donnees["ingredients"][1]["quantite"] = 0.33
+    assert analyser_recette(donnees).ingredients[1].quantite * 3 == 1.0
+
+
+@pytest.mark.parametrize("quantite", [0.3, 0.2, 0.1, 0.6, 1.1, 0.125, 0.34])
+def test_pieces_hors_quarts_et_tiers_refusees(quantite: float) -> None:
+    donnees = recette_valide()
+    donnees["ingredients"][1]["quantite"] = quantite
+    assert any("quarts ou en tiers" in e for e in erreurs_recette(donnees))
+
+
+def test_grammes_sans_contrainte_de_fraction() -> None:
+    donnees = recette_valide()
+    donnees["ingredients"][0]["quantite"] = 0.3
+    assert analyser_recette(donnees).ingredients[0].quantite == 0.3
+
+
 def test_dans_le_liquide_faux_par_defaut() -> None:
     assert analyser_recette(recette_valide()).ingredients[0].dans_le_liquide is False
 
@@ -216,22 +286,53 @@ def test_aucune_etape() -> None:
     assert any("etapes" in e for e in erreurs_recette(donnees))
 
 
-def test_trop_d_etapes() -> None:
+@pytest.mark.parametrize("nombre", [5, 11])
+def test_nombre_d_etapes_hors_6_a_10(nombre: int) -> None:
     donnees = recette_valide()
-    donnees["etapes"] = [f"Étape {i}." for i in range(9)]
+    donnees["etapes"] = [{"texte": f"Étape {i}."} for i in range(nombre)]
     assert any("etapes" in e for e in erreurs_recette(donnees))
+
+
+@pytest.mark.parametrize("nombre", [6, 10])
+def test_6_a_10_etapes_acceptees(nombre: int) -> None:
+    donnees = recette_valide()
+    donnees["etapes"] = [{"texte": f"Étape {i}."} for i in range(nombre)]
+    assert len(analyser_recette(donnees).etapes) == nombre
+
+
+def test_ancien_format_texte_seul_rejete() -> None:
+    donnees = recette_valide()
+    donnees["etapes"] = [f"Étape {i}." for i in range(6)]
+    assert any("etapes[0]" in e for e in erreurs_recette(donnees))
+
+
+def avec_etape(etape: object) -> dict[str, Any]:
+    donnees = recette_valide()
+    donnees["etapes"][2] = etape
+    return donnees
 
 
 def test_etape_trop_longue() -> None:
-    donnees = recette_valide()
-    donnees["etapes"] = ["x" * 201]
-    assert any("etapes" in e for e in erreurs_recette(donnees))
+    assert any("etapes[2]" in e for e in erreurs_recette(avec_etape({"texte": "x" * 251})))
 
 
 def test_etape_vide() -> None:
-    donnees = recette_valide()
-    donnees["etapes"] = ["  "]
-    assert any("etapes" in e for e in erreurs_recette(donnees))
+    assert any("etapes[2]" in e for e in erreurs_recette(avec_etape({"texte": "  "})))
+
+
+def test_etape_sans_texte() -> None:
+    assert any("texte" in e for e in erreurs_recette(avec_etape({"duree_min": 3})))
+
+
+def test_etape_cle_inconnue() -> None:
+    erreurs = erreurs_recette(avec_etape({"texte": "Cuire.", "temperature": 180}))
+    assert any("temperature" in e for e in erreurs)
+
+
+@pytest.mark.parametrize("duree", [0, -1, 2.5, "5", True, None])
+def test_duree_invalide(duree: object) -> None:
+    erreurs = erreurs_recette(avec_etape({"texte": "Cuire.", "duree_min": duree}))
+    assert any("duree_min" in e for e in erreurs)
 
 
 def test_resume_trop_long() -> None:
@@ -326,6 +427,7 @@ def test_ingredient_nouveaux_champs_analyses() -> None:
         {
             "poids_piece_g": 50,
             "nom_piece": {"singulier": "oeuf", "pluriel": "oeufs"},
+            "source_poids_piece": "USDA FoodData Central 171287, 1 large",
             "code_ciqual_cuit": 20507,
             "approximation": "aliment Ciqual le plus proche",
             "absences_a_zero": {"sucres_g": "viande crue, pas de glucides"},
@@ -334,6 +436,7 @@ def test_ingredient_nouveaux_champs_analyses() -> None:
     ingredient = analyser_ingredient(donnees)
     assert ingredient.poids_piece_g == 50.0
     assert ingredient.nom_piece == ("oeuf", "oeufs")
+    assert ingredient.source_poids_piece == "USDA FoodData Central 171287, 1 large"
     assert ingredient.code_ciqual_cuit == 20507
     assert ingredient.approximation == "aliment Ciqual le plus proche"
     assert ingredient.absences_a_zero == {"sucres_g": "viande crue, pas de glucides"}
@@ -343,6 +446,7 @@ def test_valeurs_par_defaut_du_referentiel() -> None:
     ingredient = analyser_ingredient(ingredient_valide())
     assert ingredient.poids_piece_g is None
     assert ingredient.nom_piece is None
+    assert ingredient.source_poids_piece is None
     assert ingredient.code_ciqual_cuit is None
     assert ingredient.approximation is None
     assert ingredient.absences_a_zero == {}
@@ -359,6 +463,27 @@ def test_poids_piece_sans_nom_piece() -> None:
     donnees = ingredient_valide()
     donnees["poids_piece_g"] = 5
     assert any("nom_piece" in e for e in erreurs_ingredient(donnees))
+
+
+def test_poids_piece_sans_source() -> None:
+    donnees = ingredient_valide()
+    donnees["poids_piece_g"] = 5
+    donnees["nom_piece"] = {"singulier": "gousse d'ail", "pluriel": "gousses d'ail"}
+    assert any("source_poids_piece" in e for e in erreurs_ingredient(donnees))
+
+
+def test_source_poids_piece_vide_refusee() -> None:
+    donnees = ingredient_valide()
+    donnees["poids_piece_g"] = 5
+    donnees["nom_piece"] = {"singulier": "gousse d'ail", "pluriel": "gousses d'ail"}
+    donnees["source_poids_piece"] = " "
+    assert any("source_poids_piece" in e for e in erreurs_ingredient(donnees))
+
+
+def test_source_poids_piece_sans_poids_piece() -> None:
+    donnees = ingredient_valide()
+    donnees["source_poids_piece"] = "USDA"
+    assert any("source_poids_piece" in e for e in erreurs_ingredient(donnees))
 
 
 def test_nom_piece_sans_poids_piece() -> None:
@@ -380,6 +505,7 @@ def test_nom_piece_sans_poids_piece() -> None:
 def test_nom_piece_invalide(nom_piece: object) -> None:
     donnees = ingredient_valide()
     donnees["poids_piece_g"] = 50
+    donnees["source_poids_piece"] = "USDA"
     donnees["nom_piece"] = nom_piece
     assert any("nom_piece" in e for e in erreurs_ingredient(donnees))
 

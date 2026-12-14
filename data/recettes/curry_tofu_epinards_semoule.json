@@ -1,0 +1,106 @@
+{
+  "version_schema": 2,
+  "id": "curry_tofu_epinards_semoule",
+  "nom": "Curry express de tofu aux épinards, semoule",
+  "resume": "Tofu et épinards dans une sauce tomate au curry, prêt en 15 min.",
+  "cuisine": "indienne",
+  "type_plat": "curry",
+  "temps_preparation_min": 5,
+  "temps_cuisson_min": 10,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "tofu",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "epinards_surgeles",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "curry_poudre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.4,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "semoule",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 65,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Porter 65 ml d'eau à ébullition, la verser sur 50 g de semoule, couvrir et laisser gonfler 5 min.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Pendant ce temps, émincer 1/4 d'oignon, hacher 1 gousse d'ail et couper 150 g de tofu en dés.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon 3 min.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter l'ail et 3 g de curry et remuer 30 s.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter 80 g de tomates concassées et 100 g d'épinards surgelés et cuire 5 min, jusqu'à ce que les épinards soient fondus.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Ajouter le tofu et 0,4 g de sel et chauffer 2 min, en remuant délicatement.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Égrainer la semoule et servir avec le curry."
+    }
+  ],
+  "astuce": "Les épinards surgelés cuisent directement dans la sauce, pas besoin de les décongeler."
+}

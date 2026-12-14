@@ -593,6 +593,8 @@ a:hover { color: var(--accent-survol); }
 .ingredient__quantite { flex-shrink: 0; color: var(--texte-secondaire); }
 
 .etapes { margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.5; }
+.etape__duree { display: block; margin-top: 2px; font-size: 14px; font-weight: 500; color: var(--texte-secondaire); }
+.astuce { margin: 4px 0 0; padding: 10px 12px; border-radius: 10px; background: var(--accent-clair); color: var(--texte); font-size: 15px; line-height: 1.5; }
 
 .bouton__icone { display: inline-flex; align-items: center; gap: 8px; }
 

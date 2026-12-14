@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "chili_lentilles_haricots_rouges",
   "nom": "Chili aux lentilles et haricots rouges",
   "resume": "Chili végétarien généreux, doux ou relevé selon le paprika.",
@@ -73,10 +73,37 @@
     }
   ],
   "etapes": [
-    "Cuire les lentilles 20 min dans l'eau bouillante, puis les égoutter.",
-    "Pendant ce temps, faire revenir l'oignon et le poivron dans l'huile 4 min.",
-    "Ajouter l'ail et les épices, cuire 1 min.",
-    "Ajouter les tomates, les haricots et les lentilles, saler.",
-    "Laisser mijoter 15 min à couvert."
-  ]
+    {
+      "texte": "Rincer 70 g de lentilles vertes, les plonger dans une casserole d'eau froide non salée, porter à ébullition et cuire 20 min à frémissement ; égoutter."
+    },
+    {
+      "texte": "Pendant ce temps, émincer 1/2 oignon, couper 1/2 poivron rouge en dés et hacher 1 gousse d'ail.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon et le poivron 4 min.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Ajouter l'ail, 2 g de cumin et 2 g de paprika et remuer 1 min, sans laisser brûler.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter 130 g de tomates concassées et 60 g de haricots rouges rincés, puis 0,8 g de sel.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter les lentilles égouttées dès qu'elles sont tendres.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Couvrir et laisser mijoter 15 min à feu doux, en remuant de temps en temps : la sauce doit épaissir.",
+      "duree_min": 15
+    },
+    {
+      "texte": "Goûter, rectifier l'assaisonnement et servir bien chaud.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Le chili est encore meilleur le lendemain : il se garde 2 jours au réfrigérateur."
 }

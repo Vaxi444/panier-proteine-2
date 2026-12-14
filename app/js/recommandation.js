@@ -13,6 +13,8 @@
 // - moins de 5 résultats : on rend ce qu'il y a, rien n'est inventé.
 
 export const TAILLE_PILE = 5;
+/** Budgets max par portion proposés dans les filtres (euros) ; null : sans limite. */
+export const BUDGETS = [3, 4, 5, null];
 export const JOUR_MS = 24 * 60 * 60 * 1000;
 export const DUREE_ANTI_REPETITION_MS = 7 * JOUR_MS;
 

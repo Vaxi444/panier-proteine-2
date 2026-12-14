@@ -12,6 +12,7 @@ import pytest
 from pipeline.analyse import ErreurAnalyse
 from pipeline.modeles import (
     Cuisine,
+    Etape,
     Ingredient,
     LigneIngredient,
     Rayon,
@@ -362,7 +363,7 @@ def recette(*lignes: LigneIngredient, identifiant: str = "test") -> Recette:
         temps_cuisson_min=0,
         equipement=(),
         ingredients=lignes,
-        etapes=("Cuire.",),
+        etapes=(Etape("Cuire."),),
     )
 
 

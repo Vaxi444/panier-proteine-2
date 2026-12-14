@@ -7,7 +7,7 @@ les licences de leurs sources, détaillées ici.
 |---|---|---|
 | `data/recettes/`, `data/ingredients.json` | Recettes et référentiel d'ingrédients écrits pour ce projet | MIT, comme le code |
 | `data/prix.json` | Prix dérivés d'Open Prices (médianes, unités de vente) et relevés manuels | ODbL 1.0 |
-| `data/generees/recettes.json`, `data/generees/rapport.json`, `data/generees/sondage_prix.json`, `app/data/recettes.json` | Sorties du pipeline : prix et coûts dérivés d'Open Prices, nutriments calculés depuis Ciqual | ODbL 1.0 (attribution Ciqual ci-dessous) |
+| `data/generees/recettes.json`, `data/generees/rapport.json`, `data/generees/sondage_prix.json`, `app/data/recettes.json`, `data/reference/avant_etapes.json` | Sorties du pipeline : prix et coûts dérivés d'Open Prices, nutriments calculés depuis Ciqual | ODbL 1.0 (attribution Ciqual ci-dessous) |
 | `data/generees/ciqual.json` | Extrait de la table Ciqual 2025 | Licence Ouverte / Open Licence 2.0 (Etalab) |
 | `app/fonts/` | Polices Inter et Space Grotesk | SIL Open Font License 1.1 (`app/fonts/OFL-Inter.txt`, `app/fonts/OFL-SpaceGrotesk.txt`) |
 

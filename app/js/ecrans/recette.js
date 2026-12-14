@@ -26,6 +26,16 @@ function stat(valeur, libelle) {
   );
 }
 
+/** Étape {texte, duree_min} : durée affichée à droite quand l'étape en a une. */
+function etape({ texte, duree_min: duree }) {
+  return el(
+    "li",
+    { class: "etape" },
+    el("span", { class: "etape__texte" }, texte),
+    duree ? el("span", { class: "etape__duree" }, formaterTemps(duree)) : null,
+  );
+}
+
 function ingredient(ing) {
   const { libelle, quantite } = ligneIngredient(ing);
   return el(
@@ -123,7 +133,10 @@ export function afficherRecette(conteneur, app) {
         "section",
         { class: "section", "aria-labelledby": "titre-etapes" },
         el("h2", { class: "section__titre", id: "titre-etapes" }, "Étapes"),
-        el("ol", { class: "etapes" }, recette.etapes.map((etape) => el("li", {}, etape))),
+        el("ol", { class: "etapes" }, recette.etapes.map(etape)),
+        recette.astuce
+          ? el("p", { class: "astuce" }, el("strong", {}, "Astuce : "), recette.astuce)
+          : null,
       ),
     ),
     el(

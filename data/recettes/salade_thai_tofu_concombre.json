@@ -1,0 +1,95 @@
+{
+  "version_schema": 2,
+  "id": "salade_thai_tofu_concombre",
+  "nom": "Salade thaï au tofu, concombre et carotte",
+  "resume": "Salade croquante au tofu doré, sauce citron, soja et gingembre.",
+  "cuisine": "asiatique",
+  "type_plat": "salade",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 8,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "tofu",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "concombre",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en bâtonnets"
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "râpée"
+    },
+    {
+      "ingredient": "laitue",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en lanières"
+    },
+    {
+      "ingredient": "coriandre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "ciselée"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "sauce_soja",
+      "quantite": 8,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "gingembre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Couper 150 g de tofu en dés et les éponger avec du papier absorbant.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Chauffer 3 g d'huile d'olive dans une poêle à feu moyen-vif et dorer le tofu 6 à 8 min en le retournant.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Pendant ce temps, couper 1/4 de concombre en bâtonnets, râper 1 carotte, émincer 1/4 de laitue et ciseler 3 g de coriandre."
+    },
+    {
+      "texte": "Mélanger le jus de 1/2 citron, 8 g de sauce soja, 3 g de gingembre râpé et 3 g d'huile d'olive.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Assembler la laitue, le concombre, la carotte et la coriandre.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Ajouter le tofu tiède et arroser de sauce.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Bien éponger le tofu avant de le poêler : il dore au lieu de rendre de l'eau."
+}

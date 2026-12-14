@@ -2263,6 +2263,78 @@
         }
       ]
     },
+    "tortilla_ble": {
+      "nom": "Tortilla de blé souple",
+      "unite_attendue": "kg",
+      "liaison": {
+        "categories_vrac": [],
+        "categories_produits": [
+          "en:tortillas",
+          "en:wheat-tortillas",
+          "en:wraps"
+        ],
+        "motif_nom": "tortilla|wrap",
+        "exclusions": "chips|mais|pomme de terre|pomme-de-terre|espagnol|oignon|poulet|jambon|thon|saumon|fromage|crudite|vegetarien|garni|sans gluten|pocket|kit|sauce|epice|chevre|falafel|tomate|marine|be wrappy|^le wrap|fraiche",
+        "produits_relies": 3,
+        "exemples": [
+          "Wraps",
+          "8 tortillas de blé",
+          "Tortilla Wraps Original"
+        ]
+      },
+      "prix": {
+        "total": 7,
+        "vrac": 0,
+        "produits": 7,
+        "leclerc": 2,
+        "lidl": 0,
+        "en_promotion": 0,
+        "produits_bio": 0,
+        "sans_prix_unitaire": 0
+      },
+      "prix_unitaire": {
+        "kg": {
+          "n": 7,
+          "mediane": 9.11,
+          "p10": 6.47,
+          "p90": 10.49,
+          "p90_sur_p10": 1.62
+        }
+      },
+      "prix_unitaire_leclerc": {
+        "kg": {
+          "n": 2,
+          "mediane": 9.54,
+          "p10": 8.61,
+          "p90": 10.48,
+          "p90_sur_p10": 1.22
+        }
+      },
+      "note": null,
+      "produits_principaux": [
+        {
+          "produit": "Wraps",
+          "format": "370 g",
+          "nb_prix": 4,
+          "mediane": 9.69,
+          "unite": "kg"
+        },
+        {
+          "produit": "8 tortillas de blé",
+          "format": "320 g",
+          "nb_prix": 2,
+          "mediane": 6.47,
+          "unite": "kg"
+        },
+        {
+          "produit": "Tortilla Wraps Original",
+          "format": "240 g",
+          "nb_prix": 1,
+          "mediane": 10.71,
+          "unite": "kg"
+        }
+      ]
+    },
     "pomme_de_terre": {
       "nom": "Pomme de terre",
       "unite_attendue": "kg",
@@ -4334,7 +4406,7 @@
       ]
     },
     "citron": {
-      "nom": "Jus de citron pressé",
+      "nom": "Citron",
       "unite_attendue": "kg",
       "liaison": {
         "categories_vrac": [

@@ -3,6 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 
 import {
+  BUDGETS,
   ALLERGENES,
   JOUR_MS,
   REGIMES_EXCLUS,
@@ -528,4 +529,8 @@ test("réglage stocké : valeurs inconnues ignorées, forme invalide = aucune ex
   for (const brut of [null, "gluten", [], { regimes: "vegetarien" }, 42]) {
     assert.deepEqual(exclusionsValides(brut), { regimes: [], allergenes: [] }, JSON.stringify(brut));
   }
+});
+
+test("budget par portion : 3, 4 ou 5 euros, ou sans limite", () => {
+  assert.deepEqual(BUDGETS, [3, 4, 5, null]);
 });

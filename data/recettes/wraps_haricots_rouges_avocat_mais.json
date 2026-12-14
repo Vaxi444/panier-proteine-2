@@ -1,0 +1,106 @@
+{
+  "version_schema": 2,
+  "id": "wraps_haricots_rouges_avocat_mais",
+  "nom": "Wraps végétariens aux haricots rouges, avocat et maïs",
+  "resume": "Haricots au cumin, avocat, maïs et crème citronnée, sans cuisson longue.",
+  "cuisine": "mexicaine",
+  "type_plat": "wrap",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 5,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "tortilla_ble",
+      "quantite": 2,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "haricots_rouges",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "mais_doux",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": "égoutté"
+    },
+    {
+      "ingredient": "avocat",
+      "quantite": 0.33,
+      "unite": "piece",
+      "preparation": "en lamelles"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "finement émincé"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Rincer et égoutter 120 g de haricots rouges et égoutter 40 g de maïs.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Chauffer les haricots 3 min à feu moyen avec 1 g de cumin et 0,3 g de sel, puis les écraser grossièrement à la fourchette.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Pendant ce temps, couper 1/3 d'avocat en lamelles, 1/2 tomate en dés et émincer finement 1/4 d'oignon.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Mélanger 40 g de fromage blanc avec le jus de 1/4 de citron.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Chauffer 2 tortillas 30 s par face dans une poêle sèche.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Étaler les haricots sur les tortillas, ajouter le maïs, l'avocat, la tomate, l'oignon et la sauce.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Rouler serré et couper en deux.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Chauffer les tortillas les rend souples : elles se roulent sans se casser."
+}

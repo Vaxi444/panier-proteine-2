@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "poulet_curry_tomate_riz",
   "nom": "Curry de poulet à la tomate et riz basmati",
   "resume": "Curry doux et parfumé, crémeux grâce au fromage blanc.",
@@ -79,10 +79,37 @@
     }
   ],
   "etapes": [
-    "Cuire le riz dans l'eau bouillante selon le paquet.",
-    "Faire revenir l'oignon dans l'huile 3 min, ajouter l'ail, le gingembre et le curry 1 min.",
-    "Ajouter le poulet et le dorer 5 min.",
-    "Verser les tomates, saler et laisser mijoter 10 min.",
-    "Hors du feu, incorporer le fromage blanc, parsemer de coriandre et servir avec le riz."
-  ]
+    {
+      "texte": "Cuire 60 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter."
+    },
+    {
+      "texte": "Pendant ce temps, couper 90 g de blanc de poulet en morceaux, émincer 1/2 oignon, hacher 1 gousse d'ail et râper 5 g de gingembre.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon 3 min.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter l'ail, le gingembre et 4 g de curry et remuer 1 min.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter le poulet et le dorer 5 min à feu moyen-vif.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Verser 150 g de tomates concassées, saler (0,8 g) et mijoter 10 min à feu doux : le poulet doit être cuit à coeur.",
+      "duree_min": 10
+    },
+    {
+      "texte": "Hors du feu, incorporer 50 g de fromage blanc.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Parsemer de 3 g de coriandre ciselée et servir avec le riz.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Faire revenir le curry 1 min dans l'huile libère ses arômes."
 }

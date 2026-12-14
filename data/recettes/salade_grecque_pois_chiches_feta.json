@@ -1,0 +1,86 @@
+{
+  "version_schema": 2,
+  "id": "salade_grecque_pois_chiches_feta",
+  "nom": "Salade grecque aux pois chiches et feta",
+  "resume": "Tomate, concombre, oignon, pois chiches et feta, sauce citron.",
+  "cuisine": "mediterraneenne",
+  "type_plat": "salade",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 0,
+  "equipement": [],
+  "ingredients": [
+    {
+      "ingredient": "pois_chiches",
+      "quantite": 200,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "feta",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en quartiers"
+    },
+    {
+      "ingredient": "concombre",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en rondelles"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en fines lamelles"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Rincer et égoutter 200 g de pois chiches.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Couper 1/2 tomate en quartiers et 1/4 de concombre en rondelles.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Émincer 1/4 d'oignon en fines lamelles.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Mélanger 6 g d'huile d'olive et le jus de 1/4 de citron dans un saladier.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter l'oignon, la tomate, le concombre et les pois chiches et mélanger.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Couper 40 g de feta en dés et la poser sur la salade.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Servir aussitôt ou garder 1 h au frais.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Saler l'oignon et le laisser 5 min dans le citron l'adoucit."
+}

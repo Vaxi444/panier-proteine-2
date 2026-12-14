@@ -2,7 +2,7 @@
 // Toute la logique de choix des recettes est dans recommandation.js (fonctions pures).
 
 import { lire, ecrire } from "./stockage.js";
-import { exclusionsValides, marquerVues, proposer, purgerHistorique } from "./recommandation.js";
+import { BUDGETS, exclusionsValides, marquerVues, proposer, purgerHistorique } from "./recommandation.js";
 import { lireEntree, prochaineEntree, retourParHistorique } from "./navigation.js";
 import { cochesValides, modeValide } from "./liste-courses.js";
 import { afficherFiltres, montrerPucesChoisies } from "./ecrans/filtres.js";
@@ -11,7 +11,6 @@ import { afficherRecette } from "./ecrans/recette.js";
 import { afficherCourses } from "./ecrans/courses.js";
 
 const EQUIPEMENT_COMPLET = ["plaques", "four", "micro_ondes", "airfryer", "mixeur"];
-const BUDGETS = [2.5, 3, 4, null];
 const TEMPS = [15, 30, 45, null];
 const DUREE_TOAST_MS = 1800;
 

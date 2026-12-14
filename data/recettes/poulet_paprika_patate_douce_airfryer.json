@@ -1,0 +1,101 @@
+{
+  "version_schema": 2,
+  "id": "poulet_paprika_patate_douce_airfryer",
+  "nom": "Poulet paprika, frites de patate douce et brocoli à l'airfryer",
+  "resume": "Tout cuit dans le panier de l'airfryer, sauce fromage blanc citron.",
+  "cuisine": "americaine",
+  "type_plat": "plat_au_four",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "airfryer"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": "en gros dés"
+    },
+    {
+      "ingredient": "patate_douce",
+      "quantite": 1.5,
+      "unite": "piece",
+      "preparation": "en frites épaisses"
+    },
+    {
+      "ingredient": "brocoli_surgele",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 8,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "écrasé"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Couper 1 patate douce et demie en frites de 1 cm et 120 g de blanc de poulet en gros dés ; écraser 1 gousse d'ail.",
+      "duree_min": 7
+    },
+    {
+      "texte": "Mélanger les frites avec 4 g d'huile d'olive et 1 g de paprika.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Les cuire 10 min à 200 °C dans l'airfryer.",
+      "duree_min": 10
+    },
+    {
+      "texte": "Pendant ce temps, mélanger le poulet et 100 g de brocoli surgelé avec 4 g d'huile, 1 g de paprika, l'ail et 0,5 g de sel."
+    },
+    {
+      "texte": "Ajouter le poulet et le brocoli dans le panier et cuire encore 12 à 15 min à 200 °C, en secouant à mi-cuisson.",
+      "duree_min": 14
+    },
+    {
+      "texte": "Le poulet est cuit quand il est doré et blanc à coeur."
+    },
+    {
+      "texte": "Pendant la cuisson, mélanger 50 g de fromage blanc avec le jus de 1/4 de citron."
+    },
+    {
+      "texte": "Servir le poulet, les frites et le brocoli avec la sauce.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Des frites de même épaisseur cuisent de façon égale : environ 1 cm."
+}

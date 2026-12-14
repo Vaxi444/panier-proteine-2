@@ -1,0 +1,91 @@
+{
+  "version_schema": 2,
+  "id": "oeufs_brouilles_tomate_chinoise_riz",
+  "nom": "Oeufs brouillés à la tomate, façon chinoise, riz",
+  "resume": "Classique chinois : oeufs moelleux et tomates fondantes au soja.",
+  "cuisine": "asiatique",
+  "type_plat": "omelette",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 15,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "oeuf",
+      "quantite": 3,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 1.5,
+      "unite": "piece",
+      "preparation": "en quartiers"
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "sauce_soja",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "gingembre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Cuire 60 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter."
+    },
+    {
+      "texte": "Pendant ce temps, couper 1 tomate et demie en quartiers, émincer 1/4 d'oignon et râper 3 g de gingembre.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Battre 3 oeufs à la fourchette.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Chauffer 3 g d'huile d'olive dans une poêle à feu moyen, verser les oeufs et les brouiller 1 à 2 min ; les réserver encore baveux.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Ajouter 3 g d'huile dans la poêle et faire revenir l'oignon et le gingembre 1 min.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter les tomates et cuire 4 min à feu moyen-vif, jusqu'à ce qu'elles commencent à fondre.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Remettre les oeufs, ajouter 6 g de sauce soja et mélanger 30 s.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Servir sur le riz.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Retirer les oeufs encore baveux : ils finissent de cuire avec la tomate."
+}

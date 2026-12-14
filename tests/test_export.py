@@ -13,6 +13,7 @@ from pipeline.modeles import (
     Allergene,
     Cuisine,
     Equipement,
+    Etape,
     Ingredient,
     LettreNutriscore,
     LigneIngredient,
@@ -73,7 +74,8 @@ def recette(identifiant: str, *lignes: tuple[str, float, Unite]) -> Recette:
         temps_cuisson_min=7,
         equipement=(Equipement.PLAQUES,),
         ingredients=tuple(LigneIngredient(i, q, u, None) for i, q, u in lignes),
-        etapes=("Battre les oeufs.", "Cuire."),
+        etapes=(Etape("Battre les oeufs.", 2), Etape("Cuire.")),
+        astuce="Battre longuement.",
     )
 
 
@@ -130,7 +132,11 @@ def test_recette_exportee_pour_l_appli() -> None:
     assert sortie["type_plat"] == "omelette"
     assert sortie["temps_total_min"] == 12
     assert sortie["equipement"] == ["plaques"]
-    assert sortie["etapes"] == ["Battre les oeufs.", "Cuire."]
+    assert sortie["etapes"] == [
+        {"texte": "Battre les oeufs.", "duree_min": 2},
+        {"texte": "Cuire.", "duree_min": None},
+    ]
+    assert sortie["astuce"] == "Battre longuement."
     assert sortie["nutriscore"] == {"lettre": "A", "score": -1}
 
 
@@ -211,6 +217,8 @@ def test_rapport() -> None:
         a_relier=[{"ingredient": "quinoa", "recettes": ["aa"]}],
         prix={"prix_absents": [{"ingredient": "epinards", "recettes": ["ok"]}]},
         budget={"mediane_eur": 2.1},
+        variete={"recettes_comptees": 2},
+        controle_etapes={"identiques": True},
     )
     assert rapport == {
         "resume": {"validees": 2, "rejetees": 2},
@@ -227,6 +235,8 @@ def test_rapport() -> None:
         "avertissements": [{"id": "ok", "avertissements": ["oeuf : 600 g hors bornes"]}],
         "prix": {"prix_absents": [{"ingredient": "epinards", "recettes": ["ok"]}]},
         "budget": {"mediane_eur": 2.1},
+        "variete": {"recettes_comptees": 2},
+        "controle_etapes": {"identiques": True},
     }
 
 

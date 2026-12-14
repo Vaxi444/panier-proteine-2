@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "colin_four_pommes_de_terre_epinards",
   "nom": "Colin au four, pommes de terre et épinards",
   "resume": "Poisson blanc au citron, pommes de terre rôties.",
@@ -20,8 +20,8 @@
     },
     {
       "ingredient": "pomme_de_terre",
-      "quantite": 250,
-      "unite": "g",
+      "quantite": 1,
+      "unite": "piece",
       "preparation": "en quartiers"
     },
     {
@@ -44,9 +44,9 @@
     },
     {
       "ingredient": "citron",
-      "quantite": 10,
-      "unite": "g",
-      "preparation": null
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
     },
     {
       "ingredient": "sel",
@@ -56,9 +56,34 @@
     }
   ],
   "etapes": [
-    "Préchauffer le four à 200 °C.",
-    "Rôtir les pommes de terre avec la moitié de l'huile et le sel 20 min.",
-    "Ajouter le colin arrosé de citron et cuire 12 à 15 min.",
-    "Réchauffer les épinards 5 min à la poêle avec l'ail et le reste d'huile, puis servir."
-  ]
+    {
+      "texte": "Préchauffer le four à 200 °C."
+    },
+    {
+      "texte": "Couper 1 pomme de terre en 8 quartiers et les mélanger dans un plat avec 3 g d'huile d'olive et 0,4 g de sel.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Enfourner 20 min en retournant les quartiers à mi-cuisson : ils doivent commencer à dorer.",
+      "duree_min": 20
+    },
+    {
+      "texte": "Pendant ce temps, éponger 110 g de colin décongelé avec du papier absorbant et presser 1/4 de citron."
+    },
+    {
+      "texte": "Poser le colin sur les pommes de terre, l'arroser du jus de citron, saler avec 0,2 g de sel et cuire 12 à 15 min : la chair est cuite quand elle devient opaque et s'effeuille à la fourchette.",
+      "duree_min": 15
+    },
+    {
+      "texte": "Pendant les 5 dernières minutes, chauffer 3 g d'huile dans une poêle à feu moyen et faire revenir 1 gousse d'ail hachée 30 s."
+    },
+    {
+      "texte": "Ajouter 150 g d'épinards surgelés et cuire 5 min en remuant, jusqu'à ce que l'eau rendue se soit évaporée."
+    },
+    {
+      "texte": "Servir le colin et les pommes de terre avec les épinards.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Décongeler le colin la veille au réfrigérateur : il rend moins d'eau à la cuisson."
 }

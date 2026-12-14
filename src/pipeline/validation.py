@@ -48,12 +48,25 @@ def _controler_ingredients(
     return motifs, avertissements
 
 
+def _controler_durees(recette: Recette) -> list[str]:
+    """Somme des durées d'étapes au-delà du temps total : avertissement, pas rejet
+    (une étape faite pendant une autre ne porte pas de durée)."""
+    cumul = sum(etape.duree_min or 0 for etape in recette.etapes)
+    if cumul > recette.temps_total_min:
+        return [
+            f"étapes : {cumul} min de durées cumulées pour "
+            f"{recette.temps_total_min} min de temps total"
+        ]
+    return []
+
+
 def valider_recette(
     recette: Recette,
     referentiel: Mapping[str, Ingredient],
     table: Mapping[int, AlimentCiqual],
 ) -> RecetteValidee | Rejet:
     motifs, avertissements = _controler_ingredients(recette, referentiel)
+    avertissements += _controler_durees(recette)
     try:
         profil = calculer_profil(recette, referentiel, table)
     except ErreurNutrition as erreur:

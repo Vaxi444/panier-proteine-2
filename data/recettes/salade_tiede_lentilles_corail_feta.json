@@ -1,0 +1,87 @@
+{
+  "version_schema": 2,
+  "id": "salade_tiede_lentilles_corail_feta",
+  "nom": "Salade tiède de lentilles corail, carotte et feta",
+  "resume": "Lentilles corail juste fondantes, carotte, feta, citron et cumin.",
+  "cuisine": "mediterraneenne",
+  "type_plat": "salade",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 8,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "lentilles_corail",
+      "quantite": 70,
+      "unite": "g",
+      "preparation": "rincées"
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "râpée"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "finement émincé"
+    },
+    {
+      "ingredient": "feta",
+      "quantite": 20,
+      "unite": "g",
+      "preparation": "émiettée"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Rincer 70 g de lentilles corail à l'eau froide.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Les plonger dans une casserole d'eau bouillante et cuire 6 à 8 min à petit frémissement, jusqu'à ce qu'elles soient tendres sans se défaire.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Pendant ce temps, râper 1 carotte et émincer finement 1/4 d'oignon."
+    },
+    {
+      "texte": "Égoutter délicatement les lentilles et les rincer à l'eau tiède.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Mélanger 6 g d'huile d'olive, le jus de 1/4 de citron et 1 g de cumin.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Assembler les lentilles, la carotte, l'oignon et la sauce.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Parsemer de 20 g de feta émiettée et servir tiède.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Surveiller les lentilles corail dès 6 min : elles passent vite de tendres à purée."
+}

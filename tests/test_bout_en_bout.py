@@ -11,6 +11,7 @@ import pytest
 
 from pipeline.__main__ import main
 from pipeline.ciqual import table_en_json
+from pipeline.controle import reference_depuis
 from pipeline.modeles import AlimentCiqual
 
 
@@ -33,6 +34,7 @@ def ingredient(identifiant: str, code: int | None, **autres: Any) -> dict[str, A
         "quantite_max_g": 300,
         "poids_piece_g": None,
         "nom_piece": None,
+        "source_poids_piece": None,
         "code_ciqual_cuit": None,
         "approximation": None,
         "absences_a_zero": {},
@@ -47,7 +49,7 @@ def ingredient(identifiant: str, code: int | None, **autres: Any) -> dict[str, A
 
 def recette(identifiant: str, *lignes: tuple[str, float, str]) -> dict[str, Any]:
     return {
-        "version_schema": 1,
+        "version_schema": 2,
         "id": identifiant,
         "nom": "Plat test",
         "resume": "Plat de test.",
@@ -59,7 +61,7 @@ def recette(identifiant: str, *lignes: tuple[str, float, str]) -> dict[str, Any]
         "ingredients": [
             {"ingredient": i, "quantite": q, "unite": u, "preparation": None} for i, q, u in lignes
         ],
-        "etapes": ["Cuire."],
+        "etapes": [{"texte": f"Étape {rang}.", "duree_min": 1} for rang in range(6)],
     }
 
 
@@ -117,6 +119,7 @@ def racine(tmp_path: Path) -> Path:
                 rayon="cremerie",
                 poids_piece_g=50,
                 nom_piece={"singulier": "oeuf", "pluriel": "oeufs"},
+                source_poids_piece="USDA 171287, 1 large",
                 regimes=["oeuf"],
                 allergenes=["oeufs"],
                 justification_etiquettes="oeuf seul",
@@ -200,6 +203,14 @@ def test_pipeline_complet(racine: Path) -> None:
         }
     ]
 
+    # Variété : la recette validée a le poulet (étiqueté volaille) pour source principale.
+    variete = rapport["variete"]
+    assert variete["recettes_comptees"] == 1
+    assert variete["par_source"]["poulet"] == 1
+    assert variete["sources_hors_liste"] == ["poulet"]
+    assert variete["vegetariennes"]["nombre"] == 0
+    assert variete["recettes_15_min"] == []
+
 
 def test_recettes_copiees_pour_l_appli(racine: Path) -> None:
     main(["--racine", str(racine)])
@@ -280,3 +291,37 @@ def test_prix_d_un_ingredient_inconnu(racine: Path, capsys: pytest.CaptureFixtur
     ecrire(racine / "data" / "prix.json", contenu)
     assert main(["--racine", str(racine)]) == 2
     assert "tofu" in capsys.readouterr().err
+
+
+def test_controle_etapes_absent_sans_reference(racine: Path) -> None:
+    main(["--racine", str(racine)])
+    assert lire(racine / "data" / "generees" / "rapport.json")["controle_etapes"] is None
+
+
+def test_controle_etapes_contre_la_reference(racine: Path) -> None:
+    main(["--racine", str(racine)])
+    recettes = lire(racine / "data" / "generees" / "recettes.json")
+    ecrire(
+        racine / "data" / "reference" / "avant_etapes.json",
+        reference_depuis(recettes, "génération précédente"),
+    )
+    # Seules les étapes changent : ingrédients et nutriments identiques.
+    chemin = racine / "data" / "recettes" / "poulet_courgette.json"
+    plat = lire(chemin)
+    plat["etapes"][0]["texte"] = "Couper le poulet en dés."
+    plat["astuce"] = "Saisir à feu vif."
+    ecrire(chemin, plat)
+    main(["--racine", str(racine)])
+    controle = lire(racine / "data" / "generees" / "rapport.json")["controle_etapes"]
+    assert controle["source"] == "génération précédente"
+    assert controle["recettes_comparees"] == 1
+    assert controle["identiques"] is True
+
+    # Une quantité modifiée est signalée.
+    plat["ingredients"][0]["quantite"] = 160
+    ecrire(chemin, plat)
+    main(["--racine", str(racine)])
+    controle = lire(racine / "data" / "generees" / "rapport.json")["controle_etapes"]
+    assert controle["ingredients_modifies"] == ["poulet_courgette"]
+    assert controle["nutriments_modifies"] == ["poulet_courgette"]
+    assert controle["identiques"] is False

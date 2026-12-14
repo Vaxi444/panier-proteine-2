@@ -46,10 +46,7 @@
         "source": "open_prices",
         "nb_produits": null
       },
-      "masse_utile": {
-        "grammes": 100,
-        "source": "chair par pièce : \"2 pièces / 300 g\" x 2/3 de chair"
-      }
+      "masse_utile": null
     },
     "blanc_poulet": {
       "prix": {
@@ -255,10 +252,7 @@
         "source": "open_prices",
         "nb_produits": null
       },
-      "masse_utile": {
-        "grammes": 350,
-        "source": "poids par pièce : étiquette \"360 g\""
-      }
+      "masse_utile": null
     },
     "coriandre": {
       "prix": {
@@ -542,10 +536,7 @@
         "source": "open_prices",
         "nb_produits": null
       },
-      "masse_utile": {
-        "grammes": 300,
-        "source": "poids par pièce : ordre de grandeur, confiance faible"
-      }
+      "masse_utile": null
     },
     "lentilles_corail": {
       "prix": {
@@ -1036,6 +1027,26 @@
         "unite": "g",
         "source": "open_prices",
         "nb_produits": 8
+      },
+      "masse_utile": null
+    },
+    "tortilla_ble": {
+      "prix": {
+        "valeur": 9.11,
+        "unite": "kg",
+        "source": "manuel",
+        "date_recente": "2026-11-01",
+        "date_mediane": "2026-03-28",
+        "reference": "médiane de 7 prix Open Prices hors promotion (France, 30/11/2025 au 29/11/2026) pour 3 tortillas de blé nature de 240 à 370 g (Auchan 8 tortillas de blé 320 g à 2,07 EUR, Mission, Gruma) ; sous le seuil de 10 prix : provisoire, à remplacer par un relevé en magasin",
+        "nb_prix": 7,
+        "perimetre": "france",
+        "a_controler": true
+      },
+      "unite_vente": {
+        "quantite": 8,
+        "unite": "piece",
+        "source": "manuel",
+        "nb_produits": null
       },
       "masse_utile": null
     }

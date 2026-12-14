@@ -1,0 +1,109 @@
+{
+  "version_schema": 2,
+  "id": "taboule_thon_concombre_citron",
+  "nom": "Taboulé au thon, concombre et citron",
+  "resume": "Salade fraîche et citronnée, à préparer à l'avance.",
+  "cuisine": "moyen_orientale",
+  "type_plat": "salade",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 5,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "semoule",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "thon_naturel",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "égoutté"
+    },
+    {
+      "ingredient": "concombre",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en petits dés"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en petits dés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "finement émincé"
+    },
+    {
+      "ingredient": "coriandre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": "ciselée"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 8,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 70,
+      "unite": "g",
+      "preparation": "bouillante"
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Porter 70 ml d'eau à ébullition, la verser sur 60 g de semoule, couvrir et laisser gonfler 5 min.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Pendant ce temps, couper 1/4 de concombre et 1/2 tomate en petits dés, émincer finement 1/4 d'oignon et ciseler 3 g de coriandre.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Égrainer la semoule à la fourchette et la laisser refroidir.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Mélanger le jus de 1/2 citron, 8 g d'huile d'olive, 1 g de cumin et 0,5 g de sel.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Ajouter la semoule, les légumes et la coriandre et mélanger.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Émietter 80 g de thon égoutté par-dessus et mélanger délicatement.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Le taboulé est meilleur après 30 min au frais : la semoule s'imprègne de citron."
+}

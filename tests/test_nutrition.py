@@ -12,6 +12,7 @@ import pytest
 from pipeline.modeles import (
     AlimentCiqual,
     Cuisine,
+    Etape,
     Ingredient,
     LigneIngredient,
     Nutriments,
@@ -123,7 +124,7 @@ def recette(*lignes: tuple[str, float] | tuple[str, float, Unite]) -> Recette:
             )
             for ligne in lignes
         ),
-        etapes=("Mélanger.",),
+        etapes=(Etape("Mélanger."),),
     )
 
 

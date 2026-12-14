@@ -1,0 +1,106 @@
+{
+  "version_schema": 2,
+  "id": "wraps_laitue_dinde_champignons",
+  "nom": "Wraps de laitue à la dinde, champignons et gingembre",
+  "resume": "Dinde et champignons sautés au soja, roulés dans des feuilles de laitue croquantes.",
+  "cuisine": "asiatique",
+  "type_plat": "wrap",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 10,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "escalope_dinde",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": "hachée au couteau"
+    },
+    {
+      "ingredient": "champignons",
+      "quantite": 6,
+      "unite": "piece",
+      "preparation": "en petits dés"
+    },
+    {
+      "ingredient": "laitue",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "grandes feuilles détachées"
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "râpée"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "finement émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "gingembre",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "sauce_soja",
+      "quantite": 10,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Hacher finement 120 g d'escalope de dinde au couteau et couper 6 champignons en petits dés.",
+      "duree_min": 7
+    },
+    {
+      "texte": "Râper 1 carotte, émincer finement 1/4 d'oignon, hacher 1 gousse d'ail et râper 5 g de gingembre.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon, l'ail et le gingembre 2 min.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Ajouter la dinde et les champignons et cuire 6 à 8 min à feu moyen-vif en remuant, jusqu'à ce que la dinde ne soit plus rosée.",
+      "duree_min": 7
+    },
+    {
+      "texte": "Hors du feu, ajouter 10 g de sauce soja et le jus de 1/4 de citron.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Détacher les grandes feuilles de 1/4 de laitue, les laver et les sécher.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Garnir les feuilles de dinde et de carotte, rouler et manger à la main.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Choisir les grandes feuilles extérieures de la laitue : elles se roulent mieux."
+}

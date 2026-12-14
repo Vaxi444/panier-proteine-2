@@ -1,0 +1,91 @@
+{
+  "version_schema": 2,
+  "id": "frittata_courgette_feta",
+  "nom": "Frittata courgette et feta",
+  "resume": "Omelette épaisse aux légumes, cuite doucement à la poêle.",
+  "cuisine": "italienne",
+  "type_plat": "omelette",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 15,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "oeuf",
+      "quantite": 3,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "courgette",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en fines rondelles"
+    },
+    {
+      "ingredient": "pomme_de_terre",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en fines rondelles"
+    },
+    {
+      "ingredient": "feta",
+      "quantite": 20,
+      "unite": "g",
+      "preparation": "émiettée"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Couper 1 pomme de terre et 1/2 courgette en fines rondelles et émincer 1/4 d'oignon.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une petite poêle à feu moyen, ajouter la pomme de terre et l'oignon.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Couvrir et cuire 8 min en remuant de temps en temps, jusqu'à ce que la pomme de terre soit tendre.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Ajouter la courgette et cuire 3 min à découvert.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Pendant ce temps, battre 3 oeufs avec 0,3 g de sel."
+    },
+    {
+      "texte": "Verser les oeufs sur les légumes, parsemer de 20 g de feta émiettée.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Baisser à feu doux, couvrir et cuire 6 à 8 min, jusqu'à ce que le dessus soit pris.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Faire glisser sur une assiette et servir chaud ou tiède.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Un couvercle bien ajusté fait prendre le dessus sans devoir retourner la frittata."
+}

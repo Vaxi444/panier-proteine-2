@@ -1,0 +1,105 @@
+{
+  "version_schema": 2,
+  "id": "pates_bolognaise_lentilles",
+  "nom": "Pâtes complètes à la bolognaise de lentilles",
+  "resume": "Sauce tomate mijotée aux lentilles corail et carotte, sans viande.",
+  "cuisine": "italienne",
+  "type_plat": "pates",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pates_completes",
+      "quantite": 70,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "lentilles_corail",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en petits dés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "parmesan",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Émincer 1/2 oignon, couper 1 carotte en petits dés et hacher 1 gousse d'ail ; rincer 50 g de lentilles corail.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une casserole à feu moyen et faire revenir l'oignon et la carotte 4 min, puis l'ail 1 min.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Ajouter les lentilles, 150 g de tomates concassées, 120 ml d'eau et 0,5 g de sel.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Mijoter 15 à 18 min à feu doux, en remuant de temps en temps, jusqu'à ce que les lentilles soient fondues.",
+      "duree_min": 17
+    },
+    {
+      "texte": "Pendant ce temps, cuire 70 g de pâtes complètes 10 à 12 min dans l'eau bouillante, puis les égoutter."
+    },
+    {
+      "texte": "Si la sauce est trop épaisse, la détendre avec un peu d'eau de cuisson des pâtes."
+    },
+    {
+      "texte": "Servir les pâtes nappées de sauce et parsemées de 5 g de parmesan râpé.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Les lentilles corail fondent dans la sauce et lui donnent la texture d'une bolognaise."
+}

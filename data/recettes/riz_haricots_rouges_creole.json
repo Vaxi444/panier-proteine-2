@@ -1,0 +1,99 @@
+{
+  "version_schema": 2,
+  "id": "riz_haricots_rouges_creole",
+  "nom": "Riz aux haricots rouges à la créole",
+  "resume": "Haricots rouges mijotés à la tomate et au paprika, servis sur du riz.",
+  "cuisine": "americaine",
+  "type_plat": "riz",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 20,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "haricots_rouges",
+      "quantite": 160,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Cuire 60 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter."
+    },
+    {
+      "texte": "Pendant ce temps, émincer 1/4 d'oignon, hacher 1 gousse d'ail, rincer et égoutter 160 g de haricots rouges.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen et faire revenir l'oignon 4 min.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Ajouter l'ail, 2 g de paprika et 1 g de cumin et remuer 1 min.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter 100 g de tomates concassées, les haricots et 0,3 g de sel.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Laisser mijoter 10 min à feu doux, en écrasant quelques haricots pour épaissir la sauce.",
+      "duree_min": 10
+    },
+    {
+      "texte": "Servir les haricots sur le riz.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Un peu plus de paprika fumé, si on en a, donne un goût plus créole."
+}

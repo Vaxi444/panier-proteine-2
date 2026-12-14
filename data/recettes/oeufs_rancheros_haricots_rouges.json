@@ -1,0 +1,100 @@
+{
+  "version_schema": 2,
+  "id": "oeufs_rancheros_haricots_rouges",
+  "nom": "Oeufs rancheros aux haricots rouges",
+  "resume": "Haricots rouges mijotés à la tomate et au cumin, oeufs cuits dessus.",
+  "cuisine": "mexicaine",
+  "type_plat": "poelee",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 15,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "haricots_rouges",
+      "quantite": 170,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "oeuf",
+      "quantite": 2,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 100,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.3,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Émincer 1/4 d'oignon, hacher 1 gousse d'ail, rincer et égoutter 170 g de haricots rouges.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une poêle à feu moyen et faire revenir l'oignon 4 min.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Ajouter l'ail, 1 g de cumin et 1 g de paprika et remuer 1 min.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter 100 g de tomates concassées, les haricots et 0,3 g de sel, laisser mijoter 5 min.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Creuser 2 puits dans la sauce et y casser 2 oeufs.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Couvrir et cuire 5 à 6 min à feu doux : le blanc doit être pris et le jaune encore coulant.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Servir directement dans la poêle.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Écraser quelques haricots contre la poêle épaissit la sauce."
+}

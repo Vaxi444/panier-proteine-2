@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "bowl_saumon_riz_avocat",
   "nom": "Bowl saumon, riz et avocat",
   "resume": "Bowl frais au saumon snacké, sauce soja et citron.",
@@ -25,14 +25,14 @@
     },
     {
       "ingredient": "avocat",
-      "quantite": 50,
-      "unite": "g",
+      "quantite": 0.5,
+      "unite": "piece",
       "preparation": "en tranches"
     },
     {
       "ingredient": "concombre",
-      "quantite": 80,
-      "unite": "g",
+      "quantite": 0.25,
+      "unite": "piece",
       "preparation": "en dés"
     },
     {
@@ -55,15 +55,39 @@
     },
     {
       "ingredient": "citron",
-      "quantite": 10,
-      "unite": "g",
-      "preparation": null
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
     }
   ],
   "etapes": [
-    "Cuire le riz 11 min dans l'eau bouillante, puis l'égoutter.",
-    "Saisir le saumon 2 min par face dans une poêle chaude sans matière grasse.",
-    "Mélanger la sauce soja, le jus de citron et le gingembre.",
-    "Disposer le riz, le saumon et les légumes dans un bol, arroser de sauce."
-  ]
+    {
+      "texte": "Cuire 50 g de riz 11 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter."
+    },
+    {
+      "texte": "Pendant ce temps, couper 120 g de saumon en cubes de 3 cm, 1/2 avocat en tranches, 1/4 de concombre en dés et râper 1/2 carotte.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Mélanger 8 g de sauce soja (2 cuillères à café), le jus de 1/4 de citron et 3 g de gingembre râpé.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Chauffer une poêle à feu vif, sans matière grasse.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Saisir le saumon 2 min par face : il doit être doré dehors et encore rosé au centre.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Disposer le riz dans un bol avec le saumon, l'avocat, le concombre et la carotte.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Arroser de sauce et servir.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Un saumon encore un peu nacré au centre reste fondant."
 }

@@ -1,0 +1,105 @@
+{
+  "version_schema": 2,
+  "id": "curry_colin_epinards_riz",
+  "nom": "Curry de colin aux épinards et tomate, riz",
+  "resume": "Poisson blanc mijoté dans une sauce tomate au curry et aux épinards.",
+  "cuisine": "indienne",
+  "type_plat": "curry",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 25,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "colin_alaska",
+      "quantite": 110,
+      "unite": "g",
+      "preparation": "décongelé, en gros morceaux"
+    },
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "epinards_surgeles",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "haché"
+    },
+    {
+      "ingredient": "gingembre",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": "râpé"
+    },
+    {
+      "ingredient": "curry_poudre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Cuire 60 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter."
+    },
+    {
+      "texte": "Pendant ce temps, émincer 1/2 oignon, hacher 1 gousse d'ail, râper 5 g de gingembre et couper 110 g de colin décongelé en gros morceaux.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Chauffer 6 g d'huile d'olive dans une sauteuse à feu moyen, faire revenir l'oignon 3 min.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Ajouter l'ail, le gingembre et 3 g de curry et remuer 1 min.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter 120 g de tomates concassées, 150 g d'épinards surgelés et 0,5 g de sel ; laisser mijoter 8 min à feu moyen-doux.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Déposer le colin dans la sauce, couvrir et cuire 6 à 8 min à feu doux, jusqu'à ce qu'il soit opaque et s'effeuille.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Servir le curry avec le riz.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Ne pas remuer une fois le colin posé dans la sauce : il resterait en gros morceaux."
+}

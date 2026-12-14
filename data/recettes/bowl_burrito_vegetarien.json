@@ -1,0 +1,105 @@
+{
+  "version_schema": 2,
+  "id": "bowl_burrito_vegetarien",
+  "nom": "Bowl burrito végétarien",
+  "resume": "Riz, haricots rouges, maïs, avocat et crème de fromage blanc au citron.",
+  "cuisine": "mexicaine",
+  "type_plat": "bowl",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 12,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "riz_basmati",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "haricots_rouges",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "mais_doux",
+      "quantite": 50,
+      "unite": "g",
+      "preparation": "égoutté"
+    },
+    {
+      "ingredient": "avocat",
+      "quantite": 0.33,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "finement émincé"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Cuire 60 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter."
+    },
+    {
+      "texte": "Pendant ce temps, couper 1/2 tomate et 1/3 d'avocat en dés et émincer finement 1/4 d'oignon.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Rincer et égoutter 120 g de haricots rouges et égoutter 50 g de maïs.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Chauffer les haricots 3 min à feu moyen dans une petite casserole avec 1 g de cumin (1/2 cuillère à café) et une pincée de sel.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Mélanger 60 g de fromage blanc avec le jus de 1/4 de citron.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Égoutter le riz et le mettre au fond d'un bol.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Disposer dessus les haricots, le maïs, l'avocat, la tomate et l'oignon, puis napper de sauce.",
+      "duree_min": 2
+    }
+  ],
+  "astuce": "Rincer l'oignon émincé à l'eau froide adoucit son goût cru."
+}

@@ -1,0 +1,92 @@
+{
+  "version_schema": 2,
+  "id": "saumon_four_courgette_pois_chiches",
+  "nom": "Saumon au four, courgette et pois chiches rôtis",
+  "resume": "Un plat au four : saumon, courgette et pois chiches au paprika.",
+  "cuisine": "mediterraneenne",
+  "type_plat": "plat_au_four",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 20,
+  "equipement": [
+    "four"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "saumon",
+      "quantite": 90,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "courgette",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en demi-rondelles"
+    },
+    {
+      "ingredient": "pois_chiches",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "rincés et séchés"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "en lamelles"
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Préchauffer le four à 210 °C."
+    },
+    {
+      "texte": "Couper 1 courgette en demi-rondelles et 1/4 d'oignon en lamelles ; rincer et sécher 80 g de pois chiches.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Mélanger dans un plat la courgette, les pois chiches et l'oignon avec 6 g d'huile d'olive, 1 g de paprika et 0,5 g de sel.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Rôtir 10 min.",
+      "duree_min": 10
+    },
+    {
+      "texte": "Poser 90 g de saumon au milieu des légumes et cuire encore 10 à 12 min : il est cuit quand il se détache en lamelles.",
+      "duree_min": 11
+    },
+    {
+      "texte": "Arroser du jus de 1/4 de citron."
+    },
+    {
+      "texte": "Servir directement dans le plat.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Des pois chiches bien secs deviennent croustillants au four."
+}

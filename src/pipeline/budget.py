@@ -3,7 +3,9 @@ objectifs de budget et sources de protéines de chaque recette.
 
 Règles (journal des décisions, SPEC section 12) :
 - objectifs : coût médian <= 2,50 EUR, au moins 25 % des recettes <= 2 EUR,
-  au plus 15 % au-dessus de 4 EUR ; information du rapport, jamais un rejet ;
+  au plus 15 % au-dessus de 4 EUR, et dans chaque tranche du filtre Budget de
+  l'appli (<= 3, 3 à 4, 4 à 5 EUR) un coût moyen au moins 0,30 EUR sous la borne ;
+  information du rapport, jamais un rejet ;
 - source de protéines : ingrédient qui apporte au moins 30 % des protéines du
   plat, calculé depuis Ciqual (protéine absente comptée 0) ;
 - valeurs arrondies (centime, part à 2 décimales) avant comparaison aux seuils ;
@@ -33,6 +35,10 @@ SEUIL_BAS_EUR = 2.0
 """Les tranches commencent à 2,50 EUR ; la part <= 2 EUR est comptée à part."""
 OBJECTIF_PART_MIN_JUSQU_A_2_EUR = 0.25
 OBJECTIF_PART_MAX_PLUS_DE_4_EUR = 0.15
+BORNES_FILTRE_EUR = (3.0, 4.0, 5.0)
+"""Budgets max du filtre de l'appli (BUDGETS de app/js/recommandation.js)."""
+MARGE_SOUS_BORNE_EUR = 0.30
+"""Coût moyen visé dans chaque tranche du filtre : au moins 0,30 EUR sous la borne."""
 
 DECIMALES_EUROS = 2
 DECIMALES_PARTS = 2
@@ -89,6 +95,33 @@ def _tranche(cout_eur: float) -> str:
     raise AssertionError("la dernière tranche n'a pas de plafond")
 
 
+def _nom_tranche_filtre(bas: float | None, borne: float) -> str:
+    return f"jusqu_a_{borne:g}_eur" if bas is None else f"de_{bas:g}_a_{borne:g}_eur"
+
+
+def _tranches_filtre(complets: Mapping[str, float]) -> list[dict[str, Any]]:
+    """Par tranche du filtre (borne précédente exclue, borne incluse) : nombre de
+    recettes et coût moyen, comparé à la borne moins la marge."""
+    tranches = []
+    bas: float | None = None
+    for borne in BORNES_FILTRE_EUR:
+        valeurs = [v for v in complets.values() if (bas is None or v > bas) and v <= borne]
+        moyenne = round(statistics.mean(valeurs), DECIMALES_EUROS) if valeurs else None
+        cible = round(borne - MARGE_SOUS_BORNE_EUR, DECIMALES_EUROS)
+        tranches.append(
+            {
+                "borne_eur": borne,
+                "nombre": len(valeurs),
+                "moyenne_eur": moyenne,
+                "cible_eur": cible,
+                "atteint": moyenne is None or moyenne <= cible,
+                "_nom": _nom_tranche_filtre(bas, borne),
+            }
+        )
+        bas = borne
+    return tranches
+
+
 def _part(nombre: int, total: int) -> float | None:
     return None if total == 0 else round(nombre / total, DECIMALES_PARTS)
 
@@ -140,12 +173,18 @@ def synthese_budget(
     part_2 = _part(sum(valeur <= SEUIL_BAS_EUR for valeur in complets.values()), nombre)
     part_4 = _part(repartition["plus_de_4_eur"], nombre)
 
+    tranches_filtre = _tranches_filtre(complets)
+    manquees = [t["_nom"] for t in tranches_filtre if not t["atteint"]]
+
     ordre = sorted(couts, key=lambda i: (-couts[i].cout_portion_eur, i))
     return {
         "recettes_comptees": nombre,
         "couts_incomplets": sorted(i for i, cout in couts.items() if not cout.complet),
         "repartition": repartition,
         "mediane_eur": mediane,
+        "tranches_filtre": [
+            {cle: valeur for cle, valeur in t.items() if cle != "_nom"} for t in tranches_filtre
+        ],
         "objectifs": {
             "mediane_max_eur": _objectif(
                 OBJECTIF_MEDIANE_MAX_EUR,
@@ -162,6 +201,11 @@ def synthese_budget(
                 part_4,
                 part_4 is not None and part_4 <= OBJECTIF_PART_MAX_PLUS_DE_4_EUR,
             ),
+            "moyennes_sous_les_bornes": {
+                "cible": MARGE_SOUS_BORNE_EUR,
+                "valeur": manquees,
+                "atteint": not manquees,
+            },
         },
         "recettes": [_ligne_recette(i, couts[i], sources.get(i, ())) for i in ordre],
     }

@@ -1,0 +1,100 @@
+{
+  "version_schema": 2,
+  "id": "tacos_colin_crudites",
+  "nom": "Tacos de colin, crudités et sauce citron",
+  "resume": "Colin poêlé aux épices dans des tortillas, laitue, tomate et sauce citron.",
+  "cuisine": "mexicaine",
+  "type_plat": "wrap",
+  "temps_preparation_min": 10,
+  "temps_cuisson_min": 10,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "colin_alaska",
+      "quantite": 120,
+      "unite": "g",
+      "preparation": "décongelé, en morceaux"
+    },
+    {
+      "ingredient": "tortilla_ble",
+      "quantite": 2,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "laitue",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "émincée"
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 4,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Éponger 120 g de colin décongelé et le couper en morceaux.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Émincer 1/4 de laitue et couper 1/2 tomate en dés.",
+      "duree_min": 3
+    },
+    {
+      "texte": "Mélanger 40 g de fromage blanc avec le jus de 1/4 de citron.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Chauffer 4 g d'huile d'olive dans une poêle à feu moyen-vif, ajouter le colin, 1 g de paprika et 1 g de cumin.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Saisir 6 min en retournant délicatement, jusqu'à ce que le colin soit opaque et s'effeuille.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Chauffer 2 tortillas 30 s par face dans une poêle sèche.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Garnir les tortillas de laitue, de tomate et de colin, puis napper de sauce.",
+      "duree_min": 2
+    }
+  ],
+  "astuce": "Sécher le colin avec du papier absorbant avant de le saisir : il dore au lieu de bouillir."
+}

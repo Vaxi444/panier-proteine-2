@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "bowl_mexicain_dinde_haricots",
   "nom": "Bowl mexicain dinde, haricots et maïs",
   "resume": "Bowl coloré, dinde épicée, avocat et citron.",
@@ -37,8 +37,8 @@
     },
     {
       "ingredient": "avocat",
-      "quantite": 30,
-      "unite": "g",
+      "quantite": 0.33,
+      "unite": "piece",
       "preparation": "en dés"
     },
     {
@@ -49,9 +49,9 @@
     },
     {
       "ingredient": "citron",
-      "quantite": 10,
-      "unite": "g",
-      "preparation": null
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
     },
     {
       "ingredient": "cumin",
@@ -79,9 +79,29 @@
     }
   ],
   "etapes": [
-    "Cuire le riz dans l'eau bouillante selon le paquet.",
-    "Saisir la dinde 5 min dans l'huile avec le cumin, le paprika et le sel.",
-    "Réchauffer les haricots 2 min dans la même poêle.",
-    "Disposer tous les éléments dans un bol et arroser de jus de citron."
-  ]
+    {
+      "texte": "Cuire 50 g de riz 10 à 12 min dans une casserole d'eau bouillante, à petits bouillons, puis l'égoutter."
+    },
+    {
+      "texte": "Pendant ce temps, couper 80 g d'escalope de dinde en lanières, 1/2 tomate et 1/3 d'avocat en dés ; rincer 100 g de haricots rouges et égoutter 50 g de maïs.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Chauffer 4 g d'huile d'olive dans une poêle à feu vif et saisir la dinde 5 min avec 2 g de cumin, 1 g de paprika et 0,5 g de sel, jusqu'à ce qu'elle soit dorée.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Baisser à feu moyen, ajouter les haricots dans la même poêle et réchauffer 2 min.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Disposer le riz dans un bol, puis la dinde, les haricots, le maïs, l'avocat et la tomate.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Arroser du jus de 1/4 de citron et servir.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Réchauffer les haricots dans la poêle de la dinde : ils prennent le goût des épices."
 }

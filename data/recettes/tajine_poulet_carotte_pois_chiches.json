@@ -1,0 +1,121 @@
+{
+  "version_schema": 2,
+  "id": "tajine_poulet_carotte_pois_chiches",
+  "nom": "Tajine de poulet aux carottes et pois chiches",
+  "resume": "Poulet mijoté au cumin et au citron, avec un peu de semoule.",
+  "cuisine": "africaine",
+  "type_plat": "mijote",
+  "temps_preparation_min": 15,
+  "temps_cuisson_min": 30,
+  "equipement": [
+    "plaques"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "blanc_poulet",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "en morceaux"
+    },
+    {
+      "ingredient": "pois_chiches",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": "rincés"
+    },
+    {
+      "ingredient": "carotte",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": "en rondelles"
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "émincé"
+    },
+    {
+      "ingredient": "tomates_concassees",
+      "quantite": 80,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "paprika",
+      "quantite": 1,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "semoule",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": null,
+      "dans_le_liquide": true
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "eau",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Couper 80 g de blanc de poulet en morceaux de 3 cm, émincer 1/2 oignon et couper 1 carotte en rondelles de 5 mm.",
+      "duree_min": 8
+    },
+    {
+      "texte": "Chauffer 5 g d'huile d'olive dans une sauteuse à feu moyen-vif, y dorer le poulet et l'oignon 4 min en remuant, jusqu'à ce que le poulet soit blanc sur toutes les faces.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Ajouter 2 g de cumin et 1 g de paprika et remuer 30 s pour torréfier les épices, sans les brûler.",
+      "duree_min": 1
+    },
+    {
+      "texte": "Ajouter la carotte, 80 g de tomates concassées et 100 ml d'eau, porter à frémissement, couvrir et mijoter 20 min à feu doux : la carotte doit être tendre sous la pointe d'un couteau.",
+      "duree_min": 20
+    },
+    {
+      "texte": "Pendant ce temps, rincer et égoutter 80 g de pois chiches et presser 1/4 de citron."
+    },
+    {
+      "texte": "Ajouter les pois chiches, le jus de citron et 0,5 g de sel, et cuire 5 min à découvert pour que la sauce épaississe un peu.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Pendant ce temps, porter 50 ml d'eau à ébullition, la verser sur 40 g de semoule, couvrir et laisser gonfler 5 min."
+    },
+    {
+      "texte": "Égrainer la semoule à la fourchette et servir le tajine dessus.",
+      "duree_min": 2
+    }
+  ],
+  "astuce": "Encore meilleur réchauffé le lendemain : les épices ont eu le temps d'infuser."
+}

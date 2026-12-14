@@ -4,11 +4,14 @@ Les valeurs nutritionnelles ci-dessous sont FICTIVES, choisies pour viser
 une classe Nutri-Score précise ; elles ne viennent pas de Ciqual.
 """
 
+from dataclasses import replace
+
 import pytest
 
 from pipeline.modeles import (
     AlimentCiqual,
     Cuisine,
+    Etape,
     Ingredient,
     LettreNutriscore,
     LigneIngredient,
@@ -118,7 +121,7 @@ def recette_unites(*lignes: tuple[str, float, Unite]) -> Recette:
         ingredients=tuple(
             LigneIngredient(nom, quantite, unite, None) for nom, quantite, unite in lignes
         ),
-        etapes=("Cuire.",),
+        etapes=(Etape("Cuire."),),
     )
 
 
@@ -263,3 +266,29 @@ def test_avertissements_de_nutrition_remontes() -> None:
     resultat = valider_recette(recette(("poulet", 150), ("legume_nd", 150)), referentiel, table)
     assert isinstance(resultat, RecetteValidee)
     assert any("fibres_g absent de Ciqual" in a for a in resultat.avertissements)
+
+
+# --- Durées des étapes ---
+
+
+def test_somme_des_durees_au_dela_du_temps_total_avertissement() -> None:
+    # Temps total 20 min ; 12 + 9 = 21 min.
+    plat = replace(
+        recette(("poulet", 150), ("legume", 150)),
+        etapes=(Etape("Couper.", 12), Etape("Pendant ce temps, chauffer."), Etape("Cuire.", 9)),
+    )
+    resultat = valider_recette(plat, REFERENTIEL, TABLE)
+    assert isinstance(resultat, RecetteValidee)
+    assert resultat.avertissements == [
+        "étapes : 21 min de durées cumulées pour 20 min de temps total"
+    ]
+
+
+def test_somme_des_durees_egale_au_temps_total_sans_avertissement() -> None:
+    plat = replace(
+        recette(("poulet", 150), ("legume", 150)),
+        etapes=(Etape("Couper.", 11), Etape("Cuire.", 9)),
+    )
+    resultat = valider_recette(plat, REFERENTIEL, TABLE)
+    assert isinstance(resultat, RecetteValidee)
+    assert resultat.avertissements == []

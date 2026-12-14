@@ -1,0 +1,115 @@
+{
+  "version_schema": 2,
+  "id": "falafels_four_tomate_sauce_blanche",
+  "nom": "Falafels au four, tomate et sauce blanche",
+  "resume": "Falafels de pois chiches cuits au four, sans friture.",
+  "cuisine": "moyen_orientale",
+  "type_plat": "plat_au_four",
+  "temps_preparation_min": 20,
+  "temps_cuisson_min": 20,
+  "equipement": [
+    "four",
+    "mixeur"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "pois_chiches",
+      "quantite": 150,
+      "unite": "g",
+      "preparation": "rincés et séchés"
+    },
+    {
+      "ingredient": "semoule",
+      "quantite": 40,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "oignon",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "ail",
+      "quantite": 1,
+      "unite": "piece",
+      "preparation": null
+    },
+    {
+      "ingredient": "cumin",
+      "quantite": 2,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "coriandre",
+      "quantite": 3,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "fromage_blanc",
+      "quantite": 60,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "tomate",
+      "quantite": 0.5,
+      "unite": "piece",
+      "preparation": "en dés"
+    },
+    {
+      "ingredient": "citron",
+      "quantite": 0.25,
+      "unite": "piece",
+      "preparation": "pressé"
+    },
+    {
+      "ingredient": "huile_olive",
+      "quantite": 6,
+      "unite": "g",
+      "preparation": null
+    },
+    {
+      "ingredient": "sel",
+      "quantite": 0.5,
+      "unite": "g",
+      "preparation": null
+    }
+  ],
+  "etapes": [
+    {
+      "texte": "Préchauffer le four à 200 °C et couvrir une plaque de papier cuisson."
+    },
+    {
+      "texte": "Rincer 150 g de pois chiches, puis les sécher soigneusement dans un torchon.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Mixer les pois chiches avec 1/4 d'oignon, 1 gousse d'ail, 2 g de cumin, 3 g de coriandre et 0,5 g de sel en une pâte grossière.",
+      "duree_min": 4
+    },
+    {
+      "texte": "Ajouter 40 g de semoule et mélanger : la pâte doit se tenir quand on la presse.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Former 8 petites galettes, les poser sur la plaque et les badigeonner de 6 g d'huile d'olive.",
+      "duree_min": 6
+    },
+    {
+      "texte": "Cuire 20 min en les retournant à mi-cuisson : elles doivent être dorées des deux côtés.",
+      "duree_min": 20
+    },
+    {
+      "texte": "Pendant ce temps, mélanger 60 g de fromage blanc avec le jus de 1/4 de citron et couper 1/2 tomate en dés."
+    },
+    {
+      "texte": "Servir les falafels avec la tomate et la sauce.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Bien sécher les pois chiches : une pâte trop humide s'étale au four."
+}

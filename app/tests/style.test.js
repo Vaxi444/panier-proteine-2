@@ -69,6 +69,7 @@ const PAIRES = [
   ["accent", "fond"],
   ["accent", "carte"],
   ["accent-survol", "accent-clair"],
+  ["texte", "accent-clair"],
   ["#FFFFFF", "accent"],
   ["#FFFFFF", "accent-survol"],
   ["#FFFFFF", "texte"],

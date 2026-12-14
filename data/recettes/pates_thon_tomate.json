@@ -1,5 +1,5 @@
 {
-  "version_schema": 1,
+  "version_schema": 2,
   "id": "pates_thon_tomate",
   "nom": "Pâtes complètes au thon et à la tomate",
   "resume": "Le classique du placard, prêt en 20 minutes.",
@@ -55,9 +55,34 @@
     }
   ],
   "etapes": [
-    "Cuire les pâtes dans l'eau bouillante selon le paquet.",
-    "Faire revenir l'ail dans l'huile 1 min, ajouter les tomates et saler.",
-    "Laisser réduire 8 min, puis ajouter le thon émietté.",
-    "Mélanger avec les pâtes égouttées et servir avec le parmesan."
-  ]
+    {
+      "texte": "Porter une grande casserole d'eau à ébullition à feu vif, couvercle posé.",
+      "duree_min": 5
+    },
+    {
+      "texte": "Pendant ce temps, hacher 1 gousse d'ail et égoutter 50 g de thon."
+    },
+    {
+      "texte": "Plonger 80 g de pâtes complètes dans l'eau bouillante et cuire 10 à 11 min à petits bouillons, en remuant de temps en temps : elles doivent rester légèrement fermes sous la dent.",
+      "duree_min": 11
+    },
+    {
+      "texte": "Pendant la cuisson des pâtes, chauffer 5 g d'huile d'olive (1 cuillère à café) dans une poêle à feu moyen et faire revenir l'ail 1 min, sans le laisser colorer."
+    },
+    {
+      "texte": "Ajouter 150 g de tomates concassées et 0,5 g de sel (une pincée), puis laisser réduire 8 min à feu doux : la sauce doit napper la cuillère."
+    },
+    {
+      "texte": "Hors du feu, ajouter le thon émietté à la fourchette."
+    },
+    {
+      "texte": "Égoutter les pâtes en gardant 2 cuillères à soupe d'eau de cuisson, les verser dans la sauce avec l'eau et mélanger 1 min à feu doux.",
+      "duree_min": 2
+    },
+    {
+      "texte": "Servir aussitôt, parsemé de 5 g de parmesan râpé.",
+      "duree_min": 1
+    }
+  ],
+  "astuce": "Ajouter le thon hors du feu : il reste moelleux au lieu de sécher."
 }
